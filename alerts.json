@@ -819,185 +819,6 @@
   "evaluated": true
  },
  {
-  "ts": 1795216792,
-  "time": "2026-11-20T23:19Z",
-  "title": "ירידות שערים חדות בוול סטריט בעקבות לחצים במניות הטכנולוגיה והבינה המלאכותית",
-  "summary": "השווקים בארה\"ב רשמו ירידות משמעותיות, כאשר מדדי S&P 500 והדאו ג'ונס נדחקו לטריטוריית תיקון על רקע לחצים במניות הטכנולוגיה ומניות הקשורות לבינה מלאכותית כמו אנת'רופיק.",
-  "kid": "מניות הטכנולוגיה והבינה המלאכותית ירדו בחדות וגררו את כל שוק המניות למטה לתיקון שלילי. משקיעים צריכים להיות זהירים.",
-  "i18n": {
-   "title": {
-    "he": "ירידות שערים חדות בוול סטריט בעקבות לחצים במניות הטכנולוגיה והבינה המלאכותית",
-    "en": "Sharp sell-off on Wall Street driven by tech and AI stock pressures",
-    "ar": "عمليات بيع حادة في وول ستريت مدفوعة بضغوط أسهم التكنولوجيا والذكاء الاصطناعي",
-    "ru": "Резкая распродажа на Уолл-стрит из-за давления на технологические акции и ИИ"
-   },
-   "summary": {
-    "he": "השווקים בארה\"ב רשמו ירידות משמעותיות, כאשר מדדי S&P 500 והדאו ג'ונס נדחקו לטריטוריית תיקון על רקע לחצים במניות הטכנולוגיה ומניות הקשורות לבינה מלאכותית כמו אנת'רופיק.",
-    "en": "US markets slumped significantly, pushing the S&P 500 and Dow Jones into correction territory amid pressures on tech and AI-related shares like Anthropic.",
-    "ar": "הانخفضت الأسواق الأمريكية بشكل ملحوظ، مما دفع مؤشري S&P 500 وداو جونز إلى منطقة التصحيح وسط ضغوط على أسهم التكنولوجيا والذكاء الاصطناعي.",
-    "ru": "Рынки США резко упали, толкнув S&P 500 и Dow Jones в зону коррекции на фоне давления на технологические акции и ИИ."
-   },
-   "kid": {
-    "he": "מניות הטכנולוגיה והבינה המלאכותית ירדו בחדות וגררו את כל שוק המניות למטה לתיקון שלילי. משקיעים צריכים להיות זהירים.",
-    "en": "Tech and AI stocks dropped sharply, dragging the whole stock market down into a correction. Investors should be careful.",
-    "ar": "هبطت أسهم التكنولوجيا والذكاء الاصطناعي بقوة وسحبت سوق الأسهم بالكامل نحو التصحيح السلبي. يجب على المستثمرين توخي الحذر.",
-    "ru": "Технологические акции и акции ИИ резко упали, утянув весь рынок вниз в зону коррекции. Инвесторам стоит быть осторожными."
-   }
-  },
-  "category": "macro",
-  "severity": 8,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "BBC World",
-    "url": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmlPb2NNTTRIVWI5NXJFQUd2MXNkdkFtNzIxODZMZjdEbVFsUWQyWjRQT1AxMUE5YS1nRnZ6U21mN0J1V21IVFFRZEthZms4bkM0MDRNQlR6RkRtcUp2aUJqTnQ2YlloTU9ObkpmLUs1NWgyUXpubUxndklKTElFbExrY3ZtamdWNEpRUG5lNGd2VVZZdHVIUHp3eU1Wc0RzenQ0YQ?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "SPY",
-    "direction": "down",
-    "t0": 1795216792,
-    "reason": "ירידות רוחביות בשוק המניות מכניסות את המדדים לתיקון",
-    "reason_i18n": {
-     "he": "ירידות רוחביות בשוק המניות מכניסות את המדדים לתיקון",
-     "en": "Broad market sell-off pushes indices into correction territory",
-     "ar": "عمليات البيع الواسعة في السوق تدفع المؤشرات إلى منطقة التصحيح",
-     "ru": "Широкая распродажа на рынке толкает индексы в зону коррекции"
-    },
-    "name_i18n": {
-     "he": "SPY - קרן סל מדד S&P 500",
-     "en": "SPY - S&P 500 ETF",
-     "ar": "SPY - صندوق مؤشر S&P 500",
-     "ru": "SPY - ETF индекса S&P 500"
-    },
-    "price_at_alert": 689.81,
-    "entry_price": 724.32,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 718.79,
-    "exit_date": "2026-11-24",
-    "change_pct": -0.76,
-    "bench": null,
-    "bench_change_pct": 0.0,
-    "excess_pct": -0.76,
-    "edge_pct": 0.76,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "XLK",
-    "direction": "down",
-    "t0": 1795216792,
-    "reason": "חולשה חדה במניות הטכנולוגיה והבינה המלאכותית מובילה לירידות בסקטור",
-    "reason_i18n": {
-     "he": "חולשה חדה במניות הטכנולוגיה והבינה המלאכותית מובילה לירידות בסקטור",
-     "en": "Sharp weakness in tech and AI stocks leads sector declines",
-     "ar": "الضعف الحاد في أسهم التكنولوجيا والذكاء الاصطناعي يؤدي إلى انخفاض القطاع",
-     "ru": "Резкая слабость в технологических акциях и ИИ приводит к падению сектора"
-    },
-    "name_i18n": {
-     "he": "XLK - קרן סל סקטור הטכנולוגיה",
-     "en": "XLK - Technology Select Sector ETF",
-     "ar": "XLK - صندوق قطاع التكنولوجيا",
-     "ru": "XLK - ETF технологического сектора"
-    },
-    "price_at_alert": 149.01,
-    "entry_price": 164.79,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 157.07,
-    "exit_date": "2026-11-24",
-    "change_pct": -4.68,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": -3.92,
-    "edge_pct": 3.92,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "QQQ",
-    "direction": "down",
-    "t0": 1795280437,
-    "reason": "לחץ מכירות מתמשך במניות הטכנולוגיה והבינה המלאכותית.",
-    "reason_i18n": {
-     "he": "לחץ מכירות מתמשך במניות הטכנולוגיה והבינה המלאכותית.",
-     "en": "Ongoing selling pressure in technology and AI stocks.",
-     "ar": "ضغوط بيع مستمرة في أسهم التكنولوجيا والذكاء الاصطناعي.",
-     "ru": "Продолжающееся давление продавцов на технологические акции и акции ИИ."
-    },
-    "name_i18n": {
-     "he": "קרן סל נאסד\"ק 100",
-     "en": "Nasdaq 100 ETF",
-     "ar": "صندوق ناسداك 100",
-     "ru": "ETF Nasdaq 100"
-    },
-    "price_at_alert": 608.45,
-    "entry_price": 655.98,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 638.09,
-    "exit_date": "2026-11-24",
-    "change_pct": -2.73,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": -1.96,
-    "edge_pct": 1.96,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "NVDA",
-    "direction": "down",
-    "t0": 1795280437,
-    "reason": "חולשה שבועית ממושכת במניות השבבים המובילות.",
-    "reason_i18n": {
-     "he": "חולשה שבועית ממושכת במניות השבבים המובילות.",
-     "en": "Prolonged weekly weakness in leading semiconductor stocks.",
-     "ar": "ضعف أسبوعي مطول في أسهم أشباه الموصلات الرائدة.",
-     "ru": "Продолжительная недельная слабость в ведущих акциях полупроводников."
-    },
-    "name_i18n": {
-     "he": "אנבידיה – ענקית שבבי בינה מלאכותית",
-     "en": "Nvidia – AI chip giant",
-     "ar": "إنفيديا – عملاق رقائق الذكاء الاصطناعي",
-     "ru": "Nvidia — гигант чипов ИИ"
-    },
-    "price_at_alert": 125.53,
-    "entry_price": 163.0,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 155.48,
-    "exit_date": "2026-11-24",
-    "change_pct": -4.61,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": -3.85,
-    "edge_pct": 3.85,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "7acbf782a0ba",
-  "updates": [
-   {
-    "ts": 1795280437,
-    "time": "2026-11-21T17:00Z",
-    "severity": 6,
-    "summary": "חברת אנתרופיק קיימה הנפקה ציבורית היסטורית בנאסד\"ק, יום לפני שמניית אנבידיה סגרה את רצף הירידות השבועי הארוך ביותר מאז 2008 על רקע שבוע קשה בוול סטריט.",
-    "i18n": {
-     "he": "חברת אנתרופיק קיימה הנפקה ציבורית היסטורית בנאסד\"ק, יום לפני שמניית אנבידיה סגרה את רצף הירידות השבועי הארוך ביותר מאז 2008 על רקע שבוע קשה בוול סטריט.",
-     "en": "Anthropic held a historic Nasdaq debut just as Nvidia's stock closed out a brutal losing streak amid a terrible week for tech on Wall Street.",
-     "ar": "أجرت شركة أنثروبيك طرحاً تاريخياً في ناسداك بينما أنهت أسهم إنفيديا أسوأ سلسلة خسائر أسبوعية منذ 2008.",
-     "ru": "Компания Anthropic провела историческое IPO на Nasdaq как раз в момент, когда акции Nvidia завершили свою худшую неделю с 2008 года."
-    }
-   }
-  ],
-  "last_update": 1795280437,
-  "evaluated": true
- },
- {
   "ts": 1795236038,
   "time": "2026-11-21T04:40Z",
   "title": "מתקפת סייבר שנייה תוך חודשים פגעה במאגרי המידע של ה-FBI",
@@ -1287,99 +1108,6 @@
    }
   ],
   "last_update": 1795331054,
-  "evaluated": true
- },
- {
-  "ts": 1795247788,
-  "time": "2026-11-21T07:56Z",
-  "title": "מלניה טראמפ מקווה להפסקת אש בין אוקראינה לרוסיה לפני חג המולד",
-  "summary": "מלניה טראמפ הביעה תקווה להפסקת אש חדשה בין אוקראינה לרוסיה לקראת חג המולד, דבר שמושך תשומת לב דיפלומטית.",
-  "kid": "מלניה טראמפ אמרה שהיא מקווה להפוגה בלחימה בין רוסיה לאוקראינה לכבוד החג. תקוות לשלום יכולות לפעמים לעזור להוריד מחירי דלק ותבואה או לגרום למניות לעלות.",
-  "i18n": {
-   "title": {
-    "en": "Melania Trump Hopes for Ukraine-Russia Ceasefire Before Christmas",
-    "he": "מלניה טראמפ מקווה להפסקת אש בין אוקראינה לרוסיה לפני חג המולד",
-    "ar": "ميلانيا ترامب تعرب عن أملها في وقف إطلاق النار بين أوكرانيا وروسيا قبل عيد الميلاد",
-    "ru": "Мелания Трамп выразила надежду на прекращение огня между Украиной и Россией до Рождества"
-   },
-   "summary": {
-    "en": "Melania Trump has expressed hope for a new ceasefire between Ukraine and Russia prior to Christmas, drawing diplomatic attention.",
-    "he": "מלניה טראמפ הביעה תקווה להפסקת אש חדשה בין אוקראינה לרוסיה לקראת חג המולד, דבר שמושך תשומת לב דיפלומטית.",
-    "ar": "أعربت ميلانيا ترامب عن أملها في وقف إطلاق نار جديد بين أوكرانيا وروسيا قبل عيد الميلاد، مما جذب الانتباه الدبلوماسي.",
-    "ru": "Мелания Трамп выразила надежду на новое прекращение огня между Украиной и Россией до Рождества, привлекая дипломатическое внимание."
-   },
-   "kid": {
-    "en": "Melania Trump said she hopes for a holiday break in the war between Russia and Ukraine. Hopes for peace can sometimes lower oil and grain prices or help stocks recover.",
-    "he": "מלניה טראמפ אמרה שהיא מקווה להפוגה בלחימה בין רוסיה לאוקראינה לכבוד החג. תקוות לשלום יכולות לפעמים לעזור להוריד מחירי דלק ותבואה או לגרום למניות לעלות.",
-    "ar": "قالت ميلانيا ترامب إنها تتمنى هدنة في الحرب بين روسيا وأوكرانيا. الآمال في السلام يمكن أن تساعد أحيانًا في خفض أسعار النفط أو مساعدة الأسهم على الارتفاع.",
-    "ru": "Мелания Трамп выразила надежду на перемирие в войне между Россией и Украиной. Надежды на мир иногда могут снизить цены на нефть или помочь акциям вырасти."
-   }
-  },
-  "category": "geopolitics",
-  "severity": 4,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT2hEb0JWTnczSDJXOG5DYVE3QXFORkh6MHhrbTkyTjd4T2dudkthWl9GVkotYy1BcjhNME9faVZjRGRSR0VReWVNaTk2ZG44emo1WFhHQm15c0xUZVg0SEJqcU53dF92aFdPSGVlMDMzUkx5UzRjVklHQTlSeDVGZHhudXFZWnlubFFsZGlHN3F1Nko0Z3Y1UTFJSkttT0piRUlZakQzSVplOVdCSFZHanRn?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OZUR6dHNjUFY0SDFxVGlPcVhuT25EXzZ1ck4tX2p6UkRZdUhWeGt2MGx3RGJrV1k2X0dMWG5fNGVrWjBJNHBlNUVoWXB3YmZjdDZKRzlrR3lkN3ZSMEdrT0RmVTVLVWZtdHpXcHRuUFpITUwx?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDaWhRcnEwZTRPRlR5aUtKdWlaVnZucjZlaWpTZDRWQ0FqZVc4VHpfVlhwMW5qU2FJWlNZX0RTTnpTU2dBYzh3Q01GWQ?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "SPY",
-    "direction": "up",
-    "t0": 1795247788,
-    "reason": "סנטימנט השוק הכללי עשוי להשתפר בעקבות תקוות להגעת רגע של רגיעה דיפלומטית.",
-    "reason_i18n": {
-     "en": "General market sentiment can improve on hopes of geopolitical de-escalation.",
-     "he": "סנטימנט השוק הכללי עשוי להשתפר בעקבות תקוות להגעת רגע של רגיעה דיפלומטית.",
-     "ar": "قد تحسن معنويات السوق العامة بسبب آمال التهدئة الجيوسياسية.",
-     "ru": "Общие настроения рынка могут улучшиться на надеждах на геополитическую деэскалацию."
-    },
-    "name_i18n": {
-     "en": "SPY – S&P 500 ETF",
-     "he": "SPY – קרן סל מדד אספא 500",
-     "ar": "SPY - صندوق مؤشر الأسهم الأمريكية",
-     "ru": "SPY – ETF широкого рынка США"
-    },
-    "price_at_alert": 689.81,
-    "entry_price": 724.32,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 718.79,
-    "exit_date": "2026-11-24",
-    "change_pct": -0.76,
-    "bench": null,
-    "bench_change_pct": 0.0,
-    "excess_pct": -0.76,
-    "edge_pct": -0.76,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "243774e2855f",
-  "updates": [
-   {
-    "ts": 1795280437,
-    "time": "2026-11-21T17:00Z",
-    "severity": 4,
-    "summary": "ארצות הברית מקדמת מאמצים להשגת הפסקת אש מקיפה יותר בין רוסיה לאוקראינה, במקביל להכחשות מצד פיקוד המרכז על פגיעה במטוס F-16.",
-    "i18n": {
-     "he": "ארצות הברית מקדמת מאמצים להשגת הפסקת אש מקיפה יותר בין רוסיה לאוקראינה, במקביל להכחשות מצד פיקוד המרכז על פגיעה במטוס F-16.",
-     "en": "The United States is pushing for a broader ceasefire between Russia and Ukraine, alongside CENTCOM denials regarding an F-16 jet.",
-     "ar": "تدفع الولايات المتحدة نحو وقف إطلاق نار أوسع بين روسيا وأوكرانيا، بالتزامن مع نفى القيادة المركزية الأمريكية بشأن مقاتلة F-16.",
-     "ru": "США добиваются более широкого прекращения огня между Россией и Украиной на фоне опровержений CENTCOM по поводу истребителя F-16."
-    }
-   }
-  ],
-  "last_update": 1795280437,
   "evaluated": true
  },
  {
@@ -38575,5 +38303,206 @@
    }
   ],
   "id": "3919b3674bef"
+ },
+ {
+  "ts": 1795886507,
+  "time": "2026-11-28T17:21Z",
+  "title": "מתקפת סייבר על משרד העבודה והפנסיה בבריטניה",
+  "summary": "הממלכה המאוחדת הודתה כי משרד העבודה והפנסיה שלה הותקף במתקפת סייבר שגרמה להשבתת מערכת ההטבות.",
+  "kid": "האקרים פרצו למערכות של משרד ממשלתי בבריטניה וגרמו להן להפסיק לעבוד. זה יכול להשפיע על אמון הציבור באבטחת המידע הממשלתית.",
+  "i18n": {
+   "title": {
+    "he": "מתקפת סייבר על משרד העבודה והפנסיה בבריטניה",
+    "en": "Cyberattack hits UK Ministry of Labour and Pensions",
+    "ar": "هجوم سيبراني يضرب وزارة العمل والمعاشات التقاعدية في المملكة المتحدة",
+    "ru": "Кибератака на министерство труда и пенсий Великобритании"
+   },
+   "summary": {
+    "he": "הממלכה המאוחדת הודתה כי משרד העבודה והפנסיה שלה הותקף במתקפת סייבר שגרמה להשבתת מערכת ההטבות.",
+    "en": "The United Kingdom admitted that its Ministry of Labour and Pensions was targeted in a cyberattack that forced benefits systems offline.",
+    "ar": "اعتادت المملكة المتحدة بأن وزارة العمل والمعاشات التقاعدية استهدفت بهجوم سيبراني أدى إلى توقف أنظمة المزايا.",
+    "ru": "Великобритания признала, что ее министерство труда и пенсий подверглось кибератаке, из-за чего системы пособий были отключены."
+   },
+   "kid": {
+    "he": "האקרים פרצו למערכות של משרד ממשלתי בבריטניה וגרמו להן להפסיק לעבוד. זה יכול להשפיע על אמון הציבור באבטחת המידע הממשלתית.",
+    "en": "Hackers broke into a UK government ministry's systems and shut them down. This could affect public trust in government cybersecurity.",
+    "ar": "اخترق قراصنة أنظمة وزارة حكومية في بريطانيا وتسببوا في توقفها. قد يؤثر ذلك على ثقة الجمهور في الأمن السيبراني الحكومي.",
+    "ru": "Хакеры взломали системы правительственного министерства Великобритании и отключили их. Это может повлиять на доверие к государственной кибербезопасности."
+   }
+  },
+  "category": "cyber",
+  "severity": 4,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRm04WDZ3OHAzbzBXSTNHRFN1Zm5rUmNkTGc3bV9zajIwWGFzSnRSWG5LZUpuR3Y3Wno4eTRXV05GTDlOXy1tcmt0bV9GdU1vUUtWZi1NY0RQaGZGeWU5RnB3Y0VzV0JUaVBFZUFaalNmZlltSFlrNW1waVVEOGN6a1JOWXAzblRPVUNjNENqSDVYbUhXOVFIZU5jTy1TNlZPdjB6TTUtOEVmeHpMalJZM190NWlEZUVnSlRaT1VMY9IBxAFBVV95cUxNYVU0VGI3QkxLZVhxOFVoR1N3TWczVWZNV3lQUDRaeEluVnpGTlhJSEFjejJweW1lQ1BwOFdiZzFEaERpR2phVGN0VUZyQjBxUHZ5UWhkMDZ2Qmgzblk3TF95Qno5OEE2WFhHOHlLX2ZlLVc0VmxRQ29RUThTbllvdUxNcDlPSzEwTWJqTjlaUm15dHhWNDFoWkR5eFRJRXFGYVo3ekIySTFiXzU5QncwOE5KMkJCLUlJSGRBZ2JwaFJ0OEly?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMEpNRFRhNXdqQ2h2UFVHaURVVjlmVDFzTGdiLTlMV08xSnZGOXBBMFRYUnFJZFJCcEpKdEtRYVZ4RFVJeUFyeXlYalNJeEpoQndQazdiUTg5Ym1CSVJiZXZZNy15NHBvc2k0V0MtdVpkNmNPYzUzUG5TUmFpVjRLaE5NYnYzQ2dBcldQWEltbmxxMXg2VkpvbWwtaFc4d1oyejJJ?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSG9VOUN3Um9kOHp2TXl2R2hNUWlBbDg5WmpFZVZ5UUhWc3lLZHUxRVBfdWlWOVpKQ1NuajI1LVREMjFQM0VyNThZYmFialBoeVB1YTRWMDhDSFdfLU1LSmg3MEh2TWxNUU9YczkxUG95QkRyWUNtZHJnQlVrTkxaYW9LM0RXNi1Hb1BWNzJ1b0IzQWJmSVlkWXRGTlNjc2ZyQWxYbl9xSUFMZ0E?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "EWU",
+    "direction": "down",
+    "t0": 1795886507,
+    "reason": "פגיעה באמון ושיבושים תפעוליים עקב מתקפת הסייבר הממשלתית בבריטניה",
+    "reason_i18n": {
+     "he": "פגיעה באמון ושיבושים תפעוליים עקב מתקפת הסייבר הממשלתית בבריטניה",
+     "en": "Confidence hit and operational disruption due to the UK government cyberattack",
+     "ar": "تأثير على الثقة والاضطرابات التشغيلية بسبب الهجوم السيبراني الحكومي في بريطانيا",
+     "ru": "Удар по доверию и операционные сбои из-за кибератаки на правительство Великобритании"
+    },
+    "name_i18n": {
+     "he": "קרן סל על בריטניה",
+     "en": "UK ETF",
+     "ar": "صندوق استثمار بريطانيا",
+     "ru": "ETF на Великобританию"
+    },
+    "price_at_alert": 46.84
+   }
+  ],
+  "id": "54afe2a9ce0c"
+ },
+ {
+  "ts": 1795886507,
+  "time": "2026-11-28T17:21Z",
+  "title": "מתקפת סייבר על מערכת התשלומים Octopus בהונג קונג",
+  "summary": "מערכת התשלומים Octopus בהונג קונג נפגעה ממתקפת סייבר שחשפה נתונים של קרוב ל-30,000 לקוחות וסוחרים.",
+  "kid": "גנבו מידע על אלפי לקוחות של חברת תשלומים גדולה בהונג קונג דרך פריצת סייבר. זה יכול לגרום ללקוחות לחשוש ולהשתמש פחות בשירותים שלה.",
+  "i18n": {
+   "title": {
+    "he": "מתקפת סייבר על מערכת התשלומים Octopus בהונג קונג",
+    "en": "Cyberattack hits Hong Kong's Octopus payment system",
+    "ar": "هجوم سيبراني يضرب نظام الدفع Octopus في هونغ كونغ",
+    "ru": "Кибератака на платежную систему Octopus в Гонконге"
+   },
+   "summary": {
+    "he": "מערכת התשלומים Octopus בהונג קונג נפגעה ממתקפת סייבר שחשפה נתונים של קרוב ל-30,000 לקוחות וסוחרים.",
+    "en": "Hong Kong’s Octopus Payment System was hit by a cyberattack, exposing data of nearly 30,000 customers and merchants.",
+    "ar": "تعرض نظام الدفع Octopus في هونغ كونغ لهجوم سيبراني، مما أدى إلى كشف بيانات ما يقرب من 30,000 عميل تاجر.",
+    "ru": "Платежная система Octopus в Гонконге подверглась кибератаке, в результате которой были раскрыты данные почти 30 000 клиентов и торговцев."
+   },
+   "kid": {
+    "he": "גנבו מידע על אלפי לקוחות של חברת תשלומים גדולה בהונג קונג דרך פריצת סייבר. זה יכול לגרום ללקוחות לחשוש ולהשתמש פחות בשירותים שלה.",
+    "en": "Data on thousands of customers of a major payment company in Hong Kong was stolen via a cyber breach. This could make customers worried and use its services less.",
+    "ar": "سرقت بيانات الآلاف من عملاء شركة دفع كبرى في هونغ كونغ عبر اختراق سيبراني. قد يجعل ذلك العملاء قلقين ويقللون من استخدام خدماتها.",
+    "ru": "Данные тысяч клиентов крупной платежной компании в Гонконге были украдены в результате хакерского взлома. Это может заставить клиентов беспокоиться и реже пользоваться ее услугами."
+   }
+  },
+  "category": "cyber",
+  "severity": 3,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5nN0ZNb2RZSDVLNXp0WFJkdGM4QTdTVXdXWXhpVkhXRll0UW1jRXJEWGxleWJVSzY5UmR6Y1lDRUlGLW1Dc3dBMzhiZkk1V0otVVh5VmUtZFVSc1QwNmZXckREdTVibF9yVDBidmZvRm9KS0hqeVc0?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "EWS",
+    "direction": "down",
+    "t0": 1795886507,
+    "reason": "חששות סייבר ואבטחת מידע באזור אסיה",
+    "reason_i18n": {
+     "he": "חששות סייבר ואבטחת מידע באזור אסיה",
+     "en": "Cybersecurity and data privacy concerns in the Asian region",
+     "ar": "مخاوف الأمن السيبراني وخصوصية البيانات في المنطقة الآسيوية",
+     "ru": "Обеспокоенность кибербезопасностью и конфиденциальностью данных в азиатском регионе"
+    },
+    "name_i18n": {
+     "he": "קרן סל על סינגפור / שווקים באסיה",
+     "en": "Singapore ETF",
+     "ar": "صندوق استثمار سنغافورة",
+     "ru": "ETF на Сингапур"
+    },
+    "price_at_alert": 28.53
+   }
+  ],
+  "id": "aaa42b9827d1"
+ },
+ {
+  "ts": 1795886507,
+  "time": "2026-11-28T17:21Z",
+  "title": "לוקהיד מרטין מציעה פיתוח משותף של טיל נגד טנקים בהודו",
+  "summary": "חברת לוקהיד מרטין הציעה פיתוח משותף של טיל נגד טנקים מהדור החמישי בהודו במסגרת הרחבת שיתופי הפעולה הביטחוניים.",
+  "kid": "ענקית הביטחון האמריקאית לוקהיד מרטין רוצה לבנות יחד עם הודו טיל מתקדם חדש. חדשות כאלה יכולות לעזור למניה שלה לעלות כי היא מרוויחה עסקאות חדשות.",
+  "i18n": {
+   "title": {
+    "he": "לוקהיד מרטין מציעה פיתוח משותף של טיל נגד טנקים בהודו",
+    "en": "Lockheed Martin pitches joint anti-tank missile development in India",
+    "ar": "لوكهيد مارتن تقترح تطويرًا משتركًا لصواريخ مضادة للدبابات في الهند",
+    "ru": "Lockheed Martin предлагает совместную разработку противотанковых ракет в Индии"
+   },
+   "summary": {
+    "he": "חברת לוקהיד מרטין הציעה פיתוח משותף של טיל נגד טנקים מהדור החמישי בהודו במסגרת הרחבת שיתופי הפעולה הביטחוניים.",
+    "en": "Lockheed Martin has pitched the joint development of a fifth-generation anti-tank missile in India.",
+    "ar": "عرضت شركة لوكهيد مارتن التطوير المشترك لصاروخ مضاد للدبابات من الجيل الخامس في الهند.",
+    "ru": "Компания Lockheed Martin предложила совместную разработку противотанковой ракеты пятого поколения в Индии."
+   },
+   "kid": {
+    "he": "ענקית הביטחון האמריקאית לוקהיד מרטין רוצה לבנות יחד עם הודו טיל מתקדם חדש. חדשות כאלה יכולות לעזור למניה שלה לעלות כי היא מרוויחה עסקאות חדשות.",
+    "en": "US defense giant Lockheed Martin wants to co-build a new advanced missile with India. Such news can help its stock go up because it secures new business.",
+    "ar": "تترقب شركة الدفاع الأمريكية الكبرى لوكهيد مارتن بناء صاروخ متطور جديد بشكل مشترك مع الهند. يمكن أن تساعد مثل هذه الأخبار سهمها على الارتفاع لأنه يضمن أعمالاً جديدة.",
+    "ru": "Американский оборонный гигант Lockheed Martin хочет совместно с Индией создать новую современную ракету. Такие новости могут поддержать рост ее акций, так как это гарантирует новые заказы."
+   }
+  },
+  "category": "contracts",
+  "severity": 3,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPWHVwYk9HMllwTV9vR2pCVFl5UmJXUVBXUjYxVzdFak5ZeVNOemx6NEJrWlBpWFRoWGoyVDY0UVV2OXFOMVFfY3owclk2azlhY1QteUpwQzU4aXo3NTFPYUo3bUxUbXdYREZuY0hGeEp1UF9JTHM4RzRjMXJWNC10N3EteUZLS0piZ3JMS195SUt0Wmg2UU1tT1QzRVVhQzY3SFM4WjdFT0xoR3hWdXdJeDZWZXd2MTdfUWR4bDZ4RXktVGlDcnlDSmd6aDZIa3o4dnI2UHEzWnR1OXo1U3owZ0JGS2hjODQ2SFdMbjBKR1dBR2dtZ0RIVl9sY2ZBaEVFYWoxazdSZEIyRnViQlRxU1VCV2JEUQ?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "LMT",
+    "direction": "up",
+    "t0": 1795886507,
+    "reason": "יוזמת שיתוף פעולה ביטחוני חדשה בהודו עשויה להרחיב את צבר ההזמנות",
+    "reason_i18n": {
+     "he": "יוזמת שיתוף פעולה ביטחוני חדשה בהודו עשויה להרחיב את צבר ההזמנות",
+     "en": "New defense cooperation initiative in India could expand order backlog",
+     "ar": "مبادرة تعاون دفاعي جديدة في الهند قد توسع سجل الطلبات",
+     "ru": "Новая инициатива оборонного сотрудничества в Индии может расширить портфель заказов"
+    },
+    "name_i18n": {
+     "he": "לוקהיד מרטין – יצרנית נשק ומטוסים",
+     "en": "Lockheed Martin – defense contractor",
+     "ar": "لوكهيد مارتن - مقاول دفاعي",
+     "ru": "Lockheed Martin – оборонный подрядчик"
+    },
+    "price_at_alert": 605.88
+   },
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1795886507,
+    "reason": "חיזוק הסנטימנט במגזר הביטחוני בזכות עסקאות בינלאומיות",
+    "reason_i18n": {
+     "he": "חיזוק הסנטימנט במגזר הביטחוני בזכות עסקאות בינלאומיות",
+     "en": "Strengthened sentiment in the defense sector due to international deals",
+     "ar": "تعزيز معنويات قطاع الدفاع بفضل الصفقات الدولية",
+     "ru": "Укрепление настроений в оборонном секторе благодаря международным сделкам"
+    },
+    "name_i18n": {
+     "he": "קרן סל לתחום התעופה והביטחון בארה\"ב",
+     "en": "US Aerospace & Defense ETF",
+     "ar": "صندوق قطاع الطيران والدفاع الأمريكي",
+     "ru": "ETF аэрокосмической и оборонной промышленности США"
+    },
+    "price_at_alert": 70.36
+   }
+  ],
+  "id": "a33d6cbe79fe"
  }
 ]
