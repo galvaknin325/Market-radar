@@ -1182,146 +1182,6 @@
  {
   "ts": 1795263433,
   "time": "2026-11-21T12:17Z",
-  "title": "מתקפת טילים רוסית על עיר הולדתו של זלנסקי",
-  "summary": "מתקפה בליסטית רוסית על קריבי ריה, עיר הולדתו של נשיא אוקראינה, גרמה למותם של שני בני אדם ולפציעת עשרות.",
-  "kid": "רוסיה ירתה טיל לעיר הולדתו של נשיא אוקראינה. זה מגביר את המתיחות במלחמה ויכול להשפיע על מניות חברות ביטחוניות.",
-  "i18n": {
-   "title": {
-    "he": "מתקפת טילים רוסית על עיר הולדתו של זלנסקי",
-    "en": "Russian missile strike on Zelenskyy's hometown",
-    "ar": "هجوم صاروخي روسي على مسقط رأس زيلينسكي",
-    "ru": "Российский ракетный удар по родному городу Зеленского"
-   },
-   "summary": {
-    "he": "מתקפה בליסטית רוסית על קריבי ריה, עיר הולדתו של נשיא אוקראינה, גרמה למותם של שני בני אדם ולפציעת עשרות.",
-    "en": "A Russian ballistic missile attack on Kryvyi Rih, the Ukrainian president's hometown, resulted in two deaths and dozens of injuries.",
-    "ar": "أسفر هجوم صاروخي باليستي روسي على كريفي ريه، مسقط رأس الرئيس الأوكراني، عن مقتل شخصين وإصابة العشرات.",
-    "ru": "Российский баллистический ракетный удар по Кривому Рогу, родному городу президента Украины, привел к гибели двух человек и десяткам раненых."
-   },
-   "kid": {
-    "he": "רוסיה ירתה טיל לעיר הולדתו של נשיא אוקראינה. זה מגביר את המתיחות במלחמה ויכול להשפיע על מניות חברות ביטחוניות.",
-    "en": "Russia fired a missile at the Ukrainian president's hometown. This increases war tensions and can affect the stocks of defense companies.",
-    "ar": "أطلقت روسيا صاروخاً على مسقط رأس الرئيس الأوكراني. هذا يزيد من التوترات في الحرب ويمكن أن يؤثر على أسهم شركات الدفاع.",
-    "ru": "Россия выпустила ракету по родному городу президента Украины. Это усиливает напряженность в войне и может повлиять на акции оборонных компаний."
-   }
-  },
-  "category": "geopolitics",
-  "severity": 8,
-  "confidence": "high",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "ITA",
-    "direction": "up",
-    "t0": 1795263433,
-    "reason": "הסלמה במלחמה באוקראינה מגבירה את הביקוש לציוד ביטחוני.",
-    "reason_i18n": {
-     "he": "הסלמה במלחמה באוקראינה מגבירה את הביקוש לציוד ביטחוני.",
-     "en": "Escalation in the Ukraine war increases demand for defense equipment.",
-     "ar": "تصاعد الحرب في أوكرانيا يزيد الطلب على المعدات الدفاعية.",
-     "ru": "Эскалация войны в Украине повышает спрос на оборонное оборудование."
-    },
-    "name_i18n": {
-     "he": "ETF תעופה וביטחון",
-     "en": "Aerospace & Defense ETF",
-     "ar": "صندوق استثمار في الطيران والدفاع",
-     "ru": "ETF аэрокосмической и оборонной промышленности"
-    },
-    "price_at_alert": 66.17,
-    "entry_price": 68.0,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 68.09,
-    "exit_date": "2026-11-24",
-    "change_pct": 0.13,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 0.9,
-    "edge_pct": 0.9,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "LMT",
-    "direction": "up",
-    "t0": 1795263433,
-    "reason": "יצרנית נשק מרכזית שצפויה להרוויח מהמשך הסיוע הצבאי.",
-    "reason_i18n": {
-     "he": "יצרנית נשק מרכזית שצפויה להרוויח מהמשך הסיוע הצבאי.",
-     "en": "Major weapons manufacturer expected to benefit from continued military aid.",
-     "ar": "شركة تصنيع أسلحة كبرى من المتوقع أن تستفيد من استمرار المساعدات العسكرية.",
-     "ru": "Крупный производитель оружия, который, как ожидается, выиграет от продолжения военной помощи."
-    },
-    "name_i18n": {
-     "he": "לוקהיד מרטין",
-     "en": "Lockheed Martin",
-     "ar": "لوكهيد مارتن",
-     "ru": "Lockheed Martin"
-    },
-    "price_at_alert": 565.5,
-    "entry_price": 566.14,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 586.95,
-    "exit_date": "2026-11-24",
-    "change_pct": 3.68,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 4.44,
-    "edge_pct": 4.44,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "RTX",
-    "direction": "up",
-    "t0": 1795289081,
-    "reason": "התקיפות והמעורבות של נאט\"ו מעלות ציפיות להזמנות ביטחוניות נוספות.",
-    "reason_i18n": {
-     "he": "התקיפות והמעורבות של נאט\"ו מעלות ציפיות להזמנות ביטחוניות נוספות.",
-     "en": "Attacks and NATO involvement raise expectations for additional defense orders.",
-     "ar": "الهجمات ومشاركة الناتو ترفع التوقعات بطلبات دفاعية إضافية.",
-     "ru": "Атаки и участие НАТО повышают ожидания дополнительных оборонных заказов."
-    },
-    "name_i18n": {
-     "he": "אר.טי.איקס – ענקית תעופה וביטחון",
-     "en": "RTX – an aerospace and defense giant",
-     "ar": "آر تي إكس - عملاق الطيران والدفاع",
-     "ru": "RTX — гигант аэрокосмической и оборонной промышленности"
-    },
-    "price_at_alert": 190.17,
-    "entry_price": 193.0,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 195.39,
-    "exit_date": "2026-11-24",
-    "change_pct": 1.24,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 2.0,
-    "edge_pct": 2.0,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "5d246866b0fe",
-  "updates": [
-   {
-    "ts": 1795289081,
-    "time": "2026-11-21T19:24Z",
-    "severity": 8,
-    "summary": "רוסיה פתחה במתקפה נרחבת של מאות רחפנים וטילים באוקראינה שגרמה להרוגים בקייב ופגעה בתשתיות, בעוד שרידי טילים פגעו בשטח פולין ועוררו את התחייבות נאט\"ו להגן על חבריה.",
-    "i18n": {
-     "he": "רוסיה פתחה במתקפה נרחבת של מאות רחפנים וטילים באוקראינה שגרמה להרוגים בקייב ופגעה בתשתיות, בעוד שרידי טילים פגעו בשטח פולין ועוררו את התחייבות נאט\"ו להגן על חבריה.",
-     "en": "Russia launched a massive barrage of hundreds of drones and missiles across Ukraine, causing casualties in Kyiv and hitting energy and repair infrastructure, while suspected Russian missile parts landed in Poland, prompting NATO defense pledges.",
-     "ar": "شنّت روسيا قصفاً واسع النطاق بمئات الطائرات المسيرة والصواريخ عبر أوقرانيا، مما أدى إلى وقوع ضحايا في كييف وإلحاق أضرار بالبنية التحتية، بينما سقطت أجزاء صواريخ في بولندا مما دفع الناتو للتعهد بالدفاع.",
-     "ru": "Россия нанесла массированный удар сотнями дронов и ракет по Украине, вызвав жертвы в Киеве и повредив инфраструктуру, а обломки ракет упали в Польше, вызвав обещания защиты от НАТО."
-    }
-   }
-  ],
-  "last_update": 1795289081,
-  "evaluated": true
- },
- {
-  "ts": 1795263433,
-  "time": "2026-11-21T12:17Z",
   "title": "מתקפות סייבר על ה-FBI ומשרד החקלאות",
   "summary": "ה-FBI חוקר פריצה למאגר נתונים פלילי, בעוד משרד החקלאות האמריקאי (USDA) נפגע גם הוא ממתקפת סייבר.",
   "kid": "האקרים פרצו למחשבים של הממשלה האמריקאית. זה גורם לחברות אבטחת סייבר להיות חשובות יותר.",
@@ -1611,125 +1471,6 @@
    }
   ],
   "last_update": 1795381454,
-  "evaluated": true
- },
- {
-  "ts": 1795271014,
-  "time": "2026-11-21T14:23Z",
-  "title": "רעידת אדמה חזקה בעוצמה 7.2 פקדה את אינדונזיה",
-  "summary": "רעידת אדמה בעוצמה של 7.2 פקדה את איי מאלוקו באינדונזיה, עם השפעות שהורגשו עד אוסטרליה.",
-  "kid": "רעידת אדמה חזקה קרתה באינדונזיה. זה עלול לפגוע במפעלים או בנמלים באזור.",
-  "i18n": {
-   "title": {
-    "he": "רעידת אדמה חזקה בעוצמה 7.2 פקדה את אינדונזיה",
-    "en": "Powerful 7.2 magnitude earthquake hits Indonesia",
-    "ar": "زلزال قوي بقوة 7.2 درجة يضرب إندونيسيا",
-    "ru": "Мощное землетрясение магнитудой 7.2 произошло в Индонезии"
-   },
-   "summary": {
-    "he": "רעידת אדמה בעוצמה של 7.2 פקדה את איי מאלוקו באינדונזיה, עם השפעות שהורגשו עד אוסטרליה.",
-    "en": "A 7.2 magnitude earthquake struck Indonesia's Maluku Islands, with tremors felt as far as Australia.",
-    "ar": "ضرب زلزال بقوة 7.2 درجة جزر مالوكو في إندونيسيا، وشعر به السكان حتى في أستراليا.",
-    "ru": "Землетрясение магнитудой 7.2 произошло на Молуккских островах в Индонезии, толчки ощущались даже в Австралии."
-   },
-   "kid": {
-    "he": "רעידת אדמה חזקה קרתה באינדונזיה. זה עלול לפגוע במפעלים או בנמלים באזור.",
-    "en": "A strong earthquake happened in Indonesia. This could damage factories or ports in the area.",
-    "ar": "حدث زلزال قوي في إندونيسيا. قد يؤدي ذلك إلى تضرر المصانع أو الموانئ في المنطقة.",
-    "ru": "В Индонезии произошло сильное землетрясение. Это может повредить заводы или порты в этом районе."
-   }
-  },
-  "category": "climate",
-  "severity": 5,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT2h0S1RHcHB2QXNPQ2hEaldvUG00Y0x5ZUkySEtxU0F3NllaSzJBUEpTQlZ6bFAzNVZ3dWhRZC1ERmJjcFYzanBoeHhwbzFaVkZDU3ZxbmFNSlgwMkNBOG5TYlJRN2ktNTNxRFRwaXJNWEFuLUthT1NiQ2FEaTZrYllETVN0ZU5XNUpnNlF4TC1scG5Xa1BfUzNZc2psNlMwcWJ6R25CQWp0T3VFc2FiXzI5Z2k1MGVTcDRBMVVodng?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iNUlNN1Y3T3RfSzk4M3J4MEwzcUxDcm5WM3dZN3JzY0w1dkV2Ym1BWWVmZjY5Tkd5UFZvckxPLXFra1Atb196RDQ5aXBxX1g5c0pJTEtBVGk?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "EWY",
-    "direction": "down",
-    "t0": 1795271014,
-    "reason": "שיבושים אפשריים בשרשרת האספקה באזור.",
-    "reason_i18n": {
-     "he": "שיבושים אפשריים בשרשרת האספקה באזור.",
-     "en": "Potential supply chain disruptions in the region.",
-     "ar": "اضطرابات محتملة في سلسلة التوريد في المنطقة.",
-     "ru": "Возможные сбои в цепочках поставок в регионе."
-    },
-    "name_i18n": {
-     "he": "קרן מניות אינדונזיה/אזור",
-     "en": "Regional/Emerging Markets ETF",
-     "ar": "صندوق الأسواق الناشئة",
-     "ru": "ETF развивающихся рынков"
-    },
-    "price_at_alert": 123.26,
-    "entry_price": 138.97,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 130.64,
-    "exit_date": "2026-11-24",
-    "change_pct": -5.99,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": -5.23,
-    "edge_pct": 5.23,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "ALL",
-    "direction": "down",
-    "t0": 1795289081,
-    "reason": "אירועים סיזמיים מעוררים חשש נקודתי לתביעות ביטוח רכוש באזורים מועדים.",
-    "reason_i18n": {
-     "he": "אירועים סיזמיים מעוררים חשש נקודתי לתביעות ביטוח רכוש באזורים מועדים.",
-     "en": "Seismic events raise localized concerns over property insurance claims in prone regions.",
-     "ar": "الأحداث الزلزالية تثير مخاوف موضعية بشأن مطالبات تأمين الممتلكات.",
-     "ru": "Сейсмические события вызывают локальные опасения по поводу страховых выплат."
-    },
-    "name_i18n": {
-     "he": "אולסטייט – חברת ביטוח גדולה",
-     "en": "Allstate – a major insurance provider",
-     "ar": "أولستيت - شركة تأمين كبرى",
-     "ru": "Allstate — крупная страховая компания"
-    },
-    "price_at_alert": 267.0,
-    "entry_price": 263.74,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 270.42,
-    "exit_date": "2026-11-24",
-    "change_pct": 2.53,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 3.3,
-    "edge_pct": -3.3,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "957870f68fa6",
-  "updates": [
-   {
-    "ts": 1795289081,
-    "time": "2026-11-21T19:24Z",
-    "severity": 3,
-    "summary": "סדרה של רעידות אדמה חזקות, כולל רעש בעוצמה 6.7 בפרו ופעילות סיזמית ענפה ביפן, אינדונזיה, יוון וארה\"ב, הורגשה ללא דיווח מיידי על נפגעים קשים או אזהרות צונאמי משמעותיות.",
-    "i18n": {
-     "he": "סדרה של רעידות אדמה חזקות, כולל רעש בעוצמה 6.7 בפרו ופעילות סיזמית ענפה ביפן, אינדונזיה, יוון וארה\"ב, הורגשה ללא דיווח מיידי על נפגעים קשים או אזהרות צונאמי משמעותיות.",
-     "en": "A series of moderate to strong earthquakes, including a 6.7 magnitude quake in Peru and tremors in Indonesia, Japan, Greece, and California, rattled residents without immediate reports of major casualties.",
-     "ar": "ضربت سلسلة من الهزات الأرضية القوية، بما في ذلك زلزال بقوة 6.7 درجات في بيرو وهزات في إندونيسيا واليابان، دون تقارير عن خسائر بشرية كبيرة.",
-     "ru": "Серия сильных землетрясений, включая толчки магнитудой 6.7 в Перу, а также в Индонезии, Японии и Греции, потрясла регионы, но сообщений о масштабных жертвах не поступало."
-    }
-   }
-  ],
-  "last_update": 1795289081,
   "evaluated": true
  },
  {
@@ -2374,125 +2115,6 @@
   "evaluated": true
  },
  {
-  "ts": 1795285408,
-  "time": "2026-11-21T18:23Z",
-  "title": "טראמפ מבטיח להגביל את ריבית כרטיסי האשראי ל-10%; שיעורי המשכנתאות עולים",
-  "summary": "הנשיא טראמפ הצהיר על כוונתו לשתף פעולה עם דמוקרטים להגבלת ריבית כרטיסי האשראי ל-10%, בזמן ששיעורי המשכנתאות עלו ל-7.28%.",
-  "kid": "הממשל רוצה להוריד את הרווחים שחברות האשראי לוקחות על חובות, דבר שעשוי לפגוע ברווחי הבנקים וחברות האשראי, במקביל להתייקרות ההלוואות לבתים.",
-  "i18n": {
-   "title": {
-    "he": "טראמפ מבטיח להגביל את ריבית כרטיסי האשראי ל-10%; שיעורי המשכנתאות עולים",
-    "en": "Trump vows to cap credit card rates at 10%; mortgage rates climb",
-    "ar": "ترامب يتعهد بوضع سقف لأسعار الفائدة على بطاقات الائتمان بنسبة 10٪؛ وأسعار الرهن العقاري ترتفع",
-    "ru": "Трамп пообещал ограничить ставки по кредитным картам до 10%; ставки по ипотеке растут"
-   },
-   "summary": {
-    "he": "הנשיא טראמפ הצהיר על כוונתו לשתף פעולה עם דמוקרטים להגבלת ריבית כרטיסי האשראי ל-10%, בזמן ששיעורי המשכנתאות עלו ל-7.28%.",
-    "en": "President Trump vowed to work with Democrats to cap credit card interest rates at 10%, while mortgage rates climbed back to 7.28%.",
-    "ar": "تعهد الرئيس ترامب بالعمل مع الديمقراطيين لوضع سقف لأسعار الفائدة على بطاقات الائتمان عند 10٪، بينما ارتفعت أسعار الرهن العقاري إلى 7.28٪.",
-    "ru": "Президент Трамп пообещал работать с демократами над ограничением процентных ставок по кредитным картам на уровне 10%, в то время как ставки по ипотеке выросли до 7,28%."
-   },
-   "kid": {
-    "he": "הממשל רוצה להוריד את הרווחים שחברות האשראי לוקחות על חובות, דבר שעשוי לפגוע ברווחי הבנקים וחברות האשראי, במקביל להתייקרות ההלוואות לבתים.",
-    "en": "The government wants to limit credit card interest, which could hurt bank profits, while home loans are getting more expensive.",
-    "ar": "تريد الحكومة الحد من فوائد بطاقات الائتمان، مما قد يضر بأرباح البنوك، بينما تصبح قروض المنازل أكثر تكلفة.",
-    "ru": "Правительство хочет ограничить проценты по кредитным картам, что может навредить прибыли банков, в то время как жилищные кредиты дорожают."
-   }
-  },
-  "category": "macro",
-  "severity": 6,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPellfblE5SE9NbDV3S0hhZGdZNlAwYnoxc0dDY1E2Tm1STk1ORWdENWRsZGJhQTR4MVZIYmVmVlFBZk5uYmFnODBhaTM5eDlOVWxXNTZXRUZHZmtYSU4xR2dmVTB2bjBOZ21yaHNpWGFaRE8xRTA0SHNPdDlZN25YZ1ZYLUdlZmNuNDFSQTg5ME5Ea1RLal9Ra3V3Si15b245XzY3ZDVDdVFscXlvNVRDM2dn?oc=5"
-   },
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwemJOYi1SYVZDWWEtZHBxVmIxUHprZHpwd3V5QzhMQlBjWVg2WnVlYXdBSkhCbExMclBhamZtalJ2REVZUW94RGdyc2I2a0w4MlRCVjdFSDFDdGl2T1Ryc1hnbUlQVF9NMWhWSTBOVGJZRVVnNUdv?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "XLF",
-    "direction": "down",
-    "t0": 1795285408,
-    "reason": "הגבלת ריבית כרטיסי אשראי עלולה לפגוע ברווחי הבנקים ומנפיקי כרטיסי האשראי.",
-    "reason_i18n": {
-     "he": "הגבלת ריבית כרטיסי אשראי עלולה לפגוע ברווחי הבנקים ומנפיקי כרטיסי האשראי.",
-     "en": "Capping credit card interest could hurt the profits of banks and card issuers.",
-     "ar": "وضع سقف لفوائد بطاقات الائتمان قد يضر بأرباح البنوك ومصدرها.",
-     "ru": "Ограничение процентов по кредитным картам может ударить по прибыли банков и эмитентов карт."
-    },
-    "name_i18n": {
-     "he": "קרן סל פיננסים אמריקאית",
-     "en": "XLF – US financials sector ETF",
-     "ar": "XLF - صندوق القطاع المالي الأمريكي",
-     "ru": "XLF — ETF финансового сектора США"
-    },
-    "price_at_alert": 54.57,
-    "entry_price": 55.57,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 56.13,
-    "exit_date": "2026-11-24",
-    "change_pct": 1.01,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 1.77,
-    "edge_pct": -1.77,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "KRE",
-    "direction": "down",
-    "t0": 1795289081,
-    "reason": "רגולציה מחמירה על אשראי צרכני מעמידה לחץ על שולי הרווח של בנקים קטנים.",
-    "reason_i18n": {
-     "he": "רגולציה מחמירה על אשראי צרכני מעמידה לחץ על שולי הרווח של בנקים קטנים.",
-     "en": "Stricter consumer credit regulation puts pressure on smaller bank margins.",
-     "ar": "تنظيم ائتمان المستهلك الأشد يضغط على هوامش أرباح البنوك الصغيرة.",
-     "ru": "Более строгое регулирование потребительского кредита давит на маржу небольших банков."
-    },
-    "name_i18n": {
-     "he": "קיי.אר.אי – קרן סל על בנקים אזוריים",
-     "en": "KRE – SPDR S&P Regional Banking ETF",
-     "ar": "كي آر إي - صندوق البنوك الإقليمية",
-     "ru": "KRE — биржевой фонд региональных банков"
-    },
-    "price_at_alert": 68.32,
-    "entry_price": 69.51,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 69.77,
-    "exit_date": "2026-11-24",
-    "change_pct": 0.37,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 1.14,
-    "edge_pct": -1.14,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "2801692f3e3c",
-  "updates": [
-   {
-    "ts": 1795289081,
-    "time": "2026-11-21T19:24Z",
-    "severity": 6,
-    "summary": "הנשיא טראמפ הביע תמיכה במהלך משותף עם הדמוקרטים להטלת תקרה של 10% על שיעורי הריבית בכרטיסי האשראי בארה\"ב.",
-    "i18n": {
-     "he": "הנשיא טראמפ הביע תמיכה במהלך משותף עם הדמוקרטים להטלת תקרה של 10% על שיעורי הריבית בכרטיסי האשראי בארה\"ב.",
-     "en": "President Trump vowed to work with Democrats to cap credit card interest rates at 10 percent, drawing attention from financial markets.",
-     "ar": "تعهد الرئيس ترامب بالعمل مع الديمقراطيين لوضع سقف لأسعار فائدة بطاقات الائتمان عند 10 بالمائة.",
-     "ru": "Президент Трамп пообещал работать с демократами над ограничением процентных ставок по кредитным картам на уровне 10 процентов."
-    }
-   }
-  ],
-  "last_update": 1795289081,
-  "evaluated": true
- },
- {
   "ts": 1795289081,
   "time": "2026-11-21T19:24Z",
   "title": "הסכם סחר היסטורי בין האיחוד האירופי לאינדונזיה ובקרות ייצוא באסיה",
@@ -2841,101 +2463,6 @@
    }
   ],
   "last_update": 1795294709,
-  "evaluated": true
- },
- {
-  "ts": 1795289081,
-  "time": "2026-11-21T19:24Z",
-  "title": "סופה טרופית מאוחרת מאיימת על נסיעות חג ההודיה בארה\"ב",
-  "summary": "התפתחות של סופה טרופית מאוחרת עלולה לשבש את תנועות הנסיעות והטיסות ברחבי ארה\"ב לקראת חג ההודיה.",
-  "kid": "סופה עשויה להגיע בדיוק בזמן חג ההודיה ולשבש טיסות ונסיעות של אנשים רבים. זה יכול לגרום לבעיות זמניות בחברות התעופה.",
-  "i18n": {
-   "title": {
-    "he": "סופה טרופית מאוחרת מאיימת על נסיעות חג ההודיה בארה\"ב",
-    "en": "Late Tropical Storm Threatens US Thanksgiving Travel",
-    "ar": "عاصفة مدارية متأخرة تهدد سفر عيد الشكر في أمريكا",
-    "ru": "Поздний тропический шторм угрожает поездкам на День благодарения в США"
-   },
-   "summary": {
-    "he": "התפתחות של סופה טרופית מאוחרת עלולה לשבש את תנועות הנסיעות והטיסות ברחבי ארה\"ב לקראת חג ההודיה.",
-    "en": "The formation of a late tropical storm could dampen Thanksgiving travel plans and cause flight disruptions across parts of the US.",
-    "ar": "قد يؤدي تشكل عاصفة مدارية متأخرة إلى تعطل خطط السفر والرحلات الجوية في أنحاء أمريكا بمناسبة عيد الشكر.",
-    "ru": "Формирование позднего тропического шторма может сорвать планы поездок на День благодарения и вызвать задержки рейсов по США."
-   },
-   "kid": {
-    "he": "סופה עשויה להגיע בדיוק בזמן חג ההודיה ולשבש טיסות ונסיעות של אנשים רבים. זה יכול לגרום לבעיות זמניות בחברות התעופה.",
-    "en": "A storm might hit right during Thanksgiving and disrupt many travel plans. This could cause temporary trouble for airlines.",
-    "ar": "قد تصل عاصفة في وقت عيد الشكر وتعطل سفر العديد من الناس. قد يتسبب ذلك في مشاكل مؤقتة لشركات الطيران.",
-    "ru": "Шторм может обрушиться прямо во время Дня благодарения и сорвать поездки многих людей. Это может вызвать временные проблемы у авиакомпаний."
-   }
-  },
-  "category": "climate",
-  "severity": 4,
-  "confidence": "medium",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "DAL",
-    "direction": "down",
-    "t0": 1795289081,
-    "reason": "ביטולי טיסות ועיכובים עקב מזג אוויר פוגעים בהכנסות בעונת חגים עמוסה.",
-    "reason_i18n": {
-     "he": "ביטולי טיסות ועיכובים עקב מזג אוויר פוגעים בהכנסות בעונת חגים עמוסה.",
-     "en": "Flight cancellations and weather delays hurt revenues during a busy holiday season.",
-     "ar": "إلغاء الرحلات والتأخيرات بسبب الطقس تضر الإيرادات في موسم العطلات المزدحم.",
-     "ru": "Отмена рейсов и задержки из-за погоды бьют по выручке в оживленный сезон праздников."
-    },
-    "name_i18n": {
-     "he": "דלתא איירליינס – חברת תעופה מובילה",
-     "en": "Delta Air Lines – a major US airline",
-     "ar": "دلتا إيرلاينز - شركة طيران أمريكية كبرى",
-     "ru": "Delta Air Lines — крупная авиакомпания США"
-    },
-    "price_at_alert": 80.01,
-    "entry_price": 82.8979,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 84.52,
-    "exit_date": "2026-11-24",
-    "change_pct": 1.96,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 2.72,
-    "edge_pct": -2.72,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "JETS",
-    "direction": "down",
-    "t0": 1795289081,
-    "reason": "סופות חורף או טרופיות בעונת החגים יוצרות לחץ שלילי על מניות התעופה.",
-    "reason_i18n": {
-     "he": "סופות חורף או טרופיות בעונת החגים יוצרות לחץ שלילי על מניות התעופה.",
-     "en": "Winter or tropical storms during the holiday season place downward pressure on airline stocks.",
-     "ar": "العواصف الشتوية أو المدارية في موسم العطلات تشكل ضغطاً سلبيًا على أسهم الطيران.",
-     "ru": "Зимние или тропические штормы в праздничный сезон оказывают давление на акции авиакомпаний."
-    },
-    "name_i18n": {
-     "he": "ג'טס – קרן סל של חברות תעופה",
-     "en": "JETS – US Global Jets ETF",
-     "ar": "جيتس - صندوق قطاع الطيران",
-     "ru": "JETS — биржевой фонд авиакомпаний"
-    },
-    "price_at_alert": 27.12,
-    "entry_price": 28.29,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 28.37,
-    "exit_date": "2026-11-24",
-    "change_pct": 0.28,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 1.05,
-    "edge_pct": -1.05,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "7456540ee9ee",
   "evaluated": true
  },
  {
@@ -38058,15 +37585,27 @@
   "sources": [
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRm04WDZ3OHAzbzBXSTNHRFN1Zm5rUmNkTGc3bV9zajIwWGFzSnRSWG5LZUpuR3Y3Wno4eTRXV05GTDlOXy1tcmt0bV9GdU1vUUtWZi1NY0RQaGZGeWU5RnB3Y0VzV0JUaVBFZUFaalNmZlltSFlrNW1waVVEOGN6a1JOWXAzblRPVUNjNENqSDVYbUhXOVFIZU5jTy1TNlZPdjB6TTUtOEVmeHpMalJZM190NWlEZUVnSlRaT1VMY9IBxAFBVV95cUxNYVU0VGI3QkxLZVhxOFVoR1N3TWczVWZNV3lQUDRaeEluVnpGTlhJSEFjejJweW1lQ1BwOFdiZzFEaERpR2phVGN0VUZyQjBxUHZ5UWhkMDZ2Qmgzblk3TF95Qno5OEE2WFhHOHlLX2ZlLVc0VmxRQ29RUThTbllvdUxNcDlPSzEwTWJqTjlaUm15dHhWNDFoWkR5eFRJRXFGYVo3ekIySTFiXzU5QncwOE5KMkJCLUlJSGRBZ2JwaFJ0OEly?oc=5"
-   },
-   {
-    "name": "Google News: health & cyber",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMEpNRFRhNXdqQ2h2UFVHaURVVjlmVDFzTGdiLTlMV08xSnZGOXBBMFRYUnFJZFJCcEpKdEtRYVZ4RFVJeUFyeXlYalNJeEpoQndQazdiUTg5Ym1CSVJiZXZZNy15NHBvc2k0V0MtdVpkNmNPYzUzUG5TUmFpVjRLaE5NYnYzQ2dBcldQWEltbmxxMXg2VkpvbWwtaFc4d1oyejJJ?oc=5"
    },
    {
     "name": "Google News: health & cyber",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSG9VOUN3Um9kOHp2TXl2R2hNUWlBbDg5WmpFZVZ5UUhWc3lLZHUxRVBfdWlWOVpKQ1NuajI1LVREMjFQM0VyNThZYmFialBoeVB1YTRWMDhDSFdfLU1LSmg3MEh2TWxNUU9YczkxUG95QkRyWUNtZHJnQlVrTkxaYW9LM0RXNi1Hb1BWNzJ1b0IzQWJmSVlkWXRGTlNjc2ZyQWxYbl9xSUFMZ0E?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWGRlZjNxRGZUajRhM3EzeThycWpIRDlWeklLT0NQTnhWVEM3T1FpRHhZajkxTE1UX0s4d3Z0X2xJRHg1ZGxUVHdxU2VlREVLYzlCSU9hSi1oWlpMZTNJLTlub2pzVUgwbjQ1bkFVcHBkX1FFcXhFa0sxVS1PVmsyWG5R0gGCAUFVX3lxTE9odzNWWnpBeGdrMFQ2QzZfTUdrd0JNY0NHbkZVN1lna2hDeGJDMHN0cHA4TDUzOGhQVTZTN01malVmeklEbXVFeldSbGszcjRrSDJ3a3lxMGZiZkw2NXh6V0xteml1UV81OWdYVUJtM2JzWlZJUlR1STE3Z2xzQlZMWWc?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa3NJM3p3am5MZjZmMC1YMjNkcDcxLUplME9HLXBuWC16U1BsVGpscEdHbHhPTm9QMDRWaWtqMktHS1JDU3piQUJvc2pNUHpwQzNad3lBQ2ZKMHhsOHc2WmYtZWZLcWY4SjlqSlY0V01kVjZ0cEt4UVNsMGJSYndDQm8wLUdYV0ZMVm9nVnZkZjc?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOa0JyTWc3ZFZadktEdWptaGlnMHRoT05XRnViOG5jQ3NZZV9IWmdHUkV3MDJsbkU0eHAyR0VlTnRMM2hqdnlkRFVLd2FnUXZTc3pIUnoteGtTTnZSZnlCQ2x3dmJHRm1TYlN6LTNyWmt1b0hMV3hLVUtjVi1EU3d4R09lYlhvYmNVMGdSal9sWnpHV2c5N3BQMFJLN0NKUUw1SWxtaEZNZmRhX3h6Y1hxajR0RkNneEpfQ2EzQWV3WHhTME90VVRUMmZuaEtxeGRBZXN6ZDdaMWRrZ3BSRWlTdWMzam1xdEluMVFfOXJjRGU4a2lNSm84eEY3R0hXU3c?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd2trQ2huTXlqYjNDcUFPbTdDVV9oM0lMUVppNldteV9DcllEUmUwcm10U0FRY3V4MEpZZ1pSZlpscnlZYzltYUpHSDlzb0RPNGFFajc3QWJXNUUtekhDYzBGVzY3OEdLbVV4eWhzNmZtVEJrTTltYmY0MFB4VmMwb1g2RkYzVzJkWW1RWVJ5Tk84SjBsak9ONW15RUxISXRGTUktNXJ3?oc=5"
    }
   ],
   "impacts": [
@@ -38122,9 +37661,21 @@
      "ar": "أكدت وزارة العمل والمعاشات التقاعدية في المملكة المتحدة تعرضها لهجوم سيبراني أدى إلى خروج بعض الأنظمة عن الخدمة، بينما لم تأثر مدفوعات الرعاية الاجتماعية. يأتي هذا بعد أيام من اختراق أنظمة سحابة القوات الجوية الأمريكية.",
      "ru": "Министерство труда и пенсий Великобритании подтвердило кибератаку, из-за которой часть систем ушла в оффлайн, однако выплаты пособий не пострадали. Инцидент произошел вскоре после взлома облачной системы ВВС США."
     }
+   },
+   {
+    "ts": 1795896739,
+    "time": "2026-11-28T20:12Z",
+    "severity": 4,
+    "summary": "משרד ממשלתי גדול בבריטניה אישר כי הותקף במתקפת סייבר ששיבשה את הגישה לשירותי פנסיה וקצבאות.",
+    "i18n": {
+     "he": "משרד ממשלתי גדול בבריטניה אישר כי הותקף במתקפת סייבר ששיבשה את הגישה לשירותי פנסיה וקצבאות.",
+     "en": "A major UK government department confirmed it was hit by a cyberattack that disrupted access to pension and benefit services.",
+     "ar": "أكدت وزارة حكومية كبرى في المملكة المتحدة تعرضها لهجوم سيبراني أدى إلى تعطيل الوصول إلى خدمات المعاشات التقاعدية والمزايا.",
+     "ru": "Крупное правительственное ведомство Великобритании подтвердило, что подверглось кибератаке, которая нарушила доступ к пенсионным и социальным услугам."
+    }
    }
   ],
-  "last_update": 1795893553
+  "last_update": 1795896739
  },
  {
   "ts": 1795886507,
@@ -38288,32 +37839,32 @@
    }
   },
   "category": "climate",
-  "severity": 3,
+  "severity": 4,
   "confidence": "high",
   "sources": [
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMGhtak9TVTBUakhOWHRic3pCclNOb2JDbXdVelItT3dtYTJqbFBRcXBmY2F5YU5FQU45VzFja2F5SFo4Q19lWDhXU2JKWVBkUHRxZDUyOVFVa2hsVkwyelFPbEVtYTNIanQwZEYtUi1kV1FIMUFTczg5RFpnejI5c1lickw5b2p5OGF3dNIBngFBVV95cUxORjZVY0lTTktkUi1qejlBNWVTV2U1RFlObHUxT1l4dmxMNXRreFF2akVUM3pGYktEYUh3OW5YMmhNWFFtY25uY1YxVVltdE9IT21PWWJBOXcwQnhQaC0xZzRMOUdqVXF3Z3dRV0ZNejNWbWJiYS1WU1dKTHpZQ192MGJRVXFLeU50OEYwUnQ1SkFpVl9kaXVyTWhPY21fZw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTjc5dkM1TjZwRVJCbzF6c2lQU1BjSTQwU1JhUDhSaUswdC1IRmd5QTRjS3pCblZoVGNPcHlYYVVaaHZlVEctRVZuZjhiSlB0Q2FPYXpfeDZCekJva2lEeUVYaWx0cC1SR0lPNHJCZzdxMUdkUkdLR0VrQ0ZJbU40cklGTnVRZ0RseFFqdzRTaHh4SGVienpjb1JSZ0VDdw?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ01vcUVBUGJGWFhhMTlsZjE3Q1RIVXhKUzg0SkNZN2drX0FGWFk2cnd0UlNwaFltWEY4bVdKQWVoOU82VFBnTDlXbk9zZzFpTzdOcEFSTWh1YXpUTXBJR2N2ZlBoa1pTNzVNT1R5TEZ0T3FWRE9qTE9BVjdlNk1NYmVXcWY5SGdEM2hpR0lPdjdtMTFaZGJ4TNIBngFBVV95cUxQMElISkd6LWE0bklLVFN1S1dKR3B6akZvMFJKbHJBWjRfbV85TmRjRF96VWk4bHVOdUFhTU1qWHAtYThBYnF1Z0FVOTVNaXBTNUZJOXl1Q1gyWGYwSFpLMDZuWTNMTUJhR196Z1JLTGdFc2tVRHl2R3hnOTI5YjN4SFpxUGdfMExmRmcyVld3X1k0TFJWeVVkZFpuQ19uZw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYjNlbnBUWXlJaUJOVnBNcEZ0cWVqYXBXeE1CUVJneXl3N2JmRmlYQnNTOExoQVc2MlhhVUFzOVJDS0JjMTVGc2pHWlZzeWNqSWFxZlZnOVRTbXdGT0JadlRpcWtPblVTeElRdEhGUmJzTU1EWEx3elZNNnoxYXUtYThPUVROSFI0SnBVSjNkeU5SVExVOUhLZWFNUFAybWFWM1pVajRfWkhJNlpFYl9lX2loT1NoUGMzTENWWEhfaTg4NHMyZEtCalVnemVfOHl5UEhxYVFXTE5yaHdEQ3dSXzFmVlVXQXZ6VTE5M1BDSW5hd1F0bmNRUVZ3?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT29hNjVZMVRIblU0eDQ2RXJYUzhLRF9LSjhJWi1Yc3c1QmE5VzQybUUwR1VJQkVRbVkybURPUERxVGh2aGNOaFYwd240b3pacFR3Q21GVGVjdzNYM0IwUTVVdW84X3owV1JvMTQxQ3NYZXJjS1VsVEhhQUxZMkdmLUJvRkVDdW11dHc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU3pnTVhGTUNfbEZJNk55SEpGSkJFdzRoN0NtejlwOHZreDc4OS1iRVVRd3FwSHhTbGl6eFhNUndWRGZHcG9JZjhMWmV5ZWxieWVoc1JDaWlHVE1SOFk2NlpoeDN4ZUVLc21jZVVGSmtwVnk0RWRhNUNQeVlPX1JCQ3BOTXc4eVdsdmk5Nmd6T1JsOVhhQjVGSkVqSnVoeWdhb3BtX21aSmRUSjY1a3VN?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zaEtCV2JIb2phcXJPdnJBamZqbmk3RDNsbDQyc0k5UVN5SllCUF9xY3ZyeS1IeEVsR1VEMHI2ak1BR25CazZNeHNET204dkItVllxNjlhMUZJc29Jb1FnNmVuMDZHZy1VeWlPeFhyWlBBWTA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pWEU2MkpfQ2p4MWZKVEg2dlhZaDdvenNnNU1vdFhiNy13NmE1VkJuVGpRTGhHTmlCLWVkRWpYcU1vSGNTaktfcjQ4czVDN2hPY1poNm41aUF0MGYzQm1fcWFYWdIBaEFVX3lxTE1lZUN1WjZ1WlV4UnZsMXc3cHJLbWUzWjNNVjVOSWFZblBNZU5vWEVVYWJJaFQyRm04SnRFc2F5SVlDUGlEcXppUHFMeS1ZbF8tcEl3cGt1M1pEbU5ZSElBTS1INkVoQnNn?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqa0pGZmVxRS16UThnOGVJaENxYTMtZGVRZ3hWcDZ0YS1GWmt5RGRmcWpzTmFQWWdwbXFKZ0ZrUEYxWjlSQnZqWS01aGNsczJGVGJabHhlVG9pdklxQ3dmWWhaTVFlOHJIUW1iLW5B?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1iMnBjYmpBakJacjdxZXFWVWFscUxmalZOa3JYUUxaN0NTamNJSFMwSnhkeThfWmpJUHB4ZVNoa0JYTjVQY29pazM3LTl6R25nTER6a1l2czNmUFJaVnZqLTRlMnRhVkpNU0xLZE1xeFluTWQ3dFhvRjV0RE8?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KbmU3X2tKUlBBVzM4NU9UYU9mcWpvLS1VYmZ3c05lak9IcWFVdmd0ZllqTDlaNnJabk1tb1l0MVVnY0ZPVG96bmhGazJvWFJGR0xzOFJnek8wbTNYcXkxS0xRX1djZU9oS1hGVXNzY2U1Mk1nb2gtWTBRQQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YNlRVd01zUVFDdFUtVkViLVR3cW9HUHBFUWx0Ymh5eDB5UlRHZUZobXRBUWdVVWEyb1JaYmJYbTBuR2lvcmxtV1ROU3FOMlVZa3FpVFZDS2pmSDVoODFCT1pqMWR0OEtXNjNxMHlyRmticGxkSkFGVkgxU2U?oc=5"
    }
   ],
   "impacts": [
@@ -38354,6 +37905,44 @@
      "ru": "Travelers - компания по страхованию имущества"
     },
     "price_at_alert": 407.29
+   },
+   {
+    "ticker": "DAL",
+    "direction": "down",
+    "t0": 1795896739,
+    "reason": "שיבושים בטיסות בנמל התעופה LAX",
+    "reason_i18n": {
+     "he": "שיבושים בטיסות בנמל התעופה LAX",
+     "en": "Flight disruptions at LAX airport",
+     "ar": "اضطرابات الرحلات في مطار لוס أنجلס",
+     "ru": "Сбои в рейсах в аэропорту LAX"
+    },
+    "name_i18n": {
+     "he": "דלתא איירליינס",
+     "en": "Delta Airlines",
+     "ar": "دلتا للطيران",
+     "ru": "Delta Airlines"
+    },
+    "price_at_alert": 84.82
+   },
+   {
+    "ticker": "XOM",
+    "direction": "down",
+    "t0": 1795896739,
+    "reason": "דיווחים על פליטות אש בבתי זיקוק",
+    "reason_i18n": {
+     "he": "דיווחים על פליטות אש בבתי זיקוק",
+     "en": "Reports of refinery flares",
+     "ar": "تقارير عن اشتعال في المصافي",
+     "ru": "Сообщения о факельном горении на НПЗ"
+    },
+    "name_i18n": {
+     "he": "אקסון מוביל",
+     "en": "Exxon Mobil",
+     "ar": "إكسون موبيل",
+     "ru": "Exxon Mobil"
+    },
+    "price_at_alert": 160.18
    }
   ],
   "id": "05eb82db294e",
@@ -38369,9 +37958,21 @@
      "ar": "ضرب زلزال بقوة تتراوح بين 5.0 و5.2 درجات بالقرب من مانهاتن بيتش في منطقة لوس أنجلوس، مما أدى إلى هزات ارتدادية متعددة. لم يتم الإبلاغ عن أضرار جسيمة או إصابات.",
      "ru": "Землетрясение магнитудой 5,0–5,2 произошло недалеко от Манхэттен-Бич в районе Лос-Анджелеса, вызвав сильные толчки и афтершоки. О серьезных разрушениях или пострадавших не сообщается."
     }
+   },
+   {
+    "ts": 1795896739,
+    "time": "2026-11-28T20:12Z",
+    "severity": 4,
+    "summary": "סדרה של רעידות אדמה, שהחזקה בהן בעוצמה 5.0, הורגשה באזור לוס אנג'לס וגרמה לשיבושים בנמל התעופה LAX ולדיווחים על נזק מזערי בבתי זיקוק.",
+    "i18n": {
+     "he": "סדרה של רעידות אדמה, שהחזקה בהן בעוצמה 5.0, הורגשה באזור לוס אנג'לס וגרמה לשיבושים בנמל התעופה LAX ולדיווחים על נזק מזערי בבתי זיקוק.",
+     "en": "A series of earthquakes, peaking at magnitude 5.0, struck the Los Angeles area, causing flight disruptions at LAX and reports of minor refinery flares.",
+     "ar": "ضربت سلسلة من الزلازل، بلغت قوتها 5.0 درجات، منطقة لوس أنجلס، مما تسبب في اضطرابات في مطار لוס أنجلס الدولي وتقارير عن أضرار طفيفة في المصافي.",
+     "ru": "Серия землетрясений магнитудой до 5.0 произошла в районе Лос-Анджелеса, вызвав сбои в работе аэропорта LAX и сообщения о незначительных повреждениях на нефтеперерабатывающих заводах."
+    }
    }
   ],
-  "last_update": 1795893553
+  "last_update": 1795896739
  },
  {
   "ts": 1795893553,
@@ -38622,5 +38223,63 @@
    }
   ],
   "id": "379703818300"
+ },
+ {
+  "ts": 1795896739,
+  "time": "2026-11-28T20:12Z",
+  "title": "סאאב זכתה בחוזה של 450 מיליון אירו לאספקת מכ\"מים לאוקראינה",
+  "summary": "חברת הביטחון השוודית סאאב תספק מכ\"מי Giraffe 1X לאוקראינה במסגרת חוזה רב-שנתי.",
+  "kid": "חברה שוודית תמכור מכשירי מכ\"ם מתקדמים לאוקראינה. זה טוב לחברות ביטחוניות.",
+  "i18n": {
+   "title": {
+    "he": "סאאב זכתה בחוזה של 450 מיליון אירו לאספקת מכ\"מים לאוקראינה",
+    "en": "Saab wins €450 million contract for radars to Ukraine",
+    "ar": "ساب تفوز بعقد بقيمة 450 مليون يورو لتوريد رادارات لأوكرانيا",
+    "ru": "Saab получила контракт на 450 млн евро на поставку радаров Украине"
+   },
+   "summary": {
+    "he": "חברת הביטחון השוודית סאאב תספק מכ\"מי Giraffe 1X לאוקראינה במסגרת חוזה רב-שנתי.",
+    "en": "Swedish defense firm Saab will deliver Giraffe 1X radars to Ukraine under a multi-year contract.",
+    "ar": "ستقوم شركة الدفاع السويدية ساب بتوريد رادارات Giraffe 1X لأوكرانيا بموجب عقد متعدد السنوات.",
+    "ru": "Шведская оборонная компания Saab поставит радары Giraffe 1X Украине в рамках многолетнего контракта."
+   },
+   "kid": {
+    "he": "חברה שוודית תמכור מכשירי מכ\"ם מתקדמים לאוקראינה. זה טוב לחברות ביטחוניות.",
+    "en": "A Swedish company will sell advanced radar equipment to Ukraine. This is good for defense companies.",
+    "ar": "ستبيع شركة سويدية معدات رادار متطورة لأوكرانيا. هذا أمر جيد لشركات الدفاع.",
+    "ru": "Шведская компания продаст передовое радарное оборудование Украине. Это хорошо для оборонных компаний."
+   }
+  },
+  "category": "contracts",
+  "severity": 4,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcVAwTnRteVk1VlF4MjFHMUhKd1ZmUWkxSnNCNFlHUHpfYjVvSjJvNEdFeU5hZUw5eFlfRXh2X2tHbm1aS0dSR3QzaFN3c0NIaTBvdEh2SmRaYTZYaG1kcU9mRG04RFB4OXZmUDVXOHZlQ3JkV1BDYzJNZzk3ZmRmU19yeThZbEVIcjY1VHZ6Qk1Jc1dYaXV4Z19lSzdvbTA2TVZzU205TzBOWnMxVW9NT0tHSUVBTVdzOXV3?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1795896739,
+    "reason": "המשך הזמנות ביטחוניות גבוהות",
+    "reason_i18n": {
+     "he": "המשך הזמנות ביטחוניות גבוהות",
+     "en": "Continued high defense orders",
+     "ar": "استمرار الطلبات الدفاعية المرتفعة",
+     "ru": "Продолжение высоких оборонных заказов"
+    },
+    "name_i18n": {
+     "he": "מדד תעשיות ביטחוניות",
+     "en": "Aerospace & Defense ETF",
+     "ar": "صندوق قطاع الدفاع",
+     "ru": "ETF аэрокосмической и оборонной промышленности"
+    },
+    "price_at_alert": 70.36
+   }
+  ],
+  "id": "f4ecfe969432"
  }
 ]
