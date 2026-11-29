@@ -1887,151 +1887,6 @@
  {
   "ts": 1795297183,
   "time": "2026-11-21T21:39Z",
-  "title": "אלפים מפגינים באירופה נגד יוקר המחיה",
-  "summary": "הפגנות התקיימו בצרפת ובפורטוגל בעקבות מחאות בהובלת צעירים על קשיי חינוך וכלכלה ברחבי אירופה.",
-  "kid": "אנשים רבים יוצאים להפגין באירופה בגלל שקשה לשלם על דיור ומחיה. זה יכול להשפיע על המצב הכלכלי באירופה ובבורסה שם.",
-  "i18n": {
-   "title": {
-    "he": "אלפים מפגינים באירופה נגד יוקר המחיה",
-    "en": "Thousands protest across Europe over living costs",
-    "ar": "الآلاف يتظاهرون في أوروبا ضد تكاليف المعيشة",
-    "ru": "Тысячи протестуют в Европе против стоимости жизни"
-   },
-   "summary": {
-    "he": "הפגנות התקיימו בצרפת ובפורטוגל בעקבות מחאות בהובלת צעירים על קשיי חינוך וכלכלה ברחבי אירופה.",
-    "en": "Demonstrations in France and Portugal follow youth-led protests over education and economic hardship across Europe.",
-    "ar": "جرت مظاهرات في فرنسا والبرتغال في أعقاب احتجاجات يقودها شباب حول المصاعب التعليمية والاقتصادية في جميع أنحاء أوروبا.",
-    "ru": "Демонстрации во Франции и Португалии прошли вслед за протестами молодежи против экономических трудностей в Европе."
-   },
-   "kid": {
-    "he": "אנשים רבים יוצאים להפגין באירופה בגלל שקשה לשלם על דיור ומחיה. זה יכול להשפיע על המצב הכלכלי באירופה ובבורסה שם.",
-    "en": "Many people are protesting in Europe because paying for housing and living is hard. This can affect the European economy and stocks there.",
-    "ar": "يتظاهر الكثير من الناس في أوروبا بسبب صعوبة دفع تكاليف السكن والمعيشة. هذا يمكن أن يؤثر على الاقتصاد الأوروبي والأسهم هناك.",
-    "ru": "Многие люди протестуют в Европе из-за сложностей с оплатой жилья и жизни. Это может повлиять на экономику Европы и акции там."
-   }
-  },
-  "category": "macro",
-  "severity": 4,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/11/21/thousands-protest-across-europe-over-living-costs-and-housing?traffic_source=rss"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "VGK",
-    "direction": "down",
-    "t0": 1795297183,
-    "reason": "אי-השקט החברתי והכלכלי באירופה עלול להעיב על הסנטימנט בשווקים האירופיים.",
-    "reason_i18n": {
-     "he": "אי-השקט החברתי והכלכלי באירופה עלול להעיב על הסנטימנט בשווקים האירופיים.",
-     "en": "Social and economic unrest in Europe could weigh on European market sentiment.",
-     "ar": "قد تؤثر الاضطرابات الاجتماعية والاقتصادية في أوروبا على معنويات السوق الأوروبية.",
-     "ru": "Социальные и экономические беспорядки в Европе могут ухудшить настроения на европейском рынке."
-    },
-    "name_i18n": {
-     "he": "קרן סל על מניות אירופה",
-     "en": "European Stock ETF",
-     "ar": "صندوق أسهم أوروبا",
-     "ru": "ETF европейских акций"
-    },
-    "price_at_alert": 82.61,
-    "entry_price": 84.32,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 84.79,
-    "exit_date": "2026-11-24",
-    "change_pct": 0.56,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 1.32,
-    "edge_pct": -1.32,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "EWQ",
-    "direction": "down",
-    "t0": 1795297183,
-    "reason": "הפגנות בולטות בצרפת עלולות להשפיע לרעה על הפעילות הכלכלית המקומית.",
-    "reason_i18n": {
-     "he": "הפגנות בולטות בצרפת עלולות להשפיע לרעה על הפעילות הכלכלית המקומית.",
-     "en": "Prominent protests in France could negatively impact local economic activity.",
-     "ar": "قد تؤثر الاحتجاجات البارزة في فرنسا سلباً على النشاط الاقتصادي المحلي.",
-     "ru": "Заметные протесты во Франции могут негативно повлиять на местную экономическую активность."
-    },
-    "name_i18n": {
-     "he": "קרן סל על מניות צרפת",
-     "en": "France ETF",
-     "ar": "صندوق أسهم فرنسا",
-     "ru": "ETF акций Франции"
-    },
-    "price_at_alert": 40.88,
-    "entry_price": 41.545,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 42.015,
-    "exit_date": "2026-11-24",
-    "change_pct": 1.13,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 1.89,
-    "edge_pct": -1.89,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "FXE",
-    "direction": "down",
-    "t0": 1795309172,
-    "reason": "חוסר יציבות פוליטית וחברתית מכביד על המטבע האירופאי",
-    "reason_i18n": {
-     "he": "חוסר יציבות פוליטית וחברתית מכביד על המטבע האירופאי",
-     "en": "Political and social instability weighs on the European currency",
-     "ar": "عدم الاستقرار السياسي يضغط على العملة الأوروبية",
-     "ru": "Политическая нестабильность давит на европейскую валюту"
-    },
-    "name_i18n": {
-     "he": "קרן סל על האירו",
-     "en": "FXE – Euro Currency Trust",
-     "ar": "صندوق اليورو",
-     "ru": "Фонд евро"
-    },
-    "price_at_alert": 101.21,
-    "entry_price": 100.94,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 101.27,
-    "exit_date": "2026-11-24",
-    "change_pct": 0.33,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 1.09,
-    "edge_pct": -1.09,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "d2fa4ce3b748",
-  "updates": [
-   {
-    "ts": 1795309172,
-    "time": "2026-11-22T00:59Z",
-    "severity": 4,
-    "summary": "משטרת צרפת עימתה מפגינים במהלך סוף השבוע השישי ברציפות של הפגנות והתנגשויות ברחבי המדינה.",
-    "i18n": {
-     "he": "משטרת צרפת עימתה מפגינים במהלך סוף השבוע השישי ברציפות של הפגנות והתנגשויות ברחבי המדינה.",
-     "en": "French police clashed with crowds dispersing protests across the country, marking a sixth consecutive weekend of unrest.",
-     "ar": "اشتبكت الشرطة الفرنسية مع المحتجين للأسبوع السادس على التوالي من المظاهرات.",
-     "ru": "Французская полиция разгоняла протестующих шестую неделю подряд на фоне массовых демонстраций."
-    }
-   }
-  ],
-  "last_update": 1795309172,
-  "evaluated": true
- },
- {
-  "ts": 1795297183,
-  "time": "2026-11-21T21:39Z",
   "title": "בכיר סמים מבוקש נעצר במקסיקו",
   "summary": "פאוסטידו איסידרו מזה פלורס, המבוקש על ידי ה-FBI בעוון סחר בסמים ועינויים, נעצר בעקבות חילופי אسات עם הרשויות במקסיקו.",
   "kid": "מנהיג כנופיית סמים מסוכן נעצר במקסיקו אחרי קרב יירות. אין לזה השפעה גדולה על מניות בבורסה.",
@@ -2582,196 +2437,6 @@
    }
   ],
   "last_update": 1795341017,
-  "evaluated": true
- },
- {
-  "ts": 1795309172,
-  "time": "2026-11-22T00:59Z",
-  "title": "שריפה במפעל פטרוכימי של אקסון מוביל בטקסס",
-  "summary": "שריפה פרצה במפעל האולפינים של אקסון מוביל בבייטון, טקסס, מה שעשוי להשפיע על תפוקת הזיקוק והכימיקלים המקומית.",
-  "kid": "פרצה שריפה במפעל ענק של חברת הנפט אקסון מוביל בטקסס. זה יכול להקפיץ מקומית את מחירי המוצרים הפטרוכימיים ולשסות תנודות במניה.",
-  "i18n": {
-   "title": {
-    "he": "שריפה במפעל פטרוכימי של אקסון מוביל בטקסס",
-    "en": "Fire at ExxonMobil Plant in Texas",
-    "ar": "حريق في مصنع إكسون موبيل في تكساس",
-    "ru": "Пожар на заводе ExxonMobil в Техасе"
-   },
-   "summary": {
-    "he": "שריפה פרצה במפעל האולפינים של אקסון מוביל בבייטון, טקסס, מה שעשוי להשפיע על תפוקת הזיקוק והכימיקלים המקומית.",
-    "en": "A fire was reported at the ExxonMobil Olefins Plant in Baytown, Texas, potentially impacting local refining and chemical output.",
-    "ar": "تم الإبلاغ عن حريق في مصنع إكسون موبيل في تكساس، مما قد يؤثر على الإنتاج المحلي.",
-    "ru": "Сообщается о пожаре на заводе ExxonMobil в Техасе, что может повлиять на местное производство."
-   },
-   "kid": {
-    "he": "פרצה שריפה במפעל ענק של חברת הנפט אקסון מוביל בטקסס. זה יכול להקפיץ מקומית את מחירי המוצרים הפטרוכימיים ולשסות תנודות במניה.",
-    "en": "A fire broke out at a major ExxonMobil chemical plant in Texas. This can temporarily push up petrochemical prices and affect the company's stock.",
-    "ar": "اندلع حريق في مصنع كيماويات لشركة إكسون موبيل في تكساس. قد يؤدي ذلك لارتفاع أسعار المنتجات محلياً.",
-    "ru": "На химическом заводе ExxonMobil в Техасе вспыхнул пожар. Это может временно поднять цены на продукцию."
-   }
-  },
-  "category": "commodities",
-  "severity": 4,
-  "confidence": "medium",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "XOM",
-    "direction": "down",
-    "t0": 1795309172,
-    "reason": "השבתה פוטנציאלית של מתקן מרכזי פוגעת זמנית בתפעול",
-    "reason_i18n": {
-     "he": "השבתה פוטנציאלית של מתקן מרכזי פוגעת זמנית בתפעול",
-     "en": "Potential shutdown of a key facility temporarily hurts operations",
-     "ar": "التعطيل المحتمل لمنشأة رئيسية يضر بالعمليات مؤقتاً",
-     "ru": "Потенциальная остановка ключевого объекта временно бьет по работе"
-    },
-    "name_i18n": {
-     "he": "אקסון מוביל – חברת אנרגיה",
-     "en": "ExxonMobil – Energy Company",
-     "ar": "إكسون موبيل - شركة طاقة",
-     "ru": "ExxonMobil — энергетическая компания"
-    },
-    "price_at_alert": 159.99,
-    "entry_price": 157.94,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 158.38,
-    "exit_date": "2026-11-24",
-    "change_pct": 0.28,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 1.04,
-    "edge_pct": -1.04,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "XLE",
-    "direction": "down",
-    "t0": 1795309172,
-    "reason": "תקלות תפעוליות במתקנים גדולים מעיבות על סנטימנט הסקטור",
-    "reason_i18n": {
-     "he": "תקלות תפעוליות במתקנים גדולים מעיבות על סנטימנט הסקטור",
-     "en": "Operational mishaps at major facilities weigh on sector sentiment",
-     "ar": "الحوادث التشغيلية تؤثر على معنويات القطاع",
-     "ru": "Операционные проблемы давят на настроения в секторе"
-    },
-    "name_i18n": {
-     "he": "קרן סל על מגזר האנרגיה",
-     "en": "XLE – Energy Sector ETF",
-     "ar": "صندوق قطاع الطاقة",
-     "ru": "ETF энергетического сектора"
-    },
-    "price_at_alert": 60.51,
-    "entry_price": 60.5,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 60.435,
-    "exit_date": "2026-11-24",
-    "change_pct": -0.11,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 0.66,
-    "edge_pct": -0.66,
-    "hit": false,
-    "hit_raw": true
-   }
-  ],
-  "id": "7978221f1e94",
-  "evaluated": true
- },
- {
-  "ts": 1795309172,
-  "time": "2026-11-22T00:59Z",
-  "title": "הודו מקדמת תוכנית בניית ספינות ענק בשווי מיליארדים",
-  "summary": "הודו מקדמת חבילת השקעות ופיתוח עצומה בסך כ-69,725 קורור רופי לבניית ספינות, ומועמדות בינלאומיות כמו יונדאי וסמסונג עוקבות בעניין.",
-  "kid": "הודו משקיעה הון עתק בבניית ספינות חדשות, וענקיות אסייתיות מתעניינות בכך. זה מעודד את חברות התשתיות והספנות העולמיות.",
-  "i18n": {
-   "title": {
-    "he": "הודו מקדמת תוכנית בניית ספינות ענק בשווי מיליארדים",
-    "en": "India Advances Massive Shipbuilding Push",
-    "ar": "الهند تطلق خطة ضخمة لبناء السفن",
-    "ru": "Индия продвигает масштабную программу судостроения"
-   },
-   "summary": {
-    "he": "הודו מקדמת חבילת השקעות ופיתוח עצומה בסך כ-69,725 קורור רופי לבניית ספינות, ומועמדות בינלאומיות כמו יונדאי וסמסונג עוקבות בעניין.",
-    "en": "India is rolling out a massive ~₹69,725-crore shipbuilding package, drawing attention from global shipbuilders like Hyundai and Samsung.",
-    "ar": "تطلق الهند حزمة ضخمة لبناء السفن بقيمة حوالي 69725 كرور روبية، مما يثير اهتمام شركات عالمية.",
-    "ru": "Индия запускает крупный пакет инвестиций в судостроение на сумму около 69 725 крор рупий, привлекая мировых игроков."
-   },
-   "kid": {
-    "he": "הודו משקיעה הון עתק בבניית ספינות חדשות, וענקיות אסייתיות מתעניינות בכך. זה מעודד את חברות התשתיות והספנות העולמיות.",
-    "en": "India is investing big money in new shipbuilding, drawing interest from major Asian firms. This is good news for global maritime and industrial infrastructure companies.",
-    "ar": "تستثمر الهند أموالاً طائلة في بناء السفن الجديدة. هذا خبر جيد لشركات البنية التحتية البحرية العالمية.",
-    "ru": "Индия вкладывает крупные средства в судостроение. Это позитивно для компаний морской инфраструктуры."
-   }
-  },
-  "category": "contracts",
-  "severity": 4,
-  "confidence": "high",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "XLI",
-    "direction": "up",
-    "t0": 1795309172,
-    "reason": "השקעות ענק בתשתיות ותעשייה ימית תומכות בסקטור",
-    "reason_i18n": {
-     "he": "השקעות ענק בתשתיות ותעשייה ימית תומכות בסקטור",
-     "en": "Massive infrastructure and maritime investments support the sector",
-     "ar": "استثمارات البنية التحتية الضخمة تدعم القطاع",
-     "ru": "Масштабные инвестиции поддерживают сектор"
-    },
-    "name_i18n": {
-     "he": "קרן סל על מגזר התעשייה האמריקאי",
-     "en": "XLI – Industrials Sector ETF",
-     "ar": "صندوق قطاع الصناعة",
-     "ru": "ETF промышленного сектора"
-    },
-    "price_at_alert": 156.37,
-    "entry_price": 161.92,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 161.625,
-    "exit_date": "2026-11-24",
-    "change_pct": -0.18,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 0.58,
-    "edge_pct": 0.58,
-    "hit": true,
-    "hit_raw": false
-   },
-   {
-    "ticker": "INDA",
-    "direction": "up",
-    "t0": 1795309172,
-    "reason": "הזרמת הון ממשלתית אדירה מאיצה את הצמיחה התעשייתית בהודו",
-    "reason_i18n": {
-     "he": "הזרמת הון ממשלתית אדירה מאיצה את הצמיחה התעשייתית בהודו",
-     "en": "Massive government capital injection accelerates industrial growth in India",
-     "ar": "ضخ الأموال الحكومية يسرع النمو الصناعي",
-     "ru": "Масштабные государственные вливания ускоряют рост"
-    },
-    "name_i18n": {
-     "he": "קרן סל על שוק המניות של הודו",
-     "en": "INDA – India ETF",
-     "ar": "صندوق أسهم الهند",
-     "ru": "ETF акций Индии"
-    },
-    "price_at_alert": 52.9,
-    "entry_price": 52.0,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 52.725,
-    "exit_date": "2026-11-24",
-    "change_pct": 1.39,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 2.16,
-    "edge_pct": 2.16,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "651e3f0533f5",
   "evaluated": true
  },
  {
@@ -36167,14 +35832,6 @@
   "sources": [
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLU1o4d3R1czlHRC0xWW1oZVVRaWtId044b2drb2RaWjVxSVRLaHFpc2wtQW9Ga3ZFUVdWSnpnZG1RRDJGUERWSEI5cTJ5NWlib29nOQ?oc=5"
-   },
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmhvUzM4RURiaGFVUk9vVHJncjlYWVJ0UjNYZTNrX0pCbk9WZUIxUGEwZzBmVFFTSTZzcjNPQnlfcUl0cWxoTHF6UEtoZzBhUEV2RllyckkzUF9mSHVzdjR1Zk5rNEJNTTVXSDQzTm9DSG50VHNaWnNraThkS1Vpakp5czBfaWNITFJIZEhKSHRsWU15TDdZVHBCb2l1RWhI?oc=5"
-   },
-   {
-    "name": "Google News: health & cyber",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbi04eGFrdV9sTUVZTDBvaWVUbVFVZDVHTDJ6Qm5Yb0ZxSE1jbnF2YlhxdWxTUlJZOTlXYUJyazZTOUpxUXhVRWlOY2c3eE5jRHJFaWt4SUpjNHJ2Y09hbHVQN3hxYkUzMzhMalh5UmZxdmJLMGxZRS1HejM5ZHcwUDNYLUVROVZ2VmU2bktaT19VanFmUks3c2h4bmluODdVVzN3?oc=5"
    },
    {
@@ -36188,6 +35845,14 @@
    {
     "name": "Google News: health & cyber",
     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPa2NET25TNGZPWDE4N2RHSkFtU1NqMmZkcEVPU3lCeGVUUlZhOGNTeFUtVkM4dDhjRFdWcjBzQXpmUDdaMlRvNEFhUktzRWI0dEpDRXhRQ1Y1ZzlvcHlUa29SZXFfNUlBbDJhcUtZVlZQckhZcWYtdmxsNzBobEpNaVJKMnEtT0hoNjg1MV9qaGVFQUxGaGkxWGVNRkhRamlzaUwzYUtVaFVCcXV5bjBuLXVlUVdUeUNIeERocWhUMkNkZmdlM3ZGNHNxVGdCOC1vcEtNNDBzVHVJX09SazFXZ0gxUVQwLUpuTl9lVm12U1hTaUE0bTJfcnJod1N2bEkxcFFHRUdn?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQc2Y2akZFVFlGUS1IX2RQRHUzTDd2YUw3Y1pYVkstS3hwY2JkZGlTeWwtZjI1RGQ2czJwY2w2U002SGEzLTB4bExaOEFhMFlmRWdnUDNlTkJ3NXBGOVlERGVmdU1uQkV4R25CeDFFOWp0bHBOMUVvX3FQdnpja19ubk1BZGdpdmtTNHFwVUJrRlBXRTNvSE5tNTB4MEdDZy1NNkgtOC14V1kwWWhlNEdRSHk5ZFpSa3RpazVIRklBNFZ5cnJWQVdITlpsRjNIWXdjMG9rcUNxeWZEM1dtU0F6WWlRRHlGNjZHVEplME12dWhKRHNDMHc?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM0ZMZDVKVURSdHNsSWlmQnotdjFtRERoRXllLWJtaGdLV1cxYWYzLVVXTkwtM01kYUZacFJiTmRPRlBfcUFlSlZENHoyYnZkNTMyS2xtcUhfZmQwSTBQSTBUM01XRm5uSWNoZ2ZmTGRZWFJnaXVDUnBJNmhxWXB2cXZOMm5uRWF2RHJJcUNuQ2NTY3NFNENENWx4VmZjblV6REdLUzY3c01jdkxXUFVFcjJKc2xtZ0ZXNEZB?oc=5"
    }
   ],
   "impacts": [
@@ -36279,9 +35944,21 @@
      "ar": "تعرضت وزارة المعاشات البريطانية ومؤسسة College Board الأمريكية لهجمات سيبرانية متعمدة أدت لتوقف الخدمات وتسرب بيانات المستخدمين.",
      "ru": "Министерство пенсий Великобритании и американский организатор тестирования College Board подверглись кибератакам, что привело к отключению сервисов и утечке данных."
     }
+   },
+   {
+    "ts": 1795914238,
+    "time": "2026-11-29T01:03Z",
+    "severity": 4,
+    "summary": "חברת Hi-View Resources דיווחה על מתקפת סייבר מסוג הנדסה חברתית, ובריטניה השעתה שירותים מקוונים במשרד העבודה והפנסיה עקב מתקפה דומה.",
+    "i18n": {
+     "he": "חברת Hi-View Resources דיווחה על מתקפת סייבר מסוג הנדסה חברתית, ובריטניה השעתה שירותים מקוונים במשרד העבודה והפנסיה עקב מתקפה דומה.",
+     "en": "Hi-View Resources reported a social-engineering cyberattack, and the UK suspended online services at the Department for Work and Pensions following a similar incident.",
+     "ar": "أبلغت شركة Hi-View Resources عن هجوم سيبراني من نوع الهندسة الاجتماعية، وعلقت المملكة المتحدة الخدمات عبر الإنترنت في وزارة العمل والمعاشات التقاعدية بعد حادث مماثل.",
+     "ru": "Компания Hi-View Resources сообщила о кибератаке с использованием методов социальной инженерии, а Великобритания приостановила онлайн-услуги Министерства труда и пенсий после аналогичного инцидента."
+    }
    }
   ],
-  "last_update": 1795902479
+  "last_update": 1795914238
  },
  {
   "ts": 1795886507,
@@ -36450,27 +36127,27 @@
   "sources": [
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVm8tRWVnRElsTVNjSERyYWhtX1Q4bF9QanNuc0pveHpaVG1hQVZLNjhCMFR4XzltVS1LSjZyNU95UTRORTctU2ZHeFlGVG10eEpiU09pMlBFZGt2N1Q2U1FKaG5ZRmE2WWhEMy1nRE1oMk1MenN1LXJDdkVTb05HUlNMUi1KRmczOUtxNi15NA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOFdXelk4TGpWWWh3MDJtcWxieEtoWWhoU2NYTllWMnh5eHdGVGJEWjVxNVI2RVAxV0FjUlFDckF1OWdMUGM1ZmNjMU9rMlV6LXVVZmdKdlJEUVo1SmtGYjZxcVN5bEpXazVwZ0VwQXl3Rkt4N0FRb3lpUGc0WVpqMGJhNXp0d0NrN3R1MXNEY2dzSEpPdGxseGlvdHpvcWhHWVVCeVFjYVo1d0lrOUFYb3gyR3o4NDZCOGxBblZNTjhYWC1IczVYdFNnbw?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JOTk2QUtTcHh4cndWT2drNlB2a0J1YzZsS0tsTXJBYnpfNTZER0FMLTQxbVRXX05UcC1leXYyYXVNY2ZNUGhXeGdLUVNxY2dTRHdJc3ZBenE5N2ptSjk5ZHFVS3pCZU5JNEpzNg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNUlliTEhmZW5mN2QzSllLWmFpT0prVV9IRXFZNmFYWVVYa09NQ0o4WmZGVXJKdnBWTGZwclpfVnZGd1Q1VlkyWWRrZjFfM2xlcFlpbUw0R1N1amlTTjlfZFBxaTBqUVo4YW1RUzBlclByVEVaelZRUVdSN3FXeU1hV2ItWGlsZ1JNS2MzWnZvS1RVR2pQbDhFc19yVUx6bG1UYm50bFVuempET1poYkxZYjNwR1pzdWtMckNMNG1YcDlUazB4dVI2UU55aHhoTEU0SjBPMGNhdlZrWUhqZnllaFlYSVEtUHdWakkwOWpkSVUyMnNDbGdtYXB0ZWJUanFDLUE?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOazNzU2hNeW9hMWJFUVRNSUxCRlFaOGszaVN0WDRvbzR3eVdhSG9WZ3lsdzZSckRwUVZKUjZyLXRycm9Gby1hcEhrSHFxMWlNbS1XT0lzZmJ2Qm5vUTI5VGZuNTQwOHlRcTVQLTg1aGJWV1NtOFg2WmxzMW9lMnNZSjk2RVVXNmJsNVFNajg1OFExcXlONTFXN25sS1M0ekhhTWlnM203SHl1MmU0clUySWU5NE9HcDNyYkhERg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWdPdnowTkQwUkR3d3F5TTBZb004czJCaURNb1hYVnYyTTZjclRkQVJvWlkzVDZQdmhBUWlQdHhOQmNiOUZnNjVGU3hyWnppNWRjcXB1eTVuMFJjQWoyNl90LTduUUlKMHdUdGRVdlZHZjR2SXJQdWVIenRPZXVWUHhwOUtTZmNhYkZmdGx3?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOclFBNUF1QUV3QUsta0EwMGw0a3BVcmNUT1ROTTd5eFNCRXJFOXgyb1BmNzhlNmJSVzBRV2FZTFpLSzRmVGFnX1B5R0g2V3owWWZTTWVpeHBwbDlqYUxhLW10anYxVkxHR2hRYTlFTDlnVXJBNUVLUkc5LVIyX1hXVnN6XzZ0bWNoREpjdHNEYkxuOWFNRmhHR2M0VWo2MmhyczJGbkZGRXZzRFFTdEZIUmtYc2t5b3c0MXN1VWxGVUZNWWFUNS10UXJTZ1RBU0tSSnBZckVkV21WeDk5T3lN0gHkAUFVX3lxTE9fOXk1UmdRRGJsZDNsZ3l6QnpYSFdnLUZ3d3ljVU5pMVpCcm9Ka01Zd1B0NXJFMEtpcU9XZnZhbUh1M010cFRRdDdlTXQ1STR4dWJKcG4zLVVuYXE5RnZvcnRmb2ttYmtsVjVodUliZ2p2aTA0MWw0NXFiTmd1cWFqTFBOcVVWUG03OGY2MW1TSGN1bzRrY1dzNzQ1Rll1Q2V1QXBaalFaRGY3eG1OZUNCb195RHpEeEgtTTFTNG1Xb2YtSXN5UkxjLVJjSEdQT1laUjlTMko3ZTRORUc2SjJnVjNyRA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNODdOXzRFMTRsM1B6UkFuQk9DNGhsOEMyay0zaFI5U3FfWl8tNjdwcHRUYnFOS0k1dHNjNWgxV1pXZ2ZzZmcxRW5kXzhJdS1Yb1FSTkhSRVgxNzRSa2pMRENKSGZndk1DT0FuOGgzbklxek56M2RSUTM1VU04XzZsWEJKUHdzVTRiOFNNSm90eVNiQ3NLT2hhMEdJeXI2VEo3aEZjUWxaOTJvWFJlUVVz?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BaF9YQ3V2UEE5a0gzc09PMGEtMDRPSDVMZXo5a01UMEhSc1pKN3FYS0xJaFhkZExLRlJnUE81T3hYMEhFTFRfb2d0NGprVWdGeHRwbjltbThmVjlUQ0QxdjUxQ2Zad1lDX0poY2R3?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fRW5ZMUVrVmFvdlZfMDVRQzc0dVlObEVKMWtYRFdzY0V1Q1JDVF9yM1RxSGVQel9sbEJ0elUtMDlrN2hEUmpoZExrajMzYmZlUEpXaHJhc1F6bXVqSkxEYzhGSEpBMEhTQlRhMEVhUzRmYm1aQ3prdkxob1U?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRm1FaER2LWV0YkJQUm0zWVgxYUl4dGI0TlNWNEtnSHpSbUlKQkVidUlCay04VGVUSnNST1RPV3cwN1hCNDctMUpoeFpaUTlYT0Q2MXd1R3RZZWNiTDBXejF5QWM1WG41MmE1ajdiZS1Rd2dxck1tbUJGRHdTelRoeG83UkR2SXNxZU5QZkZ6RXhlVUp5eU02UGxnWUVCdWNJZi15VE1vOGxjUUVKNWdPUQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPekwzeW9YczJfMXBJLVk3OXZaNUxfMmlXdTZMdy1YNUV3MDRzankyY1Z6MWNzdTktNGhhZmNRN2V6WERWV1hmdXZfMm9BNkJSOFpSaFIwVGtVS1gtdzdBV0xBdDA4VTV5VjBrUGs1MWtBalJnMGkzbGJpbXZvb3A1MGQ4ZHFxU3d4NmVzeHZfSEVldmNNZHdUS2xXMkFwQmZFZnRBcWRWTXM?oc=5"
    }
   ],
   "impacts": [
@@ -36655,9 +36332,21 @@
      "ar": "ضرب زلزال بقوة 5.0 درجات وتوابعه منطقة مانهاتن بيتش ولوس أنجلوس، مما أدى إلى أضرار طفيفة وتحطم الزجاج في مطار لوس أنجلوس وإجبار رحلات الطيران على الدوران.",
      "ru": "Землетрясение магнитудой 5,0 и афтершоки потрясли район Манهاتن-Бич и Лос-Анджелеса, вызвав незначительные повреждения, разбив стекло в аэропорту LAX и заставив прибывающие рейсы уйти на второй круг."
     }
+   },
+   {
+    "ts": 1795914238,
+    "time": "2026-11-29T01:03Z",
+    "severity": 4,
+    "summary": "רעידת אדמה בעוצמה 5.0 הורגשה באזור לוס אנג'לס, וגרמה לשיבושים בנמל התעופה LAX ולנזק קל למבנים. רעידות משנה נמשכות באזור.",
+    "i18n": {
+     "he": "רעידת אדמה בעוצמה 5.0 הורגשה באזור לוס אנג'לס, וגרמה לשיבושים בנמל התעופה LAX ולנזק קל למבנים. רעידות משנה נמשכות באזור.",
+     "en": "A magnitude 5.0 earthquake struck near Manhattan Beach, CA, causing flight diversions at LAX and minor property damage. Aftershocks are ongoing.",
+     "ar": "ضرب زلزال بقوة 5.0 درجات بالقرب من مانهاتן بيتش في كاليفورنيا، مما تسبب في تحويل مسار رحلات جوية في مطار لוס أنجلס وأضرار طفيفة في الممتلكات. الهزات الارتدادية مستمرة.",
+     "ru": "Землетрясение магнитудой 5.0 произошло недалеко от Манхэттен-Бич, Калифорния, что привело к задержкам рейсов в аэропорту Лос-Анджелеса и незначительному ущербу имуществу. Афтершоки продолжаются."
+    }
    }
   ],
-  "last_update": 1795910453
+  "last_update": 1795914238
  },
  {
   "ts": 1795893553,
@@ -36888,9 +36577,30 @@
    }
   },
   "category": "commodities",
-  "severity": 3,
+  "severity": 7,
   "confidence": "medium",
-  "sources": [],
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOU5CSGQ0WlIyYk85VFk2SmhEdXU1aF9Kd1o4V0pwbTRmeDU1dkpPVXpNTzBRNFlOdTJQV0NFS3FFQkJsNGROaFJ0cjd1bl90QmtndjZVXzJSandLc0VQclVwN1NMSDVfOXBXLXZscndjbDFTZ1RtdGVCenAzV2dpM05FZ3FGRF93elBRTG9xTGpzblE4S0h5MjJ2bGcxZkR4NzRUa3RXTlVyNGFoZHRB?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE81NG5aWEdJc1hSaGg3VmZ4QlVrMnoxTlB3bDhXT1dPQ1B6REZyMzhUdXJNOVRwNGhHRnM1VFVjb0ZHME9Kd2lLMjZR?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IYS1IMWtkZ1RTcF9VWjZnY0RTQmtwdE5ZVkJfNGMzTEhLbjd1U0pnSllTelczb0ZIcndrM1NZMjRtM0JvT0tXS25CWjdSZ3FrNFRsSUtjeUI5eTlqMTAxenhwaUVBSzhTZG40Zg?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA1anU2S1l5VWlERkUzLTF2Umc0S1p0d1VpYmVnZTVOVkl1Sms1RnFnX3k5Mi1URVdPZEp0YnNWMXc5Ynl2a2NxUzZR?oc=5"
+   },
+   {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss"
+   }
+  ],
   "impacts": [
    {
     "ticker": "ZIM",
@@ -36929,9 +36639,43 @@
      "ru": "FedEx — логистическая компания"
     },
     "price_at_alert": 311.6
+   },
+   {
+    "ticker": "USO",
+    "direction": "up",
+    "t0": 1795914238,
+    "reason": "חשש משיבושים באספקת הנפט העולמית",
+    "reason_i18n": {
+     "he": "חשש משיבושים באספקת הנפט העולמית",
+     "en": "Fears of global oil supply disruptions",
+     "ar": "مخاوف من اضطرابات في إمدادات النفط العالمية",
+     "ru": "Опасения по поводу сбоев в мировых поставках нефти"
+    },
+    "name_i18n": {
+     "he": "קרן נפט גולמי",
+     "en": "Crude Oil ETF",
+     "ar": "صندوق النفط الخام",
+     "ru": "ETF на сырую нефть"
+    },
+    "price_at_alert": 137.77
    }
   ],
-  "id": "379703818300"
+  "id": "379703818300",
+  "updates": [
+   {
+    "ts": 1795914238,
+    "time": "2026-11-29T01:03Z",
+    "severity": 7,
+    "summary": "דיווחים על מכלית נפט עולה באש ליד מיצרי הורמוז לאחר פגיעת מוקש ימי, לצד יירוט טילים בליסטיים ששוגרו על ידי החות'ים לעבר ריאד.",
+    "i18n": {
+     "he": "דיווחים על מכלית נפט עולה באש ליד מיצרי הורמוז לאחר פגיעת מוקש ימי, לצד יירוט טילים בליסטיים ששוגרו על ידי החות'ים לעבר ריאד.",
+     "en": "Reports of an oil tanker on fire near the Strait of Hormuz after a naval mine strike, alongside the interception of ballistic missiles launched by Houthis toward Riyadh.",
+     "ar": "تقارير عن اشتعال النيران في ناقلة نفط بالقرب من مضيق هرمز بعد اصطدامها بلغم بحري، إلى جانب اعتراض صواريخ باليستية أطلقها الحوثيون باتجاه الرياض.",
+     "ru": "Сообщения о пожаре на нефтяном танкере вблизи Ормузского пролива после подрыва на морской мине, а также перехват баллистических ракет, запущенных хуситами в сторону Эр-Рияда."
+    }
+   }
+  ],
+  "last_update": 1795914238
  },
  {
   "ts": 1795896739,
@@ -37693,5 +37437,94 @@
    }
   ],
   "id": "9d679d18d337"
+ },
+ {
+  "ts": 1795914238,
+  "time": "2026-11-29T01:03Z",
+  "title": "חשש מעליית אינפלציה בטוקיו ובפיליפינים",
+  "summary": "האינפלציה בטוקיו הגיעה לשיא של 16 חודשים, מה שמגביר את הציפיות להעלאת ריבית על ידי הבנק המרכזי של יפן. במקביל, האינפלציה בפיליפינים צפויה לעלות ל-8.2%.",
+  "kid": "המחירים עולים במדינות מסוימות. זה גורם לבנקים להעלות את הריבית, מה שיכול להשפיע על שוק המניות והמטבעות.",
+  "i18n": {
+   "title": {
+    "he": "חשש מעליית אינפלציה בטוקיו ובפיליפינים",
+    "en": "Inflation concerns in Tokyo and the Philippines",
+    "ar": "مخاوف التضخم في طوكיו والفلبين",
+    "ru": "Опасения по поводу инфляции в Токио и на Филиппинах"
+   },
+   "summary": {
+    "he": "האינפלציה בטוקיו הגיעה לשיא של 16 חודשים, מה שמגביר את הציפיות להעלאת ריבית על ידי הבנק המרכזי של יפן. במקביל, האינפלציה בפיליפינים צפויה לעלות ל-8.2%.",
+    "en": "Tokyo core inflation hit a 16-month high, bolstering the case for a BOJ rate hike. Meanwhile, Philippine inflation is expected to reach 8.2%.",
+    "ar": "وصل التضخم الأساسي في طوكيو إلى أعلى مستوى له منذ 16 شهراً، مما يعزز التوقعات برفع أسعار الفائدة من قبل بنك اليابان. في الوقت نفسه، من المتوقع أن يصل التضخم في الفلبين إلى 8.2%.",
+    "ru": "Базовая инфляция в Токио достигла 16-месячного максимума, что усиливает ожидания повышения процентных ставок Банком Японии. Тем временем инфляция на Филиппинах, как ожидается, достигнет 8,2%."
+   },
+   "kid": {
+    "he": "המחירים עולים במדינות מסוימות. זה גורם לבנקים להעלות את הריבית, מה שיכול להשפיע על שוק המניות והמטבעות.",
+    "en": "Prices are rising in some countries. This makes banks raise interest rates, which can affect the stock market and currencies.",
+    "ar": "الأسعار ترتفع في بعض الدول. هذا يجعل البنوك ترفع أسعار الفائدة، مما قد يؤثر على سوق الأسهم والعملات.",
+    "ru": "Цены растут в некоторых странах. Это заставляет банки повышать процентные ставки, что может повлиять на фондовый рынок и валюты."
+   }
+  },
+  "category": "macro",
+  "severity": 5,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55Qi1RU0NiQkZBVDhuV1h3Y0Qwc2JNbTZJR3hqN3JWRkNTX2EtRUlXdEg3WHg0UnlUNGZwSXRsZEhZemdIeGg2RWFmZUdEanBF?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ1pTajJkYVBGdjZWcmt4cC1TRm5XZmttYkVwWFpHSlZldlFUdVJwYUFZcGNDbXZXOGJFWVRuZzNZZmJHeTBWTTV6N0N4X2djR3F0OG8tVTJsUkYxM0dnOFlsa2FubEdIc1M0V0E4UnFmaG44aEczbmt1SEduOHRnVmkwVlNRLWJLYVFyXzRvMFhlYXlIUGRCcHRLcVJ5MzJ3N2VYZEFDZkx4ZWpsQThobzhRa0dvMTE3OWFwUzdkU0s5SkxDS3d2S1AtNmFOYm5LbFpaeFljM3d2MVJxa1E?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UWWItRXV5dmlQMl8xZTNhRkhQUVFucEJuaDBFWkRXeGJ2Zlh1dWhhMzQyZWluM09rV0tLSjM2UHVZaV94aUhEU0RrcjFYN1VwcFVuWjF1dGhqdlRzcWg3UjBFOFVHTGExTzhfVUVLRGRMZXY0UHI0VEtB?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTTRXdllfV0FzVE9tNW5nTExMblIxNlE5SnFrVVhxMml4b2NaNVNObjFqSVdtbmpQeVVWQVU0eWFWaEdERUFUcllBUFN3dEtVTVRtYmZHV1lfSDhhWVNUMFNBQTc0YlZFNGp0UzJkY2FqQnZ4d1JkZnJFREdiUlMxYy02QktaZjhWdEJ2cGlQc2FGbk5VdmM2RlJuSmlhMXJ0Sm96WHJFdjNuMnZHTHpVYUxTX1VuckRYM0Y0N0wyOHd6U1FoejNrdl9HZXJVTVVRSnhrVmJPeHhDSU1T?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "FXY",
+    "direction": "up",
+    "t0": 1795914238,
+    "reason": "ציפיות להעלאת ריבית ביפן",
+    "reason_i18n": {
+     "he": "ציפיות להעלאת ריבית ביפן",
+     "en": "Expectations of BOJ rate hike",
+     "ar": "توقعات برفع أسعار الفائدة في اليابان",
+     "ru": "Ожидания повышения ставок Банком Японии"
+    },
+    "name_i18n": {
+     "he": "ין יפני",
+     "en": "Japanese Yen ETF",
+     "ar": "الين الياباني",
+     "ru": "Японская иена"
+    },
+    "price_at_alert": 57.44
+   },
+   {
+    "ticker": "EWJ",
+    "direction": "down",
+    "t0": 1795914238,
+    "reason": "הידוק מוניטרי עלול להאט את הצמיחה",
+    "reason_i18n": {
+     "he": "הידוק מוניטרי עלול להאט את הצמיחה",
+     "en": "Monetary tightening may slow growth",
+     "ar": "التشديد النقدي قد يبطئ النمو",
+     "ru": "Ужесточение денежно-кредитной политики может замедлить рост"
+    },
+    "name_i18n": {
+     "he": "קרן סל יפן",
+     "en": "Japan ETF",
+     "ar": "صندوق الاستثمار في اليابان",
+     "ru": "ETF на Японию"
+    },
+    "price_at_alert": 89.07
+   }
+  ],
+  "id": "0a1adc0b4751"
  }
 ]
