@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-29T14:49Z",
+ "generated": "2026-11-29T15:29Z",
  "first_alert": "2026-11-02T13:37Z",
- "total_alerts": 1671,
+ "total_alerts": 1676,
  "overall": {
   "n": 1189,
   "hits": 587,
@@ -83,26 +83,26 @@
  },
  "by_ticker": {
   "USO": {
-   "mentions": 182,
+   "mentions": 183,
    "n": 157,
    "hits": 75,
    "name": {
     "he": "קרן סל על נפט גולמי",
-    "en": "United States Oil Fund",
-    "ar": "صندوق النفط الأمريكي",
-    "ru": "ETF на сырую нефть"
+    "en": "United States Oil Fund – crude oil ETF",
+    "ar": "صندوق النفط الخام الأمريكي",
+    "ru": "Биржевой фонд нефти USO"
    },
    "avg_edge": -0.07
   },
   "XLE": {
-   "mentions": 158,
+   "mentions": 159,
    "n": 140,
    "hits": 84,
    "name": {
-    "he": "XLE - קרן סל על מגזר האנרגיה האמריקאי",
-    "en": "XLE – Energy Select Sector SPDR Fund",
-    "ar": "XLE - صندوق قطاع الطاقة الأمريكي",
-    "ru": "XLE — ETF энергетического сектора США"
+    "he": "מגזר האנרגיה - קרן סל",
+    "en": "Energy Select Sector SPDR Fund",
+    "ar": "صندوق قطاع الطاقة",
+    "ru": "Биржевой фонд энергетического сектора XLE"
    },
    "avg_edge": -0.04
   },
@@ -119,7 +119,7 @@
    "avg_edge": 1.14
   },
   "XOM": {
-   "mentions": 77,
+   "mentions": 78,
    "n": 64,
    "hits": 29,
    "name": {
@@ -155,26 +155,26 @@
    "avg_edge": -0.01
   },
   "ITA": {
-   "mentions": 288,
+   "mentions": 289,
    "n": 254,
    "hits": 172,
    "name": {
-    "he": "ITA - קרן סל של תעשיית הביטחון האמריקאית",
-    "en": "ITA – US Aerospace & Defense ETF",
-    "ar": "ITA - صندوق סל للطيران والدفاع الأمريكي",
-    "ru": "ITA — ETF аэрокосмической и оборонной промышленности США"
+    "he": "קרן סל על מגזר התעופה והביטחון",
+    "en": "iShares U.S. Aerospace & Defense ETF",
+    "ar": "صندوق قطاع الطيران والدفاع الأمريكي",
+    "ru": "Биржевой фонд аэрокосмической и оборонной промышленности ITA"
    },
    "avg_edge": -0.59
   },
   "RTX": {
-   "mentions": 83,
+   "mentions": 84,
    "n": 67,
    "hits": 42,
    "name": {
-    "he": "אר.טי.אקס - ענקית ביטחונית אמריקאית",
-    "en": "RTX - US defense contractor",
-    "ar": "آر تي إكس - مقاول دفاعي أمريكي",
-    "ru": "RTX - американский оборонный подрядчик"
+    "he": "אר.טי.איקס - ענקית תעופה וביטחון",
+    "en": "RTX Corporation – aerospace and defense",
+    "ar": "آر تي إكس - عملاق الطيران والدفاع",
+    "ru": "RTX Corporation — аэрокосмический и оборонный гигант"
    },
    "avg_edge": 0.64
   },
@@ -395,14 +395,14 @@
    "avg_edge": 0.37
   },
   "MRNA": {
-   "mentions": 27,
+   "mentions": 28,
    "n": 22,
    "hits": 8,
    "name": {
-    "he": "מודרנה - חברת ביוטכנולוגיה וחיסונים",
-    "en": "Moderna - biotechnology vaccine maker",
-    "ar": "موديرنا - شركة التكنولوجيا الحيوية واللقاحات",
-    "ru": "Moderna — разработчик вакцин и биотехнологий"
+    "he": "מודרנה - חברת ביוטכנולוגיה",
+    "en": "Moderna – biotech company",
+    "ar": "موديرنا - شركة التكنولوجيا الحيوية",
+    "ru": "Moderna — биотехнологическая компания"
    },
    "avg_edge": -1.09
   },
@@ -539,14 +539,14 @@
    "avg_edge": -0.65
   },
   "VGK": {
-   "mentions": 57,
+   "mentions": 58,
    "n": 46,
    "hits": 20,
    "name": {
-    "he": "קרן סל על מניות אירופיות",
+    "he": "קרן סל על שוק המניות האירופי",
     "en": "Vanguard FTSE Europe ETF",
-    "ar": "صندوق أسهم أوروبا",
-    "ru": "ETF европейских акций"
+    "ar": "صندوق الأسهم الأوروبية",
+    "ru": "Биржевой фонд европейских акций VGK"
    },
    "avg_edge": -0.2
   },
@@ -743,14 +743,14 @@
    "avg_edge": -1.71
   },
   "WEAT": {
-   "mentions": 34,
+   "mentions": 35,
    "n": 26,
    "hits": 10,
    "name": {
     "he": "קרן סל על חיטה",
-    "en": "Wheat Fund ETF",
+    "en": "Teucrium Wheat Fund",
     "ar": "صندوق القمح",
-    "ru": "ETF пшеницы"
+    "ru": "Биржевой фонд пшеницы WEAT"
    },
    "avg_edge": -0.14
   },
@@ -875,14 +875,14 @@
    "avg_edge": -0.63
   },
   "EWQ": {
-   "mentions": 10,
+   "mentions": 11,
    "n": 8,
    "hits": 2,
    "name": {
-    "he": "EWQ - קרן סל מניות צרפת",
-    "en": "EWQ - MSCI France ETF",
-    "ar": "EWQ - صندوق مؤشر فرنسا",
-    "ru": "EWQ - Французский ETF"
+    "he": "קרן סל על מניות צרפת",
+    "en": "iShares MSCI France ETF",
+    "ar": "صندوق أسهم فرنسا",
+    "ru": "Биржевой фонд акций Франции EWQ"
    },
    "avg_edge": -1.24
   },
