@@ -1430,181 +1430,6 @@
   "evaluated": true
  },
  {
-  "ts": 1795309172,
-  "time": "2026-11-22T00:59Z",
-  "title": "ספינת מטען רוסית נפגעה בים הבלטי",
-  "summary": "ספינת מטען רוסית עלתה באש בים הבלטי בעקבות מתקפת כטב\"מ או פגיעה אוקראינית, והצוות פונה.",
-  "kid": "ספינת מטען של רוסיה נפגעה בים הבלטי. זה מראה שהמלחמה מתפשטת לאזורי ימים נוספים, ויכול להשפיע על מחירי סחורות וביטוח ימי.",
-  "i18n": {
-   "title": {
-    "he": "ספינת מטען רוסית נפגעה בים הבלטי",
-    "en": "Russian Cargo Ship Hit in Baltic Sea",
-    "ar": "إصابة سفينة شحن روسية في بحر البلطيق",
-    "ru": "Российское судно поражено в Балтийском море"
-   },
-   "summary": {
-    "he": "ספינת מטען רוסית עלתה באש בים הבלטי בעקבות מתקפת כטב\"מ או פגיעה אוקראינית, והצוות פונה.",
-    "en": "A Russian cargo ship caught fire in the Baltic Sea following a strike, prompting the evacuation of the crew.",
-    "ar": "اشتعلت النيران في سفينة شحن روسية في بحر البلطيق إثر هجوم، وتم إجلاء طاقمها.",
-    "ru": "Российское грузовое судно загорелось в Балтийском море после удара, экипаж эвакуирован."
-   },
-   "kid": {
-    "he": "ספינת מטען של רוסיה נפגעה בים הבלטי. זה מראה שהמלחמה מתפשטת לאזורי ימים נוספים, ויכול להשפיע על מחירי סחורות וביטוח ימי.",
-    "en": "A Russian cargo ship was hit in the Baltic Sea. This shows the war is spreading to shipping routes, which can raise shipping and commodity insurance costs.",
-    "ar": "تعرضت سفينة شحن روسية لهجوم في بحر البلطيق. قد يؤدي ذلك إلى زيادة تكاليف الشحن البحري.",
-    "ru": "Российское судно было поражено в Балтийском море. Это может увеличить риски и стоимость морских перевозок."
-   }
-  },
-  "category": "geopolitics",
-  "severity": 5,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUJpQzdpRzctaFJyeUZXdldtNTZuU0NQMmNwUGJkWFpMYkl6akstREpsRk00OExDb3pjZTdPcnN6OU5BWFFGeldJRVQ2ZVZwT0M2NEIyZER3WU1vM2cwR2RmcFJtbFF0ZWlDbXF4QTJGN1gzaWFwc21OYVpocHg5TFFDdU1kUll2T0E4eXZHcE1iMlpuNmZfZFFBWjZXQ0lZcE5UYkhSUlVIUQ?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "ZIM",
-    "direction": "up",
-    "t0": 1795309172,
-    "reason": "שיבושים בנתיבי שיובל עשויים להעלות מחירי הובלה",
-    "reason_i18n": {
-     "he": "שיבושים בנתיבי שיובל עשויים להעלות מחירי הובלה",
-     "en": "Disruptions to shipping routes can drive up freight rates",
-     "ar": "اضطرابات طرق الشحن قد ترفع الأسعار",
-     "ru": "Нарушения маршрутов могут поднять ставки фрахта"
-    },
-    "name_i18n": {
-     "he": "צים – חברת ספנות ימית",
-     "en": "ZIM – Shipping Company",
-     "ar": "צים - شركة شحن",
-     "ru": "ZIM — судоходная компания"
-    },
-    "price_at_alert": 29.32,
-    "entry_price": 29.58,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 30.485,
-    "exit_date": "2026-11-24",
-    "change_pct": 3.06,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 3.82,
-    "edge_pct": 3.82,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "TRV",
-    "direction": "up",
-    "t0": 1795309172,
-    "reason": "סיכונים גיאופוליטיים מעלים את עלויות הביטוח הימי",
-    "reason_i18n": {
-     "he": "סיכונים גיאופוליטיים מעלים את עלויות הביטוח הימי",
-     "en": "Geopolitical risks raise maritime insurance costs",
-     "ar": "المخاطر الجيوسياسية ترفع تكاليف التأمين البحري",
-     "ru": "Геополитические риски повышают стоимость страхования"
-    },
-    "name_i18n": {
-     "he": "טרבלרס – חברת ביטוח",
-     "en": "Travelers – Insurance Company",
-     "ar": "ترافرز - شركة تأمين",
-     "ru": "Travelers — страховая компания"
-    },
-    "price_at_alert": 393.24,
-    "entry_price": 393.48,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 400.92,
-    "exit_date": "2026-11-24",
-    "change_pct": 1.89,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 2.65,
-    "edge_pct": 2.65,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "BDRY",
-    "direction": "up",
-    "t0": 1795341017,
-    "reason": "שיבושים בנתיבי שיפון ומתיחות גיאופוליטית מעלים עלויות",
-    "reason_i18n": {
-     "he": "שיבושים בנתיבי שיפון ומתיחות גיאופוליטית מעלים עלויות",
-     "en": "Shipping lane disruptions and geopolitical tensions raise costs",
-     "ar": "اضطرابات خطوط الملاحة والتوترات الجيوسياسية ترفع التكاليف",
-     "ru": "Сбои на судоходных путях и геополитическая напряженность повышают издержки"
-    },
-    "name_i18n": {
-     "he": "קרן הובלה ימית יבשה",
-     "en": "DryBulk Shipping ETF",
-     "ar": "صندوق شحن البضائع الجافة",
-     "ru": "ETF сухогрузных перевозок"
-    },
-    "price_at_alert": 12.12,
-    "entry_price": 12.55,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 12.84,
-    "exit_date": "2026-11-24",
-    "change_pct": 2.31,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 3.07,
-    "edge_pct": 3.07,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "EWU",
-    "direction": "down",
-    "t0": 1795341017,
-    "reason": "מתח ביטחוני גובר בסמוך לגבולות אירופה מכביד על הסנטימנט",
-    "reason_i18n": {
-     "he": "מתח ביטחוני גובר בסמוך לגבולות אירופה מכביד על הסנטימנט",
-     "en": "Rising security tension near European borders weighs on sentiment",
-     "ar": "التوتر الأمن المتصاعد قرب الحدود الأوروبية يضغط على المعنويات",
-     "ru": "Рост напряженности у границ Европы негативно влияет на настроения"
-    },
-    "name_i18n": {
-     "he": "תעודת סל מניות בריטניה ואירופה",
-     "en": "UK and European Equities ETF",
-     "ar": "صندوق الأسهم البريطانية والأوروبية",
-     "ru": "ETF акций Великобритании и Европы"
-    },
-    "price_at_alert": 44.74,
-    "entry_price": 45.38,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 45.88,
-    "exit_date": "2026-11-24",
-    "change_pct": 1.1,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 1.87,
-    "edge_pct": -1.87,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "3063d7d23c63",
-  "updates": [
-   {
-    "ts": 1795341017,
-    "time": "2026-11-22T09:50Z",
-    "severity": 4,
-    "summary": "אוניית מטען רוסית ממשיכה לעלות באש מול חופי פינלנד לאחר שנפגעה במתקפה ימית, אירוע המעורר דאגה לגבי ביטחון השייט בים הבלטי.",
-    "i18n": {
-     "he": "אוניית מטען רוסית ממשיכה לעלות באש מול חופי פינלנד לאחר שנפגעה במתקפה ימית, אירוע המעורר דאגה לגבי ביטחון השייט בים הבלטי.",
-     "en": "A Russian cargo ship remains on fire off the coast of Finland after suffering an attack, raising concerns over maritime security in the Baltic Sea region.",
-     "ar": "تستمر سفينة شحن روسية في الاشتعال قبالة سواحل فنلندا بعد تعرضها لهجوم بحري، مما يثير المخاوف بشأن الأمن البحري في منطقة بحر البلطيق.",
-     "ru": "Российское грузовое судно продолжает гореть у берегов Финляндии после атаки, вызывая озабоченность по поводу безопасности судоходства в Балтийском море."
-    }
-   }
-  ],
-  "last_update": 1795341017,
-  "evaluated": true
- },
- {
   "ts": 1795319808,
   "time": "2026-11-22T03:56Z",
   "title": "איראן מציגה 'עיר טילים' על רקע המאמצים הדיפלומטיים",
@@ -1771,193 +1596,6 @@
    }
   ],
   "last_update": 1795366826,
-  "evaluated": true
- },
- {
-  "ts": 1795319808,
-  "time": "2026-11-22T03:56Z",
-  "title": "יוזמה אמריקאית להטלת סעיפים נגד מתנחלים והגבלת נשק",
-  "summary": "מחוקקים אמריקאים בראשות האקים ג'פריז מקדמים סנקציות נגד מתנחלים אלימים ודנים בהגבלת מכירות נשק.",
-  "kid": "פוליטיקאים בארה\"ב רוצים להטיל עונשים על מתנחלים אלימים ולשקול הגבלה על מכירת נשק. חדשות כאלו יכולות להשפיע על מניות של חברות ביטחוניות גדולות.",
-  "i18n": {
-   "title": {
-    "he": "יוזמה אמריקאית להטלת סעיפים נגד מתנחלים והגבלת נשק",
-    "en": "US Push for Settler Sanctions and Arms Sale Restrictions",
-    "ar": "جهود أمريكية لفرض عقوبات على المستوطنين وتقييد مبيعات الأسلحة",
-    "ru": "США продвигают санкции против поселенцев и ограничение поставок оружия"
-   },
-   "summary": {
-    "he": "מחוקקים אמריקאים בראשות האקים ג'פריז מקדמים סנקציות נגד מתנחלים אלימים ודנים בהגבלת מכירות נשק.",
-    "en": "US lawmakers led by Hakeem Jeffries are pushing for sanctions against violent settlers and discussing restrictions on arms sales.",
-    "ar": "المشرعون الأمريكيون بقيادة حكيم جيفريز يدفعون باتجاه فرض عقوبات على المستوطنين العنيفين ويناقشون تقييد مبيعات الأسلحة.",
-    "ru": "Американские законодатели во главе с Хакимом Джеффризом добиваются санкций против агрессивных поселенцев и обсуждают ограничения на продажи оружия."
-   },
-   "kid": {
-    "he": "פוליטיקאים בארה\"ב רוצים להטיל עונשים על מתנחלים אלימים ולשקול הגבלה על מכירת נשק. חדשות כאלו יכולות להשפיע על מניות של חברות ביטחוניות גדולות.",
-    "en": "US politicians want to punish violent settlers and consider limiting weapons sales. News like this can affect the stocks of big defense companies.",
-    "ar": "يريد السياسيون الأمريكيون معاقبة المستوطنين العنيفين والنظر في تقييد مبيعات الأسلحة. يمكن أن تؤثر هذه الأخبار على أسهم شركات الدفاع الكبرى.",
-    "ru": "Политики в США хотят наказать агрессивных поселенцев и ограничить продажу оружия. Такие новости могут повлиять на акции крупных оборонных компаний."
-   }
-  },
-  "category": "geopolitics",
-  "severity": 4,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd19SZFZQUUJSR2VBZHlSSVkzWG9WaGJrVUZxYjhBUTRtM2Z1NEEyZ1JrQ2FmOF9fQXA3RGRrdzdQZ0RPVVBqQVdJdjU4cjFndk5USkh4QmJKNE1iSUdCX0VvR3dSR1FEVFdqb0JlWWhHXzllUnBORHNURGtjSjl4ZlpKbXZPOGhlTlJlemltT0pjTkhxcnJaZlZoTFBlaFBseG83RWNZaDN4LVZlTENON1JNUUNCUdIBuwFBVV95cUxOUUU2MktWaUpXalFhaUVOU1FxQnRJLU9OU2QxRUh2Q1NOVVBTX3hLRUprZTVlMWpiNGpwUGN1R3RPTWt6WTc3Y05WeDlSbmRxRVFaU0pSWUN0T1JESjlyUjRXNXFtb2RfTWlNaFFnU2tlRW93YU9UbzZNWWZqRkN3R3B5U0tpTTdUWFZ2QUg0V3ZTS1JXenpFbU14QWUzM3dMSk95c0hVbEYxMGNOb1JvcEdtNkNtTThVblow?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVG1RWFpxS2hxRVhjS3VaS0JmZEM2QlhocVU2aFh1ekRpd095OU9veEdXTGNHVFJ4LV9WMmlvYVBlUE02TlVfNm4xVS1lMVlMc1RObC1MWEhjUFRlRy00QjhZYWVxa29Jekd1QXFoQXZ0NlBsZ1VCc2ZrWDhWNG5sTnJwZEhBelJlSWNWYXlpa2RYNk80Nkh3?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMm1OMndQdk02cThtRDZTcTRpR09tZEhnUmJWdm42M3M5Z1FQSHJqWHVsR19UQW1mVmNpQXNKbllycEZLWGROUnp1SHgwZVVLaUE2dk5tUHpzWjVMYjFHemFpQUdaWDg1cFk5Qms1cG9JYmhDLUo4clFTVFdkRWpibk9VMnhSaU9POXEzeTVSYWlwOHA1OWZKamR4SlEzaW9lT1RlcFdoSllhX3BVa3lmOXVoTGg4TEpnVGVCc1VhTmRSdVQ5MnVMYV91TGJ4X3BkZ0JBTlkxTngxODFQNUVXNTBHZXFzYkVVY0E?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjZYRHVpbUdTVVlVTDNNX010cWJDY2FvT0FCTHQySVZibUstMWt0T1dOblQ0S25PNVBCRHFZUGVqcFBrWFdqN21pVmJkVUUyUUxRRTZVSWFQNHNpOHpIOHc2akszMkdFZDIySGZNaURRUUFHM0liM1o1OG9jN0lxeWtJczBFd3BuMS1QczRqQVltZzg4VzBGczlvTXJBZUZZMkl1ek81b2Z1WW5pZjJrUG8tZW1EUQ?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "ITA",
-    "direction": "down",
-    "t0": 1795319808,
-    "reason": "דיונים על הגבלת מכירות נשק עלולים להשפיע על סקטור הביטחון",
-    "reason_i18n": {
-     "he": "דיונים על הגבלת מכירות נשק עלולים להשפיע על סקטור הביטחון",
-     "en": "Discussions on restricting arms sales could impact the defense sector",
-     "ar": "مناقشات تقييد مبيعات الأسلحة قد تؤثر على قطاع الدفاع",
-     "ru": "Обсуждения ограничений на продажу оружия могут затронуть оборонный сектор"
-    },
-    "name_i18n": {
-     "he": "ITA - קרן סל של חברות תעופה וביטחון",
-     "en": "ITA – Aerospace & Defense ETF",
-     "ar": "ITA - صندوق סל للطيران والدفاع",
-     "ru": "ITA – ETF аэрокосмической и оборонной промышленности"
-    },
-    "price_at_alert": 66.17,
-    "entry_price": 68.0,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 68.09,
-    "exit_date": "2026-11-24",
-    "change_pct": 0.13,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 0.9,
-    "edge_pct": -0.9,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "LMT",
-    "direction": "down",
-    "t0": 1795319808,
-    "reason": "אפשרות להגבלות על ייצוא נשק עלולה לפגוע בהזמנות",
-    "reason_i18n": {
-     "he": "אפשרות להגבלות על ייצוא נשק עלולה לפגוע בהזמנות",
-     "en": "Potential arms export restrictions could weigh on orders",
-     "ar": "القيود المحتملة على تصدير الأسلحة قد تؤثر على الطلبات",
-     "ru": "Потенциальные ограничения на экспорт оружия могут повлиять на заказы"
-    },
-    "name_i18n": {
-     "he": "לוקהיד מרטין - יצרנית ביטחונית ענקית",
-     "en": "Lockheed Martin – A major defense manufacturer",
-     "ar": "لوكهيد مارتن - شركة تصنيع دفاعية كبرى",
-     "ru": "Lockheed Martin — крупный производитель продукции военного назначения"
-    },
-    "price_at_alert": 565.5,
-    "entry_price": 566.14,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 586.95,
-    "exit_date": "2026-11-24",
-    "change_pct": 3.68,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 4.44,
-    "edge_pct": -4.44,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "EIS",
-    "direction": "down",
-    "t0": 1795341017,
-    "reason": "חשש מלחצים דיפלומטיים וסנקציות עלול להכביד על השוק הישראלי",
-    "reason_i18n": {
-     "he": "חשש מלחצים דיפלומטיים וסנקציות עלול להכביד על השוק הישראלי",
-     "en": "Fear of diplomatic pressures and sanctions may weigh on Israeli market",
-     "ar": "الخوف من الضغوط الدبلوماسية والعقوبات قد يضغط على السوق الإسرائيلي",
-     "ru": "Опасения дипломатического давления и санкций могут давить на израильский рынок"
-    },
-    "name_i18n": {
-     "he": "תעודת סל מניות ישראל",
-     "en": "MSCI Israel ETF",
-     "ar": "صندوق المؤشرات المتداولة لإسرائيل",
-     "ru": "ETF акций Израиля"
-    },
-    "price_at_alert": 101.51,
-    "entry_price": 106.36,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 103.77,
-    "exit_date": "2026-11-24",
-    "change_pct": -2.44,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": -1.67,
-    "edge_pct": 1.67,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "ESLT.TA",
-    "direction": "down",
-    "t0": 1795341017,
-    "reason": "רגישות לפוליטיקה ביטחונית וסנקציות אפשריות",
-    "reason_i18n": {
-     "he": "רגישות לפוליטיקה ביטחונית וסנקציות אפשריות",
-     "en": "Sensitivity to security politics and potential sanctions",
-     "ar": "الحساسية تجاه السياسات الأمنية والعقوبات المحتملة",
-     "ru": "Чувствительность к вопросам безопасности и потенциальным санкциям"
-    },
-    "name_i18n": {
-     "he": "אלביט מערכות (בורסת תל אביב)",
-     "en": "Elbit Systems (TASE)",
-     "ar": "إلبيت سيستمز (بورصة تل أبيب)",
-     "ru": "Elbit Systems (ТАФР)"
-    },
-    "price_at_alert": 225060.0,
-    "entry_price": 223810.0,
-    "entry_time": "2026-11-23T07:50+00:00",
-    "exit_price": 221500.0,
-    "exit_date": "2026-11-24",
-    "change_pct": -1.03,
-    "bench": "TA35.TA",
-    "bench_change_pct": -0.58,
-    "excess_pct": -0.45,
-    "edge_pct": 0.45,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "75f11970db5a",
-  "updates": [
-   {
-    "ts": 1795341017,
-    "time": "2026-11-22T09:50Z",
-    "severity": 4,
-    "summary": "יושב ראש בית הנבחרים המיועד האקים ג'פריז ואישים נוספים מקדמים צעדים נגד פגיעה בגדה המערבית, בעוד גורמים בישראל ומחוצה לה מותחים ביקורת על הצעדים האפשריים.",
-    "i18n": {
-     "he": "יושב ראש בית הנבחרים המיועד האקים ג'פריז ואישים נוספים מקדמים צעדים נגד פגיעה בגדה המערבית, בעוד גורמים בישראל ומחוצה לה מותחים ביקורת על הצעדים האפשריים.",
-     "en": "Incoming US House Speaker Hakeem Jeffries and other leaders back early actions regarding West Bank violations, while political figures debate potential sanctions.",
-     "ar": "رئيس مجلس النواب الأمريكي القادم حكيم جيفريز وقادة آخرون يدعمون تحركات مبكرة بشأن انتهاكات الضفة الغربية، بينما يناقش سياسيون العقوبات المحتملة.",
-     "ru": "Входящий спикер Палаты представителей США Хаким Джеффрис и другие лидеры поддерживают ранние меры в отношении нарушений на Западном берегу, вызывая споры о санкциях."
-    }
-   }
-  ],
-  "last_update": 1795341017,
   "evaluated": true
  },
  {
@@ -2734,171 +2372,6 @@
    }
   ],
   "last_update": 1795391918,
-  "evaluated": true
- },
- {
-  "ts": 1795338213,
-  "time": "2026-11-22T09:03Z",
-  "title": "עלייה באינפלציה בשוויץ",
-  "summary": "הבנק המרכזי של שוויץ מביע דאגה מלחצי מחירים גוברים, מה שמרמז על אפשרות לשינויי מדיניות מוניטרית בדצמבר.",
-  "kid": "בשווייץ המחירים עולים מהר יותר ממה שחשבו. הבנק המרכזי אולי יצטרך להעלות את הריבית כדי לעצור את זה.",
-  "i18n": {
-   "title": {
-    "he": "עלייה באינפלציה בשוויץ",
-    "en": "Rising inflation in Switzerland",
-    "ar": "ارتفاع التضخم في سويسرا",
-    "ru": "Рост инфляции в Швейцарии"
-   },
-   "summary": {
-    "he": "הבנק המרכזי של שוויץ מביע דאגה מלחצי מחירים גוברים, מה שמרמז על אפשרות לשינויי מדיניות מוניטרית בדצמבר.",
-    "en": "The Swiss National Bank is expressing concern over broader price pressures, signaling potential monetary policy shifts in December.",
-    "ar": "يعرب البنك الوطني السويسري عن قلقه بشأن ضغوط الأسعار الأوسع، مما يشير إلى تحولات محتملة في السياسة النقدية في ديسمبر.",
-    "ru": "Швейцарский национальный банк выражает обеспокоенность по поводу роста цен, сигнализируя о возможных изменениях в денежно-кредитной политике в декабре."
-   },
-   "kid": {
-    "he": "בשווייץ המחירים עולים מהר יותר ממה שחשבו. הבנק המרכזי אולי יצטרך להעלות את הריבית כדי לעצור את זה.",
-    "en": "In Switzerland, prices are rising faster than expected. The central bank might need to raise interest rates to stop this.",
-    "ar": "في سويسرا، ترتفع الأسعار بشكل أسرع مما كان متوقعاً. قد يحتاج البنك المركزي إلى رفع أسعار الفائدة لإيقاف ذلك.",
-    "ru": "В Швейцарии цены растут быстрее, чем ожидалось. Центральному банку, возможно, придется повысить процентные ставки, чтобы остановить это."
-   }
-  },
-  "category": "macro",
-  "severity": 6,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16OHdsT05GXzBnSFVocFRNZlZDdWJ2V0U1cEdBRmxvQW9Kc0l6ZW1LMWZPOTA2dXcwU2haWm5yTnpGLWd3RUhyTi1GcFVSOTFkd2Z3aHlHd3lTM2JoNjVYS0owWDFTcUVSMXc?oc=5"
-   },
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPMV9uMkVCRmtJTzNpTi0zdm04dE5JM1kwTW1KTXYzQjktbkVPZDV2aXdnM2tXUlgwTGNNMUZEODZERlMzNnBNWTVWUzJhQjhCSDFmbi1TbF9tMUxpbUp6amlyOENqbVJNeXNva3hfa2RBaG90d293NUtJNHd1TEJPUmJ3YWh6eGR1TTlnX3pGUFJyczVsd3ppODZjelBxR1RZMDZuUktYSGg1S2hkcnk4OVo4enBheENWVXBQLU9MMGI5RnlkMTFIUl9GcjVUb25vaDhGUUZnRHRJZ192clhzZXYyeUJFd3IzUE9OVEhTamZhcmVzVlZkX0FpeEduX3B6Ym1IS2Z0OVBPT0Zjdzlsc3hn?oc=5"
-   },
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BVEJwdHBGQUZFNjR1aG9MQWQ0SEEwRFNiSHpfdHowVDhhR3k4M18zeDRRLWlGdmtFaHRxQ3ZLeklRc0lvd3NPU0JodnFVc1dyNkE?oc=5"
-   },
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcTdhSXdUZm1Db2RCNGoyUzNWcnRKejA0ZF9yUXhHY0ktOWhoc0w1bVFJa1RPVjNYS2l4NzFqR0llZ2JVY0JCeGtaN0pNcU5ncXFBdFAyWk9QMmRvRkJGSmRqLVh3MXhHeGFEN1pMUG9rR0RfcVlwZEIwVGtJLWJVRA?oc=5"
-   },
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZnFpTUJCYnBKaGVyUGNoX25nY1RNSGc1YUx0Tm51MFcwanYzeHk4aU1sM0d6bHR6ek9iWE1tVWpYMHUxMVI2Y0dlRVpld05LT1NYWHJOcUlBamZ0eEo1SlExdE5NN2w3UkY4dHdBc2RTamFHd1UybE5NcUVRdFlJeTVMN2pjVWVpY05mcTFnSHFSalZmV1VTRVpRbUZYLXhnb0w0WDdWNGZRdTg?oc=5"
-   },
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUUVWcnRoZ0tnZGxCb3BXLWZlVUFsTVZtdV9BY0NmY2RBMm91eF9rdUh6M3piMEFQMU5UMmJHUFI1Q25Nb09ray13Z1h4dGFQZlRjTFpILWRiSVlTd0FaaVRfVk1pNTFGdkhWRlhXRkhjLUJWX09UNEN5V0RaWUZqU0k5cHVkMmNkWFZKTVdRSE1UampO?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "FXE",
-    "direction": "up",
-    "t0": 1795338213,
-    "reason": "ציפייה להעלאת ריבית מחזקת את המטבע",
-    "reason_i18n": {
-     "he": "ציפייה להעלאת ריבית מחזקת את המטבע",
-     "en": "Expectation of rate hikes strengthens the currency",
-     "ar": "توقعات رفع أسعار الفائدة تعزز العملة",
-     "ru": "Ожидание повышения ставок укрепляет валюту"
-    },
-    "name_i18n": {
-     "he": "אירו",
-     "en": "Euro Currency",
-     "ar": "عملة اليورو",
-     "ru": "Валюта евро"
-    },
-    "price_at_alert": 101.21,
-    "entry_price": 100.94,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 101.27,
-    "exit_date": "2026-11-24",
-    "change_pct": 0.33,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 1.09,
-    "edge_pct": 1.09,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "SPY",
-    "direction": "down",
-    "t0": 1795341017,
-    "reason": "חששות מאינפלציה ונתוני כלכלה חלשים מכבידים על הוול סטריט",
-    "reason_i18n": {
-     "he": "חששות מאינפלציה ונתוני כלכלה חלשים מכבידים על הוול סטריט",
-     "en": "Inflation worries and weak economic data weigh on Wall Street",
-     "ar": "مخاوف التضخم والبيانات الاقتصادية الضعيفة تضغط على وول ستريت",
-     "ru": "Опасения инфляции и слабые экономданные давят на Уолл-стрит"
-    },
-    "name_i18n": {
-     "he": "מדד S&P 500",
-     "en": "S&P 500 Index ETF",
-     "ar": "مؤشر S&P 500",
-     "ru": "Индекс S&P 500"
-    },
-    "price_at_alert": 689.81,
-    "entry_price": 724.32,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 718.79,
-    "exit_date": "2026-11-24",
-    "change_pct": -0.76,
-    "bench": null,
-    "bench_change_pct": 0.0,
-    "excess_pct": -0.76,
-    "edge_pct": 0.76,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "GLD",
-    "direction": "up",
-    "t0": 1795341017,
-    "reason": "אינפלציה ואי-ודאות כלכלית מגבירות את הביקוש לנכסי מקלט בטוח",
-    "reason_i18n": {
-     "he": "אינפלציה ואי-ודאות כלכלית מגבירות את הביקוש לנכסי מקלט בטוח",
-     "en": "Inflation and economic uncertainty increase safe-haven demand",
-     "ar": "التضخم والغموض الاقتصادي يزيدان الطلب على الملاذ الآمن",
-     "ru": "Инфляция и неопределенность повышают спрос на безопасные активы"
-    },
-    "name_i18n": {
-     "he": "קרן גיבוי זהב",
-     "en": "SPDR Gold Trust",
-     "ar": "صندوق استثمار الذهب",
-     "ru": "Золотой ETF"
-    },
-    "price_at_alert": 322.87,
-    "entry_price": 337.98,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 325.48,
-    "exit_date": "2026-11-24",
-    "change_pct": -3.7,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": -2.93,
-    "edge_pct": -2.93,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "d17bf7783ae3",
-  "updates": [
-   {
-    "ts": 1795341017,
-    "time": "2026-11-22T09:50Z",
-    "severity": 6,
-    "summary": "הבנקים המרכזיים ממשיכים לעקוב בזהירות אחר אינפלציית 'סיבוב שני', בעוד חששות מהכלכלה בארה\"ב ומסיכוני מיתון באוסטרליה מכבידים על השווקים הפיננסיים.",
-    "i18n": {
-     "he": "הבנקים המרכזיים ממשיכים לעקוב בזהירות אחר אינפלציית 'סיבוב שני', בעוד חששות מהכלכלה בארה\"ב ומסיכוני מיתון באוסטרליה מכבידים על השווקים הפיננסיים.",
-     "en": "Central banks remain vigilant regarding second-round inflation effects, while economic worries in the US and rising recession risks in Australia weigh on financial markets.",
-     "ar": "تظل البنوك المركزية يقظة بشأن آثار التضخم للمرة الثانية، بينما تضغط المخاوف الاقتصادية في الولايات المتحدة ומخاطر الركود في أستراليا على الأسواق.",
-     "ru": "Центробанки внимательно следят за инфляционными эффектами второго раунда, в то время как экономические тревоги в США и риски рецессии в Австралии давят на рынки."
-    }
-   }
-  ],
-  "last_update": 1795341017,
   "evaluated": true
  },
  {
@@ -35405,21 +34878,9 @@
    }
   },
   "category": "policy",
-  "severity": 5,
+  "severity": 6,
   "confidence": "medium",
   "sources": [
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOam1ZSm91Si1TVUUxMndRN1VvYU9xZlhDNjI1bkRCV1dCSndKT3FuWERnOGpPMjRKcjZYcmhIUkJqTUkzVnEwaE9rMzFrQXpqRUJwNTBEc1V4Yzl6eEtxNENxZ0g0ZFNWT2phTUZuMEhaUXIxaFhRZHY1UU92TG51UFI4VG45SmwyOXduSGVOSmhTU2phd2EwV3FNR3ZVQmhIeEFsUEJ3QkttOUVYMmZGZENCYkdTSkw5LTlhemdfMHZsZk9BSVdBZW9rSzRCRi1UVm5ZbEdRN0F0MUk2MGFIalZNMURacmhVS3VpMUxtcw?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUzhfcjZaT2VZTkVyYnA5b25tSmpWVHplZXJ6Q1lueXZmN0FIUFZEaVBMYW01MjhSMzVXSTJFYVEyWl9ZVHhTSTFWaWk5TmJFdzl5SzY3cW1va1JvcGhBNGotdlZYREs4R0xtRTdadXR6YkxFVklTMWFfSWd2LTZqLWVNbzk3SGhMVkxlYXh6elc4alY3Q2RRcw?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYTEzTVVMQmhYc0EtMDZQUjViUXVnZVBZWGlYcXZBbXhfZlVhbEVXRWluTFhNYVFZaC1mRnV6eEJDMzhyT3RfYjF0NnNWc0tqUC12cDBmQjNyWGRwWFRYejRLdXpxbUd2UVA3U2xSa3h1TDBZMXJrREFlejZXYXFlaFlEckxXb0x6UnF0aUc1aHpPRDk0dllsR2dhdVZYUWtKbmhDMzd5STFpVElWZEpXSW04QkR2cDBodlNMZ2F3V25Cdw?oc=5"
-   },
    {
     "name": "Google News: trade & policy",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeFFuY29PaXlRUTBad25KcWlTbUlYZ3ctV2ZxU080RXY3VHNNUFM1QjRaRzRsWG5mTFVqYTFDdGlmejJaX0t3U0RrbUZTUVJNQVlqUGM0ZG9OUmI0TXhrR19Ca2pnUmFIcGZVcEVoRUlDNTBLbGc4Y3QtUTU4MkJMYjF6OEhSdUVfdFZvakV3U3BBdWQtMHZLOTIxREtyMjNfMVlfeTZaTWRtdjhrb3kzR0F3c09MaTNDS1BpRWdtS0pXamN0SXIw?oc=5"
@@ -35431,6 +34892,18 @@
    {
     "name": "Google News: trade & policy",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObmphTENpSW9VMlphVXVjVHVZUktqNHNZNnFTaHVYRDZELUNvaHdXRUphanB6MzdXSy10R3pmSnM0U0Rrd0R3SjlsMklVUFNzMHFsRWhZWDUtTUFiVXc1emc4SEo1cElqNU9qNnZHd29RR3Z2dk5iR3NvWTVVMzYyUURRaXBBbkJsNWNZelh1LWVUYTl0OWVseTBZd2c1Y1pjWlMxSzVHNFZtVF9hN3g1X3JBUWFUQk0?oc=5"
+   },
+   {
+    "name": "CNBC World",
+    "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
+   },
+   {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss"
+   },
+   {
+    "name": "BBC World",
+    "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
    }
   ],
   "impacts": [
@@ -35471,6 +34944,25 @@
      "ru": "ETF европейских акций"
     },
     "price_at_alert": 85.91
+   },
+   {
+    "ticker": "EWG",
+    "direction": "down",
+    "t0": 1795948893,
+    "reason": "השפעה פוליטית רחבה על שוקי אירופה",
+    "reason_i18n": {
+     "he": "השפעה פוליטית רחבה על שוקי אירופה",
+     "en": "Broader political impact on European markets",
+     "ar": "تأثير سياسي واسع على الأسواق الأوروبية",
+     "ru": "Широкое политическое влияние на европейские рынки"
+    },
+    "name_i18n": {
+     "he": "קרן סל גרמניה",
+     "en": "Germany ETF",
+     "ar": "صندوق استثمار ألمانيا",
+     "ru": "ETF Германии"
+    },
+    "price_at_alert": 40.52
    }
   ],
   "id": "b708142d3dfa",
@@ -35486,9 +34978,21 @@
      "ar": "تتوجه إسبانيا إلى صناديق الاقتراع في انتخابات عامة حاسمة تحدد مصير رئيس الوزراء بيدرو سانشيز وسط تقدم أحزاب اليمين.",
      "ru": "В Испании проходят всеобщие выборы, которые определят судьбу премьер-министра Педро Санчеса на фоне усиления правых."
     }
+   },
+   {
+    "ts": 1795948893,
+    "time": "2026-11-29T10:41Z",
+    "severity": 6,
+    "summary": "אזרחי ספרד ניגשים לקלפיות בבחירות בזק מכריעות שעשויות להביא לסיומם של שמונה שנות שלטון ראש הממשלה פדרו סנצ'ס ולהשפיע על היחסים עם וושינגטון.",
+    "i18n": {
+     "he": "אזרחי ספרד ניגשים לקלפיות בבחירות בזק מכריעות שעשויות להביא לסיומם של שמונה שנות שלטון ראש הממשלה פדרו סנצ'ס ולהשפיע על היחסים עם וושינגטון.",
+     "en": "Spanish voters head to the polls in a snap election that could end Prime Minister Pedro Sánchez's eight years in power and potentially shift Madrid's alignment.",
+     "ar": "يتوجه الناخبون الإسبان إلى صناديق الاقتراع في انتخابات مبكرة قد تنهي ثماني سنوات من حكم رئيس الوزراء بيدرو سانشيز.",
+     "ru": "Избиратели в Испании голосуют на досрочных выборах, которые могут положить конец восьмилетнему пребыванию у власти премьер-министра Педро Санчеса."
+    }
    }
   ],
-  "last_update": 1795938580
+  "last_update": 1795948893
  },
  {
   "ts": 1795902479,
@@ -37358,5 +36862,82 @@
    }
   ],
   "id": "5e289310efe8"
+ },
+ {
+  "ts": 1795948893,
+  "time": "2026-11-29T10:41Z",
+  "title": "פקיסטן שולחת חיילים לערב הסודית לחיזוק ההגנה",
+  "summary": "פקיסטן שלחה כוחות לערב הסעודית במטרה לחזק את ההגנה האווירית והביטחונית מול איומי החות'ים, בנוכחות שר ההגנה הפקיסטני ושגריר סעודיה.",
+  "kid": "פקיסטן עוזרת לסעודיה לשמור על הביטחון מפני איומים צבאיים באזור. זה יכול להשפיע על חברות נפט וביטחון שפועלות במזרח התיכון.",
+  "i18n": {
+   "title": {
+    "he": "פקיסטן שולחת חיילים לערב הסודית לחיזוק ההגנה",
+    "en": "Pakistan sends troops to Saudi Arabia to boost defenses",
+    "ar": "باكستان ترسل قوات إلى السعودية لتعزيز الدفاعات",
+    "ru": "Пакистан направляет войска в Саудовскую Аравию для укрепления обороны"
+   },
+   "summary": {
+    "he": "פקיסטן שלחה כוחות לערב הסעודית במטרה לחזק את ההגנה האווירית והביטחונית מול איומי החות'ים, בנוכחות שר ההגנה הפקיסטני ושגריר סעודיה.",
+    "en": "Pakistan deployed troops to Saudi Arabia to enhance defense capabilities against Houthi threats, with senior officials attending the send-off.",
+    "ar": "نشرت باكستان قوات في السعودية لتعزيز القدرات الدفاعية ضد تهديدات الحوثيين بحضور مسؤولين كبار.",
+    "ru": "Пакистан направил войска в Саудовскую Аравию для укрепления обороны от угроз со стороны хуситов."
+   },
+   "kid": {
+    "he": "פקיסטן עוזרת לסעודיה לשמור על הביטחון מפני איומים צבאיים באזור. זה יכול להשפיע על חברות נפט וביטחון שפועלות במזרח התיכון.",
+    "en": "Pakistan is helping Saudi Arabia improve its military defense. This can impact defense companies and oil security in the Middle East.",
+    "ar": "تساعد باكستان السعودية في تحسين دفاعاتها العسكرية. يمكن أن يؤثر ذلك على شركات الدفاع وأمن النفط.",
+    "ru": "Пакистан помогает Саудовской Аравии улучшить военную оборону. Это может повлиять на оборонные компании и безопасность нефти."
+   }
+  },
+  "category": "geopolitics",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1795948893,
+    "reason": "ביקוש מוגבר למערכות הגנה במפרץ",
+    "reason_i18n": {
+     "he": "ביקוש מוגבר למערכות הגנה במפרץ",
+     "en": "Increased demand for defense systems in the Gulf",
+     "ar": "زيادة الطلب على أنظمة الدفاع في الخليج",
+     "ru": "Повышенный спрос на оборонные системы в Персидском заливе"
+    },
+    "name_i18n": {
+     "he": "קרן סל תעופה וביטחון אמריקאית",
+     "en": "US Aerospace & Defense ETF",
+     "ar": "صندوق الطيران والدفاع الأمريكي",
+     "ru": "ETF аэрокосмической и оборонной промышленности США"
+    },
+    "price_at_alert": 70.36
+   },
+   {
+    "ticker": "XLE",
+    "direction": "up",
+    "t0": 1795948893,
+    "reason": "אבטחת תשתיות אנרגיה באזור",
+    "reason_i18n": {
+     "he": "אבטחת תשתיות אנרגיה באזור",
+     "en": "Securing regional energy infrastructure",
+     "ar": "تأمين البنية التحتية للطاقة الإقليمية",
+     "ru": "Обеспечение безопасности региональной энергетической инфраструктуры"
+    },
+    "name_i18n": {
+     "he": "סקטור האנרגיה",
+     "en": "Energy Sector ETF",
+     "ar": "صندوق قطاع الطاقة",
+     "ru": "ETF энергетического сектора"
+    },
+    "price_at_alert": 61.67
+   }
+  ],
+  "id": "361778e3e095"
  }
 ]
