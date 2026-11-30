@@ -180336,9 +180336,21 @@
      "ar": "من المتوقع أن يرفع بنك الاحتياطي الهندي سعر الفائدة بمقدار 25 نقطة أساس إلى 5.75% بعد تجاوز التضخم للنطاق المستهدف.",
      "ru": "Резервный банк Индии, как ожидается, повысит ключевую ставку на 25 б.п. до 5.75% из-за превышения инфляцией целевого уровня."
     }
+   },
+   {
+    "ts": 1796037185,
+    "time": "2026-11-30T11:13Z",
+    "severity": 4,
+    "summary": "הכלכלה של הודו רשמה צמיחה חזקה של 7.9%, מה שמעניק לבנק המרכזי מרחב פעולה להדק את המדיניות הניטשלת ולשקול העלאת ריבית גדולה יותר כדי לרסן את האינפלציה.",
+    "i18n": {
+     "he": "הכלכלה של הודו רשמה צמיחה חזקה של 7.9%, מה שמעניק לבנק המרכזי מרחב פעולה להדק את המדיניות הניטשלת ולשקול העלאת ריבית גדולה יותר כדי לרסן את האינפלציה.",
+     "en": "India's economy expanded by a strong 7.9%, giving the central bank room to tighten monetary policy and consider a larger rate hike to curb persistent inflation.",
+     "ar": "سجل الاقتصاد الهندي نمواً قوياً بنسبة 7.9٪، مما يمنح البنك المركزي مساحة لتشديد السياسة النقدية والنظر في رفع أكبر للفائدة.",
+     "ru": "Экономика Индии показала сильный рост на 7.9%, давая центральному банку возможность ужесточить денежно-кредитную политику для сдерживания инфляции."
+    }
    }
   ],
-  "last_update": 1795969309
+  "last_update": 1796037185
  },
  {
   "ts": 1795933480,
@@ -182395,9 +182407,43 @@
      "ru": "Биржевой фонд европейских акций VGK"
     },
     "price_at_alert": 85.91
+   },
+   {
+    "ticker": "FXE",
+    "direction": "down",
+    "t0": 1796037185,
+    "reason": "נתוני מאקרו חלשים מכלכלה מובילה באיחוד האירופי מחלישים את המטבע",
+    "reason_i18n": {
+     "he": "נתוני מאקרו חלשים מכלכלה מובילה באיחוד האירופי מחלישים את המטבע",
+     "en": "Weak macro data from a leading EU economy weighs on the currency",
+     "ar": "بيانات الاقتصاد الكلي الضعيفة من اقتصاد رئيسي بالاتحاد الأوروبي تضعف العملة",
+     "ru": "Слабые макроданные ведущей экономики ЕС давят на валюту"
+    },
+    "name_i18n": {
+     "he": "קרן סל על האירו",
+     "en": "Invesco CurrencyShares Euro Trust",
+     "ar": "صندوق اليورو",
+     "ru": "ETF курса евро"
+    },
+    "price_at_alert": 100.98
    }
   ],
-  "id": "d142af0a7610"
+  "id": "d142af0a7610",
+  "updates": [
+   {
+    "ts": 1796037185,
+    "time": "2026-11-30T11:13Z",
+    "severity": 5,
+    "summary": "כלכלת צרפת נכנסה למיתון רשמי על רקע העמקת המשבר הכלכלי, לחצים תקציביים כבדים וחוסר יציבות פוליטית מתמשכת.",
+    "i18n": {
+     "he": "כלכלת צרפת נכנסה למיתון רשמי על רקע העמקת המשבר הכלכלי, לחצים תקציביים כבדים וחוסר יציבות פוליטית מתמשכת.",
+     "en": "The French economy has fallen into an official recession amid a deepening economic crisis, heavy budget pressures, and ongoing political instability.",
+     "ar": "دخل الاقتصاد الفرنسي في ركود رسمي وسط تعمق الأزمة الاقتصادية والضغوط المالية وعدم الاستقرار السياسي المستمر.",
+     "ru": "Французская экономика впала в официальную рецессию на фоне углубления кризиса, бюджетного давления и политической нестабильности."
+    }
+   }
+  ],
+  "last_update": 1796037185
  },
  {
   "ts": 1795966155,
@@ -184320,7 +184366,7 @@
    }
   },
   "category": "commodities",
-  "severity": 6,
+  "severity": 7,
   "confidence": "high",
   "sources": [
    {
@@ -184393,6 +184439,25 @@
      "ru": "ZIM – судоходная компания ZIM"
     },
     "price_at_alert": 30.62
+   },
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1796037185,
+    "reason": "עלייה בפעילות הצבאית האמריקאית במפרץ מחזקת את מגזר הביטחון",
+    "reason_i18n": {
+     "he": "עלייה בפעילות הצבאית האמריקאית במפרץ מחזקת את מגזר הביטחון",
+     "en": "Increased US military engagement in the Gulf boosts the defense sector",
+     "ar": "زيادة الانخراط العسكري الأمريكي في الخليج تعزز قطاع الدفاع",
+     "ru": "Рост участия военных США в Персидском заливе поддерживает оборонный сектор"
+    },
+    "name_i18n": {
+     "he": "קרן סל תעופה וביטחון בארה\"ב",
+     "en": "iShares U.S. Aerospace & Defense ETF",
+     "ar": "صندوق الفضاء والدفاع الأمريكي",
+     "ru": "ETF аэрокосмической и оборонной промышленности США"
+    },
+    "price_at_alert": 70.36
    }
   ],
   "id": "9089af2faa78",
@@ -184420,9 +184485,21 @@
      "ar": "الجيش الأمريكي يدمر طائرة مسيرة إيرانية كانت تحاول زرع ألغام بحرية قرب ممرات الشحن.",
      "ru": "Военные США уничтожили иранский беспилотник, пытавшийся ставить морские мины на путях судоходства."
     }
+   },
+   {
+    "ts": 1796037185,
+    "time": "2026-11-30T11:13Z",
+    "severity": 7,
+    "summary": "הריאל האיראני צנח לשפל של 3 מיליון לדולר עקב סנקציות ומלחמה. במקביל, כוחות אמריקאיים השביתו אוניית צובר שניסתה לפרוץ את המצור האיראני והשמידו ספינת מקושים של משמרות המהפכה, תוך חשש מתקיפות כפולות במצר הורמוז.",
+    "i18n": {
+     "he": "הריאל האיראני צנח לשפל של 3 מיליון לדולר עקב סנקציות ומלחמה. במקביל, כוחות אמריקאיים השביתו אוניית צובר שניסתה לפרוץ את המצור האיראני והשמידו ספינת מקושים של משמרות המהפכה, תוך חשש מתקיפות כפולות במצר הורמוז.",
+     "en": "The Iranian rial plunged to a record low of 3 million per dollar amid sanctions and war. Simultaneously, US forces disabled a bulker trying to run an Iranian blockade and destroyed an IRGC mine-layer, amid concerns over double-tap attacks in Hormuz.",
+     "ar": "هبط الريال الإيراني إلى مستوى قياسي منخفض بلغ 3 ملايين مقابل الدولار وسط العقوبات والحرب. في الوقت نفسه، عطلت القوات الأمريكية سفينة حاويات حاولت كسر الحصار الإيراني.",
+     "ru": "Иранский риал упал до рекордно низкого уровня в 3 миллиона за доллар на фоне санкций и войны. Одновременно силы США вывели из строя балкер и уничтожили минный заградитель КСИР."
+    }
    }
   ],
-  "last_update": 1796021606
+  "last_update": 1796037185
  },
  {
   "ts": 1796007530,
@@ -184895,9 +184972,21 @@
      "ar": "ضرب زلزال بقوة 7.4-7.5 درجة منطقة ألاسكا، مما أدى إلى إصدار تحذيرات من حدوث تسونامي عبر المحيط الهادئ. تم رفع التحذيرات لاحقاً.",
      "ru": "Землетрясение магнитудой 7.4-7.5 произошло в районе Аляски, что вызвало предупреждения о цунами по всему Тихому океану. Позже предупреждения были сняты."
     }
+   },
+   {
+    "ts": 1796037185,
+    "time": "2026-11-30T11:13Z",
+    "severity": 4,
+    "summary": "רעידת אדמה בעוצמה 7.4 פקדה את אזור איי אלואוטש באלסקה וגרמה לאזהרת צונאמי שבוטלה בהמשך. במקביל, רעידת אדמה בעוצמה 5.0 פקדה את דרום קליפורניה יחד עם למעלה מ-100 רעידות משנה.",
+    "i18n": {
+     "he": "רעידת אדמה בעוצמה 7.4 פקדה את אזור איי אלואוטש באלסקה וגרמה לאזהרת צונאמי שבוטלה בהמשך. במקביל, רעידת אדמה בעוצמה 5.0 פקדה את דרום קליפורניה יחד עם למעלה מ-100 רעידות משנה.",
+     "en": "A 7.4-magnitude earthquake struck near Alaska's Aleutian Islands, prompting a brief tsunami warning. Simultaneously, a 5.0-magnitude earthquake hit Southern California, followed by over 100 aftershocks.",
+     "ar": "ضرب زلزال بقوة 7.4 درجة بالقرب من جزر أليوتيان في ألاسكا، مما أثار تحذيراً موجهاً لتسونامي. وفي الوقت نفسه، ضرب زلزال بقوة 5.0 درجات جنوب كاليفورنيا.",
+     "ru": "Землетрясение магнитудой 7.4 произошло у Алеутских островов на Аляске, вызвав предупреждение о цунами. Одновременно землетрясение магнитудой 5.0 потрясло Южную Калифорнию."
+    }
    }
   ],
-  "last_update": 1796032837
+  "last_update": 1796037185
  },
  {
   "ts": 1796011730,
@@ -185838,30 +185927,6 @@
   "sources": [
    {
     "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRHpWV0dJVGMyZExpdkR4Z2JCX1ZISHcyUDlyeldWU1Z2Wmptc2FLZFdLMFVhSHppbmhrQzBIRFF4U2VBUmJoMmZ1bnpXQlo1TGJtd0dMaDlrS3lXTExPTjVxUDB3QVZjdzd1OHQ3eFJUei1NUkFWdWtNRTg5cDhpOG5qVGo0V1lHdlppcVhNUmxfRjh4VTlmNFpyZzc0Qm5BZE5jUFB2cFFac2w1aEFmVGdfMDg?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSXh0ODhyMXZIdDRaenZEMy1FY3FVb1ZfMWNzbXlzNTd0RW1zQ1pKamxOMlRfQTQ5WnlCVXRCSEVyc0NnUzE4YVpHcmM2Vm96RU5jWXE3RURSdHFwSDBITHpkRXRZeU5xNFFlc3lCX3NDZGYtZ2tLZ3JZRjNpT0JMY1pacFhhS3BqR3BxbmREUFRLLUhfS1M0?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNVdqcW51RlRoQnVvX05QalloWFBnXzlVTy1MbDBVUG1KU3Y0VG9zRkt1alllMFFkZGxQcWo4UTI2RDF0ZnpSLWpHejZEZHo2X0QteDh6R2FwY2xMV0pSVXRzdVhoWnY4UzZna2pEMTFQd1RmdGFDcTFFWGdmQjI2dkRpdHBlOXV4UDBOZUhRT3FHNXpjMzdJTlhlZ3phNk80RHd5dU9fZ2JGYXo0UDZRV2I2UTVfV3BNVFlhVmdzcWlzaFZRYTA40gHOAUFVX3lxTE9OdWQxSGRmT29BVmNZN0d5dE1oUy1LdHlMTFVKX1hmb01XSXIyTmZ5SkJWRDFjQWU3cFI4aXNiZUN4VXRFa2VQZnJxTUlCLTZTNnVoMDRQV3NJd1V6Q0haUzR5U2NhV002SUc0YXU4UmF5RUx0UlVGbXdCWlhGd0FNdHJQdnQ2bjloYTViXzU4ZGxZV0t5ZVJTLXp0ZDNXMEZmTWt0ZGhpeEhGZXNpTmN4enIyUnB0UzdWOWZ0ZzJsR3NVdGRFNG5UT0NzMzVB?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZXlQaWtnQkx1Z0Y4SkREXzZGVlVoQjMzM3N2dzI2ZjBTSTBmVXVITzJQdDZfMmFuclFPbHJGX29LWFVhODZMel9sTzZQQ0lUanhNUXM3QkRzTTNxWXVmbGhxeVVEYTljbWNfNUJYaWpNWlNrQUF3ZlNRNmF5ZEZlUWVIeGl1b24xUDFZeDFMT0lHZjZlcVE?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGFfSnRBMGNKa3lQYm1Pal95UFBoUkVrYlpkZ0hEaDVNR2RVZ2N3QjEtVGlaM0UwZ3FlLWEtNWpMZFdhbzNqcW1VX29LRFZXU2ZNQU5PbDVjZ3ZKc0FTbzdwSVVpbTlMd3ItV1RGYnU2UTQ5bXJoWExPSXNSOWlJb0RlLXBfWWgyeUlkUFRVel9NTFZjeW9r?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR1NxR1IyN1hYNE11dzcwQjMyTUdUdFdpY2xRa201eTZfMUI3Tkh3RVlkSWp1c0J2U2JoQ1pVVEFpeW84ekRWVVFwSWR1VzE5UzNBdV9VMWh2RFJ3QmdiZUZMTWtieGNEb3BnQXBUZ0tHVXFYV192WjFMa2pGNFhZbmNOcGphQ2hjMV9HZU4zZFBlbVNua2xJM1JQSEZGRjJZMVE?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iOU5aVmx3X3hwRS1veHBRcUZVX2N4VnZTcjVkYVp3Q0xNeFdVT1QtOEhVVzczWEdvSGVoUmVfQjd5bnhCUDlNVnFXWU91M3lTUXoyODFhbklzaXRJd3hURmJVdmd3SXg2VEE4eWNtdFk?oc=5"
    },
    {
@@ -185904,8 +185969,243 @@
      "ru": "ETF Испании"
     },
     "price_at_alert": 55.8
+   },
+   {
+    "ticker": "EWG",
+    "direction": "up",
+    "t0": 1796037185,
+    "reason": "השפעה אזורית על שוקי אירופה בעקבות חילופי השלטון בספרד",
+    "reason_i18n": {
+     "he": "השפעה אזורית על שוקי אירופה בעקבות חילופי השלטון בספרד",
+     "en": "Regional sentiment shift across Europe following Spanish election results",
+     "ar": "تحول المعنويات الإقليمية في أوروبا إثر نتائج الانتخابات الإسبانية",
+     "ru": "Региональные изменения настроений в Европе после выборов в Испании"
+    },
+    "name_i18n": {
+     "he": "קרן סל על מניות גרמניה",
+     "en": "Germany ETF",
+     "ar": "صندوق استثمار الأسهم الألمانية",
+     "ru": "ETF акций Германии"
+    },
+    "price_at_alert": 40.52
+   },
+   {
+    "ticker": "VGK",
+    "direction": "up",
+    "t0": 1796037185,
+    "reason": "תזוזות פוליטיות באירופה עשויות להשפיע על מדדי המניות היבשתיים",
+    "reason_i18n": {
+     "he": "תזוזות פוליטיות באירופה עשויות להשפיע על מדדי המניות היבשתיים",
+     "en": "European political shifts can impact broader continental equity indexes",
+     "ar": "التغيرات السياسية الأوروبية قد تؤثر على مؤشرات الأسهم القارية",
+     "ru": "Политические сдвиги в Европе могут повлиять на общеконтинентальные индексы"
+    },
+    "name_i18n": {
+     "he": "קרן סל על מניות אירופה",
+     "en": "Vanguard FTSE Europe ETF",
+     "ar": "صندوق استثمار الأسهم الأوروبية",
+     "ru": "ETF акций Европы"
+    },
+    "price_at_alert": 85.91
    }
   ],
-  "id": "1c3d9f909874"
+  "id": "1c3d9f909874",
+  "updates": [
+   {
+    "ts": 1796037185,
+    "time": "2026-11-30T11:13Z",
+    "severity": 4,
+    "summary": "המחנה השמרני ניצח בבחירות בספרד, וראש הממשלה המכהן פדרו סנצ'ס הודיע על התפטרותו מתפקיד מנהיג המפלגה הסוציאליסטית. המהפך הפוליטי זכה לברכות ממנהיגים שמרנים בעולם ועשוי להוביל לשינוי במדיניות החוץ והכלכלה.",
+    "i18n": {
+     "he": "המחנה השמרני ניצח בבחירות בספרד, וראש הממשלה המכהן פדרו סנצ'ס הודיע על התפטרותו מתפקיד מנהיג המפלגה הסוציאליסטית. המהפך הפוליטי זכה לברכות ממנהיגים שמרנים בעולם ועשוי להוביל לשינוי במדיניות החוץ והכלכלה.",
+     "en": "The conservative camp won the elections in Spain, prompting Prime Minister Pedro Sanchez to resign as leader of the Socialist Party. The political shift drew praise from international conservative leaders and could alter foreign and economic policies.",
+     "ar": "فاز المعسكر المحافظ في الانتخابات الإسبانية، مما دفع رئيس الوزراء بيدرو سانشيز إلى الاستقالة من قيادة الحزب الاشتراكي. وقد أثار هذا التحول السياسي ترحيب القادة المحافظين الدوليين.",
+     "ru": "Консервативный лагерь победил на выборах в Испании, после чего премьер-министр Педро Санчес объявил об отставке с поста лидера Социалистической партии. Политический сдвиг приветствовали консервативные лидеры во всем мире."
+    }
+   }
+  ],
+  "last_update": 1796037185
+ },
+ {
+  "ts": 1796037185,
+  "time": "2026-11-30T11:13Z",
+  "title": "לחץ אמריקאי על עיראק וונצואלה לפרוש מאופ\"פ",
+  "summary": "צוותו של טראמפ דחק בעיראק ובונצואלה לשקול את פרישתן מאופ\"פ, מה שעשוי להגביר את התנודתיות בשוק הנפט הגולמי. במקביל, אופ\"פ פלוס דחתה סקירת יכולת ייצור עקב התנגדות מצד עיראק.",
+  "kid": "ארה\"ב מפעילה לחץ על מדינות נפט גדולות לעזוב את ארגון אופ\"פ. דבר זה יכול לגרום לשינויים חדים במחירי הדלק והנפט בעולם, ולהשפיע על חברות כמו אקסון מוביל.",
+  "i18n": {
+   "title": {
+    "he": "לחץ אמריקאי על עיראק וונצואלה לפרוש מאופ\"פ",
+    "en": "US Pressure on Iraq and Venezuela to Consider Quitting OPEC",
+    "ar": "ضغوط أمريكية على العراق和فنزويلا للنظر في الانسحاب من أوبك",
+    "ru": "Давление США на Ирак и Венесуэлу с целью рассмотрения выхода из ОПЕК"
+   },
+   "summary": {
+    "he": "צוותו של טראמפ דחק בעיראק ובונצואלה לשקול את פרישתן מאופ\"פ, מה שעשוי להגביר את התנודתיות בשוק הנפט הגולמי. במקביל, אופ\"פ פלוס דחתה סקירת יכולת ייצור עקב התנגדות מצד עיראק.",
+    "en": "Trump's team urged Iraq and Venezuela to weigh quitting OPEC, potentially fueling crude oil volatility. Meanwhile, OPEC+ delayed an oil capacity review following a challenge from Iraq.",
+    "ar": "حث فريق ترامب العراق وفنزويلا على دراسة الانسحاب من أوبك، مما قد يزيد من تقلبات أسعار النفط الخام. في الوقت نفسه، أرجأت أوبك+ مراجعة القدرة الإنتاجية.",
+    "ru": "Команда Трампа призвала Ирак и Венесуэлу взвесить выход из ОПЕК, что может усилить волатильность цен на нефть. Между тем ОПЕК+ отложила обзор производственных мощностей."
+   },
+   "kid": {
+    "he": "ארה\"ב מפעילה לחץ על מדינות נפט גדולות לעזוב את ארגון אופ\"פ. דבר זה יכול לגרום לשינויים חדים במחירי הדלק והנפט בעולם, ולהשפיע על חברות כמו אקסון מוביל.",
+    "en": "The US is pressuring major oil countries to leave OPEC. This could cause sharp changes in global oil prices and impact companies like ExxonMobil.",
+    "ar": "تضغط الولايات المتحدة على دول النفط الكبرى لمغادرة أوبك. قد يتسبب هذا في تقلبات حادة بأسعار النفط ويؤثر على شركات مثل إكسون موبيل.",
+    "ru": "США оказывают давление на крупные нефтяные страны, чтобы те покинули ОПЕК. Это может вызвать резкие колебания цен на нефть и повлиять на такие компании, как ExxonMobil."
+   }
+  },
+  "category": "commodities",
+  "severity": 6,
+  "confidence": "high",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "XLE",
+    "direction": "up",
+    "t0": 1796037185,
+    "reason": "תנודתיות גבוהה בשוק הנפט עקב לחצים פוליטיים על אופ\"פ",
+    "reason_i18n": {
+     "he": "תנודתיות גבוהה בשוק הנפט עקב לחצים פוליטיים על אופ\"פ",
+     "en": "High volatility in the oil market due to political pressure on OPEC",
+     "ar": "تقلبات عالية في سوق النفط بسبب الضغوط السياسية على أوبك",
+     "ru": "Высокая волатильность на нефтяном рынке из-за политического давления на ОПЕК"
+    },
+    "name_i18n": {
+     "he": "קרן סל מגזר האנרגיה",
+     "en": "Energy Select Sector SPDR Fund",
+     "ar": "صندوق قطاع الطاقة",
+     "ru": "ETF энергетического сектора"
+    },
+    "price_at_alert": 61.67
+   },
+   {
+    "ticker": "XOM",
+    "direction": "up",
+    "t0": 1796037185,
+    "reason": "סיכוי لتנודתיות שוורים במחירי הנפט הגולמי",
+    "reason_i18n": {
+     "he": "סיכוי لتנודתיות שוורים במחירי הנפט הגולמי",
+     "en": "Potential for bullish crude oil price volatility",
+     "ar": "احتمال تقلبات صعودية في أسعار النفط الخام",
+     "ru": "Потенциал роста волатильности цен на сырую нефть"
+    },
+    "name_i18n": {
+     "he": "אקסון מוביל - חברת אנרגיה ענקית",
+     "en": "ExxonMobil – major energy corporation",
+     "ar": "إكسون موبيل - شركة طاقة كبرى",
+     "ru": "ExxonMobil — крупная энергетическая компания"
+    },
+    "price_at_alert": 160.18
+   },
+   {
+    "ticker": "CVX",
+    "direction": "up",
+    "t0": 1796037185,
+    "reason": "השפעה חיובית אפשרית מעליית תנודתיות מחירי הנפט",
+    "reason_i18n": {
+     "he": "השפעה חיובית אפשרית מעליית תנודתיות מחירי הנפט",
+     "en": "Possible positive impact from rising oil price volatility",
+     "ar": "تأثير إيجابي محتمل من ارتفاع تقلبات أسعار النفط",
+     "ru": "Возможное положительное влияние роста волатильности цен на нефть"
+    },
+    "name_i18n": {
+     "he": "שברון - חברת אנרגיה ופטרוכימיה",
+     "en": "Chevron – major energy and petrochemical firm",
+     "ar": "شيفرون - شركة طاقة كبرى",
+     "ru": "Chevron — крупная энергетическая компания"
+    },
+    "price_at_alert": 212.45
+   },
+   {
+    "ticker": "USO",
+    "direction": "up",
+    "t0": 1796037185,
+    "reason": "אי-ודאות בתפוקת אופ\"פ מקפיצה את חוזי הנפט",
+    "reason_i18n": {
+     "he": "אי-ודאות בתפוקת אופ\"פ מקפיצה את חוזי הנפט",
+     "en": "Uncertainty in OPEC output spikes oil futures",
+     "ar": "عدم اليقين بشأن إنتاج أوبك يدفع عقود النفط للارتفاع",
+     "ru": "Неопределенность в добыче ОПЕК подталкивает нефтяные фьючерсы вверх"
+    },
+    "name_i18n": {
+     "he": "קרן סל על מחירי הנפט הגולמי",
+     "en": "United States Oil Fund",
+     "ar": "صندوق استثمار النفط الخام",
+     "ru": "ETF нефтяных фьючерсов"
+    },
+    "price_at_alert": 137.77
+   }
+  ],
+  "id": "9d5b0fd3bf99"
+ },
+ {
+  "ts": 1796037185,
+  "time": "2026-11-30T11:13Z",
+  "title": "פיקוח יצוא חדש בבריטניה על שבבי מרכזי נתונים",
+  "summary": "בבריטניה נכנסים לתוקף פיקוחי יצוא חדשים המחייבים רישוי לשבבים בעלי הספק בינוני למרכזי נתונים, בעוד שהכללים המקבילים באיחוד האירופי טרם הפכו פעילים.",
+  "kid": "בריטניה מתחילה לדרוש אישורים מיוחדים למכירת חלק משבבי המחשב החזקים למרכזי נתונים. זה יכול להשפיע על חברות שמייצרות ומוכרות שבבים בעולם.",
+  "i18n": {
+   "title": {
+    "he": "פיקוח יצוא חדש בבריטניה על שבבי מרכזי נתונים",
+    "en": "New UK Export Controls Take Effect on Data-Center Chips",
+    "ar": "دخول ضوابط التصدير البريطانية الجديدة حيز التنفيذ على رقائق مراكز البيانات",
+    "ru": "В Британии вступают в силу новые экспортные ограничения на чипы дата-центров"
+   },
+   "summary": {
+    "he": "בבריטניה נכנסים לתוקף פיקוחי יצוא חדשים המחייבים רישוי לשבבים בעלי הספק בינוני למרכזי נתונים, בעוד שהכללים המקבילים באיחוד האירופי טרם הפכו פעילים.",
+    "en": "New UK export controls take effect, requiring licensing for mid-power data-center chips, while parallel EU rules are not yet live.",
+    "ar": "دخلت ضوابط التصدير البريطانية الجديدة حيز التنفيذ، والتي تتطلب ترخيصاً لشرائح مراكز البيانات ذات الطاقة المتوسطة.",
+    "ru": "В Великобритании вступают в силу новые экспортные ограничения, требующие лицензирования чипов для дата-центров средней мощности."
+   },
+   "kid": {
+    "he": "בריטניה מתחילה לדרוש אישורים מיוחדים למכירת חלק משבבי המחשב החזקים למרכזי נתונים. זה יכול להשפיע על חברות שמייצרות ומוכרות שבבים בעולם.",
+    "en": "The UK is starting to require special licenses for selling certain powerful computer chips for data centers. This can impact global chip makers.",
+    "ar": "تستدعي بريطانيا تراخيص خاصة لبيع بعض رقائق الكمبيوتر القوية لمراكز البيانات. قد يؤثر هذا على شركات صناعة الرقائق.",
+    "ru": "Великобритания начинает требовать специальные лицензии на продажу определенных мощных компьютерных чипов. Это может повлиять на производителей чипов."
+   }
+  },
+  "category": "trade",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "SMH",
+    "direction": "down",
+    "t0": 1796037185,
+    "reason": "החמרת דרישות הרישוי לשבבים מקשה על שרשרת האספקה העולמית",
+    "reason_i18n": {
+     "he": "החמרת דרישות הרישוי לשבבים מקשה על שרשרת האספקה העולמית",
+     "en": "Stricter licensing requirements for chips burden the global supply chain",
+     "ar": "متطلبات الترخيص الأكثر صارمة للرقائق تثقل كاهل سلاسل الإمداد العالمية",
+     "ru": "Более строгие требования к лицензированию чипов обременяют цепочки поставок"
+    },
+    "name_i18n": {
+     "he": "קרן סל ענף המוליכים למחצה",
+     "en": "VanEck Semiconductor ETF",
+     "ar": "صندوق قطاع أشباه الموصلات",
+     "ru": "ETF полупроводников"
+    },
+    "price_at_alert": 440.06
+   },
+   {
+    "ticker": "NVDA",
+    "direction": "down",
+    "t0": 1796037185,
+    "reason": "מגבלות יצוא חדשות על שבבי מרכזי נתונים עלולות לפגוע במכירות בחו\"ל",
+    "reason_i18n": {
+     "he": "מגבלות יצוא חדשות על שבבי מרכזי נתונים עלולות לפגוע במכירות בחו\"ל",
+     "en": "New export limits on data-center chips could weigh on overseas sales",
+     "ar": "قد تؤثر قيود التصدير الجديدة على مبيعات شرائح مراكز البيانات بالخارج",
+     "ru": "Новые ограничения на экспорт чипов для дата-центров могут повлиять на продажи"
+    },
+    "name_i18n": {
+     "he": "אנבידיה - יצרנית שבבי בינה מלאכותית",
+     "en": "Nvidia – AI chip maker",
+     "ar": "نيديا - صانعة رقائق الذكاء الاصطناعي",
+     "ru": "Nvidia — производитель ИИ-чипов"
+    },
+    "price_at_alert": 150.49
+   }
+  ],
+  "id": "b55d91a19d1a"
  }
 ]
