@@ -1107,146 +1107,6 @@
   "evaluated": true
  },
  {
-  "ts": 1795459178,
-  "time": "2026-11-23T18:39Z",
-  "title": "הפדרל רציו סבור כי בינה מלאכותית מהווה סיכון יציבות פיננסית מוביל",
-  "summary": "הפדרל ריזרב הצביע על בינה מלאכותית כאחד מסיכוני היציבות הפיננסית המרכזיים על רקע גידול בחובות ובחששות בשווקים.",
-  "kid": "הבנק המרכזי בארה\"ב מזהיר שהשימוש המהיר בטכנולוגיות בינה מלאכותית עם חובות גבוהים עלול לסכן את הכלכלה. זה עשוי להכניס תנודתיות למניות הטכנולוגיה.",
-  "i18n": {
-   "title": {
-    "he": "הפדרל רציו סבור כי בינה מלאכותית מהווה סיכון יציבות פיננסית מוביל",
-    "en": "Federal Reserve Identifies AI as Top Financial Stability Risk",
-    "ar": "الاحتياطي الفيدرالي يعتبر الذكاء الاصطناعي مخاطرة رئيسية על الاستقرار المالي",
-    "ru": "ФРС называет искусственный интеллект главным риском финансовой стабильности"
-   },
-   "summary": {
-    "he": "הפדרל ריזרב הצביע על בינה מלאכותית כאחד מסיכוני היציבות הפיננסית המרכזיים על רקע גידול בחובות ובחששות בשווקים.",
-    "en": "The Federal Reserve identified artificial intelligence as a top financial stability risk amid rising debt and market concerns.",
-    "ar": "حدد الاحتياطي الفيدرالي الذكاء الاصطناعي كأحد المخاطر الرئيسية على الاستقرار المالي وسط تزايد الديون والمخاوف في الأسواق.",
-    "ru": "Федеральная резервная система назвала искусственный интеллект главным риском финансовой стабильности на фоне роста долгов и беспокойства."
-   },
-   "kid": {
-    "he": "הבנק המרכזי בארה\"ב מזהיר שהשימוש המהיר בטכנולוגיות בינה מלאכותית עם חובות גבוהים עלול לסכן את הכלכלה. זה עשוי להכניס תנודתיות למניות הטכנולוגיה.",
-    "en": "The US central bank warns that rapid AI adoption alongside high debt could risk the economy, potentially bringing volatility to tech stocks.",
-    "ar": "يحذر البنك المركزي الأمريكي من أن التبني السريع للذكاء الاصطناعي قد يشكل خطراً على الاقتصاد، مما قد يسبب تقلبات في أسهم التكنولوجيا.",
-    "ru": "Центробанк США предупреждает, что быстрое внедрение ИИ и высокий долг могут угрожать экономике, вызывая волатильность акций технологических компаний."
-   }
-  },
-  "category": "macro",
-  "severity": 4,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53VGlNa1JnVHBraWZQdlBVY0RYaEhFU2Y2Rnd1Y1RLd3o5cTlHMk12ektmSFhzNkVoR2c4eU04NWYwREhpZmUyb0lTdlRiZklFb3p0VlQtVUtEb3FLQ0h3UXRXTlBVNEJrMWJBQ01YeGhkZWJITXNEOHFKRkdrVUE?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "QQQ",
-    "direction": "down",
-    "t0": 1795459178,
-    "reason": "אזהרות רגולטוריות לגבי סיכוני בינה מלאכותית עלולות ללחוץ על סקטור הטכנולוגיה והנאסד\"ק.",
-    "reason_i18n": {
-     "he": "אזהרות רגולטוריות לגבי סיכוני בינה מלאכותית עלולות ללחוץ על סקטור הטכנולוגיה והנאסד\"ק.",
-     "en": "Regulatory warnings regarding AI risks could pressure the technology sector and Nasdaq.",
-     "ar": "التحذيرات التنظيمية بشأن مخاطر الذكاء الاصطناعي قد تضغط على قطاع التكنولوجيا.",
-     "ru": "Регуляторные предупреждения о рисках ИИ могут оказать давление на технологический сектор."
-    },
-    "name_i18n": {
-     "he": "קוין-וס - קרן סל של מדד נאסד\"ק 100",
-     "en": "Invesco QQQ Trust",
-     "ar": "صندوق مؤشر ناسداك 100",
-     "ru": "Фонд индекса Nasdaq 100"
-    },
-    "price_at_alert": 649.615,
-    "entry_price": 651.41,
-    "entry_time": "2026-11-23T19:30+00:00",
-    "exit_price": 638.09,
-    "exit_date": "2026-11-24",
-    "change_pct": -2.04,
-    "bench": "SPY",
-    "bench_change_pct": -0.67,
-    "excess_pct": -1.37,
-    "edge_pct": 1.37,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "453b6642ff41",
-  "evaluated": true
- },
- {
-  "ts": 1795459178,
-  "time": "2026-11-23T18:39Z",
-  "title": "UPS ו-FedEx מטילות תוספת תשלום חריגה של 117 דולר על חבילות חג ענקיות",
-  "summary": "חברות השילוח הגדולות UPS ו-FedEx הודיעו על הטלת תוספת תשלום של 117 דולר על חבילות חג גדולות במיוחד לקראת תקופת הקניות.",
-  "kid": "חברות השילוח הענקיות מעלות מחירים על חבילות ענק בעונת החגים. זה יכול לעזור לרווחיות שלהן אך עשוי להדאיג חברות קרטון ומסחר אלקטרוני.",
-  "i18n": {
-   "title": {
-    "he": "UPS ו-FedEx מטילות תוספת תשלום חריגה של 117 דולר על חבילות חג ענקיות",
-    "en": "UPS and FedEx Impose $117 Surcharge on Oversized Holiday Packages",
-    "ar": "يو بي إس وفيديكس تفرض رسوماً إضافية بقيمة 117 دولاراً على الطرود الكبيرة",
-    "ru": "UPS и FedEx вводят надбавку в 117 долларов за негабаритные праздничные посылки"
-   },
-   "summary": {
-    "he": "חברות השילוח הגדולות UPS ו-FedEx הודיעו על הטלת תוספת תשלום של 117 דולר על חבילות חג גדולות במיוחד לקראת תקופת הקניות.",
-    "en": "Major shipping carriers UPS and FedEx have slapped a $117 holiday surcharge on oversized Christmas packages heading into the shopping season.",
-    "ar": "أعلنت شركات الشحن الكبرى UPS وفيديكس عن فرض رسوم إضافية بقيمة 117 دولاراً على طرود العطلات الكبيرة جداً.",
-    "ru": "Крупные службы доставки UPS и FedEx ввели праздничную надбавку в размере 117 долларов за негабаритные рождественские посылки."
-   },
-   "kid": {
-    "he": "חברות השילוח הענקיות מעלות מחירים על חבילות ענק בעונת החגים. זה יכול לעזור לרווחיות שלהן אך עשוי להדאיג חברות קרטון ומסחר אלקטרוני.",
-    "en": "Major delivery companies are raising prices on giant packages for the holidays. This can boost their profits but might concern e-commerce retailers.",
-    "ar": "ترفع شركات التوصيل الكبرى الأسعار على الطرود الضخمة في العطلات، مما قد يدعم أرباحها.",
-    "ru": "Крупные службы доставки повышают цены на гигантские посылки в праздники, что может поддержать их прибыль."
-   }
-  },
-  "category": "commodities",
-  "severity": 3,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON0U2bW1nZFFpYlg1NTdIMzlsLXFjZzE0b2hHQzZqaXJGWldTb1BRNmR6Z29IY3JnQjMwTEozcmh0THdPbEowbDRCNnpLOVZsMUVYT2dYcHNxMDRzUXlQU1hZd1ZuSm9fWkdmQ205aThHX2FwdTdZMXpGWU9XNTJCYUlKV1g1THRJcGRFQTR3dzNmVDNzSkxFR3VMVFdBWXo0cHZXaUNQUk1YSGRq?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "FDX",
-    "direction": "up",
-    "t0": 1795459178,
-    "reason": "דמי תוספת עונתיים תומכים בהכנסות וברווחיות החברה בתקופת העומס.",
-    "reason_i18n": {
-     "he": "דמי תוספת עונתיים תומכים בהכנסות וברווחיות החברה בתקופת העומס.",
-     "en": "Seasonal surcharges support company revenues and profitability during peak shipping periods.",
-     "ar": "الرسوم الموسمية تدعم إيرادات الشركة وربحيتها خلال فترات الذروة.",
-     "ru": "Сезонные надбавки поддерживают доходы и прибыльность компании в пиковые периоды."
-    },
-    "name_i18n": {
-     "he": "פדקס - חברת שילוח ולוגיסטיקה",
-     "en": "FedEx Corporation",
-     "ar": "شركةفيديكس للشحن",
-     "ru": "Логистическая компания FedEx"
-    },
-    "price_at_alert": 310.66,
-    "entry_price": 311.31,
-    "entry_time": "2026-11-23T19:30+00:00",
-    "exit_price": 308.34,
-    "exit_date": "2026-11-24",
-    "change_pct": -0.95,
-    "bench": "SPY",
-    "bench_change_pct": -0.67,
-    "excess_pct": -0.28,
-    "edge_pct": -0.28,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "669ebbcb5e0a",
-  "evaluated": true
- },
- {
   "ts": 1795463327,
   "time": "2026-11-23T19:48Z",
   "title": "מניות הטכנולוגיה מתאוששות לאחר שדירקטוריון אנבידיה אישר את חזרתו של ג'נסן הואנג כמנכ\"ל",
@@ -33170,27 +33030,27 @@
   "sources": [
    {
     "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT3Uza0RoUnVDNE9fZV9NVHRTT0lyYldYTlV1cnBxLVU0SUFDMUVkVjFjU3dHYkM0M01KMmtXSVN2aVdaTXlzSnpTU3ZRSlFjdlZWWThid0dhWnc5S29tVURDbFU1WmtjSFZ2WFF6R0dqWUoydWFUMzZVR2tmbzh1dXVvTUJHRDl2UE15aUtCZEY1REl1Q24yTjZmQkt4WHZNR2o2QXFPVm5GX0U?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HRVoxN2pCU2FWYm5HREY3aTdTNG91MEd6MV9GT29SOVZMVjlOdUtIVURPVVN0LXFjVEpkd25Pc0c5QWVHdHFsN2Y2d3RRNGNLdUNTcUVkZmlKUC14VlMwM01MWDRRVk9ucnd1d2lwQUI?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FLVlGcTY5bTFEeUxZVmY4ZmNaWlF2TEhHcG5PejBieEN5NWlpRWpvYzlJSDZjWmgxUW5YZ29sSDJxc1pLM2R3dHBqcnRjOU10WjFPeXBRWU5PUmZE?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1obm5idE84MnZhcEo2ZjhPWkZLMDNWSDMtSVRQVmZwQ2lFbTRueTZCT3VQdm9EaExaaXNKTDV1WWJuLTcwWFJaQWJXZHExT0JHX2JrN1Ryem42bG5ZcmhZMWppVDVQbjIteXRRVlVJS3BaZ1c0NWtF?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVFo5a2s2cFdyT0pUTW9JQlZpcm9xcURTZDZKWnhzWndvX0NXZTR6SVZhS2l0WVR0LWpEbHpfVlZ6ZTd2b2JxSC1PdEw2a1pwVHJyNE0tdS1pYjBSbi1icHcyTHJ1dDloRjlDYVV4ZTA1dXNCS1JZclI3LUFSbmwyRl9SNkpfNkZ2dXZUeF9tU193RG9JNUVZakw5Tkd4RTFDZEJuTzUyZ3JUcG12eEhyb2NFVHdteWJkLVlUVmxiSQ?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLVo3SjRuWlhGNzdnNWZGczVGSFFScGtzdnJ0bUxoZGdVMUtUZzNXTTcybHB4ejZZQjlfV3NYaUUtTzN1WlpIdWdnSndTRlh1MHAwT0ZFeWhWcWY2Rk1ZbEFGdThhLTFST3UwUFVFM0dDRjctWFNpV3QxcHJoNUxfUHpRODFBWUFFVXI5aVdYbVUxY1haalE?oc=5"
+   },
+   {
+    "name": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kRmg3dGtPYk9iM05lZkhVN0d1UzV3bmxMeUxJQ2JUbktEYUh3aUhMR3NGR3R3bm9LMjdYV1JaTU45UGszSllxN2xhMA?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS1BxT3pEMTk1VXc5LW56Ul9xdUVTR3p0b19BRlllTjc2ZGtseDVXNkdoUDIxTVdvRlNNYUNuMDhWaW81RlZTd0lNdGE0Ujc2djBNbnduQjJiRzlDOWtrVHVIMG9XU2h4WkZVaGRqeWZLUFdRbmtCZ2o2b1VRbmlWQThoUk91d0hfb19EWkNGYkxDYm5Ia21uSUJWRGJQenFIRFg0eFVYazlwWnRSSlNYbXZncWFMNG9pWkwxTElHWVVqSDRLVWZNczZqSGY?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSWlfSkUxY3ZHRF9GYmpfbEd2Q3BHSzk3X0xlX0hDWFRlT3o5UThpV3FPRG1SYWpDdjNtQWlhbjQ2cE10MVB0c3dpWHJnaEY3anlEMURUbDItSlhUSHdCbExLRFYzeTRXeHRORDFaQnBGLTNfS2tLbmlmX3h1RUNDRm1WUWhBZTl1OEw3Sm9iYVpfZzAyU2N4bnZqLV9nUHpXX2VOcG9kMXVOUklKeDZQOTVPYzlfVmtzWi1NQ2lNTXJWOWZTUklz?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaTl4dGdPZ3lESUR5b3BnT0NUSVF5MEMtczBFakxncUtqeVB2VnNieFI3VU9LcTBFcnlULWdyZkxEVmlFNVZXREJuVTkyWmpVamZ1REdPU296WlF5OUhtNURVeXBDa2Z2WFBwSDJnalRrRHBFTXRSLUliSnI0V0FmUmRRa2dCTVI5UlBMN25jMEdhM0xZ?oc=5"
    }
   ],
   "impacts": [
@@ -33339,9 +33199,21 @@
      "ar": "فاز الكتلة المحافظة واليمينية في إسبانيا بالانتخابات، مما أدى إلى تغيير في الحكومة بعد اعتراف رئيس الوزراء الاشتراكي بيدرو سانشيز بالهزيمة.",
      "ru": "Консервативный и правый блок в Испании победил на выборах, что привело к смене правительства после того, как социалистический премьер-министр Педро Санчес признал поражение."
     }
+   },
+   {
+    "ts": 1796067581,
+    "time": "2026-11-30T19:39Z",
+    "severity": 5,
+    "summary": "המחנה השמרני ניצח בבחירות בספרד, מה שמוביל לשינוי פוליטי משמעותי שעשוי להשפיע על מדיניות האיחוד האירופי והסיוע לאוקראינה.",
+    "i18n": {
+     "he": "המחנה השמרני ניצח בבחירות בספרד, מה שמוביל לשינוי פוליטי משמעותי שעשוי להשפיע על מדיניות האיחוד האירופי והסיוע לאוקראינה.",
+     "en": "The conservative camp won the Spanish elections, leading to a significant political shift that may impact EU policy and aid to Ukraine.",
+     "ar": "فاز المعسكر المحافظ في الانتخابات الإسبانية، مما أدى إلى تحول سياسي كبير قد يؤثر على سياسة الاتحاد الأوروبي والمساعدات لأوكرانيا.",
+     "ru": "Консервативный лагерь победил на выборах в Испании, что привело к значительному политическому сдвигу, который может повлиять на политику ЕС и помощь Украине."
+    }
    }
   ],
-  "last_update": 1796059304
+  "last_update": 1796067581
  },
  {
   "ts": 1796037185,
@@ -33375,27 +33247,27 @@
   "sources": [
    {
     "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQMDZNZWJ4QkNYNnYyMU9vU2NBeDVwcXVCRFlWZ09VZnE4Uy05ckpIQmlRdndlNUlVbHRzNXk0MFBtU0RzRE1qc3EtNVlOX28zREpsdDdoZHdMQQ?oc=5"
-   },
-   {
-    "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2cWN3Q29GSW45TkhvWXJZLThPaGJQaWhSY28yOE40S3VGTzdQSDh4Y2pJSGYzN01IaW9pWktrMFJXQ285LVM3dC0zNGVlTF9sWm5VNDhJQ2w3THB6ZHVQQ3c0NzI0dFZFTDlFRFFPb1RRb0NQRGFRLW5GSTJ5YTQ?oc=5"
-   },
-   {
-    "name": "CNBC World",
-    "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
-   },
-   {
-    "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVXp2MkE1R0hhYXZvdVR4UVFxQUZhd3l3VzU2VGRMNlN6ZkcwRVFTNHVxQmdpRVVObHNoekNzbFVGX091MXB4aE44OW5sLWhqTm16bWMya1ZiT3NXVktaYldOcThpTW8tckRhYWlhWnBqdEoyMTZ1X3VVcnZ4X0V1QlRIWUtPYUV5anBNRnhfUno4Y0FCWEF1WA?oc=5"
-   },
-   {
-    "name": "Google News: commodities",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU3o4YnNZa0gxVHAxTGRsQm96dVlMMUxmdkQzeUVQakJiZHJ6TzA3OHlETTRmTHJIdVp0MHFSenIybE5sU3BpWUkyNWdSeXVIbVJ1LUw0enJISTN1eHlleW9XZWhPVEZnMHB5WVJILVpTYm83LWtsX2UycUl5N1dvbmxGdTc3b2NqSi1qTUMxMnVpUdIBlwFBVV95cUxNb0ZtWDEzdWpRakp5eUg5dzZlQlBPUFNmREdzaDVZVmdkcDJrVWZGeGhkMXJiYVYycW42ZFVvOHBOazFVNkk4VDducW9YWEdlc0FGQ0hpYmRsUDdrMk12N2RqUGFORDZ1YlpjNzl3d3Y5X3BreGdfalNtcHlMcFJsT3VJQng4dU1aUDZnd0NRWDBhSDgyX1lZ?oc=5"
    },
    {
     "name": "Google News: commodities",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOS3FtWVEtWi02VGR5c0xtQTBBWVM3eGhGcmhjQ1NQN0psWW1fNU1wR2ttRjA0elhoVGNZczRISHUxcnZEU1ZvVlZoWGxfbFQwZU1NcjVaMVl5alVCUy1VQ0dmZTk0ai1GdkFYRjNXWVFFOEJsTUc2NnFtWVdVWnlUUTBWckVmSWU5eUlIWkR6TFVmSkJfOS1XcHhHd0g5d05Eay1YbHpJV2E4V3lmQ0xyVkxkcmc5VXJ1ZlhtLTAtXzlPNi1peEpzeWFHZ2N5d081U0tjNWVXbkpFdmtkelRaMFN4dTNjclA0azNN?oc=5"
+   },
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSGI0Q3ZDaFM2czVmNWpqSzJwaXp6Qm82c2VWcDBETVdhdUwyUU1mY2dLb21OQVVsSW5VSU5HeVR5ajNFa1J5ckhHMEN6YjRWSDJ1Ym5BSVd0VFdjdEp2Vjk5R21wWjE5Vzl1SVJRVndDUkdwcG52ajROUGRlRUs2Q1A5YW56SFpzbXc?oc=5"
+   },
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95ZF9kOHRHWXBnR19Hc2QwY0NuV2p4MHd2SHI1emU3eGI5ZU9oWWp5T2VzRWpyV0l1MEFOWXVwTTdTM2sta2ZmOHVocw?oc=5"
+   },
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZWFCNTdOZTZfaXJWVXpwZlJnS0I0RUZOT2Y5QndHaUp5SzdTaHA2Q180dHh6eXNyY0VfZmpXZDlLTkRLUjhzYzBUaFNJMVl6THpOX3p2ck5LY2VnX0s2ZlVVVks3LVVpcWpiOUdONWhkRUxiajhKQVRUWUVWdng1dGhDa2luYjJqT1dOTHBCWjjSAZYBQVVfeXFMT0JLM2d1UF9ocFJBLWJEcWJxWDRHNTA5QmJXWGVnZ2NWdS0wYV9uSEpZdjc1eGpKQUVRX0g2Ni1NcUdJRFR4Slo4MDZnYzROVGE1aWNfdmdpN3JFMm5vQlA0RGtDWjNvXzNyNndjVnVNWDR1THV6QnRSeEFrUG9EaXI2RTNBRlVhSmZjOExXMGk5UnBUb3Vn?oc=5"
+   },
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY3NKRHh3c0J5WVJ0RmdaUjY4TzFUOTBiNjFDMkI3Tl9CVjVDd0d3WXBHbFVwSU9Rb3FYenY4NEVXSDkzellObWJ0UDZ3MF9Ebjk5a3E2WXNNMERGenl1TjBTSms0RlMtdWswRGxLb0RqSFpscTlUcGV3dWh3R0VtOFpMMm1mWWtrSENFcTlCanltam12dDlsSHg4TUE3OW52dHA3Umx0WWxUV2pWUE9z?oc=5"
    }
   ],
   "impacts": [
@@ -33525,9 +33397,21 @@
      "ar": "صرح وزير الطاقة السعودي بأن أوبك لا تزال موحدة، رداً على شائعات حول احتمال انسحاب العراق من المنظمة.",
      "ru": "Министр энергетики Саудовской Аравии заявил, что ОПЕК остается единой, опровергая слухи о возможном выходе Ирака из организации."
     }
+   },
+   {
+    "ts": 1796067581,
+    "time": "2026-11-30T19:39Z",
+    "severity": 4,
+    "summary": "עיראק הכחישה דיווחים לפיהם היא שוקלת לפרוש מארגון המדינות המייצאות נפט (OPEC) ואישרה מחדש את מחויבותה לארגון.",
+    "i18n": {
+     "he": "עיראק הכחישה דיווחים לפיהם היא שוקלת לפרוש מארגון המדינות המייצאות נפט (OPEC) ואישרה מחדש את מחויבותה לארגון.",
+     "en": "Iraq has denied reports that it is considering withdrawing from OPEC and reaffirmed its commitment to the oil cartel.",
+     "ar": "نفى العراق تقارير تفيد بأنه يدرس الانسحاب من منظمة أوبك وأكد مجدداً التزامه بالمنظمة.",
+     "ru": "Ирак опроверг сообщения о том, что рассматривает возможность выхода из ОПЕК, и подтвердил свою приверженность организации."
+    }
    }
   ],
-  "last_update": 1796059304
+  "last_update": 1796067581
  },
  {
   "ts": 1796037185,
@@ -34371,6 +34255,10 @@
    {
     "name": "Google News: trade & policy",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHhhRzdqVUN6ci0tTzRneWZnNWlFN1AxNmctMmhXcFZ6Z1BkMUlBYTYwQThYdEI4N3RLNEVuamZCUGRtVWVfMVprWlZoRW9vS19hVDJtVnF6MlFLd1lnSExOQUtuVWJTaGlNeXlCc2tIeExQOWkzTDNHWXFWTUo5OU1kaFRwM245RFpGaFNwNGdYdEZNa2QwRQ?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX2NuamU4dmgtQXNUNDMxSFYtaWZGQVpHSnFyYTUtVXpmYlZVeERNWlhxUHhIQ2pBYlI2MWRxaEdhZVYyUk9CLU9wLXFHa3loYkpTRUFIUHRRdWxCOUlXV1pyWTJnZGlLSjdhTjUyWU00RlkyNHgzRl83SzB1bUhMYkYtU3RSLXNXWlE1VjZrZkhtbXhsY05PWXYxUUhWS3dYNEZTcjZ0c2RBYm5VN216QWlkUnhTVXZGZjNlVFlvcTk2OU1yR3JScg?oc=5"
    }
   ],
   "impacts": [
@@ -34394,7 +34282,22 @@
     "price_at_alert": 151.83
    }
   ],
-  "id": "4fe51bdde478"
+  "id": "4fe51bdde478",
+  "updates": [
+   {
+    "ts": 1796067581,
+    "time": "2026-11-30T19:39Z",
+    "severity": 6,
+    "summary": "חברת אנבידיה החמירה את בקרת הייצוא על שבבי בינה מלאכותית יום לפני עדותו של המנכ\"ל ג'נסן הואנג בקונגרס.",
+    "i18n": {
+     "he": "חברת אנבידיה החמירה את בקרת הייצוא על שבבי בינה מלאכותית יום לפני עדותו של המנכ\"ל ג'נסן הואנג בקונגרס.",
+     "en": "Nvidia has tightened export controls on AI chips one day before CEO Jensen Huang's testimony to Congress.",
+     "ar": "شددت شركة إنفيديا ضوابط تصدير رقائق الذكاء الاصطناعي قبل يوم واحد من شهادة الرئيس التنفيذي جنسن هوانغ أمام الكونغرس.",
+     "ru": "Компания Nvidia ужесточила экспортный контроль чипов ИИ за день до выступления генерального директора Дженсена Хуанга в Конгрессе."
+    }
+   }
+  ],
+  "last_update": 1796067581
  },
  {
   "ts": 1796059304,
@@ -34428,23 +34331,27 @@
   "sources": [
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdmZBR25PX2lsY1lnN2M0UlVDWkZERThGT3dLS2pBYXIzM2o3cFh5ajBkZmhPN0NScXFBZnJnbWJVcTlYOHV4TzI3aEY2QWhuV0NwaGxzRENlRzVjOU16c1lrZkxMV1Jxdm9VeTJlQVBCNWstX1A5a0lkV2pjVko5N3FvYkNvZnRVbHg3Wk82ZXZybGxpVHVxdEh4R0t0ZjVhN043UndlWnBpbS1RakE?oc=5"
-   },
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORVZzcmhpMFFKZ2g5OGNGLWpDVEllTkl0RHBvWFV3UFcybVRORDJPc3M5WTVpQWQwT1IwbWpWWFI0MjRzNHpGaUwyVGNqQmVNMUt1c1JidHp0ZTlyTGRJTk1BaHJMTHpiUlpZU2dWTG5HMnVnWXRQeUFEZzUyWi00ekNTbGh4V3lzY1YxYk9DNGR2OUx1dFROb1dhOVU1Qm1SVG9aQUJocmhDOFRi?oc=5"
-   },
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVExlVDBpSHZ3ekl1UklRTjVlNXRudldHbmRBNmFHTmc4WmFlSjJNQWd5TUNjUWd6ZTVnQ24zbXh4UUdVTHVRVGRqOEVONlZTQVY3YTNCT0RiNmN6cFUydVdJemc3UzVVSzlSbUdoeU8xSmZ4U0E0VG1jLTFMNlQwYVR1TlFURThtTjRLQWhfYUtiVW1ZTDFVOWhaZjE?oc=5"
-   },
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdmtzOTRRTkZvdDlPeVllbWVrdzVVZXdFa1FDSnBKbUxxSnZCbDVjUEZ6U1NHOEF6TXJudVhMYm1YbVFLQThSWS1qMF9oT0s1NWxtUWlJcTFCV0w5RjdnNVNFRlpHZUVTanNRUE9sQ01TWHQxM1FQMks2bi1RUmMxUFRXZ1ptRVdwQTVVcnZ2QzRtdHM2dnBRTVBDU0E0UElHd2pSMGNENkctV0V2VWk0?oc=5"
-   },
-   {
-    "name": "Google News: health & cyber",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV25CSWNsaHZ5Wk5IZ2hkSTBPT3ZZYXBvMm4xMDVIcFpaU3lHZVlHX2xBakRTNEFtQVktNHp1QWlqb3czUTVYQjNtd0dTdkY5SWlkRW5BaG1CMmxPWExGTkN5Q25FOVdkYUM4UVBLTGxBenVqWjN4SWNQQnc3WDE5LWFlNnVQck94aktZbzE5akhWYzdtMUNrUi1kOA?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWEFkaHN3NXdVZXZhOFRQRkZoa1BtSEEtM1gtTGhEbkNHRnVkMGFzMnRfMDVPcG1odWEyak8zaWxvc2ljdThIUWdoNHA2cVYxMFJYLTRjZEZGYzFubUFFWG1oMHJnSVdzWU9yXzhNN2FoUHgtQnJJZEs1eGZ0X0o0OHhyQThtOUM1aGJueXBweEpwWjJIV241TDNTWC1RMU0?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OcktTaXNHY0Q1OV9ISGg3Y1JiMHRHVVgxNGptczNHZ3ZtNGJkS2lWaDFCR3NXSTl4MXpzSjZNZEpMeFJXd3BJaUx4dXlJUzFqLWxUaXJuNWtsMXJTYmlrNHM2cG5DT2tPRG1v?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONF9nRFpfYk1PZy0wbjJkMWxFVlZDWGhuX2drejJFRml2TU9qV25ZSzZjVU1laHV6REJQMGxGZVA2RHJ3cGp0b0Y5N2FabW02eGVzX1BvN20tN05yS0lIVVEwYXVxNzVFcmJITm9jOUx5YTFFZlNScktISDJCRHBLNURaWTRrMmZ6X0EzamFoTVdhdXMzM1VNOW5LcTRtRnAzUmw4a0IzM1BQMV9vcHN0SDVpek9McXdNSWVsaHAwQ2tONTk2UUJsNl8ySEx0SU9Ic2MyRkNwZ0Ftcy01LWI1MEt3SDJmSEJBTEVOVA?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNanpzLVAyVUQ0YW9MY05JSUIyOVNMNG5hZmdpaHp3ZWxaT3FQa1dNRzhnbVBhRHE1XzFxM21DRVE3VUxtYTNYZjhmMkNiNV9UUzRkVEtySUI4M2p6WWN5NFN3ZG9VZFUwZmRueF9KQmg2a2pYejdkWURNWWdKVFhpcVlWM3dRMWV0TE1rbElDZmZPXzMzd3J1Vy14WGlrY3Z1aTZ5ZjctQjVOcjItZTRF0gHDAUFVX3lxTE5lUFNDYWp4R2h5NW1Ka3VMTUhKQThydVhPbWljd250MmFRWlFDcmFCQXBGcEFZQ0ZNWVJ6QnIyUFEtOElXVGZraDJfMFdJM3p4VXN6aWJuTFF3QkNEXy1TaW5VYXVWZGhTUG9iZTNoWS02NFBPY1MtTmtIUS1Xa1RhWlRpQzNkczloRU13NHVRTHU2U01WLTZVUXJ4dThEem83VlA3TXl6em5BSWNYcUR3SUo0NlRNbm5ScU5QcHFiZHMyOA?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUmYzSnVBOHZDeFowbjVleDJFMnIwME1nMHhaamtnU29XSHBSWnJSd1BUeHJtVWtvdWtodzc3Y3p0UmpyY1FuOWNTU0NYX1ROVWJ6Ui1xd09YUFBsb3o4TW9xN0lYSUN2TmRwWTNMUGtfcnRpYjhfc0lUTm1HdVctSWlZeWRoOUJMOTBDTzR4aFN2clU?oc=5"
    }
   ],
   "impacts": [
@@ -34468,6 +34375,79 @@
     "price_at_alert": 233.875
    }
   ],
-  "id": "a3ff43f431aa"
+  "id": "a3ff43f431aa",
+  "updates": [
+   {
+    "ts": 1796067581,
+    "time": "2026-11-30T19:39Z",
+    "severity": 5,
+    "summary": "דיווחים על מתקפות סייבר 'רציניות' המיוחסות לשימוש בכלי בינה מלאכותית נגד משרד הפנסיה הבריטי וארגון ה-College Board בארה\"ב.",
+    "i18n": {
+     "he": "דיווחים על מתקפות סייבר 'רציניות' המיוחסות לשימוש בכלי בינה מלאכותית נגד משרד הפנסיה הבריטי וארגון ה-College Board בארה\"ב.",
+     "en": "Reports of 'serious' cyberattacks attributed to AI tools against the UK Department for Work and Pensions and the US College Board.",
+     "ar": "تقارير عن هجمات سيبرانية 'خطيرة' تُعزى إلى استخدام أدوات الذكاء الاصطناعي ضد وزارة العمل والمعاشات التقاعدية البريطانية ومجلس الكلية الأمريكي.",
+     "ru": "Сообщения о «серьезных» кибератаках с использованием инструментов ИИ против Министерства труда и пенсий Великобритании и организации College Board в США."
+    }
+   }
+  ],
+  "last_update": 1796067581
+ },
+ {
+  "ts": 1796067581,
+  "time": "2026-11-30T19:39Z",
+  "title": "הסתברות של 95% להעלאת ריבית בארה\"ב בדצמבר",
+  "summary": "השווקים מתמחרים הסתברות של 95% להעלאת ריבית על ידי הפדרל ריזרב בחודש דצמבר, מה ששומר על מחיר הזהב תחת לחץ.",
+  "kid": "הבנק המרכזי בארה\"ב כנראה יעלה את הריבית בקרוב. כשזה קורה, הזהב הופך לפחות אטרקטיבי למשקיעים.",
+  "i18n": {
+   "title": {
+    "he": "הסתברות של 95% להעלאת ריבית בארה\"ב בדצמבר",
+    "en": "95% probability of US rate hike in December",
+    "ar": "احتمال 95% لرفع أسعار الفائدة الأمريكية في ديسمبر",
+    "ru": "95% вероятность повышения ставки ФРС в декабре"
+   },
+   "summary": {
+    "he": "השווקים מתמחרים הסתברות של 95% להעלאת ריבית על ידי הפדרל ריזרב בחודש דצמבר, מה ששומר על מחיר הזהב תחת לחץ.",
+    "en": "Markets are pricing in a 95% probability of a Federal Reserve interest rate hike in December, keeping gold prices under pressure.",
+    "ar": "تسعر الأسواق احتمالاً بنسبة 95% لرفع أسعار الفائدة من قبل الاحتياطي الفيدرالي في ديسمبر، مما يبقي أسعار الذهب تحت الضغط.",
+    "ru": "Рынки закладывают 95% вероятность повышения процентной ставки ФРС в декабре, что оказывает давление на цены на золото."
+   },
+   "kid": {
+    "he": "הבנק המרכזי בארה\"ב כנראה יעלה את הריבית בקרוב. כשזה קורה, הזהב הופך לפחות אטרקטיבי למשקיעים.",
+    "en": "The US central bank will likely raise interest rates soon. When this happens, gold becomes less attractive to investors.",
+    "ar": "من المرجح أن يرفع البنك المركزي الأمريكي أسعار الفائدة قريباً. عندما يحدث هذا، يصبح الذهب أقل جاذبية للمستثمرين.",
+    "ru": "Центральный банк США, вероятно, скоро повысит процентные ставки. Когда это происходит, золото становится менее привлекательным для инвесторов."
+   }
+  },
+  "category": "macro",
+  "severity": 6,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vR2xuZ3pESjZOZ2QwN0RPWm5CRFVneTlONmJJMnBXMUZPQXl6OUNpaHVqVWh6ckhLTUhGNC1MbWZva0pFZlRNcXFmT00tdnJXa2sxSjhsbUdJdw?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "GLD",
+    "direction": "down",
+    "t0": 1796067581,
+    "reason": "ריבית גבוהה מחלישה את הזהב",
+    "reason_i18n": {
+     "he": "ריבית גבוהה מחלישה את הזהב",
+     "en": "Higher interest rates weaken gold",
+     "ar": "ارتفاع أسعار الفائدة يضعف الذهب",
+     "ru": "Высокие процентные ставки ослабляют золото"
+    },
+    "name_i18n": {
+     "he": "זהב",
+     "en": "Gold",
+     "ar": "الذهب",
+     "ru": "Золото"
+    },
+    "price_at_alert": 332.5
+   }
+  ],
+  "id": "3d7be8ee46fd"
  }
 ]
