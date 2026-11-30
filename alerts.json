@@ -1189,166 +1189,6 @@
   "evaluated": true
  },
  {
-  "ts": 1795466148,
-  "time": "2026-11-23T20:35Z",
-  "title": "מחירי הנפט יורדים ב-4% עקב עודף היצע",
-  "summary": "סוכנות האנרגיה הבינלאומית (IEA) הכריזה על עודף היצע נפט ראשון מאז תחילת המלחמה באיראן, מה שהוביל לירידה של כ-4% במחירים.",
-  "kid": "יש יותר מדי נפט בעולם לעומת מה שאנשים צריכים, לכן המחיר יורד. זה משפיע על חברות דלק ועל מחירי הדלק בתחנות.",
-  "i18n": {
-   "title": {
-    "he": "מחירי הנפט יורדים ב-4% עקב עודף היצע",
-    "en": "Oil prices drop 4% on supply surplus",
-    "ar": "أسعار النفط تنخفض بنسبة 4% بسبب فائض المعروض",
-    "ru": "Цены на нефть упали на 4% из-за избытка предложения"
-   },
-   "summary": {
-    "he": "סוכנות האנרגיה הבינלאומית (IEA) הכריזה על עודף היצע נפט ראשון מאז תחילת המלחמה באיראן, מה שהוביל לירידה של כ-4% במחירים.",
-    "en": "The IEA declared the first oil supply surplus since the Iran war began, leading to a nearly 4% drop in prices.",
-    "ar": "أعلنت وكالة الطاقة الدولية عن أول فائض في إمدادات النفط منذ بدء الحرب في إيران، مما أدى إلى انخفاض الأسعار بنحو 4%.",
-    "ru": "МЭА объявило о первом избытке предложения нефти с начала войны в Иране, что привело к падению цен почти на 4%."
-   },
-   "kid": {
-    "he": "יש יותר מדי נפט בעולם לעומת מה שאנשים צריכים, לכן המחיר יורד. זה משפיע על חברות דלק ועל מחירי הדלק בתחנות.",
-    "en": "There is too much oil in the world compared to what people need, so the price is going down. This affects fuel companies and gas prices.",
-    "ar": "هناك الكثير من النفط في العالم مقارنة بما يحتاجه الناس، لذا ينخفض السعر. هذا يؤثر على شركات الوقود وأسعار البنزين.",
-    "ru": "В мире слишком много нефти по сравнению с тем, что нужно людям, поэтому цена падает. Это влияет на топливные компании и цены на бензин."
-   }
-  },
-  "category": "commodities",
-  "severity": 7,
-  "confidence": "high",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "XOM",
-    "direction": "down",
-    "t0": 1795466148,
-    "reason": "ירידת מחירי הנפט פוגעת ברווחיות חברות האנרגיה.",
-    "reason_i18n": {
-     "he": "ירידת מחירי הנפט פוגעת ברווחיות חברות האנרגיה.",
-     "en": "Falling oil prices hurt the profitability of energy companies.",
-     "ar": "انخفاض أسعار النفط يضر بربحية شركات الطاقة.",
-     "ru": "Падение цен на нефть снижает прибыльность энергетических компаний."
-    },
-    "name_i18n": {
-     "he": "אקסון מוביל",
-     "en": "Exxon Mobil",
-     "ar": "إكسون موبيل",
-     "ru": "Exxon Mobil"
-    },
-    "price_at_alert": 156.955,
-    "entry_price": 157.7,
-    "entry_time": "2026-11-24T14:30+00:00",
-    "exit_price": 158.165,
-    "exit_date": "2026-11-25",
-    "change_pct": 0.29,
-    "bench": "SPY",
-    "bench_change_pct": 0.23,
-    "excess_pct": 0.07,
-    "edge_pct": -0.07,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "USO",
-    "direction": "down",
-    "t0": 1795466148,
-    "reason": "הקרן עוקבת ישירות אחרי מחירי הנפט הגולמי.",
-    "reason_i18n": {
-     "he": "הקרן עוקבת ישירות אחרי מחירי הנפט הגולמי.",
-     "en": "The ETF tracks crude oil prices directly.",
-     "ar": "يتتبع الصندوق أسعار النفط الخام مباشرة.",
-     "ru": "Фонд напрямую отслеживает цены на сырую нефть."
-    },
-    "name_i18n": {
-     "he": "קרן סל נפט",
-     "en": "Oil ETF",
-     "ar": "صندوق الاستثمار المتداول للنفط",
-     "ru": "ETF на нефть"
-    },
-    "price_at_alert": 133.25,
-    "entry_price": 135.12,
-    "entry_time": "2026-11-24T14:30+00:00",
-    "exit_price": 139.91,
-    "exit_date": "2026-11-25",
-    "change_pct": 3.55,
-    "bench": "SPY",
-    "bench_change_pct": 0.23,
-    "excess_pct": 3.32,
-    "edge_pct": -3.32,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "ddae04ea99b6",
-  "evaluated": true
- },
- {
-  "ts": 1795466148,
-  "time": "2026-11-23T20:35Z",
-  "title": "לוקהיד מרטין זכתה בחוזה של 1.53 מיליארד דולר",
-  "summary": "הצי האמריקאי העניק ללוקהיד מרטין חוזה בשווי של עד 1.53 מיליארד דולר לייצור טילי טריידנט.",
-  "kid": "חברת לוקהיד מרטין תייצר טילים עבור הצי האמריקאי. זהו חוזה גדול שנותן לחברה הרבה עבודה וכסף.",
-  "i18n": {
-   "title": {
-    "he": "לוקהיד מרטין זכתה בחוזה של 1.53 מיליארד דולר",
-    "en": "Lockheed Martin wins $1.53B contract",
-    "ar": "لوكهيد مارتن تفوز بعقد بقيمة 1.53 مليار دولار",
-    "ru": "Lockheed Martin получила контракт на 1,53 млрд долларов"
-   },
-   "summary": {
-    "he": "הצי האמריקאי העניק ללוקהיד מרטין חוזה בשווי של עד 1.53 מיליארד דולר לייצור טילי טריידנט.",
-    "en": "The US Navy awarded Lockheed Martin a contract worth up to $1.53 billion for Trident missiles.",
-    "ar": "منحت البحرية الأمريكية شركة لوكهيد مارتن عقداً بقيمة تصل إلى 1.53 مليار دولار لإنتاج صواريخ ترايدنت.",
-    "ru": "ВМС США предоставили Lockheed Martin контракт на сумму до 1,53 млрд долларов на производство ракет Trident."
-   },
-   "kid": {
-    "he": "חברת לוקהיד מרטין תייצר טילים עבור הצי האמריקאי. זהו חוזה גדול שנותן לחברה הרבה עבודה וכסף.",
-    "en": "Lockheed Martin will make missiles for the US Navy. This is a big contract that gives the company a lot of work and money.",
-    "ar": "ستقوم شركة لوكهيد مارتن بتصنيع صواريخ للبحرية الأمريكية. هذا عقد كبير يمنح الشركة الكثير من العمل والمال.",
-    "ru": "Lockheed Martin будет производить ракеты для ВМС США. Это крупный контракт, который обеспечивает компанию работой и деньгами."
-   }
-  },
-  "category": "contracts",
-  "severity": 4,
-  "confidence": "high",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "LMT",
-    "direction": "up",
-    "t0": 1795466148,
-    "reason": "חוזה ממשלתי משמעותי מחזק את צבר ההזמנות וההכנסות העתידיות.",
-    "reason_i18n": {
-     "he": "חוזה ממשלתי משמעותי מחזק את צבר ההזמנות וההכנסות העתידיות.",
-     "en": "A significant government contract strengthens the order backlog and future revenue.",
-     "ar": "عقد حكومي كبير يعزز تراكم الطلبات والإيرادات المستقبلية.",
-     "ru": "Крупный государственный контракт укрепляет портфель заказов и будущие доходы."
-    },
-    "name_i18n": {
-     "he": "לוקהיד מרטין",
-     "en": "Lockheed Martin",
-     "ar": "لوكهيد مارتن",
-     "ru": "Lockheed Martin"
-    },
-    "price_at_alert": 570.73,
-    "entry_price": 575.72,
-    "entry_time": "2026-11-24T14:30+00:00",
-    "exit_price": 599.42,
-    "exit_date": "2026-11-25",
-    "change_pct": 4.12,
-    "bench": "SPY",
-    "bench_change_pct": 0.23,
-    "excess_pct": 3.89,
-    "edge_pct": 3.89,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "0e6b65024e2c",
-  "evaluated": true
- },
- {
   "ts": 1795476965,
   "time": "2026-11-23T23:36Z",
   "title": "נאט\"ו מכנסת פגישת חירום עקב הסלמה במתיחות עם רוסיה",
@@ -32755,18 +32595,6 @@
   "sources": [
    {
     "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLVo3SjRuWlhGNzdnNWZGczVGSFFScGtzdnJ0bUxoZGdVMUtUZzNXTTcybHB4ejZZQjlfV3NYaUUtTzN1WlpIdWdnSndTRlh1MHAwT0ZFeWhWcWY2Rk1ZbEFGdThhLTFST3UwUFVFM0dDRjctWFNpV3QxcHJoNUxfUHpRODFBWUFFVXI5aVdYbVUxY1haalE?oc=5"
-   },
-   {
-    "name": "BBC World",
-    "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kRmg3dGtPYk9iM05lZkhVN0d1UzV3bmxMeUxJQ2JUbktEYUh3aUhMR3NGR3R3bm9LMjdYV1JaTU45UGszSllxN2xhMA?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS1BxT3pEMTk1VXc5LW56Ul9xdUVTR3p0b19BRlllTjc2ZGtseDVXNkdoUDIxTVdvRlNNYUNuMDhWaW81RlZTd0lNdGE0Ujc2djBNbnduQjJiRzlDOWtrVHVIMG9XU2h4WkZVaGRqeWZLUFdRbmtCZ2o2b1VRbmlWQThoUk91d0hfb19EWkNGYkxDYm5Ia21uSUJWRGJQenFIRFg0eFVYazlwWnRSSlNYbXZncWFMNG9pWkwxTElHWVVqSDRLVWZNczZqSGY?oc=5"
    },
    {
@@ -32776,6 +32604,18 @@
    {
     "name": "Google News: trade & policy",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaTl4dGdPZ3lESUR5b3BnT0NUSVF5MEMtczBFakxncUtqeVB2VnNieFI3VU9LcTBFcnlULWdyZkxEVmlFNVZXREJuVTkyWmpVamZ1REdPU296WlF5OUhtNURVeXBDa2Z2WFBwSDJnalRrRHBFTXRSLUliSnI0V0FmUmRRa2dCTVI5UlBMN25jMEdhM0xZ?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONXEycHpRZmhHTXg2cWdwY25LTmNCLU1kUHAzMmRJQ1cxR2hiRTQ2OXZWYmRyeHZvQ1hlbURWdHlwUjhGSWIwWEJBcktfT3dibFk2NnhVUGR2U0IzZkt0YzdKSTJjM1VEWHljQUNlUG1UMjhkX2ZVZW9EZ2E5QmJucTFjdDBPMEFyT19ROU9MN0MwUHJ2VnhWTWVVLXJyZUZPVzRFV01wcVhBYVZSN1YyT2hoaUdWZmc?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQblQwVjNnLXVtWmpfR3dKUVFOWEN6UjROOENYQ3RtUURGMHZyR1cxVHlINS1GVE9JSmphZ012UmNNQnViekw4bW1iUmF1TTNiSi1JYzV3TG9WY3lub1ZHbEhrNnNVdmc2emRlLThEczYyTFUtbFRyRlMyZWd0bU5WT2F6MFZuNlVRNC0tZHZnXzVDaEgwMXRGaUhoVU9JYVk1LWc?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNLUJ5WHo4YWQtSlV0bEc2dkNwcmUySzhQT1JsbDFyT0ZOOGZhWFV3bGVqQXFoWld3VDYyV2NCTEpVMWRaUG9nT3VZWHB3aldsT25NUGRNWmZqa2U2RXdoZG0wOGxhTTFfUVB1NkcxdjJnLWMtaklXanU5eHE5Xy1jcEw0SFRXUGxZSmsxX3JoSzNwZThkWmVHa0stMTFGZ0JGTHlaMlJ4THlWcWZ2bGVfSEJkSEV6RkNMeVlGRUxTMUFSNDBjaUxtT01pN2pfajlpS2xlN2pBeUczWV9xdENrdFY2WUpKSjhodVdOQUVlSGlENExGdW1aMklFVTUxMVJsNmV30gGIAkFVX3lxTFBQcG5vUDBoODlaS2JKZkVqbk9kN01ZeHdNXzVSRDJxdVBnOW5lSlRSY0hxc1g4UFd0dlF4M2J6dmRJT1FRSVc0NXRLRnBaWlprMVVTWTE3NHdJTDlBdWhvZWtTR2xZam01RVAwLVBYT205MUNPMlJVV2daRnBXUkVUSVdpYTNSSzZDeFQ4RVNvOFJpSHoyZldjbTcySkpwRGJTNXc3eThRODRMMzVUcDdQYVljdFNJNnJnWjB0WEpSelljVkJfc0UzR3RxbU5JQUZMYzlndTY3R0dVSzl6djZ2RkxlYlJ4em11YTNzUUVuTjhPVU8zakN0bllNWFp3OGdSLXBaRjhXYg?oc=5"
    }
   ],
   "impacts": [
@@ -32873,6 +32713,25 @@
      "ru": "FXE – ETF евро"
     },
     "price_at_alert": 100.98
+   },
+   {
+    "ticker": "SPY",
+    "direction": "up",
+    "t0": 1796073979,
+    "reason": "אירועים פוליטיים באירופה נתפסים כחלק מהיציבות הגלובלית הכללית.",
+    "reason_i18n": {
+     "he": "אירועים פוליטיים באירופה נתפסים כחלק מהיציבות הגלובלית הכללית.",
+     "en": "European political events are viewed as part of broader global stability.",
+     "ar": "تُعتبر الأحداث السياسية الأوروبية جزءاً من الاستقرار العالمي الأوسع.",
+     "ru": "Европейские политические события рассматриваются как часть общей глобальной стабильности."
+    },
+    "name_i18n": {
+     "he": "SPY – מדד S&P 500",
+     "en": "SPY – S&P 500 ETF",
+     "ar": "SPY - مؤشر الأسهم الأمريكية S&P 500",
+     "ru": "SPY — фонд индекса S&P 500"
+    },
+    "price_at_alert": 731.66
    }
   ],
   "id": "1c3d9f909874",
@@ -32936,9 +32795,21 @@
      "ar": "فاز المعسكر المحافظ في الانتخابات الإسبانية، مما أدى إلى تحول سياسي كبير قد يؤثر على سياسة الاتحاد الأوروبي والمساعدات لأوكرانيا.",
      "ru": "Консервативный лагерь победил на выборах в Испании, что привело к значительному политическому сдвигу, который может повлиять на политику ЕС и помощь Украине."
     }
+   },
+   {
+    "ts": 1796073979,
+    "time": "2026-11-30T21:26Z",
+    "severity": 4,
+    "summary": "ראש ממשלת ספרד פדרו סנצ'ס התפטר מתפקידו כראש המפלגה הסוציאליסטית בעקבות תבוסה משפילה בבחירות שבהן ניצחה הימין.",
+    "i18n": {
+     "he": "ראש ממשלת ספרד פדרו סנצ'ס התפטר מתפקידו כראש המפלגה הסוציאליסטית בעקבות תבוסה משפילה בבחירות שבהן ניצחה הימין.",
+     "en": "Spanish PM Pedro Sanchez resigned as leader of the Socialist Party following a humiliating election defeat to the conservative right.",
+     "ar": "استقال رئيس وزراء إسبانيا بيدرو سانشيز كزعيم للحزب الاشتراكي في أعقاب هزيمة انتخابية مذلة أمام اليمين المحافظ.",
+     "ru": "Премьер-министр Испании Педро Санчес ушел в отставку с поста лидера Социалистической партии после сокрушительного поражения на выборах от консервативного правого крыла."
+    }
    }
   ],
-  "last_update": 1796067581
+  "last_update": 1796073979
  },
  {
   "ts": 1796037185,
@@ -33614,6 +33485,10 @@
    {
     "name": "CNBC World",
     "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
+   },
+   {
+    "name": "CNBC World",
+    "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html"
    }
   ],
   "impacts": [
@@ -33654,9 +33529,43 @@
      "ru": "ETF сектора полупроводников"
     },
     "price_at_alert": 448.12
+   },
+   {
+    "ticker": "QQQ",
+    "direction": "down",
+    "t0": 1796073979,
+    "reason": "לחץ על ענקיות הטכנולוגיה עשוי להשפיע לרעה על כל סקטוק הטק.",
+    "reason_i18n": {
+     "he": "לחץ על ענקיות הטכנולוגיה עשוי להשפיע לרעה על כל סקטוק הטק.",
+     "en": "Pressure on tech giants can negatively impact the broader tech sector.",
+     "ar": "الضغط على عمالقة التكنولوجيا قد يؤثر سلباً على قطاع التكنولوجيا بأكمله.",
+     "ru": "Давление на технологических гигантов может негативно повлиять на весь технологический сектор."
+    },
+    "name_i18n": {
+     "he": "QQQ – קרן סל של מדד נאסד\"ק 100",
+     "en": "QQQ – Nasdaq 100 ETF",
+     "ar": "QQQ - صندوق مؤشر ناسداك 100",
+     "ru": "QQQ — фонд индекса Nasdaq 100"
+    },
+    "price_at_alert": 658.15
    }
   ],
-  "id": "274b6ae26272"
+  "id": "274b6ae26272",
+  "updates": [
+   {
+    "ts": 1796073979,
+    "time": "2026-11-30T21:26Z",
+    "severity": 4,
+    "summary": "מנכ\"ל אנבידיה ג'נסן הואנג ויועץ החברה צפויים להגיע השבוע לשימועים בפני ועדות בקונגרס האמריקאי.",
+    "i18n": {
+     "he": "מנכ\"ל אנבידיה ג'נסן הואנג ויועץ החברה צפויים להגיע השבוע לשימועים בפני ועדות בקונגרס האמריקאי.",
+     "en": "Nvidia CEO Jensen Huang and company general counsel Tim Teter are due for transcribed interviews before House panels this week.",
+     "ar": "من المقرر أن يخضع المدير التنفيذي لشركة نيديا جنسن هوانغ والمستشار العام للشركة لمقابلات أمام لجان الكونغرس هذا الأسبوع.",
+     "ru": "Генеральный директор Nvidia Дженсен Хуанг и главный юрисконсульт компании Тим Тетерт на этой неделе должны дать показания перед комитетами Палаты представителей."
+    }
+   }
+  ],
+  "last_update": 1796073979
  },
  {
   "ts": 1796051126,
@@ -33984,6 +33893,10 @@
    {
     "name": "Google News: trade & policy",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX2NuamU4dmgtQXNUNDMxSFYtaWZGQVpHSnFyYTUtVXpmYlZVeERNWlhxUHhIQ2pBYlI2MWRxaEdhZVYyUk9CLU9wLXFHa3loYkpTRUFIUHRRdWxCOUlXV1pyWTJnZGlLSjdhTjUyWU00RlkyNHgzRl83SzB1bUhMYkYtU3RSLXNXWlE1VjZrZkhtbXhsY05PWXYxUUhWS3dYNEZTcjZ0c2RBYm5VN216QWlkUnhTVXZGZjNlVFlvcTk2OU1yR3JScg?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelBTRzRoVE5mT0F0SGdVZmNpaTNrVklFcW11Um15M18xTVJDa2JIbVNCTUozQlRNdFBVbWI2MjFySnlXZnVIUEZVbEM3a0V3Vkg3YlVkNG1pRUFVaDl2LVZVTkFDRlJjZXJlcGlEUVNjekFULTQ2MEJPRUFEU3VkbjBuTGF6eGdPZUlERDN2SQ?oc=5"
    }
   ],
   "impacts": [
@@ -34005,6 +33918,25 @@
      "ru": "Nvidia"
     },
     "price_at_alert": 151.83
+   },
+   {
+    "ticker": "SMH",
+    "direction": "down",
+    "t0": 1796073979,
+    "reason": "פיקוח הדוק יותר על שבבים משפיע על כל שרשרת האספקה של ענף השבבים.",
+    "reason_i18n": {
+     "he": "פיקוח הדוק יותר על שבבים משפיע על כל שרשרת האספקה של ענף השבבים.",
+     "en": "Tighter chip tracking impacts the entire semiconductor supply chain.",
+     "ar": "تتبع الرقائق بشكل أكثر إحكاماً يؤثر على سلسلة التوريد بأكملها لقطاع أشباه الموصلات.",
+     "ru": "Более жесткий контроль за чипами влияет на всю цепочку поставок полупроводников."
+    },
+    "name_i18n": {
+     "he": "SMH – קרן סל של חברות מוליכים למחצה",
+     "en": "SMH – VanEck Semiconductor ETF",
+     "ar": "SMH - صندوق قطاع أشباه الموصلات",
+     "ru": "SMH — ETF полупроводникового сектора"
+    },
+    "price_at_alert": 449.22
    }
   ],
   "id": "4fe51bdde478",
@@ -34020,9 +33952,21 @@
      "ar": "شددت شركة إنفيديا ضوابط تصدير رقائق الذكاء الاصطناعي قبل يوم واحد من شهادة الرئيس التنفيذي جنسن هوانغ أمام الكونغرس.",
      "ru": "Компания Nvidia ужесточила экспортный контроль чипов ИИ за день до выступления генерального директора Дженсена Хуанга в Конгрессе."
     }
+   },
+   {
+    "ts": 1796073979,
+    "time": "2026-11-30T21:26Z",
+    "severity": 4,
+    "summary": "חברת אנבידיה החלה במעקב אחר יותר מ-100,000 מעבדי GPU כדי להדק את פיקוח הייצוא העולמי על טכנולוגיית הבינה המלאכותית.",
+    "i18n": {
+     "he": "חברת אנבידיה החלה במעקב אחר יותר מ-100,000 מעבדי GPU כדי להדק את פיקוח הייצוא העולמי על טכנולוגיית הבינה המלאכותית.",
+     "en": "NVIDIA is tracking over 100,000 GPUs globally as part of tightened export controls on artificial intelligence hardware.",
+     "ar": "تتتبع شركة إنفيديا أكثر من 100,000 وحدة معالجة رسومية عالمياً كجزء من تشديد ضوابط تصدير أجهزة الذكاء الاصطناعي.",
+     "ru": "Nvidia отслеживает более 100 000 графических процессоров по всему миру в рамках ужесточения экспортного контроля оборудования для ИИ."
+    }
    }
   ],
-  "last_update": 1796067581
+  "last_update": 1796073979
  },
  {
   "ts": 1796059304,
@@ -34371,5 +34315,471 @@
    }
   ],
   "id": "d56234a04951"
+ },
+ {
+  "ts": 1796073979,
+  "time": "2026-11-30T21:26Z",
+  "title": "תשע מדינות חתמו על אמנה להקמת בנק ההגנה העולמי הראשון",
+  "summary": "קנדה הובילה את הקמת בנק ה-DSRB וגייסה כ-4 מיליארד דולר למימון פרויקטים ביטחוניים בין חברות האמנה.",
+  "kid": "הוקם בנק חדש שנותן כסף לפרויקטים של צבא והגנה. זה עשוי לעזור לחברות ביטחוניות לצמוח ולקבל יותר הזמנות.",
+  "i18n": {
+   "title": {
+    "he": "תשע מדינות חתמו על אמנה להקמת בנק ההגנה העולמי הראשון",
+    "en": "Nine nations sign charter for world's first global defence bank",
+    "ar": "توقيع تسع دول على ميثاق أول بنك دفاع عالمي في العالم",
+    "ru": "Девять стран подписали устав первого в мире глобального оборонного банка"
+   },
+   "summary": {
+    "he": "קנדה הובילה את הקמת בנק ה-DSRB וגייסה כ-4 מיליארד דולר למימון פרויקטים ביטחוניים בין חברות האמנה.",
+    "en": "Canada championed the creation of the DSRB bank, securing roughly $4bn to fund defence projects among member states.",
+    "ar": "قادت كندا إنشاء بنك DSRB، مؤمنة نحو 4 مليارات دولار لتمويل مشاريع دفاعية بين الدول الأعضاء.",
+    "ru": "Канада выступила инициатором создания банка DSRB, обеспечив около $4 млрд на финансирование оборонных проектов среди стран-членов."
+   },
+   "kid": {
+    "he": "הוקם בנק חדש שנותן כסף לפרויקטים של צבא והגנה. זה עשוי לעזור לחברות ביטחוניות לצמוח ולקבל יותר הזמנות.",
+    "en": "A new bank was created to fund military and defense projects. This could help defense companies grow and get more orders.",
+    "ar": "تم إنشاء بنك جديد لتمويل المشاريع العسكرية والدفاعية. قد يساعد هذا شركات الدفاع على النمو والحصول على المزيد من الطلبات.",
+    "ru": "Был создан новый банк для финансирования военных и оборонных проектов. Это может помочь оборонным компаниям расти и получать больше заказов."
+   }
+  },
+  "category": "contracts",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1796073979,
+    "reason": "הקמת בנק ביטחוני עולמי חדש עם מיליארדי דולרים תומכת בהזמנות ומימון לתעשייה.",
+    "reason_i18n": {
+     "he": "הקמת בנק ביטחוני עולמי חדש עם מיליארדי דולרים תומכת בהזמנות ומימון לתעשייה.",
+     "en": "Creation of a new global defense bank with billions in funding supports industry orders.",
+     "ar": "إنشاء بنك دفاع عالمي جديد بتمويلات بالمليارات يدعم طلبات الصناعة.",
+     "ru": "Создание нового глобального оборонного банка с миллиардным финансированием поддерживает заказы отрасли."
+    },
+    "name_i18n": {
+     "he": "ITA – קרן סל של חברות תעופה וביטחון בארה\"ב",
+     "en": "ITA – US Aerospace & Defense ETF",
+     "ar": "ITA - صندوق استثماري لقطاع الفضاء والدفاع الأمريكي",
+     "ru": "ITA — ETF сектора аэрокосмической промышленности и обороны США"
+    },
+    "price_at_alert": 71.19
+   },
+   {
+    "ticker": "LMT",
+    "direction": "up",
+    "t0": 1796073979,
+    "reason": "מימון חדש לפרויקטים צבאיים עשוי להגדיל את ההזמנות לציוד ביטחוני.",
+    "reason_i18n": {
+     "he": "מימון חדש לפרויקטים צבאיים עשוי להגדיל את ההזמנות לציוד ביטחוני.",
+     "en": "New funding for military projects could increase orders for defense equipment.",
+     "ar": "قد يؤدي التمويل الجديد للمشاريع العسكرية إلى زيادة الطلبات على المعدات الدفاعية.",
+     "ru": "Новое финансирование военных проектов может увеличить заказы на оборонное оборудование."
+    },
+    "name_i18n": {
+     "he": "לוקהיד מרטין – יצרנית ביטחונית גדולה",
+     "en": "Lockheed Martin – A major defense manufacturer",
+     "ar": "لوكهيد مارتن - شركة تصنيع دفاعي كبرى",
+     "ru": "Lockheed Martin — крупный производитель продукции военного назначения"
+    },
+    "price_at_alert": 610.65
+   }
+  ],
+  "id": "2cbe8d4b6dd8"
+ },
+ {
+  "ts": 1796073979,
+  "time": "2026-11-30T21:26Z",
+  "title": "שר ההגנה הטורקי נפגש בפנטגון ודוחף להסרת סנקציות",
+  "summary": "שר ההגנה הטורקי ביקר בפנטגון לפגישה רשמית ודן בנושאים קריטיים, כולל מאמצים להסרת סנקציות אמריקאיות לפני כניסת הקונגרס החדש.",
+  "kid": "שרי ההגנה של טורקיה וארה\"ב נפגשו כדי לדבר על נושאים ביטחוניים ועל האפשרות להסיר עונשים כלכליים נגד טורקיה.",
+  "i18n": {
+   "title": {
+    "he": "שר ההגנה הטורקי נפגש בפנטגון ודוחף להסרת סנקציות",
+    "en": "Turkish defense chief meets Hegseth at Pentagon to push for sanctions relief",
+    "ar": "وزير الدفاع التركي يلتمع بهيغسيث في البنتاغون للدفع باتجاه رفع العقوبات",
+    "ru": "Глава министерства обороны Турции встретился с Хегсетом в Пентагоне для отмены санкций"
+   },
+   "summary": {
+    "he": "שר ההגנה הטורקי ביקר בפנטגון לפגישה רשמית ודן בנושאים קריטיים, כולל מאמצים להסרת סנקציות אמריקאיות לפני כניסת הקונגרס החדש.",
+    "en": "Turkish defense chief met with U.S. officials at the Pentagon to discuss critical topics and push for sanctions relief ahead of the new U.S. Congress.",
+    "ar": "التقى وزير الدفاع التركي بمسؤولين أمريكيين في البنتاغون لمناقشة مواضيع حاسمة والدفع نحو رفع العقوبات قبل تولي الكونغرس الأمريكي الجديد.",
+    "ru": "Глава минобороны Турции встретился с официальными лицами США в Пентагоне для обсуждения критических тем и отмены санкций перед началом работы нового Конгресса США."
+   },
+   "kid": {
+    "he": "שרי ההגנה של טורקיה וארה\"ב נפגשו כדי לדבר על נושאים ביטחוניים ועל האפשרות להסיר עונשים כלכליים נגד טורקיה.",
+    "en": "The defense ministers of Turkey and the US met to discuss security issues and the possibility of removing economic penalties against Turkey.",
+    "ar": "اجتمع وزيرا دفاع تركيا والولايات المتحدة لمناقشة القضايا الأمنية وإمكانية رفع العقوبات الاقتصادية ضد تركيا.",
+    "ru": "Министры обороны Турции и США встретились для обсуждения вопросов безопасности и возможности снятия экономических санкций с Турции."
+   }
+  },
+  "category": "geopolitics",
+  "severity": 3,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcDB5NC1ldHA0Y1hHRFdIcmpJR3RMRFdSaU4zNmdDU2RDSDRCZUNDUWFFcHBVWjhKWi1iNjVDMTJaUnVsdHdGcWU3X0ZMYjFfWV9wYV93U093SXJuN0JzMFV1eFpNNmtQVFBCMDM2M1lzMklaSHhHeEhOeVFQMEJET1pIdTZMWDREc3hnLU9CaF8yUWlZUjRXVm1IaFcxNlRHZ19MWW9OVGRuWE9adG1jVmJnZ25XcUZiUXc?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaGs0dTgtLVJKM0puUFVQT3V1bXRCdTRmSzE1SWIyXy1MaFRlRFctX0x5Tm1BdUR6WnU4SER3Wk5DUlA2SXNSNmlBblBYUmlKbktfaTcwSWYwZjZhZHFxc3FXSF9tTFFYNmRzd2Z4OGFPZFExTS1laFRPajFzSXRrZA?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "TUR",
+    "direction": "up",
+    "t0": 1796073979,
+    "reason": "התרת סנקציות אמריקאיות פוטנציאלית תועיל מאוד לכלכלה ולשוק המניות הטורקי.",
+    "reason_i18n": {
+     "he": "התרת סנקציות אמריקאיות פוטנציאלית תועיל מאוד לכלכלה ולשוק המניות הטורקי.",
+     "en": "Potential relief from US sanctions would greatly benefit the Turkish economy and stock market.",
+     "ar": "سفيد تخفيف العقوبات الأمريكية المحتمل بشكل كبير الاقتصاد التركي وسوق الأسهم.",
+     "ru": "Потенциальное снятие санкций США принесет большую пользу турецкой экономике и фондовому рынку."
+    },
+    "name_i18n": {
+     "he": "TUR – קרן סל של שוק המניות הטורקי",
+     "en": "TUR – Turkey ETF",
+     "ar": "TUR - صندوق الاستثمار للأسهم التركية",
+     "ru": "TUR — биржевой фонд акций Турции"
+    },
+    "price_at_alert": 29.32
+   },
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1796073979,
+    "reason": "שיפור היחסים הביטחוניים עם טורקיה עשוי להוביל לעסקאות צבאיות חדשות.",
+    "reason_i18n": {
+     "he": "שיפור היחסים הביטחוניים עם טורקיה עשוי להוביל לעסקאות צבאיות חדשות.",
+     "en": "Improved defense relations with Turkey could lead to new military deals.",
+     "ar": "تحسين العلاقات الدفاعية مع تركيا قد يؤدي إلى صفقات عسكرية جديدة.",
+     "ru": "Улучшение оборонных отношений с Турцией может привести к новым военным сделкам."
+    },
+    "name_i18n": {
+     "he": "ITA – קרן סל של חברות תעופה וביטחון בארה\"ב",
+     "en": "ITA – US Aerospace & Defense ETF",
+     "ar": "ITA - صندوق قطاع الفضاء والدفاع الأمريكي",
+     "ru": "ITA — ETF сектора аэрокосмической промышленности и обороны США"
+    },
+    "price_at_alert": 71.19
+   }
+  ],
+  "id": "94cd6c1376ed"
+ },
+ {
+  "ts": 1796073979,
+  "time": "2026-11-30T21:26Z",
+  "title": "דרון שילד זכתה בהזמנות רב-מיליוניות מרשתת C-UAS Marketplace",
+  "summary": "חברת האנטי-דרונים DroneShield הודיעה על זכייה בהזמנות בהיקף של מיליוני דולרים במסגרת פלטפורמת המסחר למערכות נגד רחפנים.",
+  "kid": "חברה שמייצרת מערכות להפלת רחפנים עוינים קיבלה הזמנות חדשות ושובות לבבות בהיקף של מיליוני דולרים.",
+  "i18n": {
+   "title": {
+    "he": "דרון שילד זכתה בהזמנות רב-מיליוניות מרשתת C-UAS Marketplace",
+    "en": "DroneShield secures multi-million dollar C-UAS Marketplace orders",
+    "ar": "درون شيلد تأمين طلبيات بملايين الدولارات من سوق مكافحة الطائرات المسيرة",
+    "ru": "DroneShield получает многомиллионные заказы на рынке систем борьбы с дронами"
+   },
+   "summary": {
+    "he": "חברת האנטי-דרונים DroneShield הודיעה על זכייה בהזמנות בהיקף של מיליוני דולרים במסגרת פלטפורמת המסחר למערכות נגד רחפנים.",
+    "en": "Anti-drone company DroneShield has secured multi-million dollar orders through the C-UAS Marketplace.",
+    "ar": "أعلنت شركة الدرونز المضادة درون شيلد عن الفوز بطلبيات بملايين الدولارات عبر سوق أنظمة مكافحة الطائرات بدون طيار.",
+    "ru": "Компания DroneShield, специализирующаяся на средствах борьбы с дронами, получила многомиллионные заказы через торговую площадку систем противодействия беспилотникам."
+   },
+   "kid": {
+    "he": "חברה שמייצרת מערכות להפלת רחפנים עוינים קיבלה הזמנות חדשות ושובות לבבות בהיקף של מיליוני דולרים.",
+    "en": "A company that makes anti-drone systems received new multi-million dollar orders.",
+    "ar": "شركة تصنع أنظمة لمكافحة الطائرات بدون طيار تلقت طلبيات جديدة بملايين الدولارات.",
+    "ru": "Компания, производящая системы борьбы с дронами, получила новые многомиллионные заказы."
+   }
+  },
+  "category": "contracts",
+  "severity": 3,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: big deals",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMDZ0Mk1KSm1UMk9abjI0ZHZfRUNZenNLMl9GZENfMXJYb3ViWS10RlFSSVdGbzBJLWFJbTl4NDc0a3AxZ0lzMzRwTWlBZFVidEF2VVUzazg5RnJKV25WZFJreTNWZG1PSUNnWHAyVVJnWFN1XzNBdXVoc0hrV05SdEF1OER3aVEtaDh1S2NvN05Sd3YyZllEaUZrNUFvWC1zWWFWTVhQbXVqZk9QSE52Vkd3?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "XAR",
+    "direction": "up",
+    "t0": 1796073979,
+    "reason": "חוזים חדשים בתחום ההגנה מפני רחפנים מדגישים את הביקוש הגבוה לטכנולוגיות כאלה.",
+    "reason_i18n": {
+     "he": "חוזים חדשים בתחום ההגנה מפני רחפנים מדגישים את הביקוש הגבוה לטכנולוגיות כאלה.",
+     "en": "New anti-drone defense contracts highlight strong demand for such technologies.",
+     "ar": "العقود الجديدة في مجال الدفاع ضد الطائرات بدون طيار تسلط الضوء على الطلب القوي على هذه التقنيات.",
+     "ru": "Новые контракты на защиту от дронов подчеркивают высокий спрос на такие технологии."
+    },
+    "name_i18n": {
+     "he": "XAR – קרן סל של חברות תעופה וביטחון",
+     "en": "XAR – SPDR S&P Aerospace & Defense ETF",
+     "ar": "XAR - صندوق قطاع الطيران والدفاع",
+     "ru": "XAR — ETF аэрокосмической и оборонной промышленности"
+    },
+    "price_at_alert": 223.88
+   },
+   {
+    "ticker": "KTOS",
+    "direction": "up",
+    "t0": 1796073979,
+    "reason": "הצלחה של חברות בתחום הרחפנים וההגנה נגד רחפנים דוחפת את כל הסקטור למעלה.",
+    "reason_i18n": {
+     "he": "הצלחה של חברות בתחום הרחפנים וההגנה נגד רחפנים דוחפת את כל הסקטור למעלה.",
+     "en": "Success by drone and counter-drone firms boosts the entire sector.",
+     "ar": "نجاح شركات الطائرات بدون طيار ومكافحتها يدفع القطاع بأكمله إلى الصعود.",
+     "ru": "Успех компаний в сфере дронов и защиты от них поднимает весь сектор."
+    },
+    "name_i18n": {
+     "he": "קראטוס – יצרנית רחפנים ומזל\"טים",
+     "en": "Kratos Defense – Drone and defense tech maker",
+     "ar": "كراتوس للدفاع - صانعة طائرات بدون طيار وتقنيات دفاعية",
+     "ru": "Kratos Defense — производитель беспилотников и оборонных технологий"
+    },
+    "price_at_alert": 30.7
+   }
+  ],
+  "id": "5b8df3050f0c"
+ },
+ {
+  "ts": 1796073979,
+  "time": "2026-11-30T21:26Z",
+  "title": "יו\"ר רפאל מזהיר כי חוב של 20 מיליארד ש\"ח תוקע את התעשייה הביטחונית",
+  "summary": "יו\"ר רפאל התריע כי חוב מצטבר של 20 מיליארד שקל בתעשייה הביטחונית מאיים על מעמדה הכלכלי של ישראל.",
+  "kid": "יו\"ר חברת הנשק רפאל מזהיר שיש חוב ענק של מיליארדי שקלים בתעשייה הביטחונית, דבר שעלול לפגוע בכלכלת ישראל.",
+  "i18n": {
+   "title": {
+    "he": "יו\"ר רפאל מזהיר כי חוב של 20 מיליארד ש\"ח תוקע את התעשייה הביטחונית",
+    "en": "Rafael chairman warns NIS 20 billion defense industry debt threatens Israel's economy",
+    "ar": "رئيس رافائيل يحذر من أن ديون الصناعة الدفاعية البالغة 20 مليار شيكل تهدد الاقتصاد الإسرائيלי",
+    "ru": "Глава Rafael предупреждает, что долг оборонной промышленности в 20 млрд шекелей угрожает экономике Израиля"
+   },
+   "summary": {
+    "he": "יו\"ר רפאל התריע כי חוב מצטבר של 20 מיליארד שקל בתעשייה הביטחונית מאיים על מעמדה הכלכלי של ישראל.",
+    "en": "The chairman of Rafael warned that a NIS 20 billion debt in the defense industry threatens Israel's economic standing.",
+    "ar": "حذر رئيس شركة رافائيل من أن ديون الصناعة الدفاعية البالغة 20 مليار شيكل تهدد مكانة إسرائيل الاقتصادية.",
+    "ru": "Глава компании Rafael предупредил, что долг оборонной промышленности в 20 млрд шекелей угрожает экономическому положению Израиля."
+   },
+   "kid": {
+    "he": "יו\"ר חברת הנשק רפאל מזהיר שיש חוב ענק של מיליארדי שקלים בתעשייה הביטחונית, דבר שעלול לפגוע בכלכלת ישראל.",
+    "en": "The chairman of defense firm Rafael warns of a massive multi-billion debt in the defense sector, which could hurt Israel's economy.",
+    "ar": "يحذر رئيس شركة الأسلحة رافائيل من ديون ضخمة بمليارات الشيكل في قطاع الدفاع، مما قد يضر باقتصاد إسرائيل.",
+    "ru": "Глава оборонной компании Rafael предупреждает об огромном долге в миллиарды шекелей в оборонном секторе, что может навредить экономике Израиля."
+   }
+  },
+  "category": "geopolitics",
+  "severity": 3,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: Israeli defense",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zMFlKNUpnX1duNTJSUmV5WkdGTmFMMjZKXzlTbFdtWVdFMXNwOC1HUkxTTjBFTzdQdXRYc1RyLTdxVWhQeDhISGtGd3NDYzNOMl9CdV9fd0g2V09OTVhWandBMGRwTEdSNU9vc2tB?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "EIS",
+    "direction": "down",
+    "t0": 1796073979,
+    "reason": "אזהרות על בעיות חוב בתעשייה המרכזית במדינה מעיבות על סנטימנט המשקיעים.",
+    "reason_i18n": {
+     "he": "אזהרות על בעיות חוב בתעשייה המרכזית במדינה מעיבות על סנטימנט המשקיעים.",
+     "en": "Warnings about debt issues in a core domestic industry weigh on investor sentiment.",
+     "ar": "التحذيرات بشأن مشاكل الديون في قطاع محلي أساسي تثقل كاهل معنويات المستثمرين.",
+     "ru": "Предупреждения о проблемах с долгами в ключевой отечественной отрасли давят на настроения инвесторов."
+    },
+    "name_i18n": {
+     "he": "EIS – קרן סל של שוק המניות הישראלי",
+     "en": "EIS – MSCI Israel ETF",
+     "ar": "EIS - صندوق الاستثمار للأسهم الإسرائيلية",
+     "ru": "EIS — биржевой фонд акций Израиля"
+    },
+    "price_at_alert": 109.91
+   },
+   {
+    "ticker": "ESLT.TA",
+    "direction": "down",
+    "t0": 1796073979,
+    "reason": "לחצים פיננסיים בתעשייה הביטחונית המקומית משפיעים על חברות הביטחון הישראליות.",
+    "reason_i18n": {
+     "he": "לחצים פיננסיים בתעשייה הביטחונית המקומית משפיעים על חברות הביטחון הישראליות.",
+     "en": "Financial pressures in the local defense sector impact Israeli defense firms.",
+     "ar": "الضغوط المالية في قطاع الدفاع المحلي تؤثر على شركات الدفاع الإسرائيلية.",
+     "ru": "Финансовое давление в местном оборонном секторе влияет на израильские оборонные компании."
+    },
+    "name_i18n": {
+     "he": "אלביט מערכות – חברת ביטחונית ישראלית",
+     "en": "Elbit Systems – Israeli defense company",
+     "ar": "إلبيط سيستمز - شركة دفاع إسرائيلية",
+     "ru": "Elbit Systems — израильская оборонная компания"
+    },
+    "price_at_alert": 231630.0
+   }
+  ],
+  "id": "8912574d4772"
+ },
+ {
+  "ts": 1796073979,
+  "time": "2026-11-30T21:26Z",
+  "title": "פנמה מצטרפת לארה\"ב וסעודיה בהתנגדות למס פחממי בינלאומי על ספנות",
+  "summary": "פנמה הודיעה על הצטרפותה לארה\"ב וסעודיה בהתנגדות להטלת מס פחמן גלובלי על תעשיית הספנות הימית.",
+  "kid": "מדינות מרכזיות כמו פנמה וארה\"ב מסרבות לשלם מס פחמן נוסף על ספינות משא, מה שעוזר לשמור על מחירי הובלה נמוכים יותר.",
+  "i18n": {
+   "title": {
+    "he": "פנמה מצטרפת לארה\"ב וסעודיה בהתנגדות למס פחממי בינלאומי על ספנות",
+    "en": "Panama joins US and Saudi Arabia in opposing global carbon levy on shipping",
+    "ar": "بنما تنضم إلى الولايات المتحدة والسعودية في معارضة فرض ضريبة كربون عالمية على الشحن",
+    "ru": "Панама присоединилась к США и Саудовской Аравии в противодействии глобальному углеродному налогу на судоходство"
+   },
+   "summary": {
+    "he": "פנמה הודיעה על הצטרפותה לארה\"ב וסעודיה בהתנגדות להטלת מס פחמן גלובלי על תעשיית הספנות הימית.",
+    "en": "Panama has joined the US and Saudi Arabia in opposing a proposed global carbon tax on the shipping industry.",
+    "ar": "انضمت بنما إلى الولايات المتحدة والسعودية في معارضة فرض ضريبة كربون عالمية مقترحة على قطاع الشحن.",
+    "ru": "Панама присоединилась к США и Саудовской Аравии, выступив против предложенного глобального углеродного налога на судоходную отрасль."
+   },
+   "kid": {
+    "he": "מדינות מרכזיות כמו פנמה וארה\"ב מסרבות לשלם מס פחמן נוסף על ספינות משא, מה שעוזר לשמור על מחירי הובלה נמוכים יותר.",
+    "en": "Key nations like Panama and the US are refusing an extra carbon tax on cargo ships, helping keep shipping costs lower.",
+    "ar": "ترفض دول رئيسية مثل بنما والولايات المتحدة فرض ضريبة كربون إضافية على سفن الشحن، مما يساعد في الحفاظ على تكاليف شحن أطنى.",
+    "ru": "Ключевые страны, такие как Панама и США, отказываются от дополнительного углеродного налога на грузовые суда, что помогает удерживать расходы на перевозки."
+   }
+  },
+  "category": "commodities",
+  "severity": 3,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYjhSck93MlI1ODJ5b0dXUU1xSktHUkJuOFh3cE9Qd2w4RkF0amRKVU9hRFF0Z0NXemFhTVQtR0pNMUVHUTFkMXNraGgyeTJYdUJySWRMaDZjR3RjQnhYYjI0WHRpSGs3a2NQTGNMSXc1cFNPUkQ0SjRybGk0VGxoQS1vSzZmLTRLZmtpdw?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "ZIM",
+    "direction": "up",
+    "t0": 1796073979,
+    "reason": "הימנעות ממסים חדשים על פליטות תמנע תוספת עלויות תפעוליות לחברות הספנות.",
+    "reason_i18n": {
+     "he": "הימנעות ממסים חדשים על פליטות תמנע תוספת עלויות תפעוליות לחברות הספנות.",
+     "en": "Avoiding new emissions taxes prevents additional operating costs for shipping lines.",
+     "ar": "تجنب ضرائب الانبعاثات الجديدة يمنع تكاليف تشغيل إضافية لخطوط الشحن.",
+     "ru": "Избежание новых налогов на выбросы предотвращает дополнительные операционные расходы судоходных линий."
+    },
+    "name_i18n": {
+     "he": "צים – חברת ספנות גלובלית",
+     "en": "ZIM Integrated Shipping – Global container shipping",
+     "ar": "زيم للشحن المتكامل - شركة شحن بحري عالمية",
+     "ru": "ZIM Integrated Shipping — глобальная контейнерная судоходная компания"
+    },
+    "price_at_alert": 29.53
+   },
+   {
+    "ticker": "FDX",
+    "direction": "up",
+    "t0": 1796073979,
+    "reason": "אי-הטלת מס פחמן בינלאומי מסייעת לשמור על עלויות שרשרת האספקה נמוכות יותר.",
+    "reason_i18n": {
+     "he": "אי-הטלת מס פחמן בינלאומי מסייעת לשמור על עלויות שרשרת האספקה נמוכות יותר.",
+     "en": "No global carbon tax helps keep supply chain and freight costs lower.",
+     "ar": "عدم فرض ضريبة كربون عالمية يساعد في الحفاظ على انخفاض تكاليف سلاسل الإمداد والشحن.",
+     "ru": "Отсутствие глобального углеродного налога помогает удерживать расходы на цепочки поставок на более низком уровне."
+    },
+    "name_i18n": {
+     "he": "פדקס – ענקית משלוחים ולוגיסטיקה",
+     "en": "FedEx – Delivery and logistics giant",
+     "ar": "فيديكس - عملاق الشحن والخدمات اللوجستية",
+     "ru": "FedEx — гигант в сфере доставки и логистики"
+    },
+    "price_at_alert": 316.04
+   }
+  ],
+  "id": "5d1483898753"
+ },
+ {
+  "ts": 1796073979,
+  "time": "2026-11-30T21:26Z",
+  "title": "חברות ספנות שוב בבית המשפט בגלל אגרות נמל סנטוס",
+  "summary": "ארגוני ספנות חזרו למאבק משפטי הנוגע לאגרות נמל בנמל סנטוס שבברזיל.",
+  "kid": "חברות ספנות נלחמות בבית המשפט נגד תשלום אגרות יקרות בנמל מרכזי בברזיל, כדי לחסוך בהוצאות.",
+  "i18n": {
+   "title": {
+    "he": "חברות ספנות שוב בבית המשפט בגלל אגרות נמל סנטוס",
+    "en": "Shipping groups back in court over Port of Santos ballast fee",
+    "ar": "مجموعات الشحن تعود إلى المحكمة بسبب رسوم ميناء سانتوس",
+    "ru": "Судоходные компании снова в суде из-за портовых сборов в Сантусе"
+   },
+   "summary": {
+    "he": "ארגוני ספנות חזרו למאבק משפטי הנוגע לאגרות נמל בנמל סנטוס שבברזיל.",
+    "en": "Shipping associations have returned to court over disputes concerning ballast and port fees at the Port of Santos in Brazil.",
+    "ar": "عادت اتحادات الشحن إلى النزاع القضائي بشأن رسوم الصابورة والموانئ في ميناء سانتوس بالبرازيل.",
+    "ru": "Судоходные ассоциации вернулись к судебным спорам по поводу портовых сборов в порту Сантус в Бразилии."
+   },
+   "kid": {
+    "he": "חברות ספנות נלחמות בבית המשפט נגד תשלום אגרות יקרות בנמל מרכזי בברזיל, כדי לחסוך בהוצאות.",
+    "en": "Shipping lines are fighting in court against expensive fees at a major Brazilian port to save on costs.",
+    "ar": "تخوض خطوط الشحن معركة قضائية ضد دفع رسوم مكلفة في ميناء رئيسي بالبرازيل لتوفير التكاليف.",
+    "ru": "Судоходные линии борются в суде против дорогостоящих сборов в крупном бразильском порту ради экономии затрат."
+   }
+  },
+  "category": "commodities",
+  "severity": 2,
+  "confidence": "low",
+  "sources": [
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSXBud1M3dTVxX2EzVC1ON0RvbXV1S0tCQ3NiWDNqdUJhUXU5U2w2eHJCd3hIN28zbDcxcE1oeUhJS0RWXzJveTc3c1pyLUxGNEVvU2M3ZXA5RGNUNUlTdWFFQnhXS0R2UjFNNm8yU0JqSHQyUEtYeFBBSjY1U0xnaktkMzZGdmx3MXMwZFVmWVVZWGt6X0VCQldpQQ?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "EWZ",
+    "direction": "up",
+    "t0": 1796073979,
+    "reason": "הוזלת או הסדרת עלויות נמלים עשויה לשפר את הסביבה העסקית בברזיל.",
+    "reason_i18n": {
+     "he": "הוזלת או הסדרת עלויות נמלים עשויה לשפר את הסביבה העסקית בברזיל.",
+     "en": "Lowering or regulating port costs can improve the business environment in Brazil.",
+     "ar": "تخفيض أو تنظيم تكاليف الموانئ يمكن أن يحسن بيئة الأعمال في البرازيل.",
+     "ru": "Снижение или регулирование портовых расходов может улучшить деловую среду в Бразилии."
+    },
+    "name_i18n": {
+     "he": "EWZ – קרן סל של שוק המניות הברזילאי",
+     "en": "EWZ – Brazil ETF",
+     "ar": "EWZ - صندوق الاستثمار للأسهم البرازيلية",
+     "ru": "EWZ — биржевой фонд акций Бразилии"
+    },
+    "price_at_alert": 33.27
+   },
+   {
+    "ticker": "BDRY",
+    "direction": "up",
+    "t0": 1796073979,
+    "reason": "הפחתת אגרות נמל לא צודקות חוסכת הוצאות תפעול לספינות מטען.",
+    "reason_i18n": {
+     "he": "הפחתת אגרות נמל לא צודקות חוסכת הוצאות תפעול לספינות מטען.",
+     "en": "Reducing unfair port fees saves operating expenses for cargo ships.",
+     "ar": "تقليل رسوم الموانئ غير العادلة يوفر نفقات التشغيل لسفن الشحن.",
+     "ru": "Снижение несправедливых портовых сборов экономит операционные расходы грузовых судов."
+    },
+    "name_i18n": {
+     "he": "BDRY – קרן סל של מחירי תובלה ימית",
+     "en": "BDRY – Dry Bulk Shipping ETF",
+     "ar": "BDRY - صندوق الشحن البحري للبضائع السائبة",
+     "ru": "BDRY — ETF на сухогрузные перевозки"
+    },
+    "price_at_alert": 13.01
+   }
+  ],
+  "id": "4964a76fd879"
  }
 ]
