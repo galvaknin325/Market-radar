@@ -1,288 +1,5 @@
 [
  {
-  "ts": 1795363492,
-  "time": "2026-11-22T16:04Z",
-  "title": "פיצוץ בספינה רוסית בלוב מחשש לתקיפת רחפן",
-  "summary": "פיצוץ אירע בספינה רוסית בנמל בבן גאזי שבלוב, וגורמים רשמיים חושדים כי מדובר בתקיפת רחפן.",
-  "kid": "ספינה רוסית התפוצצה בנמל בלוב, וכנראה נפגעה מרחפן מתפוצץ. אירועים צבאיים כאלה במפרץ ובלוב יכולים להשפיע על מחירי הנפט והביטחון בעולם.",
-  "i18n": {
-   "title": {
-    "he": "פיצוץ בספינה רוסית בלוב מחשש לתקיפת רחפן",
-    "en": "Explosion on Russian Ship in Libya Suspected Drone Attack",
-    "ar": "انفجار على سفينة روسية في ليبيا يشتبه بأنه هجوم بطائرة مسيرة",
-    "ru": "Взрыв на российском судне в Ливии из-за предполагаемой атаки дрона"
-   },
-   "summary": {
-    "he": "פיצוץ אירע בספינה רוסית בנמל בבן גאזי שבלוב, וגורמים רשמיים חושדים כי מדובר בתקיפת רחפן.",
-    "en": "An explosion occurred on a Russian ship at the port of Benghazi in Libya, with officials suspecting a drone attack.",
-    "ar": "وقع انفجار على متن سفينة روسية في ميناء بنغازي في ليبيا، ويشتبه المسؤولون في أنه هجوم بطائرة مسيرة.",
-    "ru": "На российском судне в порту Бенгази в Ливии произошел взрыв, официальные лица подозревают атаку беспилотника."
-   },
-   "kid": {
-    "he": "ספינה רוסית התפוצצה בנמל בלוב, וכנראה נפגעה מרחפן מתפוצץ. אירועים צבאיים כאלה במפרץ ובלוב יכולים להשפיע על מחירי הנפט והביטחון בעולם.",
-    "en": "A Russian ship exploded at a port in Libya, likely hit by a drone. Such military incidents can affect global oil prices and security.",
-    "ar": "انفجرت سفينة روسية في ميناء ليبي، وتضررت على الأرجح بسبب طائرة مسيرة. هذه الأحداث العسكرية يمكن أن تؤثر على أسعار النفط والأمن العالمي.",
-    "ru": "Российское судно взорвалось в ливийском порту, предположительно из-за удара дрона. Такие военные инциденты могут повлиять на мировые цены на нефть и безопасность."
-   }
-  },
-  "category": "geopolitics",
-  "severity": 6,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "BBC World",
-    "url": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRjNvckRDSFBPYzJxdnBDTHhlMWNpQWdGbXBydjlra1lzRnR4RjJZcVNnMzd5UElxRXVsek5yckZLaVB4V091QTRORW9jbXpPdjQyVmtOenFuY0FhNjRCUm1ja1pIdkdYckFTR2xpWk5IYnZ5REFUR29WbWZ2NERhT2JSUE1GbVFFc2RVR0NOUWFoOGNKMEI3M1pTZUt1eDREWEtDZjA4S0JJeDUyNEN3bVpmemNjanh6ZjE3UFlQQkd6enRzQjVQdlcwc2ZmRHBSclBvMC1Uc3U2eFp0TDBR?oc=5"
-   },
-   {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/22/second-ship-targeted-in-series-of-naval-drone-attacks-off-libyan-coast?traffic_source=rss"
-   },
-   {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/23/zelenskyy-says-ukraine-behind-attacks-on-russian-ships-near-libya?traffic_source=rss"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "USO",
-    "direction": "up",
-    "t0": 1795363492,
-    "reason": "חשש מפגיעה בנתיבי שיט ואספקת אנרגיה עקב מתיחות גיאופוליטית",
-    "reason_i18n": {
-     "he": "חשש מפגיעה בנתיבי שיט ואספקת אנרגיה עקב מתיחות גיאופוליטית",
-     "en": "Fears of shipping and energy supply disruptions due to geopolitical tensions",
-     "ar": "مخاوف من تعطل الملاحة وإمدادات الطاقة بسبب التوترات الجيوسياسية",
-     "ru": "Обоюасения по поводу нарушения судоходства и поставок энергии из-за геополитической напряженности"
-    },
-    "name_i18n": {
-     "he": "קרן סל על מחירי הנפט הגולמי",
-     "en": "United States Oil Fund - crude oil ETF",
-     "ar": "صندوق النفط الخام الأمريكي",
-     "ru": "Фонд сырой нефти США"
-    },
-    "price_at_alert": 139.63,
-    "entry_price": 136.52,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 135.47,
-    "exit_date": "2026-11-24",
-    "change_pct": -0.77,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": -0.01,
-    "edge_pct": -0.01,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "ZIM",
-    "direction": "up",
-    "t0": 1795369324,
-    "reason": "שיבושים בנתיבי שיبح עשויים להעלות את מחירי ההובלה הימית",
-    "reason_i18n": {
-     "he": "שיבושים בנתיבי שיبح עשויים להעלות את מחירי ההובלה הימית",
-     "en": "Disruptions in shipping lanes can boost freight rates",
-     "ar": "الاضطرابات في طرق الشحن قد ترفع أسعار الشحن البحري",
-     "ru": "Нарушения на морских путях могут повысить ставки фрахта"
-    },
-    "name_i18n": {
-     "he": "צים - חברת ספנות בינלאומית",
-     "en": "ZIM - international shipping company",
-     "ar": "צים - شركة الشحن البحري الدولية",
-     "ru": "ZIM - международная судоходная компания"
-    },
-    "price_at_alert": 29.32,
-    "entry_price": 29.58,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 30.485,
-    "exit_date": "2026-11-24",
-    "change_pct": 3.06,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 3.82,
-    "edge_pct": 3.82,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "TRV",
-    "direction": "down",
-    "t0": 1795386583,
-    "reason": "עלייה באירועי תקיפות ספינות מסחריות מרחיבה את הסיכונים לחברות ביטוח ימי.",
-    "reason_i18n": {
-     "he": "עלייה באירועי תקיפות ספינות מסחריות מרחיבה את הסיכונים לחברות ביטוח ימי.",
-     "en": "Rise in commercial vessel attacks increases risk exposure for marine insurers.",
-     "ar": "ارتفاع هجمات السفن التجارية يزيد من التعرض للمخاطر لشركات التأمين البحري.",
-     "ru": "Рост числа нападений на суда увеличивает риски для морских страховщиков."
-    },
-    "name_i18n": {
-     "he": "TRV - חברת הביטוח טרוולרס",
-     "en": "TRV – Travelers Companies",
-     "ar": "TRV - شركة ترافيلرز للتأمين",
-     "ru": "TRV — страховая компания Travelers"
-    },
-    "price_at_alert": 393.24,
-    "entry_price": 393.48,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 400.92,
-    "exit_date": "2026-11-24",
-    "change_pct": 1.89,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 2.65,
-    "edge_pct": -2.65,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "RTX",
-    "direction": "up",
-    "t0": 1795422900,
-    "reason": "עלייה בביקוש לטכנולוגיות הגנה נגד רחפנים",
-    "reason_i18n": {
-     "he": "עלייה בביקוש לטכנולוגיות הגנה נגד רחפנים",
-     "en": "Increased demand for anti-drone defense tech",
-     "ar": "زيادة الطلب على تقنيات الدفاع ضد الطائرات بدون طيار",
-     "ru": "Рост спроса на технологии защиты от дронов"
-    },
-    "name_i18n": {
-     "he": "ריית'און (טכנולוגיות ביטחוניות)",
-     "en": "RTX (Defense Tech)",
-     "ar": "شركة رايثيون",
-     "ru": "RTX (оборонные технологии)"
-    },
-    "price_at_alert": 190.17,
-    "entry_price": 193.0,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 195.39,
-    "exit_date": "2026-11-24",
-    "change_pct": 1.24,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 2.0,
-    "edge_pct": 2.0,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "BDRY",
-    "direction": "up",
-    "t0": 1795427931,
-    "reason": "התרחבות העימותים הימיים לאזורים כמו חופי לוב מעלה את סיכוני הספנות הבינלאומית.",
-    "reason_i18n": {
-     "he": "התרחבות העימותים הימיים לאזורים כמו חופי לוב מעלה את סיכוני הספנות הבינלאומית.",
-     "en": "The expansion of maritime conflicts to areas like Libyan waters elevates global shipping risks.",
-     "ar": "توسع الصراعات البحرية إلى مناطق مثل المياه الليبية يرفع مخاطر الشحن العالمي.",
-     "ru": "Расширение морских конфликтов на такие регионы, как ливийские воды, повышает риски судоходства."
-    },
-    "name_i18n": {
-     "he": "קרן סל על ספנות צובר",
-     "en": "Breakwave Dry Bulk Shipping ETF",
-     "ar": "صندوق شحن البضائع السائلة الجافة",
-     "ru": "ETF сухогрузного судоходства"
-    },
-    "price_at_alert": 12.12,
-    "entry_price": 12.55,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 12.84,
-    "exit_date": "2026-11-24",
-    "change_pct": 2.31,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 3.07,
-    "edge_pct": 3.07,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "XLE",
-    "direction": "up",
-    "t0": 1795427931,
-    "reason": "סיכונים ביטחוניים למיכליות נפט בנתיבים ימיים עשויים להשפיע על מחירי הנפט.",
-    "reason_i18n": {
-     "he": "סיכונים ביטחוניים למיכליות נפט בנתיבים ימיים עשויים להשפיע על מחירי הנפט.",
-     "en": "Security risks to oil tankers on maritime routes could impact oil prices.",
-     "ar": "التهديدات الأمنية لناقلات النفط في الطرق البحرية قد تؤثر على أسعار النفط.",
-     "ru": "Угрозы безопасности нефтяных танкеров на морских путях могут повлиять на цены на нефть."
-    },
-    "name_i18n": {
-     "he": "קרן סל סקטור האנרגיה",
-     "en": "Energy Sector ETF",
-     "ar": "صندوق قطاع الطاقة",
-     "ru": "ETF энергетического сектора"
-    },
-    "price_at_alert": 60.51,
-    "entry_price": 60.5,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 60.435,
-    "exit_date": "2026-11-24",
-    "change_pct": -0.11,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 0.66,
-    "edge_pct": 0.66,
-    "hit": true,
-    "hit_raw": false
-   }
-  ],
-  "id": "bd4c7fbd56db",
-  "updates": [
-   {
-    "ts": 1795369324,
-    "time": "2026-11-22T17:42Z",
-    "severity": 4,
-    "summary": "ספינה בדרכה לרוסיה נגררה לאחר שנפגעה מתקיפת רחפן בים הבלטי, כאשר כוחות ההגנה הפיניים מעריכים שאוקראינה עומדת מאחורי האירוע.",
-    "i18n": {
-     "he": "ספינה בדרכה לרוסיה נגררה לאחר שנפגעה מתקיפת רחפן בים הבלטי, כאשר כוחות ההגנה הפיניים מעריכים שאוקראינה עומדת מאחורי האירוע.",
-     "en": "A Russia-bound ship was towed after being hit in a drone attack, with Finnish defense forces attributing the strike likely to Ukraine.",
-     "ar": "تم سحب سفينة متجهة إلى روسيا بعد تعرضها لهجوم بطائرة مسيرة، حيث رجحت الدفاعات الفنلندية وقوف أوكرانيا وراء الحادث.",
-     "ru": "Судно, направлявшееся в Россию, было отбуксировано после удара беспилотника, при этом Финляндия считает, что за атакой стоит Украина."
-    }
-   },
-   {
-    "ts": 1795386583,
-    "time": "2026-11-22T22:29Z",
-    "severity": 4,
-    "summary": "דווח על תקיפה שנייה כנגד כלי שיט מסחרי הנושא דגל מלטה מול חופי בן גאזי שבלוב, במסגרת שורת מתקפות רחפנים ימיים.",
-    "i18n": {
-     "he": "דווח על תקיפה שנייה כנגד כלי שיט מסחרי הנושא דגל מלטה מול חופי בן גאזי שבלוב, במסגרת שורת מתקפות רחפנים ימיים.",
-     "en": "A second attack has been reported against a Maltese-flagged commercial vessel off the coast of Benghazi, Libya, amid naval drone incidents.",
-     "ar": "تم الإبلاغ عن هجوم ثانى ضد سفينة تجارية تحمل علم مالطا قبالة سواحل بنغازي في ليبيا، وسط حوادث مسيرات بحرية.",
-     "ru": "Сообщается о втором нападении на коммерческое судно под мальтийским флагом у берегов Бенгази в Ливии на фоне инцидентов с морскими дронами."
-    }
-   },
-   {
-    "ts": 1795422900,
-    "time": "2026-11-23T08:35Z",
-    "severity": 6,
-    "summary": "נשיא אוקראינה זלנסקי אישר כי אוקראינה עומדת מאחורי תקיפת רחפנים שהשמידה ספינת טילים רוסית בבסיס באפריקה.",
-    "i18n": {
-     "he": "נשיא אוקראינה זלנסקי אישר כי אוקראינה עומדת מאחורי תקיפת רחפנים שהשמידה ספינת טילים רוסית בבסיס באפריקה.",
-     "en": "Ukrainian President Zelenskyy confirmed that Ukraine was behind a drone attack that destroyed a Russian missile corvette at a base in Africa.",
-     "ar": "أكد الرئيس الأوكراني زيلينسكي أن أوكرانيا تقف وراء هجوم بطائرة بدون طيار دمر طراد صواريخ روسي في قاعدة بأفريقيا.",
-     "ru": "Президент Украины Зеленский подтвердил, что Украина стоит за атакой дронов, в результате которой был уничтожен российский ракетный корвет на базе в Африке."
-    }
-   },
-   {
-    "ts": 1795427931,
-    "time": "2026-11-23T09:58Z",
-    "severity": 5,
-    "summary": "נשיא אוקראינה וולודימיר זלנסקי הודה רשמית כי ארצו אחראית לתקיפה שהטביעה את הספינה הרוסית 'מרקור' ליד חופי לוב.",
-    "i18n": {
-     "he": "נשיא אוקראינה וולודימיר זלנסקי הודה רשמית כי ארצו אחראית לתקיפה שהטביעה את הספינה הרוסית 'מרקור' ליד חופי לוב.",
-     "en": "Ukrainian President Volodymyr Zelenskyy officially claimed responsibility for an attack that sank the Russian ship 'Merkury' near Libya.",
-     "ar": "أقر الرئيس الأUkrainian ولوديمير زيلينسكي رسمياً بأن بلاده مسؤولة عن الهجوم الذي أدى إلى غرق السفينة الروسية 'ميركوري' قرب ليبيا.",
-     "ru": "Президент Украины Владимир Зеленский официально взял на себя ответственность за атаку, в результате которой у берегов Ливии затонуло российское судно."
-    }
-   }
-  ],
-  "last_update": 1795427931,
-  "evaluated": true
- },
- {
   "ts": 1795369324,
   "time": "2026-11-22T17:42Z",
   "title": "השוק מתמקד בנתוני אינפלציה וצמיחה בארה\"ב השבוע",
@@ -1627,610 +1344,6 @@
    }
   ],
   "last_update": 1795431952,
-  "evaluated": true
- },
- {
-  "ts": 1795427931,
-  "time": "2026-11-23T09:58Z",
-  "title": "הודו והאיחוד האירופי קרובות לפריצת דרך בהסכם סחר הכולל שבבים",
-  "summary": "שר הולנדי ציין כי הסחר בין הודו לאיחוד האירופי מתקרב לפריצת דרך משמעותית, תוך התמקדות בשיתופי פעולה בתחום השבבים וחברת ASML.",
-  "kid": "הודו ואירופה קרובות להסכם מסחרי חדש בתחום השבבים הטכנולוגיים. זה יכול לעזור לחברות טכנולוגיה עולמיות כמו ASML.",
-  "i18n": {
-   "title": {
-    "he": "הודו והאיחוד האירופי קרובות לפריצת דרך בהסכם סחר הכולל שבבים",
-    "en": "India-EU Trade Deal Nears Breakthrough Involving ASML and Semiconductors",
-    "ar": "الهند والاتحاد الأوروبي يقتربان من انفراجة في اتفاق تجاري يهم أشباه الموصلات",
-    "ru": "Индия и ЕС близки к прорыву в торговом соглашении с участием ASML и полупроводников"
-   },
-   "summary": {
-    "he": "שר הולנדי ציין כי הסחר בין הודו לאיחוד האירופי מתקרב לפריצת דרך משמעותית, תוך התמקדות בשיתופי פעולה בתחום השבבים וחברת ASML.",
-    "en": "A Dutch minister noted that an India-EU trade deal is nearing a major breakthrough, highlighting cooperation on semiconductors and ASML.",
-    "ar": "أشار وزير هولندي إلى أن اتفاقية التجارة بين الهند والاتحاد الأوروبي تقترب من انفراجة كبرى، مع التركيز على أشباه الموصلات.",
-    "ru": "Нидерландский министр отметил, что торговое соглашение между Индией и ЕС близко к прорыву, уделяя особое внимание полупроводникам и ASML."
-   },
-   "kid": {
-    "he": "הודו ואירופה קרובות להסכם מסחרי חדש בתחום השבבים הטכנולוגיים. זה יכול לעזור לחברות טכנולוגיה עולמיות כמו ASML.",
-    "en": "India and Europe are close to a new trade deal in tech chips. This can help global tech companies like ASML.",
-    "ar": "الهند وأوروبا تقتربان من اتفاق تجاري جديد في قطاع رقائق التكنولوجيا. هذا قد يساعد شركات مثل ASML.",
-    "ru": "Индия и Европа близки к новому торговому соглашению по технологическим чипам. Это может помочь таким компаниям, как ASML."
-   }
-  },
-  "category": "trade",
-  "severity": 4,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUGQ2eGgxVFdmOTF2Vm16YWZwdFlXQU9VWjRCYUtpMUk5c2xZVUdGMFNNc2V6X3hKR2VVZnFROUhYb0dkMnJnZUUzZENybjZnNWFMeXZfVFAtYUFxMXhZSkFXZkZ3ZWpjYnF4WUVUR3dxT0ltOG5IV0NDbldEM2RFYUUxRFUzZlN0LUlpTkpIbDhPaWdVXzdZZjc0X2MxRXE0UXJoMDB6QlJBNTE5WUNDWjg5ZGtucjc3QTdPeGhnQlptbjk3TjhlcjVJQ1J1Smx5VWtuNG11OUNFSmgtZkw40gHkAUFVX3lxTE8zdUFET0UxMi1rdjhKaHRzM2wzaXlocGV2MzFwcVRfWHZ2WHF2MGZ0VDhtY1R2UmcydXBzcjl0OHg0SFBldXhzYjRDV3FHMWZXSmh6RE44Tk43VkIteGxFUHQwQ2MyOFVRZmtybXBCX2lISFZ3MzBXQ2Y4YXVwQlY5ejFtWWYxWHZ5b2d5dVd6Um1pZTVNbjJMNWlRWHlDUzNwOEJfTktjVzRZLTVOSTZ3TEV5RGYxZ1lfbElEZHB3dDFoblEtLUZxMmZZUkE0Mmg4YnBMYjZOUDJVdHFraTV0LXVHaw?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "ASML",
-    "direction": "up",
-    "t0": 1795427931,
-    "reason": "שיתופי פעולה סחר חדשים בתחום השבבים פותחים שווקים חדשים לציוד מתקדם.",
-    "reason_i18n": {
-     "he": "שיתופי פעולה סחר חדשים בתחום השבבים פותחים שווקים חדשים לציוד מתקדם.",
-     "en": "New semiconductor trade pacts open up fresh markets for advanced equipment.",
-     "ar": "اتفاقيات التجارة الجديدة لأشباه الموصلات تفتح أسواقاً جديدة للمعدات المتقدمة.",
-     "ru": "Новые торговые соглашения по полупроводникам открывают новые рынки для передового оборудования."
-    },
-    "name_i18n": {
-     "he": "אסמל - יצרנית ציוד שבבים",
-     "en": "ASML Holding NV",
-     "ar": "شركة ASML لمعدات الرقائق",
-     "ru": "ASML - производитель оборудования для чипов"
-    },
-    "price_at_alert": 1266.22,
-    "entry_price": 1405.63,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 1335.5,
-    "exit_date": "2026-11-24",
-    "change_pct": -4.99,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": -4.23,
-    "edge_pct": -4.23,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "SMH",
-    "direction": "up",
-    "t0": 1795427931,
-    "reason": "התרחבות הסחר העולמי בשבבים תומכת בסקטור טכנולוגי זה.",
-    "reason_i18n": {
-     "he": "התרחבות הסחר העולמי בשבבים תומכת בסקטור טכנולוגי זה.",
-     "en": "Global semiconductor trade expansion supports this tech sector.",
-     "ar": "توسع التجارة العالمية في أشباه الموصلات يدعم هذا القطاع التقني.",
-     "ru": "Расширение мировой торговли полупроводниками поддерживает этот техсектор."
-    },
-    "name_i18n": {
-     "he": "קרן סל על חברות השבבים",
-     "en": "VanEck Semiconductor ETF",
-     "ar": "صندوق قطاع أشباه الموصلات",
-     "ru": "ETF полупроводников"
-    },
-    "price_at_alert": 400.06,
-    "entry_price": 469.35,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 427.58,
-    "exit_date": "2026-11-24",
-    "change_pct": -8.9,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": -8.14,
-    "edge_pct": -8.14,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "c8b3cdc23d78",
-  "evaluated": true
- },
- {
-  "ts": 1795427931,
-  "time": "2026-11-23T09:58Z",
-  "title": "סין משלימה מכרז ענק לנוגדנים מונוקלונליים בהיקף של 34 מיליארד יואן",
-  "summary": "סין פרסמה את הודעת הרכש הלאומית הראשונה שלה לנוגדנים מונוקלונליים בשווי של 34 מיליארד יואן, המייצרת תחרות בין תרופות מקור לתרופות מקומיות.",
-  "kid": "סין מוציאה ע애ר ענק של מיליארדי דולרים על תרופות מיוחדות. זה משפיע על חברות תרופות בינלאומיות ומקומיות.",
-  "i18n": {
-   "title": {
-    "he": "סין משלימה מכרז ענק לנוגדנים מונוקלונליים בהיקף של 34 מיליארד יואן",
-    "en": "China Finalizes CNY 34 Billion Monoclonal Antibody Procurement",
-    "ar": "الصين تنهي مناقصة ضخمة للأجسام المضادة بقيمة 34 مليار يوان",
-    "ru": "Китай завершает крупный тендер на моноклональные антитела на сумму 34 млрд юаней"
-   },
-   "summary": {
-    "he": "סין פרסמה את הודעת הרכש הלאומית הראשונה שלה לנוגדנים מונוקלונליים בשווי של 34 מיליארד יואן, המייצרת תחרות בין תרופות מקור לתרופות מקומיות.",
-    "en": "China finalized its first national monoclonal antibody procurement notice worth CNY 34 billion, setting up a competition between originators and domestic drug makers.",
-    "ar": "أنهت الصين أول إشعار وطني لشراء الأجسام المضادة بقيمة 34 مليار يوان، مما يمهد المنافسة بين الشركات الأصلية والمحلية.",
-    "ru": "Китай финализировал первое национальное уведомление о закупке моноклональных антител на сумму 34 млрд юаней, создавая конкуренцию."
-   },
-   "kid": {
-    "he": "סין מוציאה ע애ר ענק של מיליארדי דולרים על תרופות מיוחדות. זה משפיע על חברות תרופות בינלאומיות ומקומיות.",
-    "en": "China is spending billions on special medicines. This impacts international and local drug companies.",
-    "ar": "تنفق الصين مليارات على أدوية خاصة. هذا يؤثر على شركات الأدوية الدولية والمحلية.",
-    "ru": "Китай тратит миллиарды на специальные лекарства. Это влияет на международные и местные фармкомпании."
-   }
-  },
-  "category": "contracts",
-  "severity": 4,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: big deals",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vT1hWY3lweGdhaVN1NllCR1JiWWhEZnE0LW5ZZXRKRTduR1hVTXByaGJ1OVdudjRRVjA5dEg1aWZQYUpMLTVfLVRaaUhhQ0xpclBJRUt2QWFQWV82MnVCTDZieWxfcGFJMGR3SE5vQTFEZEJfeHc?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "XLV",
-    "direction": "up",
-    "t0": 1795427931,
-    "reason": "השקות רכש ממשלתיות ענק בתרופות מתקדמות תומכות בביקושים העולמיים לביו-פארמה.",
-    "reason_i18n": {
-     "he": "השקות רכש ממשלתיות ענק בתרופות מתקדמות תומכות בביקושים העולמיים לביו-פארמה.",
-     "en": "Massive government procurement announcements in advanced drugs support global biopharma demand.",
-     "ar": "إعلانات الشراء الحكومي الضخمة للأدوية المتقدمة تدعم الطلب العالمي على الأدوية الحيوية.",
-     "ru": "Масштабные государственные закупки передовых лекарств поддерживают мировой спрос."
-    },
-    "name_i18n": {
-     "he": "קרן סל סקטור הבריאות האמריקאי",
-     "en": "Health Care Select Sector SPDR Fund",
-     "ar": "صندوق قطاع الرعاية الصحية",
-     "ru": "ETF сектора здравоохранения"
-    },
-    "price_at_alert": 177.24,
-    "entry_price": 177.25,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 184.765,
-    "exit_date": "2026-11-24",
-    "change_pct": 4.24,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 5.0,
-    "edge_pct": 5.0,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "ASHR",
-    "direction": "up",
-    "t0": 1795427931,
-    "reason": "תוכניות רכש מקומיות גדולות תומכות בחברות הפארמה והבריאות בסין.",
-    "reason_i18n": {
-     "he": "תוכניות רכש מקומיות גדולות תומכות בחברות הפארמה והבריאות בסין.",
-     "en": "Large domestic procurement programs support Chinese pharma and healthcare firms.",
-     "ar": "برامج الشراء المحلية الكبيرة تدعم شركات الأدوية والرعاية الصحية الصينية.",
-     "ru": "Крупные внутренние программы закупок поддерживают китайские фармацевтические компании."
-    },
-    "name_i18n": {
-     "he": "קרן סל על מניות סין A-Shares",
-     "en": "Xtrackers Harvest CSI 300 China A-Shares ETF",
-     "ar": "صندوق أسهم الصين أ",
-     "ru": "ETF акций Китая A-shares"
-    },
-    "price_at_alert": 29.22,
-    "entry_price": 30.11,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 29.68,
-    "exit_date": "2026-11-24",
-    "change_pct": -1.43,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": -0.66,
-    "edge_pct": -0.66,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "82e491672ecd",
-  "evaluated": true
- },
- {
-  "ts": 1795427931,
-  "time": "2026-11-23T09:58Z",
-  "title": "הודו מעניקה חבילת סיוע של 1.6 מיליארד דולר לנפאל שנפגעה מהשיטפונות",
-  "summary": "ראש ממשלת הודו הכריז על חבילת פיתוח וסיוע בסך 1.6 מיליארד דולר (כ-15,000 קרוֹר) עבור שיקום נפאל לאחר שיטפונות הרסניים.",
-  "kid": "הודו עוזרת לשכנתה נפאל במיליארדי דולרים כדי לשקם את מה שנהרס בשיטפונות. זה עשוי לעזור לחברות תשתיות ובנייה אזוריות.",
-  "i18n": {
-   "title": {
-    "he": "הודו מעניקה חבילת סיוע של 1.6 מיליארד דולר לנפאל שנפגעה מהשיטפונות",
-    "en": "India Announces $1.6 Billion Aid Package for Flood-Hit Nepal",
-    "ar": "الهند تعلن عن حزمة مساعدات بقية 1.6 مليار دولار لنيبال المتضررة من الفيضانات",
-    "ru": "Индия объявляет о пакете помощи в размере 1,6 млрд долларов пострадавшему от наводнений Непалу"
-   },
-   "summary": {
-    "he": "ראש ממשלת הודו הכריז על חבילת פיתוח וסיוע בסך 1.6 מיליארד דולר (כ-15,000 קרוֹר) עבור שיקום נפאל לאחר שיטפונות הרסניים.",
-    "en": "Indian PM announced a $1.6 billion (approx 15,000 crore) development and aid package to support post-flood reconstruction in Nepal.",
-    "ar": "أعلن رئيس وزراء الهند عن حزمة مساعدات وتنمية بقيمة 1.6 مليار دولار لدعم إعادة الإعمار في نيبال بعد الفيضانات المدمرة.",
-    "ru": "Премьер-министр Индии объявил о пакете помощи и развития на сумму 1,6 млрд долларов для поддержки восстановления Непала после разрушительных наводнений."
-   },
-   "kid": {
-    "he": "הודו עוזרת לשכנתה נפאל במיליארדי דולרים כדי לשקם את מה שנהרס בשיטפונות. זה עשוי לעזור לחברות תשתיות ובנייה אזוריות.",
-    "en": "India is giving billions to neighbor Nepal to rebuild after floods. This helps regional infrastructure and construction firms.",
-    "ar": "تساعد الهند جارتها نيبال بمليارات الدولارات لإعادة الإعمار بعد الفيضانات. وهذا يساعد شركات البنية التحتية.",
-    "ru": "Индия выделяет миллиарды соседнему Непалу на восстановление после наводнений. Это помогает региональным инфраструктурным компаниям."
-   }
-  },
-  "category": "climate",
-  "severity": 3,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbGF2dlhMOWU5eTJXa0VJTm9jS3ExZ2lnNDlsQlVDZ1ZadVh1b252aGVUaEVjdUJZNzZIdmJnSEFCNERfTTlQV09KLWNQTkV0NTZPNkJNRzV4dlJzUG1laXdNVHVPYmVuQkM3X2Z6TDdpQjYxSzZyYVpseHlsOGFMaXJaOEtqVi05OThIVFF3?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdVBXeXQ5Tkc2NWY5OGM2YnF6eGluSFJ1dkpyUURacjB2cWtES0wzNUhyZ29wbFNUZTlUY0RBUW1uTUZ6Q3lFSUVqc1ZNYTZMTERJRFJnakRZMlAyRE5iS09MUkxBSHRISzM1YWZORThCTTk0cGktWjRaVXh5emdYM1ZYc1pjTnZQVjNZX1RqSWtGUQ?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeUFscmZPaXdyVDR3eGZKRGF4OTI4SWtuc2xSUDEzalVKQ3JYcFk4empkUWRmU0hIX25mcnpMdmxTeS1ianVORDhleWZSeVpuOW1Ub1RSNm13X0o2cWRBVnI3cUZURVFTUU5EWjJ3SG5rbWVKUkZKb0xzQ1hMMThKcVhaZThxY1FxaTNUQk9BZVJ4YkVFc0puSk1sUlJhdFNT?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOXRHQ3YySXdlQnp2M3JZeW03cGtFUFlDdzVSM09wdEhrcVJnd3hFOXpfdzdpTGRSZE5NcWdUUEtBN0o3WHRPQ2RUTmVGSGV5ZlJIaFVoeGNNWkZuZkhpWi0yRHZwQWFWaDFEZGxhSVQ4VkxXcGN0NFFES0Vuc3FjWjZuNmxMMWY2U3Z0ZFdFYlg4QUhMeE5zOXlyNDhkUjJJaU5LQXJjVzMxU2NqSDY2djhyajVJWHVVek5WUGNKdEU3cG5NU1FrTGR5cUZUaVVqMkFkcVA1VG5ld9IB5wFBVV95cUxOSUhZd1Foa2pBLUdiWnpCa2xPMUhHWGl0bHJZS2VldGlQS24wcUJVOWdvNF9WYUwxR2hxLVJTOE01cFpZSHFPaUZnM2dEMGZhLThTU3NXRkl5a3lBNnYtdEx3dEpnMW1NLTc2QTMzcWVIcW5Zb3g5QjBLcno5X2dMLVN0ZjlwQU92SVgySGZ3NlY1Smxlemhya1g5eVlJSUxqa2U2TURKRmxaRVZZUjREYi1yOGlSd2FzVG5GaHRRenZ5YWpYUmk2OEdOZ29TdU5BazVFLVR3VXlHTjZHTkR2Q1dXczVNU3c?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTDE5TTZUN3pmN2ZvRlRxemd5cG9pMnc2Y3VfaU12MjUwVXk0VUtfeUhPUjg1WGJGZG43WDg3UE80d0ItV1JfaTJZWVU5M0VhdnQ1UFMzNVVHQS1lVTlkVmxucmRHZlBxTThGVVY3dVFYOTdqeDU4OWd4dF9TQ2dXRDhzWFhtSHVlLXpZaTF3SnhyRkxaQ2Y5TVJlbEFPa0Q1OC0tc1RZNXdKendqN1czUDNqUWtjUWNTSVE?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPOXJ0aVQ2ZnRJN1NhcFlkUHc5azdadUI1Q2VzeFdVSnBPQjViQXRTbkVibE00S3J3VG9ISjNzZnRSUzl5anRhN0EwMEk1SW9sZ3RGSEJfTGEzeXlVREdORW92d0w1SFpqZVFfRTF4MUxfcUxFNnMwS2hxZTZaVGZISDlsWFV6d3NlcGlUYWFKZnVQaERxeGg4YkdCYVNiZXM1UVJ5S2FKOUVTclR2REFqaTYyeERQMjB6d1lOQkFyQjgzdjBsU3VWbmE0VE1NQmdXSFZ3TkZQWnRybS1xaFYzTGdEalBobzdCYXppZzdxbmZyVHBaVUHSAfsBQVVfeXFMTzQ5TmdRNlNEbXZvOXB2cWhsODlDcVhERUxuaVZ3Yzc2VE9QUXp6dUt6a0lUY3FlcHNLTnJvVVMyWDVzUEhaYldvTHhma1NCM2p2Y3BTZXZJX1J3SkFydzNWTUI5OUJoNHhwbVVha1ZpYnJQYTZXT2pGVUVHMHBKRFQzX0U2ZUpSd0tsd2JITC1TQUlZSFJPbGkxSk13WTVRdzhIR2ZMMUFzbTFRVTYzU1R2ZTdlandiRC13MFNENFR0TWg2MVo1dzViLTdtbDhUei1oUXZaZUlPLW9HMnItTk5RbjBlSkJoX25TWkFOakhZeGxCYXItdWhIN0U?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "INDA",
-    "direction": "up",
-    "t0": 1795427931,
-    "reason": "מעורבות כלכלית ומדינית אזורית מרחיבה את השפעת החברות ההודיות.",
-    "reason_i18n": {
-     "he": "מעורבות כלכלית ומדינית אזורית מרחיבה את השפעת החברות ההודיות.",
-     "en": "Regional economic leadership and engagement expand Indian corporate influence.",
-     "ar": "القيادة الاقتصادية الإقليمية توسع نفوذ الشركات الهندية.",
-     "ru": "Региональное экономическое лидерство расширяет влияние индийских корпораций."
-    },
-    "name_i18n": {
-     "he": "קרן סל על שוק המניות בהודו",
-     "en": "MSCI India ETF",
-     "ar": "صندوق مؤشر الهند",
-     "ru": "ETF акций Индии"
-    },
-    "price_at_alert": 52.9,
-    "entry_price": 52.0,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 52.725,
-    "exit_date": "2026-11-24",
-    "change_pct": 1.39,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 2.16,
-    "edge_pct": 2.16,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "113b8a6ff74f",
-  "evaluated": true
- },
- {
-  "ts": 1795427931,
-  "time": "2026-11-23T09:58Z",
-  "title": "ענקיות קייטרינג שוקלות מעבר רישום לבורסה בארה\"ב כמכה נוספת לבריטניה",
-  "summary": "חברת קייטרינג גדולה הודיעה על כוונתה להעביר את רישום המניות שלה לארה\"ב, מהווה מכה נוספת לבורסה בלונדון על רקע גל עזיבות של חברות מהממלכה המאוחדת.",
-  "kid": "חברה בריטית גדולה עוברת להיסחר בארה\"ב במקום בלונדון. זה מראה שחברות רבות מעדיפות את שוק המניות האמריקאי.",
-  "i18n": {
-   "title": {
-    "he": "ענקיות קייטרינג שוקלות מעבר רישום לבורסה בארה\"ב כמכה נוספת לבריטניה",
-    "en": "Catering Giant to Switch Stock Market Listing to US in Blow to UK",
-    "ar": "عملاق تقديم الوجبات يعتزم نقل إدراج أسهمه إلى الولايات المتحدة في ضربة لبريطانيا",
-    "ru": "Крупный оператор общественного питания планирует перенести листинг акций в США"
-   },
-   "summary": {
-    "he": "חברת קייטרינג גדולה הודיעה על כוונתה להעביר את רישום המניות שלה לארה\"ב, מהווה מכה נוספת לבורסה בלונדון על רקע גל עזיבות של חברות מהממלכה המאוחדת.",
-    "en": "A major catering firm announced plans to shift its stock market listing to the US, marking another blow to the UK exchange amid a trend of corporate departures.",
-    "ar": "أعلنت شركة تقديم وجبات كبرى عن خطط لنقل إدراج أسهمها إلى الولايات المتحدة، مما يمثل ضربة أخرى لبورصة لندن وسط موجة مغادرة الشركات.",
-    "ru": "Крупная компания общественного питания объявила о планах перенести листинг своих акций в США, что стало очередным ударом по лондонской бирже."
-   },
-   "kid": {
-    "he": "חברה בריטית גדולה עוברת להיסחר בארה\"ב במקום בלונדון. זה מראה שחברות רבות מעדיפות את שוק המניות האמריקאי.",
-    "en": "A large British company is switching its stock listing to the US instead of London, showing firms prefer American stock markets.",
-    "ar": "شركة بريطانية كبرى تنقل إدراج أسهمها إلى الولايات المتحدة بدلاً من لندن، مما يوضح تفضيل الشركات للأسواق الأمريكية.",
-    "ru": "Крупная британская компания переносит листинг акций в США вместо Лондона, что показывает предпочтение американских рынков."
-   }
-  },
-  "category": "policy",
-  "severity": 3,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/ckz74098jq5po?at_medium=RSS&at_campaign=rss"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "EWU",
-    "direction": "down",
-    "t0": 1795427931,
-    "reason": "בריחת חברות בולטות מהבורסה בלונדון מחלישה את האטרקטיביות של השוק הבריטי.",
-    "reason_i18n": {
-     "he": "בריחת חברות בולטות מהבורסה בלונדון מחלישה את האטרקטיביות של השוק הבריטי.",
-     "en": "The departure of prominent firms from London weakens the UK market's appeal.",
-     "ar": "مغادرة الشركات البارزة لبورصة لندن يضعف جاذبية السوق البريطاني.",
-     "ru": "Уход видных компаний из Лондона ослабляет привлекательность британского рынка."
-    },
-    "name_i18n": {
-     "he": "קרן סל על מניות בריטניה",
-     "en": "iShares UK ETF",
-     "ar": "صندوق مؤشر بريطانيا",
-     "ru": "ETF акций Великобритании"
-    },
-    "price_at_alert": 44.74,
-    "entry_price": 45.38,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 45.88,
-    "exit_date": "2026-11-24",
-    "change_pct": 1.1,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 1.87,
-    "edge_pct": -1.87,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "SPY",
-    "direction": "up",
-    "t0": 1795427931,
-    "reason": "מעבר רישום של חברות זרות לבורסות בארה\"ב תומך בפעילות בשוק ההון האמריקאי.",
-    "reason_i18n": {
-     "he": "מעבר רישום של חברות זרות לבורסות בארה\"ב תומך בפעילות בשוק ההון האמריקאי.",
-     "en": "Foreign firms shifting listings to US exchanges supports American capital markets.",
-     "ar": "تحول الشركات الأجنبية للإدراج في البورصات الأمريكية يدعم أسواق المال الأمريكية.",
-     "ru": "Перенос листинга иностранных компаний на биржи США поддерживает американские рынки капитала."
-    },
-    "name_i18n": {
-     "he": "קרן סל S&P 500",
-     "en": "SPDR S&P 500 ETF Trust",
-     "ar": "صندوق مؤشر S&P 500",
-     "ru": "ETF S&P 500"
-    },
-    "price_at_alert": 689.81,
-    "entry_price": 724.32,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 718.79,
-    "exit_date": "2026-11-24",
-    "change_pct": -0.76,
-    "bench": null,
-    "bench_change_pct": 0.0,
-    "excess_pct": -0.76,
-    "edge_pct": -0.76,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "69654d7cb4db",
-  "evaluated": true
- },
- {
-  "ts": 1795427931,
-  "time": "2026-11-23T09:58Z",
-  "title": "בעלי וואילדבריז מתפטר בעקבות סנקציות האיחוד האירופי על אוליגרכים רוסים",
-  "summary": "בעלי פלטפורמת המסחר האלקטרוני הרוסית וואילדבריז התפטר מתפקידו לאחר ששמו נכלל בחבילת הסנקציות החדשה של האיחוד האירופי נגד אוליגרכים.",
-  "kid": "בעלים של חנויות אינטרנט גדולות ברוסיה עזב את תפקידו בגלל סנקציות מאירופה. זה מראה את ההשפעה של לחץ כלכלי בינלאומי.",
-  "i18n": {
-   "title": {
-    "he": "בעלי וואילדבריז מתפטר בעקבות סנקציות האיחוד האירופי על אוליגרכים רוסים",
-    "en": "Wildberries Owner Steps Down After EU Sanctions Target Russian Oligarchs",
-    "ar": "مالك 'وايلدبيريز' يتنحي بعد استهداف الأوليغارشية الروسية بعقوبات الاتحاد الأوروبي",
-    "ru": "Владелец Wildberries уходит в отставку после санкций ЕС против российских олигархов"
-   },
-   "summary": {
-    "he": "בעלי פלטפורמת המסחר האלקטרוני הרוסית וואילדבריז התפטר מתפקידו לאחר ששמו נכלל בחבילת הסנקציות החדשה של האיחוד האירופי נגד אוליגרכים.",
-    "en": "The owner of Russian e-commerce platform Wildberries stepped down after being targeted by new EU sanctions against Russian oligarchs.",
-    "ar": "تنحي مالك منصة التجارة الإلكترونية الروسية 'وايلدبيريز' بعد استهدافه بعقوبات الاتحاد الأوروبي الجديدة ضد الأوليغارشية.",
-    "ru": "Владелец российской платформы электронной коммерции Wildberries ушел в отставку после того, как попал под новые санкции ЕС против олигархов."
-   },
-   "kid": {
-    "he": "בעלים של חנויות אינטרנט גדולות ברוסיה עזב את תפקידו בגלל סנקציות מאירופה. זה מראה את ההשפעה של לחץ כלכלי בינלאומי.",
-    "en": "The owner of a major Russian online retailer stepped down due to European sanctions, showing the impact of global economic pressure.",
-    "ar": "ترك مالك متجر إلكتروني روسي كبير منصبه بسبب العقوبات الأوروبية، مما يوضح تأثير الضغط الاقتصادي العالمي.",
-    "ru": "Владелец крупного российского интернет-ритейлера ушел с поста из-за европейских санкций, демонстрируя влияние глобального давления."
-   }
-  },
-  "category": "trade",
-  "severity": 3,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMUFiNl9ST3NCbm4tZ290cU11TzQ3dHJkVjNXWkhrZmdZYVExUHNYdVgxb0hFVTBwdW9yUFZZMVdqMGlVeVNDWm50NzlIZk9CZXhIQ1p3MlloLVBHOEpLbTg0cWh6VkdNbVF4NHp1ODBfalFOSXBfcjJpTVRURTJ6aDlsMEFaLXlhNE1EdzNENm1fQWp3OU5oaDlXX2R1UzBSeXo2MnFR?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "EEM",
-    "direction": "down",
-    "t0": 1795427931,
-    "reason": "החמרת סנקציות על גופים ובכירים רוסים ממשיכה להעיב על השווקים הפיננסיים והמסחריים במזרח אירופה.",
-    "reason_i18n": {
-     "he": "החמרת סנקציות על גופים ובכירים רוסים ממשיכה להעיב על השווקים הפיננסיים והמסחריים במזרח אירופה.",
-     "en": "Tighter sanctions on Russian entities and figures continue to weigh on Eastern European markets.",
-     "ar": "تشديد العقوبات على الكيانات والشخصيات الروسية يلقي بظلاله על الأسواق في أوروبا الشرقية.",
-     "ru": "Ужесточение санкций против российских лиц продолжает оказывать давление на рынки."
-    },
-    "name_i18n": {
-     "he": "קרן סל על שווקים מתעוררים",
-     "en": "iShares MSCI Emerging Markets ETF",
-     "ar": "صندوق الأسواق الناشئة",
-     "ru": "ETF развивающихся рынков"
-    },
-    "price_at_alert": 53.84,
-    "entry_price": 58.81,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 56.71,
-    "exit_date": "2026-11-24",
-    "change_pct": -3.57,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": -2.81,
-    "edge_pct": 2.81,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "0f34ddb90219",
-  "evaluated": true
- },
- {
-  "ts": 1795427931,
-  "time": "2026-11-23T09:58Z",
-  "title": "לחימה ליד מוקד התפרצות האבולה ברפובליקה הדמוקרטית של קונגו משבשת את פעילות הסיוע",
-  "summary": "ארגון הבריאות העולמי אזהר כי הלחימה המתמשכת בקרבת אזור התפרצות האבולה ברפובליקה הדמוקרטית של קונגו פוגעת קשות במאמצי הבלימה והטיפול.",
-  "kid": "קרבות באזור שבו יש מחלת אבולה בקונגו מפריעים לרופאים לעזור לחולים. זה מעלה חשש מהתפשטות המחלה.",
-  "i18n": {
-   "title": {
-    "he": "לחימה ליד מוקד התפרצות האבולה ברפובליקה הדמוקרטית של קונגו משבשת את פעילות הסיוע",
-    "en": "Fighting Near DRC Ebola Outbreak Area Disrupts Response Efforts",
-    "ar": "القتال قرب منطقة تفشي إيبولا في الكونغو الديمقراطية يعطل جهود الاستجابة",
-    "ru": "Боевые действия вблизи зоны вспышки лихорадки Эбола в ДРК срывают ответные меры"
-   },
-   "summary": {
-    "he": "ארגון הבריאות העולמי אזהר כי הלחימה המתמשכת בקרבת אזור התפרצות האבולה ברפובליקה הדמוקרטית של קונגו פוגעת קשות במאמצי הבלימה והטיפול.",
-    "en": "The World Health Organization warned that ongoing fighting near the Ebola outbreak zone in the DRC is severely disrupting containment and response efforts.",
-    "ar": "حذرت منظمة الصحة العالمية من أن القتال المستمر قرب منطقة تفشي إيبولا في الكونغو الديمقراطية يعطل بشدة جهود الاحتواء.",
-    "ru": "Всемирная организация здравоохранения предупредила, что продолжающиеся боевые действия вблизи зоны вспышки Эбола в ДРК серьезно срывают усилия по ее сдерживанию."
-   },
-   "kid": {
-    "he": "קרבות באזור שבו יש מחלת אבולה בקונגו מפריעים לרופאים לעזור לחולים. זה מעלה חשש מהתפשטות המחלה.",
-    "en": "Fighting in an Ebola-hit area of Congo is disrupting medical help, raising fears of disease spread.",
-    "ar": "القتال في منطقة متضررة من إيبولا في الكونغو يعطل المساعدة الطبية، مما يثير مخاوف من انتشار المرض.",
-    "ru": "Боевые действия в зоне вспышки Эбола в Конго мешают медицинской помощи, вызывая опасения распространения болезни."
-   }
-  },
-  "category": "health",
-  "severity": 3,
-  "confidence": "low",
-  "sources": [
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQTlUdWJ6SW5vSncwOXNYSV9MaWdSOXFic0x2NTRtQ3ZuYWdiWWhMZWJYaFl1eUZZMXNEclZEcXBXYjQ5QkFjbDd6Sm9nUlphVHpkeE1IU2dBXy00RWJmU1JaYXVSUGtDWEdOenhFVWUxa0ZSeTEyalRINDdOeDNvdXNRblRsQVNQYU9CSW5fZWdLb3R6SURSYkgwalc5ZEwzSjU1aA?oc=5"
-   },
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HMnAzMW85TERRNmc4RHlMUy1kYzB4VmlLWVJZRG5ZSm1ZNWhUNmpSZmMzc25vcXRrUjJHdGYzTGpsMDBvb1RZcFNlMHNJd2kwS2JwUWVMekZtTVR3WVNtYnBhQ2pROWM?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "MRNA",
-    "direction": "up",
-    "t0": 1795427931,
-    "reason": "חששות מהתפשטות מגפות גלובליות וקשיי תגובה מעלים את המודעות לחיסונים וטכנולוגיות רפואיות.",
-    "reason_i18n": {
-     "he": "חששות מהתפשטות מגפות גלובליות וקשיי תגובה מעלים את המודעות לחיסונים וטכנולוגיות רפואיות.",
-     "en": "Fears of global outbreaks and response bottlenecks raise awareness for vaccines and medical tech.",
-     "ar": "مخاوف تفشي الأوبئة العالمية وعقبات الاستجابة ترفع الوعي باللقاحات والتكنولوجيا الطبية.",
-     "ru": "Опасения глобальных вспышек повышают интерес к вакцинам и медицинским технологиям."
-    },
-    "name_i18n": {
-     "he": "מודרנה - חברת ביוטכנולוגיה וחיסונים",
-     "en": "Moderna Inc",
-     "ar": "شركة مودرنا لللقاحات",
-     "ru": "Moderna - биотехнологическая компания"
-    },
-    "price_at_alert": 195.0,
-    "entry_price": 205.0,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 227.57,
-    "exit_date": "2026-11-24",
-    "change_pct": 11.01,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 11.77,
-    "edge_pct": 11.77,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "aca07a6df061",
-  "evaluated": true
- },
- {
-  "ts": 1795427931,
-  "time": "2026-11-23T09:58Z",
-  "title": "רכש דיגיטלי משנה את תחרות הלוגיסטיקה העולמית מעבר למחירי הובלה",
-  "summary": "מגזיני סחר וכלכלה מציינים כי מעבר לפתרונות רכש דיגיטליים בלוגיסטיקה משנה את אופן התחרות בענף, מתמקדות ביעילות ושרשרת אספקה חכמה ולא רק במחיר.",
-  "kid": "חברות משתמשות במערכות דיגיטליות מתקדמות כדי לנהל הובלות ומשלוחים. זה עוזר לחברות שילוח ולוגיסטיקה להיות יעילות יותר.",
-  "i18n": {
-   "title": {
-    "he": "רכש דיגיטלי משנה את תחרות הלוגיסטיקה העולמית מעבר למחירי הובלה",
-    "en": "Digital Procurement Transforms Global Logistics Competition Beyond Lowest Freight Rates",
-    "ar": "المشتريات الرقمية تحول المنافسة اللوجستية العالمية إلى ما بعد أدنى أسعار الشحن",
-    "ru": "Цифровые закупки меняют глобальную логистическую конкуренцию за рамки минимальных ставок фрахта"
-   },
-   "summary": {
-    "he": "מגזיני סחר וכלכלה מציינים כי מעבר לפתרונות רכש דיגיטליים בלוגיסטיקה משנה את אופן התחרות בענף, מתמקדות ביעילות ושרשרת אספקה חכמה ולא רק במחיר.",
-    "en": "Trade reports highlight that digital procurement solutions in logistics are reshaping industry competition by focusing on efficiency and smart supply chains rather than just price.",
-    "ar": "تشير تقارير تجارية إلى أن حلول الشراء الرقمي في الخدمات اللوجستية تعيد تشكيل المنافسة الصناعية بالتركيز على الكفاءة.",
-    "ru": "Торговые отчеты подчеркивают, что цифровые решения по закупкам в логистике меняют конкуренцию, фокусируясь на эффективности."
-   },
-   "kid": {
-    "he": "חברות משתמשות במערכות דיגיטליות מתקדמות כדי לנהל הובלות ומשלוחים. זה עוזר לחברות שילוח ולוגיסטיקה להיות יעילות יותר.",
-    "en": "Companies are using advanced digital systems to manage shipping and logistics, helping delivery firms become more efficient.",
-    "ar": "تستخدم الشركات أنظمة رقمية متقدمة لإدارة الشحن والخدمات اللوجستية لمساعدة شركات التوصيل.",
-    "ru": "Компании используют передовые цифровые системы для управления доставкой, повышая эффективность логистики."
-   }
-  },
-  "category": "contracts",
-  "severity": 2,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: big deals",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOTMzdV9aTG00RHRFSG92aTljc3B2TEhmMmYxcGw1UWdFamlEV0lWdTBIamhNalp5ZzVUdUtSTVhhWmY2aDRGRlhybGJLSUlZTEMwYnZVVHVuNmpfaXU1ZVFJLU9lV1dsXzZjbXExaXd5NjdkLUtxNFF5aXJrOWh6VkdUZ3dKY0VKN0ZzbVloaER4R25sZm5hZ0hPTV9vQkJ0ZHkyUlRpVEJCamJONk12Tl9rMDBCTF9CcFpkampSdw?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "FDX",
-    "direction": "up",
-    "t0": 1795427931,
-    "reason": "אימוץ טכנולוגיות רכש ולוגיסטיקה דיגיטליות משפר את שולי הרווח ויעילות התפעול.",
-    "reason_i18n": {
-     "he": "אימוץ טכנולוגיות רכש ולוגיסטיקה דיגיטליות משפר את שולי הרווח ויעילות התפעול.",
-     "en": "Adopting digital procurement and logistics tech improves margins and operational efficiency.",
-     "ar": "تبني تقنيات الشراء واللوجستيات الرقمية يحسن هوامش الربح والكفاءة التشغيلية.",
-     "ru": "Внедрение цифровых технологий закупок улучшает маржу и операционную эффективность."
-    },
-    "name_i18n": {
-     "he": "פדקס - חברת שילוח בינלאומית",
-     "en": "FedEx Corporation",
-     "ar": "شركةفيدكس للشحن",
-     "ru": "FedEx - международная служба доставки"
-    },
-    "price_at_alert": 303.99,
-    "entry_price": 310.2,
-    "entry_time": "2026-11-23T14:30+00:00",
-    "exit_price": 308.34,
-    "exit_date": "2026-11-24",
-    "change_pct": -0.6,
-    "bench": "SPY",
-    "bench_change_pct": -0.76,
-    "excess_pct": 0.16,
-    "edge_pct": 0.16,
-    "hit": true,
-    "hit_raw": false
-   }
-  ],
-  "id": "fab67c18b76f",
   "evaluated": true
  },
  {
@@ -31581,14 +30694,6 @@
   "sources": [
    {
     "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNODNNX2hxbHU2TWpRRUo2YjdpeDlYbHQ2X0poOTl6a1c0ZmFzSjR6SGxtdi1fLVYwSlMtM0YxelBYSU90SVFSTkJ1WmdaaUZtemxRUlluOEMwQTFlUURneGVUOFVtOXBtbGFlLVp6RWtJYUhIQmNzZVNvZXNKaTdYbDZOSjYxaFdkUGo2RHFsWGZaZGp3X2hBSlptUkRrVjJKOWp4N1B1RnVwXzk3QVh0NVBraXVXZ1p3bkZpRy1qN0VfeDNyS1pzbjdCLXEtUzhxTmZj?oc=5"
-   },
-   {
-    "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbU80aHhWNm1oNmhjT2VYUGQ5LVNkdXNwQUxIb203c1BLSEdLWGRxVFBRWWpBRm1qV1RrS3h6YW9JU3hIMG9qWGl1cFM3SFBNdnpfWkxFS3F3UFZSNmgwOFRQMk9WSU1KZXM4aHFhdEFDcWdDbElZLWtoR3dZR1BGR3pWanI0eXNDZmFtb3hTU0lURFNXeTN1Snl4Y09mSWxST3VlbmR0MGh0VmRQUUhQd2N0TWxjZw?oc=5"
-   },
-   {
-    "name": "Google News: commodities",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5dTZSN1BYM1NiZ0pVM010Yzh3NUxwd3p6cGtBVk9kUGpKTm5udl9WSzFvMlZJZ3AyMmlCbHcwZnlWQ2Yta3I2aGQxZmdiMXhnNl92WVFZUktCbmJNX3FpMktpYzlmQ3RsLWI3WHk1WFlGZTV5eFJRQjFxdjk?oc=5"
    },
    {
@@ -31602,6 +30707,14 @@
    {
     "name": "Google News: commodities",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTW9IeDZIZXhoWlM3bHpWX3hIbUNsY1Z1YmpnRGd4Q2xtcHdjOXdfZFQ1LWtOSHVOWUdJNTd2c1lhV2hXTGs5V2h0SjQ1eV9GLVkzSjVZVXNzbkdnNTlkVC1sZ25JUGNQQmV6ZVMwTDRFUjB5RTBvVXFtNnJkSEJvUWItU283RzNGQk9CSXc3dVRocUpHYzhnZXlFaE1TYTJQMFVmcmRLaDZKOUs5ZUdVY2VTaUl3bFJEN0d0MjhnYTJ2Vl9Xei1kZEU1WE5fTkkycklKWDJHQTJsMVlMR3Nz?oc=5"
+   },
+   {
+    "name": "CNBC World",
+    "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
+   },
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONEJHRTVqMDFVcnJ3dFVfbW5EN2l0aWtaZ2lrTktEVGhPSVkteEt1UFo1LVZQUXVSMExtczFaMW1mQ2E3dl9WQWh0MjdiMWloTU45SVFXa0hJall2ekc1cHF6ZzhZYzBZTDlWSXhCeHZKTDZCbXVJWVJzVmFIcndESWt6RURwR1RDS3B5SWlpVy1ncjR2Z0NFdTVMNFFKZnVabGlOcEZYRFdNcEEtVlBtRUgwSkpvcW1JVTh0bDRn0gHLAUFVX3lxTE9KWHdUTlA5RmhaOEhXNWsyS3pVQTFmYVMzOUJtTzdlc0Y4bnpOM2oydV9lQmJ1cmhYRURZbFFnVld1UVhHV2hwWS1abFRFRXhCNHlIX3hNYnRnbFg0ODlTUTRrYzFQMUdZZURseW5FSDZVcEt4T1RCdnRYeXZncURMWXRQM0JFTWhDWDVEVHFncTVUUjJqanl4U0lwQndkdWFwdy1JdmwxNmk0VjhWVHlVdkxIQVpuNFQ2VjZYdXlHMi1oeWNRVkJfelVV?oc=5"
    }
   ],
   "impacts": [
@@ -31736,9 +30849,21 @@
      "ar": "حذرت دول رئيسية في أوبك+ من احتمال حدوث اضطرابات في الإمدادات وتركت أهداف إنتاج 2027 مرنة وسط الشكوك الجيوسياسية المستمرة.",
      "ru": "Ключевые производители нефти ОПЕК+ предупредили о возможных сбоях поставок и оставили цели по добыче на 2027 год гибкими на фоне геополитической неопределенности."
     }
+   },
+   {
+    "ts": 1796032837,
+    "time": "2026-11-30T10:00Z",
+    "severity": 6,
+    "summary": "מחירי הנפט צפויים לרשום את הירידה החודשית הראשונה מאז יוני, על רקע חילוקי דעות בתוך אופ\"פ פלוס לגבי מכסות הייצור.",
+    "i18n": {
+     "he": "מחירי הנפט צפויים לרשום את הירידה החודשית הראשונה מאז יוני, על רקע חילוקי דעות בתוך אופ\"פ פלוס לגבי מכסות הייצור.",
+     "en": "Oil prices are on track for their first monthly decline since June, amid rifts within OPEC+ regarding production quotas.",
+     "ar": "من المتوقع أن تسجل أسعار النفط أول انخفاض شهري لها منذ يونيو، وسط خلافات داخل أوبك بلس بشأن حصص الإنتاج.",
+     "ru": "Цены на нефть готовятся к первому месячному снижению с июня на фоне разногласий внутри ОПЕК+ по поводу квот на добычу."
+    }
    }
   ],
-  "last_update": 1796016764
+  "last_update": 1796032837
  },
  {
   "ts": 1795966155,
@@ -34221,27 +33346,27 @@
   "sources": [
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVW51SHlhWGpSNXlmeUtsQldscGlIbWdLMV8tdm9LVmszczJjQmJQeTdPTVo1dDNJV1Q1WVBIWmhVLXkzQVVWMHZVbjlQWVJtaVJxcjVjNXVRQzNXeVZzTzJnbmY0MElsSk9XUmRJT21LVUFzNWxWMVZNOXNfNjczM3pUOVRrRDlnbHlIbnI1Z1RDX3RFZzRXQlRkcFZVTmZpQzJuVmN6RFlwaE1Edl9IeA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMXdrQkVXZW5WWG1NR21vTEJjWWwwSy05Y1BiNEp2YzRIdm5nSXRfS2pCYzZ5TWtrZnUyYjVSY1BtWE50WUFCa3psOXhnZjMzbW11WmVFYkREVVBWWklHWkowbjNBdEVrbmNpQkpBSjFUNFkyek1SN0F2VHVrQS1mNDh0VTFDWlFiY0h5NlBmUjdVTUptYjRrNEdHeTJYaGlOcHBtSy1R?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNeTdFNWpOTndnZEtaTmRTb2NrRG1xamwzR20zT25Pb3ZJVmNhMzhXQWRYbG9Hd3FGSV9VOG9TUUpCSGExNmowOXE1U1VJRTdUNko5YjdQTk8xUjdzMS1lc2NSdHVveVZkVWlmOS1jZHZiN2YwQ2lSY2Nocjl3S1ZlUExQTkZXN2pnZWpkSkIyb2NCVWN4SGhGbmVHR1YxYTgxSkZBdTByOHlmYzl6NjFTUGlmdTJDdXpaSU1yOW9FLVE1OURJN2Mwal9vdUkyVi02MXllUkZ1dmEzeHVQWFJ2Y2cxNW9IQTBZeDNBNjF6S1hqT1BqbG1PdzVUOFdIc0lqa1FiTHJBSFU?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLWRlR0NBaEZLQnd2U2JNOTZYblFfWS13STNFdHZaRGFEdXhwVVpSamxNemlaa04wVHhudUFJeXlMamw2and0bHhpbktYTzNXUHhWTnFrVklraTdTemdXX1hlaEk1a2t5MXJtRnZmZm9XSGFlMVItYVdrc3p4bkh3Rmp3?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ1h2ZFFITUhMOE1PTVJweGpneXRFUm5qaVlPTzhHR1ZfbGhmVHpYV2VGdjdlN2JGVU1UZGc2ZzNLekx5Uy00b29VM0Q3RWl6SWkwaXlwU2ZQWHNlRnRqVzl6amdQQTJRNV82cXNMeHk2X195UlR5V2xRNy0yNm04cmRWbTZ0Vi1qNnfSAYgBQVVfeXFMUDVUc0ZxdTE2VmVoeEEtV3pUVVg2S1pmVnExeDA1dUdOUjQtMHlkQm5ISXQxMmZmQ2NhUE84cjl4NlRmM0JvbUVwZUZFTXE5Qmo4M3d5T3dYM2NnWHczc2tKLTFZVk9WakxxeHpCYm1ESWJOYlFtel9NNFFzam53TjZweUx5TDctQw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMFAxQzh3WE8tUFphY1RlUGZROHZnMEdqWF83cmp4YVRpZENpUFY4Z3NrMWtqU0doek8yQzhta3A5ZzEyYWwzSzl0ZWh6b1EyWWlGSndkeThFVVhLSUdZVXB5YTg3cXdNTGFMYU9LN1o4dWlnSnppNkpySVZTSjNhc3ZSTWhXSG56ZjVram5xOUZiZmJuLXJoTjlfbVVSNU9fRHRDM1dXSTA4NGxpaEtxdlJkM2VvN1pLbVcxR3ZHbk42ellxOWczMl9KejA?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWlVwVzNoY25mdnVtd0dKUmt1U2Z0WGRpMjdNYjdhaml6WnJDMWxrSzIxV0lRUVgzS0NvVVpiVGdybG9aTEFIenZrMUU5OU0xM3R5WmV5clNWZ3d3Q0V4WW9KUXQ1YXJPN0x5WC00dTJRVVNzajE4NmFRdDBxczhTSFE0ZUJkMEtaa2ZHZ0JLR0t2R2puXy1JVU4tc2ktU3JidER2M3V5R29vN2FMYmVOUnAtSHpmU1djcmc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMU5EN2d2MUQyNXhpUnpMbmQ0N0k2TTY5Z21OM05rS19QRHVTMnBjdm1rT3VnSkFzR2hfV3c0bkFBaEJreDNSOGUyRTFUY1VJaXluZldaX2tFZ25CVzZDcmdrX2dNdjQtV2pJSWRXYTg0VUZ3ODJabTRId3FZZTZMSEMwY1B0ZWt3WTljamhvQ08zVURwbTVpS1R6c3BRNnQ1NklYSllHOXBMeGYzc3R1QzZ3REQ?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTGZGc2RWQ2dYNUZRYWJkT3gwcy00R3phVnRfTGN3QURzSXlOUHhDOGVWc2hxOXVNZmxWQk9DanJhdkF3T25xT2N0cGxCQnpIdXdlT29SbUNxY3RkeF9PaEs2YjQ4WE9UR0xZSnJ4WEdGbERhWDhpUDBQaG42ODkyV2NyQUFLVElUZVNVQ1RuMGNkOF9fUTJYUWx5em8teWdWOEFuNHlhSHlfdWs5?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTU9nMnFLakhKVVNaR1ZBZ1Z3ODZQMzhSRlN2dlBNWGs2Q1prSWo1TmxTeXBmUTdTWXhhVldMc2RxSTlKTm12LW5BSjBoVnRXX1JyZFZ4TmhldGQ0RmlmOWI4Rk9ZaElIcVRBaVBQQTFYc1JnZEtKMUJQNzdXMFRERkIwTi03YnJSOEJETnRIYzZONG1HbW9OeklPb3A4RnhHekE?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ3IyVE9nUmxEbnBOSzEyNm9hRVlmcW5najNvVFZ6MzE5ZWhzY0ZIRUVwdHpjSEVfZ1dxM1ZheUNMMVU0U1AzZm5TY0VESEFLcVV2RDg5MS1aeUJZcnkzWG9vRXc0cnJnQWlkVGpId3J5TVBWeEo2a3NvMVA4ejBYS3dTZ2lZTzg1c1NDUXEweUprellQSy1TM1lISk5RSXRQbmdfdlJmTW9jQ0lPeHdzZmRVb0tGQzVOT29EY3EwLTNTOTA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc0lrRU5iMjVqQU82YkhqcG5DWDUzaXNMSTBBeWFpTEM2WU1NRG85YUwxLVVLSFZ0eWY5UTlGZXZfRFN6NlJoLW85TE5FM1I2Nlc4dm8wc2VuMkNEUkl2eXlRemtJdWU2bE54UFcwZmJiNGFrMFhSY2xWeGhqcHhGbDZOb29adzNYa3ZWRkF1UnoyamM0bDd6YmJhNXQ3R0JLa0lxRUxhXzVVck5fU3BScGRleWNBZGh1RllF?oc=5"
    }
   ],
   "impacts": [
@@ -34309,9 +33434,21 @@
      "ar": "زلزال بقوة 7.4-7.5 يضرب جزر ألوتيان في ألاسكا ويؤدي لتحذير قصير من تسونامي.",
      "ru": "Сильное землетрясение магнитудой 7.4-7.5 произошло у Алеутских островов на Аляске, вызвав краткосрочное предупреждение о цунами."
     }
+   },
+   {
+    "ts": 1796032837,
+    "time": "2026-11-30T10:00Z",
+    "severity": 4,
+    "summary": "רעידת אדמה בעוצמה 7.4-7.5 פקדה את אזור אלסקה, מה שהוביל להוצאת אזהרות צונאמי באזור האוקיינוס השקט. האזהרות הוסרו מאוחר יותר.",
+    "i18n": {
+     "he": "רעידת אדמה בעוצמה 7.4-7.5 פקדה את אזור אלסקה, מה שהוביל להוצאת אזהרות צונאמי באזור האוקיינוס השקט. האזהרות הוסרו מאוחר יותר.",
+     "en": "A 7.4-7.5 magnitude earthquake struck the Alaska region, triggering tsunami warnings across the Pacific. The warnings were subsequently lifted.",
+     "ar": "ضرب زلزال بقوة 7.4-7.5 درجة منطقة ألاسكا، مما أدى إلى إصدار تحذيرات من حدوث تسونامي عبر المحيط الهادئ. تم رفع التحذيرات لاحقاً.",
+     "ru": "Землетрясение магнитудой 7.4-7.5 произошло в районе Аляски, что вызвало предупреждения о цунами по всему Тихому океану. Позже предупреждения были сняты."
+    }
    }
   ],
-  "last_update": 1796021606
+  "last_update": 1796032837
  },
  {
   "ts": 1796011730,
@@ -34910,6 +34047,18 @@
    {
     "name": "Google News: geopolitics",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQWsyQ0pMd0lKSzRlU2tXVC1iczlXY0xLU2w1OFF4dTR5bWlzV1NCbEV0NGhVWU9DLVhrZnFpY0dnejA1eE5HTk1KMjBHU1Y3NU9aYnNIM1V6ellva3Jad015TVBwUURicmZpeVpmVkFMclRZSnl3d3l5NTRucm0zTGxjd0hMenQ0d0FDMjdlVDJsZmpRYXU5ZjZJMEdSNERsTmRjQjhFNThqZGZXeUtoNTR2Wm5KaVgtVHfSAcwBQVVfeXFMTXZhVC1SU2U0X0hTc3otTm9LY3RLZ0tPSGdxbjZRZU1rZzVVbThKME5tMF96U3VyTEpYTkIyRFFwSWJES05GaGpIS1F2TDc0UXRMNlVFaFJBVWtIZmU2TUJmTVIxZW1ad2RhY0VEM09sQTlLX0NRZnJQWGtGRFhPNGVIYUVGRHR3Vjd2NlFJbkVQR3BPa3hJVWd5aHZjZHRLd1VPZmZqQTZLOXlhSGJvSGM5ZXdxYjE0VXJseUdCb0xDd2NHbmRaVDdPeUVR?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNVVsMDVpUXR1b3VkVnc5XzViMjhwN0FXVmhqME0tTlRYdjZlVUdGT2RxQmk1WjdqWTAzZE5IaXBFUFk1WkdUX1RjWmVNNXFmWUUzZFUtcU1BR283cUJON0R3ZEpPM05odkpoNE1ZamxpaFN2c1RyMk9oM2Z0d3RiMWE3YnRZUQ?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQTBDSTBrRjJ4YmZFZHVWWHFLVHgxMmE3dExBUFo3YTM4by1pbHkwd25HOGFoQ2MtbkQyZXhUYXJ1WXg3MzdwUGZvaGdYNGJJaHVrMlpabS1mWkdlVTlyZndTelJtWG0tc1ZELTRWMkN6S25XZXkzaTluOUFOQnpnTkxfQnhpejJhMFRNU3pYTmpTNVkyWGZxRUluWW5HeHlYNm14RU14NHp6WlBlcXc?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZTVXZHlzQ2duN1VYa3lwclVlQ09tNllVOFdqMXUxY2VsNHI5ejlWQVI5NjV6SGgxTnlnWnY0NFN6V1VmVGZOVkxJVlpmSXZkQmhtQzNIa3N6ZV9UdlVzaDBCMThiZmFGQkduZEkxcUJXZTloWUtQZVlVMzVXd0VxUlpTNUUxS0JHLXlPSTNLLWxlakZOUzlKZTd1VGNxcVBpTTJhdU5KZmlxZ2tyU3BDM3BKaUNTOVRxeTlqbVZwd2hOZ9IB1AFBVV95cUxNc1JzOEZOVkFsYkxUYlBtdmZLRzNfSHg1Q2xBM2l1LXZUaGpYLXJSSldMNW9Xcld3Tm5QZjREWHlhdm14eGtVTEtyeFJkWUkzR19KVEVEeVYtcWlJNF9QemFvc1I3ekRLM1l6cW5qQ1VWUk5tZzE1dGhDNEhzNE5OdVNVZTFxMnE5clBGOE5nWVNZNXkxTTh1YVdiRXh3dEtDOUN5YnoyX05XTnRaTGQ5MFVreXo2a1Q5STdBRzJVcmpzanRPdVNYeEVQUTBCbllwbHlnbQ?oc=5"
    }
   ],
   "impacts": [
@@ -34950,9 +34099,43 @@
      "ru": "CRWD – компания кибербезопасности CrowdStrike"
     },
     "price_at_alert": 217.2
+   },
+   {
+    "ticker": "XLK",
+    "direction": "down",
+    "t0": 1796032837,
+    "reason": "חשש משיבושים בשרשרת האספקה של בינה מלאכותית ועלויות אבטחה.",
+    "reason_i18n": {
+     "he": "חשש משיבושים בשרשרת האספקה של בינה מלאכותית ועלויות אבטחה.",
+     "en": "Concerns over AI supply chain disruptions and security costs.",
+     "ar": "مخاوف بشأن اضطرابات سلسلة توريد الذكاء الاصطناعي وتكاليف الأمن.",
+     "ru": "Опасения по поводу сбоев в цепочке поставок ИИ и расходов на безопасность."
+    },
+    "name_i18n": {
+     "he": "מגזר הטכנולוגיה",
+     "en": "Technology sector",
+     "ar": "قطاع التكنولوجيا",
+     "ru": "Технологический сектор"
+    },
+    "price_at_alert": 160.15
    }
   ],
-  "id": "61f8c9555b5f"
+  "id": "61f8c9555b5f",
+  "updates": [
+   {
+    "ts": 1796032837,
+    "time": "2026-11-30T10:00Z",
+    "severity": 5,
+    "summary": "איראן פרסמה איומים בתקיפת מרכזי נתונים של בינה מלאכותית בבעלות אמריקאית במזרח התיכון. האיום מעלה חששות לגבי אבטחת תשתיות טכנולוגיות קריטיות באזור.",
+    "i18n": {
+     "he": "איראן פרסמה איומים בתקיפת מרכזי נתונים של בינה מלאכותית בבעלות אמריקאית במזרח התיכון. האיום מעלה חששות לגבי אבטחת תשתיות טכנולוגיות קריטיות באזור.",
+     "en": "Iran has issued threats to strike US-owned AI data centers in the Middle East. The threat raises concerns regarding the security of critical technology infrastructure in the region.",
+     "ar": "أصدرت إيران تهديدات بضرب مراكز بيانات الذكاء الاصطناعي المملوكة للولايات المتحدة في الشرق الأوسط. يثير التهديد مخاوف بشأن أمن البنية التحتية التكنولوجية الحيوية في المنطقة.",
+     "ru": "Иран выступил с угрозами нанести удары по принадлежащим США центрам обработки данных ИИ на Ближнем Востоке. Угроза вызывает опасения по поводу безопасности критически важной технологической инфраструктуры в регионе."
+    }
+   }
+  ],
+  "last_update": 1796032837
  },
  {
   "ts": 1796021606,
@@ -35096,5 +34279,184 @@
    }
   ],
   "id": "31e9731b76a4"
+ },
+ {
+  "ts": 1796032837,
+  "time": "2026-11-30T10:00Z",
+  "title": "ארה\"ב מחמירה את מגבלות השבבים על סין",
+  "summary": "ארה\"ב סגרה פרצה בייצוא שבבים לסין, מה שעלול להאט את פיתוח הבינה המלאכותית הסינית ולהגדיל את הפער הטכנולוגי בין המדינות עד 2027.",
+  "kid": "ארה\"ב מונעת מסין לקנות שבבים מתקדמים למחשבים. זה נעשה כדי להאט את היכולת של סין לבנות טכנולוגיות בינה מלאכותית חזקות.",
+  "i18n": {
+   "title": {
+    "he": "ארה\"ב מחמירה את מגבלות השבבים על סין",
+    "en": "US tightens chip restrictions on China",
+    "ar": "الولايات المتحدة تشدد قيود الرقائق على الصين",
+    "ru": "США ужесточают ограничения на чипы для Китая"
+   },
+   "summary": {
+    "he": "ארה\"ב סגרה פרצה בייצוא שבבים לסין, מה שעלול להאט את פיתוח הבינה המלאכותית הסינית ולהגדיל את הפער הטכנולוגי בין המדינות עד 2027.",
+    "en": "The US closed a loophole in chip exports to China, which could slow down Chinese AI development and widen the technological gap between the nations through 2027.",
+    "ar": "أغلقت الولايات المتحدة ثغرة في تصدير الرقائق إلى الصين، مما قد يؤدي إلى إبطاء تطوير الذكاء الاصطناعي الصيني وتوسيع الفجوة التكنولوجية بين الدولتين حتى عام 2027.",
+    "ru": "США закрыли лазейку в экспорте чипов в Китай, что может замедлить развитие китайского ИИ и увеличить технологический разрыв между странами до 2027 года."
+   },
+   "kid": {
+    "he": "ארה\"ב מונעת מסין לקנות שבבים מתקדמים למחשבים. זה נעשה כדי להאט את היכולת של סין לבנות טכנולוגיות בינה מלאכותית חזקות.",
+    "en": "The US is stopping China from buying advanced computer chips. This is done to slow down China's ability to build powerful AI technologies.",
+    "ar": "تمنع الولايات المتحدة الصين من شراء رقائق كمبيوتر متطورة. يتم ذلك لإبطاء قدرة الصين على بناء تقنيات ذكاء اصطناعي قوية.",
+    "ru": "США запрещают Китаю покупать передовые компьютерные чипы. Это делается для того, чтобы замедлить способность Китая создавать мощные технологии ИИ."
+   }
+  },
+  "category": "trade",
+  "severity": 7,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "CNBC World",
+    "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "NVDA",
+    "direction": "down",
+    "t0": 1796032837,
+    "reason": "אובדן הכנסות פוטנציאלי מהשוק הסיני.",
+    "reason_i18n": {
+     "he": "אובדן הכנסות פוטנציאלי מהשוק הסיני.",
+     "en": "Potential loss of revenue from the Chinese market.",
+     "ar": "خسارة محتملة في الإيرادات من السوق الصينية.",
+     "ru": "Потенциальная потеря выручки от китайского рынка."
+    },
+    "name_i18n": {
+     "he": "אנבידיה",
+     "en": "Nvidia",
+     "ar": "إنفيديا",
+     "ru": "Nvidia"
+    },
+    "price_at_alert": 150.49
+   },
+   {
+    "ticker": "SMH",
+    "direction": "down",
+    "t0": 1796032837,
+    "reason": "הגבלות סחר רחבות משפיעות על כל שרשרת האספקה.",
+    "reason_i18n": {
+     "he": "הגבלות סחר רחבות משפיעות על כל שרשרת האספקה.",
+     "en": "Broad trade restrictions affect the entire supply chain.",
+     "ar": "قيود تجارية واسعة تؤثر على سلسلة التوريد بأكملها.",
+     "ru": "Широкие торговые ограничения влияют на всю цепочку поставок."
+    },
+    "name_i18n": {
+     "he": "מדד מוליכים למחצה",
+     "en": "Semiconductor ETF",
+     "ar": "صندوق مؤشر أشباه الموصلات",
+     "ru": "ETF полупроводников"
+    },
+    "price_at_alert": 440.06
+   }
+  ],
+  "id": "1a95e271b2b5"
+ },
+ {
+  "ts": 1796032837,
+  "time": "2026-11-30T10:00Z",
+  "title": "ניצחון לימין בבחירות בספרד",
+  "summary": "מפלגת העם (PP) ניצחה בבחירות הכלליות בספרד ותקים ממשלה עם מפלגת הימין הקיצוני 'ווקס'. השינוי הפוליטי צפוי להוביל לביטול או שינוי של מסים על בנקים ומדיניות כלכלית שמרנית יותר.",
+  "kid": "ספרד בחרה ממשלה חדשה עם דעות ימניות. זה עשוי לשנות את הדרך שבה בנקים משלמים מסים, מה שיכול להשפיע על מחירי המניות של בנקים ספרדיים.",
+  "i18n": {
+   "title": {
+    "he": "ניצחון לימין בבחירות בספרד",
+    "en": "Right-wing victory in Spanish elections",
+    "ar": "فوز اليمين في الانتخابات الإسبانية",
+    "ru": "Победа правых на выборах в Испании"
+   },
+   "summary": {
+    "he": "מפלגת העם (PP) ניצחה בבחירות הכלליות בספרד ותקים ממשלה עם מפלגת הימין הקיצוני 'ווקס'. השינוי הפוליטי צפוי להוביל לביטול או שינוי של מסים על בנקים ומדיניות כלכלית שמרנית יותר.",
+    "en": "The People's Party (PP) won the Spanish general election and will form a government with the far-right Vox party. The political shift is expected to lead to the overhaul of bank levies and more conservative economic policies.",
+    "ar": "فاز حزب الشعب (PP) في الانتخابات العامة الإسبانية وسيشكل حكومة مع حزب فوكس اليميني المتطرف. من المتوقع أن يؤدي التحول السياسي إلى مراجعة الضرائب المصرفية وسياسات اقتصادية أكثر تحفظاً.",
+    "ru": "Народная партия (PP) победила на всеобщих выборах в Испании и сформирует правительство с ультраправой партией Vox. Ожидается, что политический сдвиг приведет к пересмотру банковских сборов и более консервативной экономической политике."
+   },
+   "kid": {
+    "he": "ספרד בחרה ממשלה חדשה עם דעות ימניות. זה עשוי לשנות את הדרך שבה בנקים משלמים מסים, מה שיכול להשפיע על מחירי המניות של בנקים ספרדיים.",
+    "en": "Spain elected a new government with right-leaning views. This might change how banks are taxed, which could affect the stock prices of Spanish banks.",
+    "ar": "انتخبت إسبانيا حكومة جديدة ذات توجهات يمينية. قد يغير هذا كيفية فرض الضرائب على البنوك، مما قد يؤثر على أسعار أسهم البنوك الإسبانية.",
+    "ru": "Испания выбрала новое правительство с правыми взглядами. Это может изменить налоги для банков, что может повлиять на цены акций испанских банков."
+   }
+  },
+  "category": "policy",
+  "severity": 6,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRHpWV0dJVGMyZExpdkR4Z2JCX1ZISHcyUDlyeldWU1Z2Wmptc2FLZFdLMFVhSHppbmhrQzBIRFF4U2VBUmJoMmZ1bnpXQlo1TGJtd0dMaDlrS3lXTExPTjVxUDB3QVZjdzd1OHQ3eFJUei1NUkFWdWtNRTg5cDhpOG5qVGo0V1lHdlppcVhNUmxfRjh4VTlmNFpyZzc0Qm5BZE5jUFB2cFFac2w1aEFmVGdfMDg?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSXh0ODhyMXZIdDRaenZEMy1FY3FVb1ZfMWNzbXlzNTd0RW1zQ1pKamxOMlRfQTQ5WnlCVXRCSEVyc0NnUzE4YVpHcmM2Vm96RU5jWXE3RURSdHFwSDBITHpkRXRZeU5xNFFlc3lCX3NDZGYtZ2tLZ3JZRjNpT0JMY1pacFhhS3BqR3BxbmREUFRLLUhfS1M0?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNVdqcW51RlRoQnVvX05QalloWFBnXzlVTy1MbDBVUG1KU3Y0VG9zRkt1alllMFFkZGxQcWo4UTI2RDF0ZnpSLWpHejZEZHo2X0QteDh6R2FwY2xMV0pSVXRzdVhoWnY4UzZna2pEMTFQd1RmdGFDcTFFWGdmQjI2dkRpdHBlOXV4UDBOZUhRT3FHNXpjMzdJTlhlZ3phNk80RHd5dU9fZ2JGYXo0UDZRV2I2UTVfV3BNVFlhVmdzcWlzaFZRYTA40gHOAUFVX3lxTE9OdWQxSGRmT29BVmNZN0d5dE1oUy1LdHlMTFVKX1hmb01XSXIyTmZ5SkJWRDFjQWU3cFI4aXNiZUN4VXRFa2VQZnJxTUlCLTZTNnVoMDRQV3NJd1V6Q0haUzR5U2NhV002SUc0YXU4UmF5RUx0UlVGbXdCWlhGd0FNdHJQdnQ2bjloYTViXzU4ZGxZV0t5ZVJTLXp0ZDNXMEZmTWt0ZGhpeEhGZXNpTmN4enIyUnB0UzdWOWZ0ZzJsR3NVdGRFNG5UT0NzMzVB?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZXlQaWtnQkx1Z0Y4SkREXzZGVlVoQjMzM3N2dzI2ZjBTSTBmVXVITzJQdDZfMmFuclFPbHJGX29LWFVhODZMel9sTzZQQ0lUanhNUXM3QkRzTTNxWXVmbGhxeVVEYTljbWNfNUJYaWpNWlNrQUF3ZlNRNmF5ZEZlUWVIeGl1b24xUDFZeDFMT0lHZjZlcVE?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGFfSnRBMGNKa3lQYm1Pal95UFBoUkVrYlpkZ0hEaDVNR2RVZ2N3QjEtVGlaM0UwZ3FlLWEtNWpMZFdhbzNqcW1VX29LRFZXU2ZNQU5PbDVjZ3ZKc0FTbzdwSVVpbTlMd3ItV1RGYnU2UTQ5bXJoWExPSXNSOWlJb0RlLXBfWWgyeUlkUFRVel9NTFZjeW9r?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR1NxR1IyN1hYNE11dzcwQjMyTUdUdFdpY2xRa201eTZfMUI3Tkh3RVlkSWp1c0J2U2JoQ1pVVEFpeW84ekRWVVFwSWR1VzE5UzNBdV9VMWh2RFJ3QmdiZUZMTWtieGNEb3BnQXBUZ0tHVXFYV192WjFMa2pGNFhZbmNOcGphQ2hjMV9HZU4zZFBlbVNua2xJM1JQSEZGRjJZMVE?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iOU5aVmx3X3hwRS1veHBRcUZVX2N4VnZTcjVkYVp3Q0xNeFdVT1QtOEhVVzczWEdvSGVoUmVfQjd5bnhCUDlNVnFXWU91M3lTUXoyODFhbklzaXRJd3hURmJVdmd3SXg2VEE4eWNtdFk?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQck9OWnYwZ3B4YW5jUDUwN1VkUWJ1UXJtN2NCWVZHSHk3b3I3NHB6VDhMWGxLNDNFT2tVTWVfWTc4NHpBWjRfb3pxWTh0X05NdFA2ZkNudEhQWHBuM1ViZ2YwcC1ZcFBsaGZwZm1YMWRla1ZPbTl3UjVLMEVFTkpEbkt3OF9HYnEzaTdlNmZrVTBwM1pHTzQxcnI2TDBWbU5zb0RQd1Q2ckE1QlJ6Y0FQdVRrd29GY1JWUlE?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSHhtSzNwcUZpN2h4NUlldVgyeVNIdDZnUnBCemJnNlN2c3k2QlIwWXJfNHBXSnFLYlQ2SkN3Y3JYV3YtVjdqUzIwNmFmU091cFNKN1E1dm9xMG1sM3llWnpoTVFiakd6VkpsOEdZc2lrMnNlZFM3ckdzQ3YwNV9qb0F4U1dIbGZNcGlOVjVVc0dEWUNpb3RGRVNSTmRLWjRwbVJuZ1NELTdBcUdhWEFSVjZHeDNheU14RmZZZVpjMWxDdHM?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMmtuSGR6c0xYcU4ydG5YN1gyWlRnUHZIWUVkWUF5dDZzLWRwbUhsbVhrbEZ3Z0dpMVV6SXNybUFpaWVlaks5TUUyS0w5UDN5THpsOUhYanVTTzRjSEpvQjQtVFhCMGNxZm9JUU0wMTJFWVFhVUdsZGhLaHJ5aGtNOGFweHVoU3FIU1JrZmU0YU9mb1BwQmJyczdvcw?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNS2JBQUI4VHREZ3VocmZIdXkzODBlY0FHM3VTTlkyV2lzX3F0dFpURjkzTmRLdVBBbDZJM3VGX05rUXNyQUtVMTMxSkRiblVxNUk4YWpCNlFMZ2NmU2tWaXJKTWtuTXEzN2hZN3FLN3lsXzFHaV9lUUxOUGR2V2FTNVVR?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd1NLVXdUMTJRZjA4eDNKVlRBNEEteElnREFwek9JM0Q4S2p4OXVFLURzcEg1NVFHRWYtb3dLZU0wRXYyT0Y5SDZ5OEc0bk1CUnUycGFsTUNVaWxPYkxpR1RwSFhFYmt4cWdibWhsSXdKNU4xU2I0MThkNlIzYzIwSWUtQlAtMVVXUXhrVndQd3JHckM2aWI2RQ?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "EWI",
+    "direction": "up",
+    "t0": 1796032837,
+    "reason": "ציפיות למדיניות פרו-עסקית והפחתת מסים על בנקים.",
+    "reason_i18n": {
+     "he": "ציפיות למדיניות פרו-עסקית והפחתת מסים על בנקים.",
+     "en": "Expectations of pro-business policies and reduced bank levies.",
+     "ar": "توقعات بسياسات مؤيدة للأعمال وتخفيض الضرائب على البنوك.",
+     "ru": "Ожидания про-бизнес политики и снижения банковских сборов."
+    },
+    "name_i18n": {
+     "he": "מדד מניות ספרד",
+     "en": "Spain ETF",
+     "ar": "صندوق مؤشر إسبانيا",
+     "ru": "ETF Испании"
+    },
+    "price_at_alert": 55.8
+   }
+  ],
+  "id": "1c3d9f909874"
  }
 ]
