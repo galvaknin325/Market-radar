@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T16:33Z",
+ "generated": "2026-12-01T18:29Z",
  "trade_size": 1000,
  "important": {
   "trades": 474,
@@ -717,11 +717,11 @@
   ]
  },
  "all": {
-  "trades": 1271,
+  "trades": 1272,
   "wins": 635,
   "hits": 630,
-  "pnl": 811.6,
-  "bench_pnl": -7914.0,
+  "pnl": 810.5,
+  "bench_pnl": -7900.7,
   "invested_per_trade": 1000,
   "best": {
    "date": "2026-11-05",
@@ -856,9 +856,33 @@
     "date": "2026-11-30",
     "equity": 811.6,
     "bench": -7914.0
+   },
+   {
+    "date": "2026-12-01",
+    "equity": 810.5,
+    "bench": -7900.7
    }
   ],
   "recent": [
+   {
+    "date": "2026-12-01",
+    "ticker": "ESLT.TA",
+    "dir": "up",
+    "severity": 4,
+    "cat": "contracts",
+    "id": "ab4f87035ca2",
+    "title": "יוון רוכשת פצצות SPICE וטילים מישראל; רומניה דנה בהרחבת שיתוף פעולה ביטחוני",
+    "title_i18n": {
+     "he": "יוון רוכשת פצצות SPICE וטילים מישראל; רומניה דנה בהרחבת שיתוף פעולה ביטחוני",
+     "en": "Greece Receives Israeli Munitions; Romania Discusses Defense Contracts",
+     "ar": "اليونان تتسلم ذخائر إسرائيلية ورومانيا تبحث عقود دفاعية",
+     "ru": "Греция получает израильские боеприпасы; Румыния обсуждает контракты"
+    },
+    "change_pct": -0.11,
+    "hit": false,
+    "pnl": -1.1,
+    "bench_pnl": 13.3
+   },
    {
     "date": "2026-11-30",
     "ticker": "ZIM",
@@ -1408,25 +1432,6 @@
     "change_pct": -0.26,
     "hit": false,
     "pnl": -2.6,
-    "bench_pnl": 8.6
-   },
-   {
-    "date": "2026-11-30",
-    "ticker": "RTX",
-    "dir": "down",
-    "severity": 6,
-    "cat": "contracts",
-    "id": "f6b22e99696f",
-    "title": "איום בקנסות על חוזי טילים של לוקהיד ו-RTX",
-    "title_i18n": {
-     "he": "איום בקנסות על חוזי טילים של לוקהיד ו-RTX",
-     "en": "Lockheed and RTX missile deals face billions in penalties",
-     "ar": "تهديد بفرض غرامات على صفقات صواريخ لوكهيد وRTX",
-     "ru": "Угроза штрафов для ракетных контрактов Lockheed и RTX"
-    },
-    "change_pct": 0.12,
-    "hit": true,
-    "pnl": -1.2,
     "bench_pnl": 8.6
    }
   ]

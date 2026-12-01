@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-01T16:33Z",
+ "generated": "2026-12-01T18:29Z",
  "first_alert": "2026-11-02T13:37Z",
- "total_alerts": 1763,
+ "total_alerts": 1770,
  "overall": {
-  "n": 1271,
+  "n": 1272,
   "hits": 630,
   "avg_edge": 0.06
  },
@@ -24,7 +24,7 @@
    "avg_edge": 0.06
   },
   "contracts": {
-   "n": 249,
+   "n": 250,
    "hits": 126,
    "avg_edge": 0.08
   },
@@ -66,7 +66,7 @@
    "avg_edge": -0.39
   },
   "4-5": {
-   "n": 613,
+   "n": 614,
    "hits": 311,
    "avg_edge": 0.08
   },
@@ -155,13 +155,13 @@
    "avg_edge": -0.01
   },
   "ITA": {
-   "mentions": 309,
+   "mentions": 311,
    "n": 268,
    "hits": 184,
    "name": {
-    "he": "תעודת סל תעופה וביטחון אמריקאית",
+    "he": "תעודת סל תעופה וביטחון בארה\"ב",
     "en": "iShares U.S. Aerospace & Defense ETF",
-    "ar": "صندوق الطيران والدفاع الأمريكي",
+    "ar": "صندوق قطاع الفضاء والدفاع الأمريكي",
     "ru": "ETF аэрокосмической и оборонной промышленности США"
    },
    "avg_edge": -0.51
@@ -180,7 +180,7 @@
   },
   "ESLT.TA": {
    "mentions": 19,
-   "n": 14,
+   "n": 17,
    "hits": 8,
    "name": {
     "he": "אלביט מערכות בבורסת תל אביב",
@@ -188,7 +188,7 @@
     "ar": "إلبيط سيستمز في بورصة تل أبيب",
     "ru": "Elbit Systems на бирже Тель-Авива"
    },
-   "avg_edge": 0.07
+   "avg_edge": -0.2
   },
   "ESLT": {
    "mentions": 38,
@@ -203,36 +203,36 @@
    "avg_edge": -0.1
   },
   "XLK": {
-   "mentions": 34,
+   "mentions": 35,
    "n": 30,
    "hits": 11,
    "name": {
-    "he": "קרן סל טכנולוגיה",
-    "en": "Technology Sector ETF",
+    "he": "תעודת סל טכנולוגיה",
+    "en": "Technology Select Sector SPDR Fund",
     "ar": "صندوق قطاع التكنولوجيا",
     "ru": "ETF технологического сектора"
    },
    "avg_edge": -0.3
   },
   "NVDA": {
-   "mentions": 102,
+   "mentions": 104,
    "n": 91,
    "hits": 45,
    "name": {
-    "he": "אנבידיה - יצרנית שבבי בינה מלאכותית",
-    "en": "Nvidia - an AI chip maker",
-    "ar": "إنفيديا - صانعة رقائق الذكاء الاصطناعي",
-    "ru": "Nvidia - производитель чипов ИИ"
+    "he": "אנבידיה - יצרנית שבבי בינה מלאכותית מובילה",
+    "en": "Nvidia - a leading AI chip maker",
+    "ar": "إنفيديا - صانعة رقاقات ذكاء اصطناعي رائدة",
+    "ru": "Nvidia - ведущий производитель ИИ-чипов"
    },
    "avg_edge": -0.67
   },
   "SPY": {
-   "mentions": 176,
+   "mentions": 177,
    "n": 160,
    "hits": 73,
    "name": {
-    "he": "ספאיי - תעודת סל מדד S&P 500",
-    "en": "SPDR S&P 500 ETF Trust",
+    "he": "מדד S&P 500",
+    "en": "S&P 500 ETF",
     "ar": "صندوق مؤشر S&P 500",
     "ru": "ETF индекса S&P 500"
    },
@@ -287,14 +287,14 @@
    "avg_edge": 0.27
   },
   "TLT": {
-   "mentions": 60,
+   "mentions": 61,
    "n": 56,
    "hits": 30,
    "name": {
-    "he": "קרן סל על אג\"ח ממשלתי ארוך",
-    "en": "Long-term Treasury ETF",
-    "ar": "صندوق سندات الخزانة طويلة الأجل",
-    "ru": "ETF долгосрочных гособлигаций"
+    "he": "אג\"ח ממשלתיות ארוכות",
+    "en": "Long-term US Treasuries",
+    "ar": "سندات الخزانة طويلة الأجل",
+    "ru": "Длинные гособлигации США"
    },
    "avg_edge": -0.25
   },
@@ -311,14 +311,14 @@
    "avg_edge": -0.04
   },
   "LMT": {
-   "mentions": 127,
+   "mentions": 128,
    "n": 109,
    "hits": 67,
    "name": {
-    "he": "לוקהיד מרטין",
-    "en": "Lockheed Martin",
-    "ar": "لوكهيد مارتن",
-    "ru": "Lockheed Martin"
+    "he": "לוקהיד מרטין - יצרנית מטוסי F-35",
+    "en": "Lockheed Martin - maker of F-35 jets",
+    "ar": "لوكيد مارتن - صانعة طائرات F-35",
+    "ru": "Lockheed Martin - производитель F-35"
    },
    "avg_edge": 0.44
   },
@@ -335,26 +335,26 @@
    "avg_edge": -0.96
   },
   "JETS": {
-   "mentions": 25,
+   "mentions": 26,
    "n": 24,
    "hits": 11,
    "name": {
-    "he": "JETS – קרן סל של חברות תעופה",
-    "en": "JETS – US Airlines ETF",
-    "ar": "JETS – صندوق قطاع الطيران الأمريكي",
-    "ru": "JETS – ETF авиакомпаний США"
+    "he": "תעודת סל חברות תעופה",
+    "en": "US Global Jets ETF",
+    "ar": "صندوق مؤشر قطاع الطيران",
+    "ru": "ETF авиакомпаний"
    },
    "avg_edge": -0.43
   },
   "DAL": {
-   "mentions": 20,
+   "mentions": 21,
    "n": 18,
    "hits": 4,
    "name": {
-    "he": "דלתא איירליינס",
+    "he": "דלתא איירליינס - חברת תעופה",
     "en": "Delta Air Lines",
-    "ar": "خطوط دلتا الجوية",
-    "ru": "Авиакомпания Delta Air Lines"
+    "ar": "دلتا للخطوط الجوية",
+    "ru": "Delta Air Lines"
    },
    "avg_edge": -0.86
   },
@@ -419,14 +419,14 @@
    "avg_edge": -0.29
   },
   "EWC": {
-   "mentions": 37,
+   "mentions": 38,
    "n": 36,
    "hits": 27,
    "name": {
-    "he": "קרן סל על קנדה",
-    "en": "Canada ETF",
-    "ar": "صندوق استثمار كندا",
-    "ru": "ETF на Канаду"
+    "he": "תעודת סל קנדה",
+    "en": "iShares MSCI Canada ETF",
+    "ar": "صندوق مؤشر كندا",
+    "ru": "ETF Канады"
    },
    "avg_edge": 0.46
   },
@@ -515,14 +515,14 @@
    "avg_edge": -0.08
   },
   "INDA": {
-   "mentions": 49,
+   "mentions": 50,
    "n": 44,
    "hits": 26,
    "name": {
-    "he": "תעודת סל שוק המניות של הודו",
-    "en": "MSCI India ETF",
+    "he": "תעודת סל הודו",
+    "en": "iShares MSCI India ETF",
     "ar": "صندوق مؤشر الهند",
-    "ru": "ETF индийского рынка"
+    "ru": "ETF Индии"
    },
    "avg_edge": 0.5
   },
@@ -803,13 +803,13 @@
    "avg_edge": -1.4
   },
   "SMH": {
-   "mentions": 71,
+   "mentions": 72,
    "n": 60,
    "hits": 20,
    "name": {
     "he": "תעודת סל סמיקונדקטורס",
-    "en": "Semiconductors ETF",
-    "ar": "صندوق أشباه الموصلات المتداول",
+    "en": "Semiconductor ETF",
+    "ar": "صندوق مؤشر أشباه الموصلات",
     "ru": "ETF полупроводников"
    },
    "avg_edge": -0.4
@@ -1679,14 +1679,14 @@
    "avg_edge": 0.89
   },
   "F": {
-   "mentions": 3,
+   "mentions": 4,
    "n": 3,
    "hits": 2,
    "name": {
-    "he": "פורד - יצרנית רכב",
-    "en": "Ford - Automaker",
-    "ar": "فورد - شركة تصنيع سيارات",
-    "ru": "Ford - автопроизводитель"
+    "he": "פורד - יצרנית רכב אמריקאית",
+    "en": "Ford - US automaker",
+    "ar": "فورد - صانعة سيارات أمريكية",
+    "ru": "Ford - американский автопроизводитель"
    },
    "avg_edge": 0.53
   },
