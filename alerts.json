@@ -1382,71 +1382,6 @@
  {
   "ts": 1795549691,
   "time": "2026-11-24T19:48Z",
-  "title": "מחירי הקובלט בסין מזנקים בעקבות איסור ייצוא מקונגו",
-  "summary": "מחירי הקובלט בסין הגיעו לשיא של שלושה חודשים לאחר שהרפובליקה הדמוקרטית של קונגו הטילה איסור על ייצוא חומר הגלם.",
-  "kid": "קובלט הוא חומר שמשמש לייצור סוללות. בגלל שקונגו הפסיקה למכור אותו, המחיר שלו עלה, מה שעלול לייקר סוללות למכוניות חשמליות.",
-  "i18n": {
-   "title": {
-    "he": "מחירי הקובלט בסין מזנקים בעקבות איסור ייצוא מקונגו",
-    "en": "China cobalt prices surge as Congo bans exports",
-    "ar": "أسعار الكوبالت في الصين تقفز بعد حظر التصدير من الكونغو",
-    "ru": "Цены на кобальт в Китае подскочили после запрета экспорта из Конго"
-   },
-   "summary": {
-    "he": "מחירי הקובלט בסין הגיעו לשיא של שלושה חודשים לאחר שהרפובליקה הדמוקרטית של קונגו הטילה איסור על ייצוא חומר הגלם.",
-    "en": "Cobalt prices in China hit a three-month high after the Democratic Republic of Congo imposed a ban on exports of the raw material.",
-    "ar": "وصلت أسعار الكوبالت في الصين إلى أعلى مستوى لها في ثلاثة أشهر بعد أن فرضت جمهورية الكونغو الديمقراطية حظراً على تصدير المادة الخام.",
-    "ru": "Цены на кобальт в Китае достигли трехмесячного максимума после того, как Демократическая Республика Конго ввела запрет на экспорт этого сырья."
-   },
-   "kid": {
-    "he": "קובלט הוא חומר שמשמש לייצור סוללות. בגלל שקונגו הפסיקה למכור אותו, המחיר שלו עלה, מה שעלול לייקר סוללות למכוניות חשמליות.",
-    "en": "Cobalt is a material used to make batteries. Because Congo stopped selling it, the price went up, which could make batteries for electric cars more expensive.",
-    "ar": "الكوبالت مادة تستخدم لصنع البطاريات. ولأن الكونغو توقفت عن بيعها، ارتفع سعرها، مما قد يجعل بطاريات السيارات الكهربائية أكثر تكلفة.",
-    "ru": "Кобальт — это материал, используемый для производства аккумуляторов. Поскольку Конго прекратила его продажу, цена выросла, что может сделать аккумуляторы для электромобилей дороже."
-   }
-  },
-  "category": "commodities",
-  "severity": 5,
-  "confidence": "medium",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "LIT",
-    "direction": "down",
-    "t0": 1795549691,
-    "reason": "עלייה בעלויות הייצור של סוללות",
-    "reason_i18n": {
-     "he": "עלייה בעלויות הייצור של סוללות",
-     "en": "Increased battery production costs",
-     "ar": "زيادة تكاليف إنتاج البطاريات",
-     "ru": "Рост затрат на производство аккумуляторов"
-    },
-    "name_i18n": {
-     "he": "קרן סל סוללות ליתיום",
-     "en": "Lithium battery ETF",
-     "ar": "صندوق استثمار لبطاريات الليثيوم",
-     "ru": "ETF на литиевые батареи"
-    },
-    "price_at_alert": 53.8,
-    "entry_price": 53.6,
-    "entry_time": "2026-11-24T20:30+00:00",
-    "exit_price": 52.69,
-    "exit_date": "2026-11-25",
-    "change_pct": -1.7,
-    "bench": "SPY",
-    "bench_change_pct": 0.1,
-    "excess_pct": -1.8,
-    "edge_pct": 1.8,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "c6444f08f35e",
-  "evaluated": true
- },
- {
-  "ts": 1795549691,
-  "time": "2026-11-24T19:48Z",
   "title": "התפרצות חצבת בוויסקונסין גובה קורבנות",
   "summary": "רשויות הבריאות בוויסקונסין מדווחות על 3 מקרי מוות כתוצאה מהתפרצות חצבת שהגיעה לכמעט 1,000 מקרים מאומתים במדינה.",
   "kid": "יש מחלה מדבקת שנקראת חצבת שמתפשטת בוויסקונסין. זה גורם לאנשים לחלות מאוד ואפילו למות, מה שמעורר דאגה בציבור.",
@@ -1795,114 +1730,6 @@
    }
   ],
   "last_update": 1795614749,
-  "evaluated": true
- },
- {
-  "ts": 1795552680,
-  "time": "2026-11-24T20:38Z",
-  "title": "ציפיות להעלאות ריבית באוסטרליה ובקנדה",
-  "summary": "נתוני אינפלציה גבוהים באוסטרליה וקנדה מגבירים את הציפיות להעלאות ריבית מצד הבנקים המרכזיים במדינות אלו.",
-  "kid": "הבנקים המרכזיים באוסטרליה ובקנדה עשויים להעלות את הריבית כדי להילחם ביוקר המחיה. זה משפיע על ערך המטבעות שלהם.",
-  "i18n": {
-   "title": {
-    "he": "ציפיות להעלאות ריבית באוסטרליה ובקנדה",
-    "en": "Rate hike expectations in Australia and Canada",
-    "ar": "توقعات برفع أسعار الفائدة في أستراليا وكندا",
-    "ru": "Ожидания повышения процентных ставок в Австралии и Канаде"
-   },
-   "summary": {
-    "he": "נתוני אינפלציה גבוהים באוסטרליה וקנדה מגבירים את הציפיות להעלאות ריבית מצד הבנקים המרכזיים במדינות אלו.",
-    "en": "High inflation data in Australia and Canada is increasing market expectations for interest rate hikes by their respective central banks.",
-    "ar": "بيانات التضخم المرتفعة في أستراليا وكندا تزيد من توقعات السوق لرفع أسعار الفائدة من قبل البنوك المركزية في هذه الدول.",
-    "ru": "Высокие показатели инфляции в Австралии и Канаде усиливают рыночные ожидания повышения процентных ставок центральными банками этих стран."
-   },
-   "kid": {
-    "he": "הבנקים המרכזיים באוסטרליה ובקנדה עשויים להעלות את הריבית כדי להילחם ביוקר המחיה. זה משפיע על ערך המטבעות שלהם.",
-    "en": "Central banks in Australia and Canada might raise interest rates to fight the high cost of living. This affects the value of their currencies.",
-    "ar": "قد ترفع البنوك المركزية في أستراليا وكندا أسعار الفائدة لمحاربة غلاء المعيشة. هذا يؤثر على قيمة عملاتها.",
-    "ru": "Центральные банки Австралии и Канады могут повысить процентные ставки для борьбы с дороговизной жизни. Это влияет на стоимость их валют."
-   }
-  },
-  "category": "macro",
-  "severity": 5,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51WTEtTnBmVHp3MFlFOElFYi1EblZLVm9sUjIwa0pncjNjbDhwUHZyLUt1VW9PZVJIQmxfLUJFLWQ0dUZUeFVEOFFqN3psYU9IQ2lz?oc=5"
-   },
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSS1IdUwwRDF6eTVPMFphVVFOcmtBQjlraHpTMFdjdTZPUlhITW53ZnNoYVh1UWRxMkN0emI4bVNvVDUxS0tYLWNtSG5BUXpMVlhWQmFVRFh0U3RXSllfUmQ2RjhGQ3dlYWtOV0w3SlJuWXFjdTh5NEt3UkllZmN5MF8tRF9jMW9hM2Fxb2pGYTUxOHh4bTFvekd3NGVTM3o3b0pLYUozTE83Umluc3ptZnZQdDhrRXF1OW5EbldR?oc=5"
-   },
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPejNpWG9sVEw1eE0xb0UybTBnNFZaakEtR0I1TmFBR081T1BXU2ZsNEM0ci1kX2ZZWTQxYWdraW5qcGtOMUh4QmxJQ3YxUng4MFlhdk96bEFJSVZneE5aRnpHNWtSRXhTVHB5VkcxZmJFTDdoNzVNczdHdHd2UGRKRlA0b2U1dDNLNGlZYnYzYUtHYjh6TEY5eUt1Y2dLb1VzdWgyWmx5cENtRmhZR3hrbjA3eWtKRlRCaFlGcFJXc2RrOTg0dHc?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "EWA",
-    "direction": "down",
-    "t0": 1795552680,
-    "reason": "ריבית גבוהה עלולה להאט את הצמיחה הכלכלית.",
-    "reason_i18n": {
-     "he": "ריבית גבוהה עלולה להאט את הצמיחה הכלכלית.",
-     "en": "Higher interest rates may slow down economic growth.",
-     "ar": "أسعار الفائدة المرتفعة قد تبطئ النمو الاقتصادي.",
-     "ru": "Более высокие процентные ставки могут замедлить экономический рост."
-    },
-    "name_i18n": {
-     "he": "EWA - תעודת סל על אוסטרליה",
-     "en": "EWA - Australia ETF",
-     "ar": "EWA - صندوق استثمار في أستراليا",
-     "ru": "EWA - ETF Австралии"
-    },
-    "price_at_alert": 27.305,
-    "entry_price": 26.88,
-    "entry_time": "2026-11-25T14:30+00:00",
-    "exit_price": 27.845,
-    "exit_date": "2026-11-27",
-    "change_pct": 3.59,
-    "bench": "SPY",
-    "bench_change_pct": 3.31,
-    "excess_pct": 0.28,
-    "edge_pct": -0.28,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "EWC",
-    "direction": "down",
-    "t0": 1795552680,
-    "reason": "הידוק מוניטרי משפיע על שוק המניות המקומי.",
-    "reason_i18n": {
-     "he": "הידוק מוניטרי משפיע על שוק המניות המקומי.",
-     "en": "Monetary tightening impacts the local stock market.",
-     "ar": "التشديد النقدي يؤثر على سوق الأسهم المحلي.",
-     "ru": "Денежно-кредитное ужесточение влияет на местный фондовый рынок."
-    },
-    "name_i18n": {
-     "he": "EWC - תעודת סל על קנדה",
-     "en": "EWC - Canada ETF",
-     "ar": "EWC - صندوق استثمار في كندا",
-     "ru": "EWC - ETF Канады"
-    },
-    "price_at_alert": 56.32,
-    "entry_price": 55.73,
-    "entry_time": "2026-11-25T14:30+00:00",
-    "exit_price": 57.64,
-    "exit_date": "2026-11-27",
-    "change_pct": 3.43,
-    "bench": "SPY",
-    "bench_change_pct": 3.31,
-    "excess_pct": 0.11,
-    "edge_pct": -0.11,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "2ab4fb2486e1",
   "evaluated": true
  },
  {
@@ -37688,5 +37515,98 @@
    }
   ],
   "id": "1b02b2288ef1"
+ },
+ {
+  "ts": 1796157644,
+  "time": "2026-12-01T20:40Z",
+  "title": "סערה קיצונית ושיטפונות מסכני חיים בדרום קליפורניה",
+  "summary": "סערה עוצמתית ברמה 4 פוקדת את דרום קליפורניה, ומעוררת אזהרות מפני שיטפונות פתע מסכני חיים והוראות פינוי לעשרות מיליונים באזור.",
+  "kid": "יורד המון גשם ויש חשש לשיטפונות גדולים בקליפורניה. זה יכול להשפיע על חברות ביטוח ועל העסקים באזור.",
+  "i18n": {
+   "title": {
+    "he": "סערה קיצונית ושיטפונות מסכני חיים בדרום קליפורניה",
+    "en": "Extreme Storm and Life-Threatening Floods Hit Southern California",
+    "ar": "عاصفة قوية وفיוضات تهدد الحياة تضرب جنوب كاليفورنيا",
+    "ru": "Сильный шторм и опасные для жизни наводнения в Южной Калифорнии"
+   },
+   "summary": {
+    "he": "סערה עוצמתית ברמה 4 פוקדת את דרום קליפורניה, ומעוררת אזהרות מפני שיטפונות פתע מסכני חיים והוראות פינוי לעשרות מיליונים באזור.",
+    "en": "A powerful level 4 storm has struck Southern California, prompting flash flood warnings and evacuation orders due to life-threatening flood conditions affecting millions.",
+    "ar": "عاصفة قوية من المستوى 4 تضرب جنوب كاليفورنيا، مما أدى إلى إصدار تحذيرات من سيول مفاجئة تهدد الحياة وأوامر إخلاء لملايين السكان.",
+    "ru": "Мощный шторм 4-го уровня обрушился на Южную Калифорнию, вызвав предупреждения о внезапных наводнениях и приказы об эвакуации для миллионов жителей."
+   },
+   "kid": {
+    "he": "יורד המון גשם ויש חשש לשיטפונות גדולים בקליפורניה. זה יכול להשפיע על חברות ביטוח ועל העסקים באזור.",
+    "en": "Heavy rains and dangerous floods are hitting California. This can affect insurance companies and local businesses in the area.",
+    "ar": "هناك أمطار غزيرة وفيضانات خطيرة في كاليفورنيا. هذا قد يؤثر على شركات التأمين والشركات المحلية.",
+    "ru": "В Калифорнии идут проливные дожди и происходят опасные наводнения. Это может повлиять на страховые компании и местный бизнес."
+   }
+  },
+  "category": "climate",
+  "severity": 4,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcjY3MTl4UjRYZ24xSmZZUmhrQ1J3bWtnbjdjQWNXX3Q1QlNIdmhFLVV6am1zNmJDRjlvb1JscFpwNHM0b0x5X3RiZkxiODZNbVVWVUZUcDl4cDR5MTl1V2tCUzQzZFA5US10ZXVTVEhWODloX01URVB3LUdCWjRkVnViYkJ4WExIZE5ZWGkzSlZWYTAtWlBsamFCZWNaWEJBUXlzMlFRYkJQUWNrNkJmQ0N2N05tN2RsRUpud0xDNTFLUGFDVUJXQ2V30gHeAUFVX3lxTE5KYUJ0Y3hTcnZNcEpUc0Y0cUJTc1hxUzY0ZFBOcDRtTjJhUmhZNTJhdkJaTjNaeV9BaXVET2o0RnRGeU00eFhtaEYxMVUtZ2wwclRhdTV3dnJrSF9CMlNHZy1wUWlUaC1YN0xBOFBrdm5rSURjOTFURWEzekdJVjE4SG1JWmZ2bHRpdHJCV0ZMb1Nna0ZCZTNrSlNaaVpUQ3k0bXBEWnExeVoyTEFpWnpkekRjdjU4bG9UYXNIZFhYTUZwOERWWlVVVmVMTEZaQ0R0c1JnQmhrdWo2b2VLUQ?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRnhXYXJGQ1h2R293Vm5nMHAzTGh1Z0w2QXZmS216NzZtX0hJSVpaUllQVVdkcW1jaFJkNmJkTU00OUVsWW1iZWhxUkRRVHJOVFFBMndQaHpyakozRk1pMTBkOHhINHlBOFJoOEZFYzRCMUNneVN1OS1yc0dPbElyeGFzNE1OUXRHWlFQNVhpb01iMzhZSTVMcHlCZUJib1VKVTNPMkxaVEU?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRU0tVGc3aFQzUGVNTGpUUC1CaGhweE5LSGVRNnF2eTN1cVlYaDQwUDdyOTNFdmVOUW93VzRNblNxNU1jX0h2ZmotSXpONEVEb1JrS1dLV25Td2VxMjNRelBvWmZVdGtSU0pJR09nZk40R0I0a2NDMUowTmhvZVZieFNhYWNMVVBDckxERVY0QkkxVTFrTkNad0NveXpTcnBZY1dieW5Yblg0aUg0YWpuRmZRbzFYWl8wSGdPMFFlR0U4MEJzcDlSSQ?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0FxWE5sUGp5Z2w4Z2w2ajNkN2s4YW43aEhQX1BWcHZsZFBGd09pNlpuXzlHbXVKRUNwbVNIQWlQd2xyckxUNk5IUExseWVTY0Z1dVJXd1lvRU5HY0g0WUhXbFJlZDQ0TnhoTzRXSDdZTXJ4aC05UU9oeDZERjZEelhmbHRVVnNNZkxiTHFaYjAzeDN1TEFsOG9ybUFMRDBvLVEwZmdXYUxPZFUtdmlCcVhVcw?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUTZpR2JuZEI5ZklNdkpsWGhOVUEzU2F6a0NMalN0X1FEdy1LellyNW1LVzBNUGE5eVlRNE1IdXdkUUFtR1JVNkF1Q3hqSFRPR3lfMlRJSVlXaDNyNlhDYVU4elBCOE1FNGdjM1B5dkZiUENxaTVDR3F6bS1GNUxNVHdDblhUMkREZTVIcHQ1UU0ta0xjMFlpUkNPX01IWVRSOG44Z3Y0LUJ1eHcyQy1ZYmtPbw?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "ALL",
+    "direction": "down",
+    "t0": 1796157644,
+    "reason": "עלול לספוג תביעות ביטוח נזקי רכוש עקב השיטפונות.",
+    "reason_i18n": {
+     "he": "עלול לספוג תביעות ביטוח נזקי רכוש עקב השיטפונות.",
+     "en": "May face property insurance claims due to the floods.",
+     "ar": "قد تواجه مطالبات تأمين ضد أضرار الممتلكات بسبب الفيضانات.",
+     "ru": "Может столкнуться с выплатами по страхованию имущества из-за наводнений."
+    },
+    "name_i18n": {
+     "he": "אולסטייט - חברת ביטוח",
+     "en": "Allstate - an insurance company",
+     "ar": "أولستيت - شركة تأمين",
+     "ru": "Allstate - страховая компания"
+    },
+    "price_at_alert": 262.53
+   },
+   {
+    "ticker": "TRV",
+    "direction": "down",
+    "t0": 1796157644,
+    "reason": "תביעות פוטנציאליות גבוהות עקב נזקי הסערה בקליפורניה.",
+    "reason_i18n": {
+     "he": "תביעות פוטנציאליות גבוהות עקב נזקי הסערה בקליפורניה.",
+     "en": "Potential high claims from storm damage in California.",
+     "ar": "مطالبات محتملة مرتفعة بسبب أضرار العاصفة في كاليفورنيا.",
+     "ru": "Потенциально высокие выплаты из-за ущерба от шторма в Калифорнии."
+    },
+    "name_i18n": {
+     "he": "טרוולרס - חברת ביטוח",
+     "en": "Travelers - an insurance company",
+     "ar": "ترافيلرز - شركة تأمين",
+     "ru": "Travelers - страховая компания"
+    },
+    "price_at_alert": 399.69
+   }
+  ],
+  "id": "f847a1fa9d24"
  }
 ]
