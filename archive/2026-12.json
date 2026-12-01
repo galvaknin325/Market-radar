@@ -1249,7 +1249,16 @@
   "category": "geopolitics",
   "severity": 7,
   "confidence": "high",
-  "sources": [],
+  "sources": [
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOUplV1RSVC10bDh6VUxwQWV0TXVYc1pFRElxUm9NamhFai1PSFhBRDA4R2VVZkxrQlp5VDFGQktycWFsR1dQS0lWOV94VlpxMERCc25Jbmx0eE13aHh4TWNpN2Fja2xid3lIR0xjcTFRSXQzNU04cEI2YV9QN2h6emRRVlJhWGFiQWhMbUxwX21xNkV5WEZNSFRENA?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2JfWFZVWFdpRElNN21FQldPbGV6UzBlMlhRdW11Z0M0emdkQ2tlMVpRbFZLaXVMRHNHLXV5NzFqWG11T09kSXJxWVctVmtCbjVQTnNsTC0waHVMYU1qVjZrSjhIOTM4ZXpfV25FVkUzWVFFRUswalRsX0V3WnRORzB5MjBDN3BxM0dvcF8xa0xoVW5wTnY3bmppTks3SHhFTHNPMEN0YzRiUGpu?oc=5"
+   }
+  ],
   "impacts": [
    {
     "ticker": "USO",
@@ -1288,8 +1297,196 @@
      "ru": "ExxonMobil - Крупная энергетическая компания"
     },
     "price_at_alert": 161.5
+   },
+   {
+    "ticker": "ZIM",
+    "direction": "up",
+    "t0": 1796135126,
+    "reason": "סיכונים בנתיבי שיט מרכזיים משפיעים על עלויות ההובלה הימית.",
+    "reason_i18n": {
+     "he": "סיכונים בנתיבי שיט מרכזיים משפיעים על עלויות ההובלה הימית.",
+     "en": "Risks in key shipping lanes affect maritime transport costs.",
+     "ar": "المخاطر في ممرات الشحن الرئيسية تؤثر على تكاليف النقل البحري.",
+     "ru": "Риски на ключевых морских путях влияют на стоимость перевозок."
+    },
+    "name_i18n": {
+     "he": "צים - חברת ספנות",
+     "en": "ZIM – shipping company",
+     "ar": "زيم - شركة شحن",
+     "ru": "ZIM — судоходная компания"
+    },
+    "price_at_alert": 29.53
    }
   ],
-  "id": "00cd7e6e3a3b"
+  "id": "00cd7e6e3a3b",
+  "updates": [
+   {
+    "ts": 1796135126,
+    "time": "2026-12-01T14:25Z",
+    "severity": 6,
+    "summary": "מכלית נפט במצר הורמוז הותקפה, בזמן שגורמים איראניים מאיימים בנקיטת צעדים נגד המצור האמריקאי.",
+    "i18n": {
+     "he": "מכלית נפט במצר הורמוז הותקפה, בזמן שגורמים איראניים מאיימים בנקיטת צעדים נגד המצור האמריקאי.",
+     "en": "An oil tanker in the Strait of Hormuz was targeted by a drone attack, while Iranian officials announced plans to counter the US blockade.",
+     "ar": "تعرضت ناقلة نفط في مضيق هرمز للهجوم، بينما أعلنت إيران عن خطط لمواجهة الحصار الأمريكي.",
+     "ru": "Нефтяной танкер в Ормузском проливе подвергся нападению, в то время как иранские официальные лица анонсировали меры против блокады."
+    }
+   }
+  ],
+  "last_update": 1796135126
+ },
+ {
+  "ts": 1796135126,
+  "time": "2026-12-01T14:25Z",
+  "title": "אסטוניה סוגרת את מעבר הגבול הימתי/יבשתי עם רוסיה",
+  "summary": "ראש ממשלת אסטוניה הודיע על סגירת מעבר הגבול היבשתי עם רוסיה, וציין כי מדינות נוספות עשויות ללכת בעקבותיו.",
+  "kid": "אסטוניה סגרה את הגבול עם רוסיה וייתכן שמדינות נוספות יעשו זאת. זה מראה על מתח גובר באירופה שיכול להשפיע על השווקים.",
+  "i18n": {
+   "title": {
+    "he": "אסטוניה סוגרת את מעבר הגבול הימתי/יבשתי עם רוסיה",
+    "en": "Estonia closes road border with Russia",
+    "ar": "إستونيا تغلق حدودها البرية مع روسيا",
+    "ru": "Эстония закрывает сухопутную границу с Россией"
+   },
+   "summary": {
+    "he": "ראש ממשלת אסטוניה הודיע על סגירת מעבר הגבול היבשתי עם רוסיה, וציין כי מדינות נוספות עשויות ללכת בעקבותיו.",
+    "en": "Estonian Prime Minister Kristen Michal announced the closure of the road border with Russia, suggesting other countries might follow.",
+    "ar": "أعلن رئيس وزراء إستونيا عن إغلاق الحدود البرية مع روسيا، مشيراً إلى أن دولاً أخرى قد تحذو حذوها.",
+    "ru": "Премьер-министр Эстонии объявил о закрытии сухопутной границы с Россией и предположил, что другие страны могут последовать этому примеру."
+   },
+   "kid": {
+    "he": "אסטוניה סגרה את הגבול עם רוסיה וייתכן שמדינות נוספות יעשו זאת. זה מראה על מתח גובר באירופה שיכול להשפיע על השווקים.",
+    "en": "Estonia closed its border with Russia, and other countries might do the same. This shows rising tension in Europe that can affect markets.",
+    "ar": "أغلقت إستونيا حدودها مع روسيا، وقد تفعل دول أخرى نفس الشيء. هذا يظهر توترًا متزايدًا في أوروبا قد يؤثر على الأسواق.",
+    "ru": "Эстония закрыла границу с Россией, и другие страны могут сделать то же самое. Это говорит о росте напряженности в Европе, что может повлиять на рынки."
+   }
+  },
+  "category": "geopolitics",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "CNBC World",
+    "url": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "EWU",
+    "direction": "down",
+    "t0": 1796135126,
+    "reason": "עלייה במתיחות הגאופוליטית באירופה מעיבה על הסנטימנט הכללי.",
+    "reason_i18n": {
+     "he": "עלייה במתיחות הגאופוליטית באירופה מעיבה על הסנטימנט הכללי.",
+     "en": "Rising geopolitical tensions in Europe weigh on overall sentiment.",
+     "ar": "التوترات الجيوسياسية المتزايدة في أوروبا تؤثر على المعنويات العامة.",
+     "ru": "Растущая геополитическая напряженность в Европе давит на общие настроения."
+    },
+    "name_i18n": {
+     "he": "קרן סל בריטניה",
+     "en": "UK ETF",
+     "ar": "صندوق استثمار بريطانيا",
+     "ru": "ETF Великобритании"
+    },
+    "price_at_alert": 46.64
+   },
+   {
+    "ticker": "VGK",
+    "direction": "down",
+    "t0": 1796135126,
+    "reason": "חשש מהתרחבויות ביטחוניות בגבול רוסיה-אירופה.",
+    "reason_i18n": {
+     "he": "חשש מהתרחבויות ביטחוניות בגבול רוסיה-אירופה.",
+     "en": "Concerns over security escalations on the Russia-Europe border.",
+     "ar": "مخاوف بشأن التصعيد الأمني على الحدود بين روسيا وأوروبا.",
+     "ru": "Опасения по поводу эскалации безопасности на границе России и Европы."
+    },
+    "name_i18n": {
+     "he": "קרן סל מניות אירופה",
+     "en": "European Stocks ETF",
+     "ar": "صندوق الأسهم الأوروبية",
+     "ru": "ETF европейских акций"
+    },
+    "price_at_alert": 85.46
+   }
+  ],
+  "id": "9dbc7b5d1fd0"
+ },
+ {
+  "ts": 1796135126,
+  "time": "2026-12-01T14:25Z",
+  "title": "רפאל חשפה את מיירט הרחפנים Iron Hawk",
+  "summary": "חברת רפאל חשפה את מערכת 'Iron Hawk' ליירוט רחפנים עבור כוחות ניידים והגנת מתחמים.",
+  "kid": "חברת הביטחון רפאל השיקה מוצר חדש נגד רחפנים. זה יכול לעזור לחברה ולחברות שותפות להרוויח יותר.",
+  "i18n": {
+   "title": {
+    "he": "רפאל חשפה את מיירט הרחפנים Iron Hawk",
+    "en": "Elbit unveils Iron Hawk drone interceptor",
+    "ar": "إلبيط تزيح الستار عن اعتراض الطائرات بدون طيار Iron Hawk",
+    "ru": "Elbit Systems представила перехватчик дронов Iron Hawk"
+   },
+   "summary": {
+    "he": "חברת רפאל חשפה את מערכת 'Iron Hawk' ליירוט רחפנים עבור כוחות ניידים והגנת מתחמים.",
+    "en": "Elbit unveiled the 'Iron Hawk' drone interceptor system designed for mobile forces and site defense.",
+    "ar": "كشفت شركة إلبيط عن نظام اعتراض الطائرات بدون طيار 'Iron Hawk' للقوات المتحركة والدفاع عن المواقع.",
+    "ru": "Elbit представила систему перехвата дронов Iron Hawk для мобильных сил и защиты объектов."
+   },
+   "kid": {
+    "he": "חברת הביטחון רפאל השיקה מוצר חדש נגד רחפנים. זה יכול לעזור לחברה ולחברות שותפות להרוויח יותר.",
+    "en": "Defense company Elbit launched a new anti-drone product. This can help the company and its partners make more money.",
+    "ar": "أطلقت شركة الدفاع إلبيط منتجًا جديدًا لمواجهة الطائرات بدون طيار. هذا يمكن أن يساعد الشركة وشركاءها في تحقيق أرباح أعلى.",
+    "ru": "Оборонная компания Elbit выпустила новый продукт для борьбы с дронами. Это может помочь компании и ее партнерам заработать больше."
+   }
+  },
+  "category": "contracts",
+  "severity": 3,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: Israeli defense",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejdxTHhMOWNBSUoxdEd0SXlfd29VY2ltRXRNMU5Sdk1jOWFpQ1hQaWtBb1NZZlhaOGd6UFhXd1c3TDctOU5zSG01MVdkeXZ4c3ZNYlAxdHlYMlhGeUlvYlY3TnBPVVhhelh5V21qYkMwRUx5NFNWQlVsd2lDOTRFMlN1RmdzRG42S0plWE5WSG93dGptUVdPNkl2Qm1XQk1oZERLYmhMbEdnZGxwRVlweVd5VQ?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "ESLT.TA",
+    "direction": "up",
+    "t0": 1796135126,
+    "reason": "השקת מוצר חדש מחזקת את צבר המוצרים והחדשנות של החברה.",
+    "reason_i18n": {
+     "he": "השקת מוצר חדש מחזקת את צבר המוצרים והחדשנות של החברה.",
+     "en": "The launch of a new product strengthens the company's product pipeline and innovation.",
+     "ar": "إطلاق منتج جديد يعزز خط إنتاج الشركة الابتكاري.",
+     "ru": "Запуск нового продукта укрепляет портфель разработок компании."
+    },
+    "name_i18n": {
+     "he": "אלביט מערכות בבורסת תל אביב",
+     "en": "Elbit Systems on TASE",
+     "ar": "إلبيط سيستمز في بورصة تل أبيب",
+     "ru": "Elbit Systems на бирже Тель-Авива"
+    },
+    "price_at_alert": 230680.0
+   },
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1796135126,
+    "reason": "חדשנות טכנולוגית בתחום ההגנה תומכת בסנטימנט הסקטוריאלי.",
+    "reason_i18n": {
+     "he": "חדשנות טכנולוגית בתחום ההגנה תומכת בסנטימנט הסקטוריאלי.",
+     "en": "Technological innovation in defense supports sector sentiment.",
+     "ar": "الابتكار التكنولوجي في قطاع الدفاع يدعم معنويات القطاع.",
+     "ru": "Технологические инновации в оборонном секторе поддерживают настроения."
+    },
+    "name_i18n": {
+     "he": "קרן סל תעופה וביטחון בארה\"ב",
+     "en": "US Aerospace & Defense ETF",
+     "ar": "صندوق الطيران والدفاع الأمريكي",
+     "ru": "ETF аэрокосмической и оборонной промышленности США"
+    },
+    "price_at_alert": 71.19
+   }
+  ],
+  "id": "c69b2e2b2f52"
  }
 ]

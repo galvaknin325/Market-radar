@@ -187116,7 +187116,7 @@
    }
   },
   "category": "geopolitics",
-  "severity": 4,
+  "severity": 5,
   "confidence": "high",
   "sources": [
    {
@@ -187126,6 +187126,10 @@
    {
     "name": "BBC World",
     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "name": "CNBC World",
+    "url": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html"
    }
   ],
   "impacts": [
@@ -187147,9 +187151,43 @@
      "ru": "ETF крупных китайских акций"
     },
     "price_at_alert": 31.99
+   },
+   {
+    "ticker": "EWY",
+    "direction": "down",
+    "t0": 1796135126,
+    "reason": "הדקקות הקשרים בין צפון קוריאה לסין מעלה חששות לגבי יציבות האזור.",
+    "reason_i18n": {
+     "he": "הדקקות הקשרים בין צפון קוריאה לסין מעלה חששות לגבי יציבות האזור.",
+     "en": "Tighter ties between North Korea and China raise regional stability concerns.",
+     "ar": "العلاقات الوثيقة بين كوريا الشمالية والصين تثير مخاوف بشأن الاستقرار الإقليمي.",
+     "ru": "Укрепление связей между Северной Кореей и Китаем вызывает опасения по поводу стабильности."
+    },
+    "name_i18n": {
+     "he": "קרן סל דרום קוריאה",
+     "en": "South Korea ETF",
+     "ar": "صندوق استثمار كوريا الجنوبية",
+     "ru": "ETF Южной Кореи"
+    },
+    "price_at_alert": 144.75
    }
   ],
-  "id": "14fdc02eb8a7"
+  "id": "14fdc02eb8a7",
+  "updates": [
+   {
+    "ts": 1796135126,
+    "time": "2026-12-01T14:25Z",
+    "severity": 5,
+    "summary": "מנהיג צפון קוריאה קם ג'ונג אاون נפגש עם נשיא סין שי ג'ינפינג בבייג'ינג במסגרת ביקור ממלכתי היסטורי.",
+    "i18n": {
+     "he": "מנהיג צפון קוריאה קם ג'ונג אاون נפגש עם נשיא סין שי ג'ינפינג בבייג'ינג במסגרת ביקור ממלכתי היסטורי.",
+     "en": "North Korean leader Kim Jong Un met with Chinese President Xi Jinping in Beijing on a historic state visit.",
+     "ar": "التقى زعيم كوريا الشمالية كيم جونغ أون بالرئيس الصيني شي جين بينغ في بكين في زيارة دولة تاريخية.",
+     "ru": "Лидер КНДР Ким Ченын встретился с председателем КНР Си Цзиньпином в Пекине в ходе исторического государственного визита."
+    }
+   }
+  ],
+  "last_update": 1796135126
  },
  {
   "ts": 1796011730,
@@ -191202,32 +191240,32 @@
    }
   },
   "category": "climate",
-  "severity": 5,
+  "severity": 6,
   "confidence": "high",
   "sources": [
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaTNneEVxcDBZZXVoQktfRzd1cm40OW1IMVFIWmlQQjN3eGphNnZwSUE5MklOSzBCbFB2czBDRUp1X29ZLVFzOG4tNFF0Rnk1dHBvLTUwY2dCOU42QzUwY2gtb0FNb3liR2xTRGptcEJpMks3TDh6MFF2dU5kSzg3VU9OZEhKNW51RTQyLXNiSVJfZw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LSHpYUGxZYlVLbDNWaW5oVko3V0JpOUNGSFBDZllEeExwUWJpTDhBNDhqbGEzTzRheFFtQlNtMV8tMkRlSmdMTTRWMFpmYTFKdHk2LWU4UGIyQjAtTHhz0gFcQVVfeXFMTjZnYTFpUWFELURWVGI0Rll2cjZGeWFhOTFIMGJPN29qNFF1RXN3bVV1TUhxNjZoWnNzZG5iMTNFVzBua3RqUEprcjV6LW9sZndmdUMxdUIydE9xZ1U?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQmxCNDMyWHJucWxBUk1hei1wMlZSc0sybHhMQlNaYVJzc005b1VwVHo0YTdQRWtwSl9weWk5RXZraVVoQ0ltdG9LS2xsbTRrN05vRGRyNlprdkoyZHBKQjRPTmJ2Vm1ZWnlrS1NpSlVsZklRenVjanNab01rSk9Uc29BaExHVTI2OUpWdGozY2pmU1NuVXc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VUEtVcG82VkpYcVNNTWVoRHVMeElNaWJvbHJURjlQa3lSWXR2dnNXZDdnelpzTThfWFFXV1RwQXpWamdMTGt3U1RndTZtVGNyUldJeW9vWjFaZWN1Wi1INGZGUnBFRU5fcDFGYUlPWDlsQ3VPazVYVG1jNA?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdk9HLURYcy1jMzdyVUZjQW5wTThBRTl2cExtS3puaktTZm9Dck9MM3FmbFpmWW92cUlSSkx5VHJEWEtpc2JsdDRJRWJVV2hOV0hQS1BSSERfZU8xS2R4ZkF1SmhkXzRLYWpXWk1VMExQU0xmMWdjTDhtSnljMkVrUlkxeEg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYjEyeEw4Q0lwa3FTbWk2SmY3QU1HZkJHNXQxcTBsNmR1Wkg0Y0hrOEU5OE1wNm0yUEtwVV9oUlljWFVHdEJlN3FOaVdGZ1g5NmVpSzA1eVJRMnZzNkc3Q1BqbmstUkh1VHFPT005XzFBVENqNk84Y0pPeHhQeHc3YVVsYWtfeUZOdE01Vlh0NlZBR0pqbk9NbnBFdDhxeG1TbmpUN2g2S0JmVU1zZGlpQTVIMGhOMTk4?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRk11X1RvWGphQVZybjdWNDJTZy1ObHpnVEUyUG5nWTZwNVBjSmQ4TGtPM1ZaZV9ER0QxSHdObmE5aENsR0ZsTWc4Z3ZPVU1GeTBocGZrTlc4THF0ZXpFczN4S0ZRRXhxaTNuenZMSFQxcmRNX0hCX1FjY1U0ZTR3aDA5Nks0aTF1cFR1UWNGSW11M3M3MHhfd3ZHRUdfcjZGNk5vZWV2NG1yekdlRGQ0ZW9rWjIzYWlEQVVCNnhZVjgzanR1eGk0dW5QcFRxOEhEVGVZSW43aVdqUQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmJUakpXajlRT0RHNDhYbmh2bnR0dzB5NHc1bEFDMGhTRDRZNFZkdWpScUFVMVRlSTFoc1FIQmg5S3Z0TmYzRTlrZFV0anhXeG1WYThRMm80N3YtY0huUVc5RFJjZW0tS0VkWUpRY3M4QXJZRnBwZjFtRUxLWXZWMkVDakRoSDloMDQ4QmdqRjhLX0hubHhHTVYycU1qd0NrQ2FLT2xOX3phbzFlVGc?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wYnd2bHpqT1J3X1lBeDVPX2VTS1BHSi1WNVA3bmhEbzRjQi0wRndjYVRVN24tZ2JlWkY3RGJIN21LdUJqU25xb3d2c094LW5KZzMtNjVwSFBHOUhxVjhj0gFcQVVfeXFMT2tuVjdTWGkwQmEwRHdwLWRROE1LNlNHS28xY1hTc3J0S1p5VWtSdUNrWkY1T1FQWXFrSFVKcVZNUW81dkRrdGpGMmtxWlN0eGdLZkUxNll2RHhJYkU?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTR2lGblZhRHNKV3pBdW5QUlRsQldLMzV5Zi1tQ3VjbVlWRDhKMElmX1lJSDF4RS15SjNtY1k4VW8xVmFjd3o5RzY0Tk9vTElnbVFiR3FnaVFyTzBIT1dTcXhPR3NyeU5ZakNlS1Q2TQ?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLaU1fUUp6V0R3QkNheUF2QnBoM2thSXpDNFZvdmlpOUdCV2t4UmpYZWpNR2FCSlMxOTBiOS1JRUFxZEhPSVZCMnQ0RUpzOWRoNzBKaHlBUHVVNTZfOFFn0gFcQVVfeXFMTXBXS0hfc1hqeUxTSW9WS21LSGtNYUVLdjJMTGpHVWRQUXNfaUpHWHgtb0JpcDF4WEp1dUFpMksxOFZSb0hmTExNTFpqajE4bkFnSnpsODJ0VTZ6ZUQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRUk2ejRCdEhYRVV6VFktWWZYMVFaSDFoYzZtZHI5SjA0Wi03Z0hEenkxVHJZR2txOVdVLW9FSVJQbTVYOUJjbkJOZVVDdF81NEl2Sjh4d3BfeGRPeXE0REo5dEJOSkJNOXU3RlNfTTVvYldTcE02UGNYTkJtT185NHhuM2tPdGZEWXZ3?oc=5"
    }
   ],
   "impacts": [
@@ -191283,9 +191321,21 @@
      "ar": "يواجه ملايين السكان في جنوب كاليفورنيا توقعات بعواصف مهددة للحياة وفيضانات، بينما انتهى موسم الأعاصير الأطلسية كأهدأ موسم في التاريخ.",
      "ru": "Миллионы жителей Южной Калифорнии столкнулись с угрозой опасных для жизни наводнений из-за шторма, в то время как сезон атлантических ураганов завершился как самый тихий в истории."
     }
+   },
+   {
+    "ts": 1796135126,
+    "time": "2026-12-01T14:25Z",
+    "severity": 6,
+    "summary": "רשויות לוס אנג'לס הורו על פינויים והוציאו אזהרות מפני סופת גשמים חזקה וסיכון נדיר להצפות ושיטפונות קתסטרופליים.",
+    "i18n": {
+     "he": "רשויות לוס אנג'לס הורו על פינויים והוציאו אזהרות מפני סופת גשמים חזקה וסיכון נדיר להצפות ושיטפונות קתסטרופליים.",
+     "en": "Los Angeles authorities ordered evacuations and issued warnings for a severe, rare Level 4 flood risk storm bringing life-threatening rain.",
+     "ar": "أصدرت سلطات لوس أنجلوس أوامر إخلاء وتحذيرات من عاصفة ممطرة شديدة وخطيرة تهدد الأرواح.",
+     "ru": "Власти Лос-Анджелеса объявили эвакуацию из-за мощного шторма, несущего угрозу сильных наводнений."
+    }
    }
   ],
-  "last_update": 1796082159
+  "last_update": 1796135126
  },
  {
   "ts": 1796078418,
