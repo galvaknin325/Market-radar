@@ -1116,129 +1116,6 @@
   "evaluated": true
  },
  {
-  "ts": 1795566946,
-  "time": "2026-11-25T00:35Z",
-  "title": "לחץ פוליטי להגברת בקרת הייצוא על אנבידיה",
-  "summary": "מחוקקים אמריקאים דורשים להמשיך בחקירות נגד אנבידיה ולהחמיר את בקרת הייצוא של שבבים מתקדמים.",
-  "kid": "פוליטיקאים רוצים להגביל את המכירה של שבבים חזקים של אנבידיה למדינות מסוימות. זה יכול להקשות על אנבידיה למכור את המוצרים שלה.",
-  "i18n": {
-   "title": {
-    "he": "לחץ פוליטי להגברת בקרת הייצוא על אנבידיה",
-    "en": "Political pressure to increase export controls on Nvidia",
-    "ar": "ضغوط سياسية لزيادة ضوابط التصدير على إنفيديا",
-    "ru": "Политическое давление с целью усиления экспортного контроля над Nvidia"
-   },
-   "summary": {
-    "he": "מחוקקים אמריקאים דורשים להמשיך בחקירות נגד אנבידיה ולהחמיר את בקרת הייצוא של שבבים מתקדמים.",
-    "en": "US lawmakers are demanding continued investigations into Nvidia and stricter export controls on advanced chips.",
-    "ar": "يطالب المشرعون الأمريكيون بمواصلة التحقيقات ضد إنفيديا وتشديد ضوابط تصدير الرقائق المتقدمة.",
-    "ru": "Американские законодатели требуют продолжить расследования в отношении Nvidia и ужесточить экспортный контроль над передовыми чипами."
-   },
-   "kid": {
-    "he": "פוליטיקאים רוצים להגביל את המכירה של שבבים חזקים של אנבידיה למדינות מסוימות. זה יכול להקשות על אנבידיה למכור את המוצרים שלה.",
-    "en": "Politicians want to limit the sale of powerful Nvidia chips to certain countries. This could make it harder for Nvidia to sell its products.",
-    "ar": "يريد السياسيون تقييد بيع رقائق إنفيديا القوية لدول معينة. قد يجعل هذا من الصعب على إنفيديا بيع منتجاتها.",
-    "ru": "Политики хотят ограничить продажу мощных чипов Nvidia в некоторые страны. Это может затруднить продажу продукции Nvidia."
-   }
-  },
-  "category": "policy",
-  "severity": 6,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNG54YmVSemFJcE5tWk1NaFhsTkFvZUFDdGQ4ZUpwbEdpQUJEbm05UHZiU2QteWMwS2FFOFlfcXlKRkd5bzUzdkQzVi1hWk5GRndQRmY4emFfY29lQ3pCRVUwTV9EbFJOUUtsbzNBSDQ2NzEtOWZTSmhLOWx2NndpMUVtZTFYVnk5bV9uazdPQ1g5MVkyemxkZ3JNTkVvQVprRnJ4Yjd6SXlNVkFzenlVRlBsWWpYNTBfVXhZakE0NUEwMXdWblBTRFZJdExwWk9VNmNNZHpYR0gzWWhnSXVBWmJhUHJDdllBeG1PcE9YX1RLckpyZFROVDRacEJoTkk?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLU1qclh6d0MzVTgtQUpCYW11SldmTWt2b0JCRnhOYmxlQ0ROSjFpVktxVi1Ta2wtVE1xYUpRa29mc3JRdjNVSXB5NThYQXQzcDNaVUZGajc1SkIwNkhPU2hIa2plTXVGbFNkTGZwREVOaU9LVjR5ZzJBcnA1WTNORzFZSmVCbkI5bnk0d09n?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUXkzM215c1BRbHc1WEdBWTljQW9sX0dBZFBLanpNQ2JFeF9mNVVxRVExTDZLaEc3NnNYQXhIR3lzYWxpa3IySUVmMDRneTFmMjVfbmxkZEpoNVllMjFQd2t2djhXdm9UaG1lYi12M0Fpd0wycUZodV95NkpLMVp6NHc3cWYtUG82NXVielhUQ0VwZEFNSmhDTjl1TGpZZkhFaDA4WTRTcEVWcEtub2ZSb0pn?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "NVDA",
-    "direction": "down",
-    "t0": 1795566946,
-    "reason": "חשש מהגבלות ייצוא נוספות",
-    "reason_i18n": {
-     "he": "חשש מהגבלות ייצוא נוספות",
-     "en": "Fear of further export restrictions",
-     "ar": "الخوف من قيود تصدير إضافية",
-     "ru": "Опасения по поводу дальнейших экспортных ограничений"
-    },
-    "name_i18n": {
-     "he": "אנבידיה - יצרנית שבבים",
-     "en": "Nvidia - chipmaker",
-     "ar": "إنفيديا - مصنعة رقائق",
-     "ru": "Nvidia - производитель чипов"
-    },
-    "price_at_alert": 155.38,
-    "entry_price": 144.02,
-    "entry_time": "2026-11-25T14:30+00:00",
-    "exit_price": 150.62,
-    "exit_date": "2026-11-27",
-    "change_pct": 4.58,
-    "bench": "SPY",
-    "bench_change_pct": 3.31,
-    "excess_pct": 1.27,
-    "edge_pct": -1.27,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "SMH",
-    "direction": "down",
-    "t0": 1795605341,
-    "reason": "הסל כולו מושפע מהגבלות על חברות השבבים.",
-    "reason_i18n": {
-     "he": "הסל כולו מושפע מהגבלות על חברות השבבים.",
-     "en": "The whole sector is affected by chip restrictions.",
-     "ar": "القطاع بأكمله يتأثر بالقيود المفروضة على شركات الرقائق.",
-     "ru": "Весь сектор страдает от ограничений на чиповые компании."
-    },
-    "name_i18n": {
-     "he": "מדד מוליכים למחצה",
-     "en": "Semiconductor ETF",
-     "ar": "صندوق قطاع أشباه الموصلات",
-     "ru": "ETF на полупроводники"
-    },
-    "price_at_alert": 426.75,
-    "entry_price": 402.83,
-    "entry_time": "2026-11-25T14:30+00:00",
-    "exit_price": 439.67,
-    "exit_date": "2026-11-27",
-    "change_pct": 9.15,
-    "bench": "SPY",
-    "bench_change_pct": 3.31,
-    "excess_pct": 5.83,
-    "edge_pct": -5.83,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "89211848e65f",
-  "updates": [
-   {
-    "ts": 1795605341,
-    "time": "2026-11-25T11:15Z",
-    "severity": 6,
-    "summary": "הקונגרס האמריקאי מגביר את הלחץ להטלת מגבלות ייצוא טכנולוגיה נוספות על סין, תוך התמקדות בחברות כמו אנבידיה.",
-    "i18n": {
-     "he": "הקונגרס האמריקאי מגביר את הלחץ להטלת מגבלות ייצוא טכנולוגיה נוספות על סין, תוך התמקדות בחברות כמו אנבידיה.",
-     "en": "The US Congress is increasing pressure to impose further technology export restrictions on China, specifically targeting companies like Nvidia.",
-     "ar": "يزيد الكونغرس الأمريكي الضغط لفرض قيود إضافية على تصدير التكنولوجيا إلى الصين، مع التركيز على شركات مثل إنفيديا.",
-     "ru": "Конгресс США усиливает давление с целью введения дополнительных ограничений на экспорт технологий в Китай, уделяя особое внимание таким компаниям, как Nvidia."
-    }
-   }
-  ],
-  "last_update": 1795605341,
-  "evaluated": true
- },
- {
   "ts": 1795593550,
   "time": "2026-11-25T07:59Z",
   "title": "השווקים ממתינים לנתוני האינפלציה (PCE) בארה\"ב",
@@ -1735,113 +1612,6 @@
  {
   "ts": 1795601691,
   "time": "2026-11-25T10:14Z",
-  "title": "ירידות בשווקים עקב חששות ממכסים ומימוש בטכנולוגיה",
-  "summary": "חוזים עתידיים על הנאסד\"ק יורדים בחדות על רקע חששות ממכסים חדשים של ארה\"ב ומימוש רווחים בסקטור הבינה המלאכותית.",
-  "kid": "הבורסה יורדת כי משקיעים חוששים ממסים חדשים על מוצרים מחו\"ל וכי מניות הטכנולוגיה הגדולות ירדו בערכן.",
-  "i18n": {
-   "title": {
-    "he": "ירידות בשווקים עקב חששות ממכסים ומימוש בטכנולוגיה",
-    "en": "Market sell-off on tariff fears and tech correction",
-    "ar": "تراجع الأسواق بسبب مخاوف التعريفات وتصحيح التكنولوجيا",
-    "ru": "Падение рынков на фоне опасений по поводу тарифов и коррекции в техсекторе"
-   },
-   "summary": {
-    "he": "חוזים עתידיים על הנאסד\"ק יורדים בחדות על רקע חששות ממכסים חדשים של ארה\"ב ומימוש רווחים בסקטור הבינה המלאכותית.",
-    "en": "Nasdaq futures are sliding sharply due to concerns over new US tariffs and a broader sell-off in AI-related technology stocks.",
-    "ar": "تتراجع العقود الآجلة لناسداك بشكل حاد وسط مخاوف من تعريفات أمريكية جديدة وعمليات بيع واسعة في أسهم التكنولوجيا المرتبطة بالذكاء الاصطناعي.",
-    "ru": "Фьючерсы на Nasdaq резко падают на фоне опасений по поводу новых тарифов США и распродажи акций технологических компаний, связанных с ИИ."
-   },
-   "kid": {
-    "he": "הבורסה יורדת כי משקיעים חוששים ממסים חדשים על מוצרים מחו\"ל וכי מניות הטכנולוגיה הגדולות ירדו בערכן.",
-    "en": "The stock market is falling because investors are worried about new taxes on foreign goods and big tech companies are losing value.",
-    "ar": "سوق الأسهم ينخفض لأن المستثمرين قلقون بشأن ضرائب جديدة على البضائع الأجنبية، وشركات التكنولوجيا الكبرى تفقد قيمتها.",
-    "ru": "Фондовый рынок падает, потому что инвесторы обеспокоены новыми налогами на иностранные товары, а крупные технологические компании теряют в цене."
-   }
-  },
-  "category": "macro",
-  "severity": 8,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeTE1Sm5FS3FMX3NEUWRtN1N4eGhCUlIzeVdHdXZuSUN6OGhZTlNsX0I5dmRnTjBHVVhqMWRMbXBmby1oM0dpRzBNaWg2WHRWektGaWpGUGdXZ1RPdUNqLW41ckdCMHU4TlVqWE8yRlBTMDRHcGUxV2ZZZFNWYVlRMVB5c2VaMlhoRlNLclV4Z1h1UXZDUlVXUEkzcjlFY3JDVWhSTWlId1h6MFpvZnBoVnlJTDJ2c1VjVml0YVhxeEowd0FFNzg4bFhfd1Y?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUzJqbkR0TXc0OFpkMmhLZkQ5a2ZrUWxjM2JES2pJSUNsUDU0aVBOWkdyczN4bTNVcWlzMmRWMTE2NzBrUk13bWNUVm1STVVjSVJuUy02b1JGVjQ0UFVmSnNLN3p0Z1IyYXBoTUIxb19teUYxd3pqM3pFRXdRbHRjQWM1UWhWelpEUTREOXdqeF9XVXI5YVBqdm1xQWhBbk9zTDEtWkxmRF9naTRQTFd5dnhxOWg0TW15dkpVM3V3andWb3NPV2hfdmYxV3I2RXpkYko5bnBJSmUzWTZCOElmTWFvMElxQlhaTG9sUmg0cw?oc=5"
-   },
-   {
-    "name": "CNBC World",
-    "url": "https://www.cnbc.com/2026/11/25/tech-stocks-softbank-group-advantest-sk-hynix-samsung.html"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "QQQ",
-    "direction": "down",
-    "t0": 1795601691,
-    "reason": "חשיפה גבוהה למניות טכנולוגיה שנמצאות תחת לחץ.",
-    "reason_i18n": {
-     "he": "חשיפה גבוהה למניות טכנולוגיה שנמצאות תחת לחץ.",
-     "en": "High exposure to tech stocks currently under selling pressure.",
-     "ar": "تعرض كبير لأسهم التكنولوجيا التي تتعرض لضغوط بيع.",
-     "ru": "Высокая доля технологических акций, находящихся под давлением."
-    },
-    "name_i18n": {
-     "he": "תעודת סל נאסד\"ק 100",
-     "en": "Nasdaq 100 ETF",
-     "ar": "صندوق مؤشر ناسداك 100"
-    },
-    "price_at_alert": 638.1,
-    "entry_price": 617.1,
-    "entry_time": "2026-11-25T14:30+00:00",
-    "exit_price": 650.76,
-    "exit_date": "2026-11-27",
-    "change_pct": 5.45,
-    "bench": "SPY",
-    "bench_change_pct": 3.31,
-    "excess_pct": 2.14,
-    "edge_pct": -2.14,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "NVDA",
-    "direction": "down",
-    "t0": 1795601691,
-    "reason": "החברה מובילה את הירידות בסקטור ה-AI.",
-    "reason_i18n": {
-     "he": "החברה מובילה את הירידות בסקטור ה-AI.",
-     "en": "Leading the decline in the AI sector.",
-     "ar": "تقود التراجع في قطاع الذكاء الاصطناعي.",
-     "ru": "Лидирует в падении сектора ИИ."
-    },
-    "name_i18n": {
-     "he": "אנבידיה - יצרנית שבבי בינה מלאכותית",
-     "en": "Nvidia - AI chip maker",
-     "ar": "إنفيديا - صانع رقائق الذكاء الاصطناعي",
-     "ru": "Nvidia - производитель чипов для ИИ"
-    },
-    "price_at_alert": 155.38,
-    "entry_price": 144.02,
-    "entry_time": "2026-11-25T14:30+00:00",
-    "exit_price": 150.62,
-    "exit_date": "2026-11-27",
-    "change_pct": 4.58,
-    "bench": "SPY",
-    "bench_change_pct": 3.31,
-    "excess_pct": 1.27,
-    "edge_pct": -1.27,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "adcdeed6baae",
-  "evaluated": true
- },
- {
-  "ts": 1795601691,
-  "time": "2026-11-25T10:14Z",
   "title": "הואוואי הורשעה בעבירות סנקציות והונאה",
   "summary": "בית משפט בארה\"ב הרשיע את חברת הטכנולוגיה הסינית הואוואי בעבירות של הפרת סנקציות, הונאה בנקאית וגניבת סודות מסחריים.",
   "kid": "חברת הטכנולוגיה הואוואי נמצאה אשמה בבית משפט בכך שרימתה בנקים ועברה על חוקים בינלאומיים. זה עלול להוביל לעוד הגבלות על חברות סיניות.",
@@ -1968,76 +1738,6 @@
    }
   ],
   "last_update": 1795609224,
-  "evaluated": true
- },
- {
-  "ts": 1795601691,
-  "time": "2026-11-25T10:14Z",
-  "title": "עלייה של 26% בחשבונות האנרגיה בבריטניה",
-  "summary": "מחירי הגז המזנקים צפויים להוביל לעלייה של 26% בחשבונות האנרגיה הביתיים בבריטניה החל מינואר.",
-  "kid": "המחיר של גז לחימום וחשמל בבריטניה עולה מאוד, מה שישאיר למשפחות פחות כסף להוציא על דברים אחרים.",
-  "i18n": {
-   "title": {
-    "he": "עלייה של 26% בחשבונות האנרגיה בבריטניה",
-    "en": "UK energy bills to rise 26%",
-    "ar": "ارتفاع فواتير الطاقة في المملكة المتحدة بنسبة 26%",
-    "ru": "Счета за электроэнергию в Великобритании вырастут на 26%"
-   },
-   "summary": {
-    "he": "מחירי הגז המזנקים צפויים להוביל לעלייה של 26% בחשבונות האנרגיה הביתיים בבריטניה החל מינואר.",
-    "en": "Surging gas prices are expected to drive a 26% increase in household energy bills in the UK starting in January.",
-    "ar": "من المتوقع أن تؤدي أسعار الغاز المرتفعة إلى زيادة بنسبة 26% في فواتير الطاقة المنزلية في المملكة المتحدة بدءاً من يناير.",
-    "ru": "Ожидается, что резкий рост цен на газ приведет к увеличению счетов за электроэнергию для домохозяйств в Великобритании на 26% с января."
-   },
-   "kid": {
-    "he": "המחיר של גז לחימום וחשמל בבריטניה עולה מאוד, מה שישאיר למשפחות פחות כסף להוציא על דברים אחרים.",
-    "en": "The price of gas for heating and electricity in the UK is going up a lot, which will leave families with less money to spend on other things.",
-    "ar": "سعر الغاز للتدفئة والكهرباء في المملكة المتحدة يرتفع كثيراً، مما سيترك للعائلات مالاً أقل لإنفاقه على أشياء أخرى.",
-    "ru": "Цена на газ для отопления и электричество в Великобритании сильно растет, из-за чего у семей останется меньше денег на другие расходы."
-   }
-  },
-  "category": "macro",
-  "severity": 5,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o?at_medium=RSS&at_campaign=rss"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "EWU",
-    "direction": "down",
-    "t0": 1795601691,
-    "reason": "לחץ אינפלציוני ופגיעה בצריכה הפרטית בבריטניה.",
-    "reason_i18n": {
-     "he": "לחץ אינפלציוני ופגיעה בצריכה הפרטית בבריטניה.",
-     "en": "Inflationary pressure and negative impact on UK consumer spending.",
-     "ar": "ضغوط تضخمية وتأثير سلبي على إنفاق المستهلكين في المملكة المتحدة.",
-     "ru": "Инфляционное давление и негативное влияние на потребительские расходы в Великобритании."
-    },
-    "name_i18n": {
-     "he": "תעודת סל בריטניה",
-     "en": "UK Market ETF",
-     "ar": "صندوق مؤشر المملكة المتحدة",
-     "ru": "ETF на рынок Великобритании"
-    },
-    "price_at_alert": 45.87,
-    "entry_price": 45.54,
-    "entry_time": "2026-11-25T14:30+00:00",
-    "exit_price": 46.775,
-    "exit_date": "2026-11-27",
-    "change_pct": 2.71,
-    "bench": "SPY",
-    "bench_change_pct": 3.31,
-    "excess_pct": -0.6,
-    "edge_pct": 0.6,
-    "hit": true,
-    "hit_raw": false
-   }
-  ],
-  "id": "2644474fe345",
   "evaluated": true
  },
  {
@@ -37878,23 +37578,27 @@
   "sources": [
    {
     "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOUplV1RSVC10bDh6VUxwQWV0TXVYc1pFRElxUm9NamhFai1PSFhBRDA4R2VVZkxrQlp5VDFGQktycWFsR1dQS0lWOV94VlpxMERCc25Jbmx0eE13aHh4TWNpN2Fja2xid3lIR0xjcTFRSXQzNU04cEI2YV9QN2h6emRRVlJhWGFiQWhMbUxwX21xNkV5WEZNSFRENA?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT2JfWFZVWFdpRElNN21FQldPbGV6UzBlMlhRdW11Z0M0emdkQ2tlMVpRbFZLaXVMRHNHLXV5NzFqWG11T09kSXJxWVctVmtCbjVQTnNsTC0waHVMYU1qVjZrSjhIOTM4ZXpfV25FVkUzWVFFRUswalRsX0V3WnRORzB5MjBDN3BxM0dvcF8xa0xoVW5wTnY3bmppTks3SHhFTHNPMEN0YzRiUGpu?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wRG1wUTlRUXlUanViLVpDblNtd0MtVnRsX3U4ZHNCNWZMdVRRZlBDVjJ1cDc1VTlJLVI4VzB1YXUybzVBUlIzNWNFNVFvaHc1YkdQYTVR?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTG41bktVSWZKcTFGemMyTk94VkJfUVhldDZVeXRtUmlVcjdQZEF4R3F6dVBTb1VTcVRSVVZUazdZT1k1WjBTaTZ2dnVMdjZWRmN5czlPREZjcGI5dEsxdHVFRjY0bGhnSHlZZHZnVWhLdkVoYkZXRnVjMGcxVm83cmRfRkhuT1RjR3ZrTXZsYzYtcGRVQ2Z0UktQZU5ZUUtQNklrOTNOZw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZWp0RXhNZlZTQU56TlBCQV9tWVkxUFZYb054V0xLc3hnRjR6UUo3Z1ZuTktHZUp4cXVBVWtGOGoxNTZIQ2lDZHpMekNQN2hObGVxR3ZLOUwzbzNNVVpwTE5SOW9ueU5mYTRmdGVKYjBDSElVMFBzZ191ejVZUmlkQWtmY0FfYXJZcXFWaGhwRDhhV09oc1hfTnN3a0d6dEFWUU9uTDhRUjhnUnNlZVhnYw?oc=5"
    },
    {
     "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZWp0RXhNZlZTQU56TlBCQV9tWVkxUFZYb054V0xLc3hnRjR6UUo3Z1ZuTktHZUp4cXVBVWtGOGoxNTZIQ2lDZHpMekNQN2hObGVxR3ZLOUwzbzNNVVpwTE5SOW9ueU5mYTRmdGVKYjBDSElVMFBzZ191ejVZUmlkQWtmY0FfYXJZcXFWaGhwRDhhV09oc1hfTnN3a0d6dEFWUU9uTDhRUjhnUnNlZVhnYw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTDkwTDlhRmxQbU5fV3VxeFlnR0NlTEQwWlVLQ204UWNYTFlMQmY3NFB6dmJCLXZ4NFZmVjFFaTB0cFZyaWJWUVRxdUwxaHJtQWM0TmQyUDRuS1duS1FvR0lpbjJscmJtNXNhbUhfTDBwcmRRRFJ6TU1UMXJseHlSWFBqZ0RrNXhGOWlaNFFPQnQtVkt4eG5MalBlV0FiX01lSlB3eE5XUllTbHNkYUdFLQ?oc=5"
+   },
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNczc0TW5MM0F1WEFHRTVoTldWdUtHbHNGbzVyUFJuOFI4SGZlNndlUkE5YlBHYUlBTGtVQUVzTU9FNEhoeHBvbmVaRlM5UXVleEdLRTg5c1lLcXlNZzRXQy1fZzN4emM?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSjBpLVBUSUpLR2I4dWVzT2RQaFhTdTl0WWh1WW9mb2JrNVJEbkxoTWJ4THE5REExcE1lZkc5dDJaNHFMeVNiWkFpT3NsWGl5Z1VBQU5yMVNfRTZPb2l6aFNVLWFrbTNnWFVCd0hCcHhEQXRaVjlSQ0lFWklFaFhwODBSUHF6WC1DdURrazl6TnhPb2ItVWYxeTZqcm9IZU50MDZ5QXY3Tlo0Y0xwbHgxWHNmMS03QnRmdk96VWRsd3VhRl9qQ0hsT1JLSlZqelRFOXphQ2lSYzlCbGsyZTJjcERB0gHnAUFVX3lxTE1pcVJ5ZWp5SkNEMkUyYnprZFZuTThhNHhGY29FdHlLZWgxcmFLRHZuSUhCZ0JydXh3NTlJWVlFUW1TS3JuQ250RDhvQ0ZRUVlfdE5SdTFxcHVvdWlFQml0Ql9SZGJPaEQ5S2F0R3FiUFo5RW5tZmtmRGZXWm9OSUhnWU9rTGt6Y3JFM1lmNGpuaXJ3MEtKUGxnWk1FdXhWWVZxdk9UdEJUcWRqQmpEVUJ2YTBZXzh0Sm5KZEwya3VuVjdtVWhzWTA5NjBlbE80NDlVcmV2Znh4MUZ0RWpIdjMzak1yY1dDWQ?oc=5"
+   },
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWldPXzR6ZllKRGc1b2VobGFod0JhLUZSaVBXVXZBNDZtSS13VHhSaXg0UnhIbUVBVUlLM1dORUVwMllickxJRXFqQzdNQ1VReUwxSWptckpQS3pKOHhJTmJWYWFsVzZWc0JqSnMycUlyQ2NzdVIwUW5iYVZUdTl3WmEwVHF5NzVTSWpWZ01ZNGxTNVFxZklKQ3JKdHR0X1Vkcl92dU1pVDExWjdMX2hweXdiLWJfLXJzRTdhRnV2aXNZWlNsdFpNeWxzcXhUQ3I3ZzU3dDlxa1RVc244QmtsZXluSm9NQQ?oc=5"
+   },
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS3liUURDZXV6dTQ0TWVERUFZYWNVOVRsMWdvU204QUhXLXpuc2d1Vm1ZM0lNeXF2VDIwY3Vnb0pxUVJKQmFfQWp2QnI3MElXR29TWkFPNDRyUHcxMWV1bXkxN1VJYU9BLXhDaHAtUTgzdGxFdlhrajRVYjBOTm9jLWNSUVBzSlkzOGZ3VXVSUWlLcFBLdWU5SnMzWlFVVkhBZEdXTjl4QVBSQQ?oc=5"
    }
   ],
   "impacts": [
@@ -37954,6 +37658,25 @@
      "ru": "ZIM — судоходная компания"
     },
     "price_at_alert": 29.53
+   },
+   {
+    "ticker": "CVX",
+    "direction": "up",
+    "t0": 1796212379,
+    "reason": "התייקרות הנפט הגולמי משפרת את התחזית הפיננסית לשחקניות הסקטור.",
+    "reason_i18n": {
+     "he": "התייקרות הנפט הגולמי משפרת את התחזית הפיננסית לשחקניות הסקטור.",
+     "en": "Rising crude prices improve financial outlooks for sector players.",
+     "ar": "ارتفاع الخام يحسن التوقعات المالية لشركات القطاع.",
+     "ru": "Рост цен на сырую нефть улучшает финансовые перспективы игроков сектора."
+    },
+    "name_i18n": {
+     "he": "שברון – חברת אנרגיה",
+     "en": "Chevron – Energy company",
+     "ar": "شيفرون – شركة طاقة",
+     "ru": "Chevron – энергетическая компания"
+    },
+    "price_at_alert": 213.61
    }
   ],
   "id": "00cd7e6e3a3b",
@@ -38005,9 +37728,21 @@
      "ar": "مددت أسعار النفط مكاسبها إثر تقارير عن هجمات على الشحن في مضيق هرمز.",
      "ru": "Цены на нефть продолжили рост на фоне сообщений о нападениях на суда в Ормузском проливе."
     }
+   },
+   {
+    "ts": 1796212379,
+    "time": "2026-12-02T11:52Z",
+    "severity": 6,
+    "summary": "מחירי הנפט רשמו עלייה בעקבות איומים מצד איראן על חופש השיبح במיצר הורמוז ודיווחים על תקיפות מכליות נפט באזור המפרץ.",
+    "i18n": {
+     "he": "מחירי הנפט רשמו עלייה בעקבות איומים מצד איראן על חופש השיبح במיצר הורמוז ודיווחים על תקיפות מכליות נפט באזור המפרץ.",
+     "en": "Oil prices rose following threats from Iran regarding navigation in the Strait of Hormuz and reports of attacks on oil tankers in the Gulf region.",
+     "ar": "ارتفعت أسعار النفط إثر تهديدات إيرانية بشأن حرية الملاحة في مضيق هرمز وتقارير عن هجمات على ناقلات نفط.",
+     "ru": "Цены на нефть выросли после угроз Ирана в отношении судоходства в Ормузском проливе и сообщений о нападениях на танкеры."
+    }
    }
   ],
-  "last_update": 1796186645
+  "last_update": 1796212379
  },
  {
   "ts": 1796135126,
@@ -38319,6 +38054,10 @@
    {
     "name": "BBC World",
     "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "name": "CNBC World",
+    "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
    }
   ],
   "impacts": [
@@ -38374,9 +38113,21 @@
      "ar": "مسؤولون في إنفيديا يواجهون أسئلة صارمة في الكونغرس بشأن صادرات الرقائق.",
      "ru": "Руководство Nvidia и чиновники США сталкиваются с вопросами в Конгрессе по поводу экспорта чипов."
     }
+   },
+   {
+    "ts": 1796212379,
+    "time": "2026-12-02T11:52Z",
+    "severity": 4,
+    "summary": "בדיון בקונגרס, מנכ\"ל אנבידיה ג'נסן הואנג העיד כי החברה לא מכרה שבבים המפוקחים תחת בקרת הייצוא לאף לקוח שהיא האמינה שיסיט אותם לסין.",
+    "i18n": {
+     "he": "בדיון בקונגרס, מנכ\"ל אנבידיה ג'נסן הואנג העיד כי החברה לא מכרה שבבים המפוקחים תחת בקרת הייצוא לאף לקוח שהיא האמינה שיסיט אותם לסין.",
+     "en": "In remarks ahead of a congressional hearing, Nvidia CEO Jensen Huang testified that the company had not sold restricted chips to any customer it believed was diverting them to China.",
+     "ar": "في شهادة أمام الكونغرس، أكد الرئيس التنفيذي لشركة إنفيديا جنسن هوانغ أن الشركة لم تبيع رقائق مقيدة لعملاء يقومون بتحويلها للصين.",
+     "ru": "Выступая в Конгрессе, гендиректор Nvidia Дженсен Хуанг заявил, что компания не продавала ограниченные чипы клиентам, перенаправляющим их в Китай."
+    }
    }
   ],
-  "last_update": 1796178811
+  "last_update": 1796212379
  },
  {
   "ts": 1796142622,
@@ -38578,6 +38329,14 @@
    {
     "name": "Google News: geopolitics",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcERJNG9nWXU3c0pITnViRjlfM2llazRpTnhOZ1FKUWQ0UGFsVEtDMFdNMTN5djdocjhpUGJCNnJEYXFZb3REdGp5ZUU1U3JHbmpqXzVWZVJNN3ZmVlluQ013dGlxd2JQWFdxSWNSbkVWbXBxUEVhYUd3UERqZnJKSjlNc0dVdWRGQzc0Y2dHRQ?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBld01mZm84b0NFSEIxRXNxSEFQVUQ5Z0cycGJQc2poYkE4NkRhY0ZSV2Vqak01RWlmOWUzMHlhTlNOaVk5My1XQV9KMTdzNU5fbzZ4NHItRlFxSGRtNUFGUWpUZ0tpcUFrNTA3a2JrcUo?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nckplX19hSC1YcDdycEd4SVRRMjVwWGppZDdwRTVJd2s4NFNCVzBrRmR4YVlNaDVSZXlaNFJDOTQ3WFdINEZLaGNfdl8yRFFDUGgwUQ?oc=5"
    }
   ],
   "impacts": [
@@ -38633,9 +38392,21 @@
      "ar": "أشار الرئيس ترامب إلى انفراجة محتملة في النزاع الدفاعي بين أمريكا وتركيا، مما يشير إلى أن أنقرة قد تتخلى عن نظام الصواريخ الروسي S-400 للحصول على مقاتلات F-35 الأمريكية.",
      "ru": "Президент Трамп намекнул на потенциальный прорыв в оборонном споре между США и Турцией, указав, что Анкара может отказаться от российской системы С-400 ради получения американских истребителей F-35."
     }
+   },
+   {
+    "ts": 1796212379,
+    "time": "2026-12-02T11:52Z",
+    "severity": 4,
+    "summary": "נשיא ארה\"ב דונלד טראמפ הצהיר כי טורקיה תצטרך לוותר על מערכת ההגנה האווירית הרוסית S-400 על מנת לשוב לתוכנית מטוסי הקارب F-35 ולבטל את סנקציות CAATSA.",
+    "i18n": {
+     "he": "נשיא ארה\"ב דונלד טראמפ הצהיר כי טורקיה תצטרך לוותר על מערכת ההגנה האווירית הרוסית S-400 על מנת לשוב לתוכנית מטוסי הקارب F-35 ולבטל את סנקציות CAATSA.",
+     "en": "U.S. President Trump stated that Turkey will need to drop the Russian S-400 air defense system to return to the F-35 fighter jet program and lift CAATSA sanctions.",
+     "ar": "صرح الرئيس الأمريكي ترامب أن تركيا ستضطر للتخلي عن نظام الدفاع الجوي الروسي S-400 للعودة إلى برنامج مقاتلات F-35.",
+     "ru": "Президент США Трамп заявил, что Турции придется отказаться от российской системы ПВО S-400 для возвращения к программе F-35."
+    }
    }
   ],
-  "last_update": 1796194438
+  "last_update": 1796212379
  },
  {
   "ts": 1796149670,
@@ -40569,15 +40340,27 @@
   "sources": [
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ0kyUmQwNVhOSkNmUFpCemtlMGNhdmh4UV9oQUJoYVR5MFhNdnhzVjlFSGh5ajVsajFMV1hpbHpjZzJvY0phM1l0MEI5VWdaT3pJMmpKWXJ0a2MyOHVyN1BhYlNHTGRRd3duM1NnU1MxZUFiYTh3RThaQlJ4cUx6NWNZc3FNZDF3OHVKTGlUVzh0UW8?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTEU1YURnaF9NVG9NTGJudERQb1Rvc2ZkZTdOZWxHbmI1ZlFCUTlCVktOM2JRUmpkcVVUQ0M0SF8yNDV5Z3RQdGVEMFJtR1dodWx1c3ZxSlBEdkhqVjJEU290cjlyRi1GbUJxeWgxb3ZBTVJicVBaTUZHWkJkbHo3R2dRTkNSY044TkNCbjNPQlBSZHNyTUFEU29EekpVMVpHVnRpeFdoUzgydlFzRzF3?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHlYdzhtRkxrWmplbTNhSG01em9oVFIwR01hQ1RHaWotMEJSV3N1aHROQlFRTG9wd3NxOHVHQlVqSHRrU2o4UzdhbURJb2VmTzR3LVY4TUJOWnI1ZVVnNTdjRGRyVkNfd3hYN1EtRkVMeUJLQkxTWGNBSk9HeUFLQUVOWTBDc3RzU0NyUXU2aEw2b2JYLWU3SkJGeUtLX1ZCMkpGaGlZNks4cmtlS203OGJYZw?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41cWtFNUFseTBtM3dhUkNhenFFS2J1SzF2RHJfWGdTQTFuQ3VESjNTdzZKUTk4VHJjcE4wX1VLOVBTTVJqLXg5TGFTTkdIdThWZkxSc2xfeFc5YnZQNmU4MUdvdEJJMllieEZ0Sld0WGtFZjJF?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNEpQNERIcW9SR25zUGs4aGFEcVd0R09TOEtSazd3N2FWNTNmUnNZckNUeWFCSXN5R2RDWkNZamxUS2YwemJDRTVwLTEyRGRzdXVSV1lJZDNuYTVKcUJxbHZBbkpHeXRWeGVmV1hURFlQM1k5WjNCWU5tSnd4Q0c3T18tbFVyRk1LNWZxVVhKUUdsLVBMM1JIMVlkTzR3V0kxejE4MFQ3WjllZUtQVmlJTld6c1FmQ1lq?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRHFHbWdZTzRieGlmUWwyQzNQb09Fd1NmVlYwd2d3dXlhMXZRUW9oS2RIWUd4a0lvSkpTV3lYTGJWZjg0R1pteW5PUk9OVTZEdDZIY0g0eWd6V2MyTXRlRmd0UWd2czRsUDd4LUJ2Q0hJTlRwQ1k5eXAwTnZPblhKT1dJVVY5VnNrcUNWN2I2a20tQmFfUzlUTWxjY1RtNmJCUUdaNS1GVW1MN2xVSlh5QnF0a1F1OURFNlVkd0o1a1RtRzBFRjdvRFNwMWJSMExac1FldkFuems1X0ZWOWNkbmthZWdRVk0?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlY4QWM4SVBZaXRxeUhPZWxIaVhpcDlKeEJmMVBrMEZIZUlUV2MtLVNHWUlrQUdQTVhxSEZJaEdXYnhKVTlDbHpMVmlJV3NhMHduR2NhUVRlcUFMd1pJNHYtX2gtSGQwNVZWQlVFU1Jid0czdTJrVTNHSXBDSGdsLWR0bHhkZnYzNDUyLVJWdmVJdjUwY3hKWEZMTFBEenVIUDhkTGh0cU9qMVRxaG9nQjMyZ0RVYUdnemlOYg?oc=5"
+   },
+   {
+    "name": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss"
    }
   ],
   "impacts": [
@@ -40599,9 +40382,43 @@
      "ru": "ITA - ETF аэрокосмической и оборонной промышленности"
     },
     "price_at_alert": 72.13
+   },
+   {
+    "ticker": "EWU",
+    "direction": "down",
+    "t0": 1796212379,
+    "reason": "החמרת העימות הגיאופוליטי מעלה את סיכוני הרגולציה והאי-ודאות הכלכלית באירופה.",
+    "reason_i18n": {
+     "he": "החמרת העימות הגיאופוליטי מעלה את סיכוני הרגולציה והאי-ודאות הכלכלית באירופה.",
+     "en": "Escalating geopolitical confrontation raises regulatory and economic uncertainty in Europe.",
+     "ar": "تصاعد المواجهة الجيوسياسية يزيد من عدم اليقين التنظيمي والاقتصادي في أوروبا.",
+     "ru": "Эскалация геополитического противостояния усиливает регуляторную и экономическую неопределенность в Европе."
+    },
+    "name_i18n": {
+     "he": "קרן סל על מניות בריטניה",
+     "en": "iShares MSCI United Kingdom ETF",
+     "ar": "صندوق مؤشرات الأسهم البريطانية",
+     "ru": "ETF на акции Великобритании"
+    },
+    "price_at_alert": 46.76
    }
   ],
-  "id": "6e4c2dab9a1d"
+  "id": "6e4c2dab9a1d",
+  "updates": [
+   {
+    "ts": 1796212379,
+    "time": "2026-12-02T11:52Z",
+    "severity": 4,
+    "summary": "בריטניה הכריזה על שורת סנקציות חדשות המכוונות נגד רשתות הלוויין הרוסיות (המקבילות ל-Starlink) וגופי מימון המעורבים במאמצי המלחמה.",
+    "i18n": {
+     "he": "בריטניה הכריזה על שורת סנקציות חדשות המכוונות נגד רשתות הלוויין הרוסיות (המקבילות ל-Starlink) וגופי מימון המעורבים במאמצי המלחמה.",
+     "en": "The UK announced a series of new sanctions targeting Russian satellite networks (its answer to Starlink) and financial entities involved in war efforts.",
+     "ar": "أعلنت بريطانيا عن سلسلة عقوبات جديدة تستهدف شبكات الأقمار الصناعية الروسية والكيانات المالية.",
+     "ru": "Великобритания объявила о новых санкциях, направленных против российских спутниковых сетей и финансовых структур."
+    }
+   }
+  ],
+  "last_update": 1796212379
  },
  {
   "ts": 1796204064,
@@ -40818,5 +40635,248 @@
    }
   ],
   "id": "ade29c3323b2"
+ },
+ {
+  "ts": 1796212379,
+  "time": "2026-12-02T11:52Z",
+  "title": "ישראל דיווחה על הצלחה בניסויים במערכת ההגנה האווירית חץ 4",
+  "summary": "מערכת הביטחון בישראל הודיעה על השלמה מוצלחת של סדרת ניסויים במערכת היירוט המתקדמת 'חץ 4' ונערכת להרחבת קווי הייצור.",
+  "kid": "ישראל ערכה ניסוי מוצלחת במערכת הגנה חדשה נגד טילים ושוקלת לייצר ממנה עוד. זה יכול לעזור לחברות הביטחון שמפתחות את המערכות הללו להרוויח יותר.",
+  "i18n": {
+   "title": {
+    "he": "ישראל דיווחה על הצלחה בניסויים במערכת ההגנה האווירית חץ 4",
+    "en": "Israel Says Tests of New Arrow-4 Missile Defense System a Success",
+    "ar": "إسرائيل تعلن نجاح اختبارات نظام الدفاع الصاروخي الجديد حيتس 4",
+    "ru": "Израиль объявил об успешных испытаниях новой системы ПРО Arrow-4"
+   },
+   "summary": {
+    "he": "מערכת הביטחון בישראל הודיעה על השלמה מוצלחת של סדרת ניסויים במערכת היירוט המתקדמת 'חץ 4' ונערכת להרחבת קווי הייצור.",
+    "en": "Israel's defense establishment announced the successful completion of a series of tests for the advanced Arrow-4 missile defense system and is preparing to ramp up production.",
+    "ar": "أعلنت المؤسسة الأمنية الإسرائيلية عن استكمال سلسلة ناجحة من الاختبارات لنظام الدفاع الصاروخي المتقدم \"حيتس 4\" وتستعد لتوسيع الإنتاج.",
+    "ru": "Оборонное ведомство Израиля объявило об успешном завершении серии испытаний передовой системы противоракетной обороны Arrow-4 и готовится к наращиванию производства."
+   },
+   "kid": {
+    "he": "ישראל ערכה ניסוי מוצלחת במערכת הגנה חדשה נגד טילים ושוקלת לייצר ממנה עוד. זה יכול לעזור לחברות הביטחון שמפתחות את המערכות הללו להרוויח יותר.",
+    "en": "Israel successfully tested a new missile defense system and plans to build more of them. This can help the defense companies making these systems grow.",
+    "ar": "أجرت إسرائيل اختباراً ناجحاً لنظام دفاع صاروخي جديد وتخطط لإنتاج المزيد منه.",
+    "ru": "Израиль успешно испытал новую систему противоракетной обороны и планирует увеличить ее производство."
+   }
+  },
+  "category": "contracts",
+  "severity": 4,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRZ0U0d2MtNlBDT010bXE3anhGV2pYb2tKQzZIY3hHdjV6My1yZkpLaWdGVXlva3djRVhXZzlwSTRvRDdOcjdJckZmbUFNYmhLbWlN?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQczFsVkVEM3ZhZjl1YnRTMVlBOFJ5WWNzWVN0bUJNOUJtSHk5YnVUSmw1dDhIUzRRRndLcEUzUjg5MUhUNDVobjhQUjFzeV9JS0RQT2lJeUFvaldLWnpvQjY4S09ySW9FT212dW02VS1PWWdsWGM1NFljS0Z3ODJMcjUtV1ZReHhSY1ByWWtXSjNONC0tcnFNNDdPUzVNc3NnbnRB?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNemQ0d2FUNDd1NXpXMHFqM01sUWMxeGlsSC1Cc0dOSjJPUVJxTWFQXzFwTFFkSk40ZFdEckJ3Z3J0N0p5Y1pHUjgxRVdBR0pHZHpvSVhUbmpFZlV0TWx1VUxYWE1UcXdNOUwyWGw0bkxPd0NuUkNORDR2emhPb19FVTc5eGJ3VVVnV25tc3pVSE5vLUk5RHNBakZ5RDM5aGp0cGdTVHpCeUtmNng4Vi1VR3FrVW0xMGIwb0E?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "BA",
+    "direction": "up",
+    "t0": 1796212379,
+    "reason": "בואינג משתפת פעולה עם התעשייה האווירית בפיתוח טילים מנווטי חץ.",
+    "reason_i18n": {
+     "he": "בואינג משתפת פעולה עם התעשייה האווירית בפיתוח טילים מנווטי חץ.",
+     "en": "Boeing collaborates on the Arrow missile defense program.",
+     "ar": "تعاون بوينغ في برنامج دفاع صاروخ حيتس.",
+     "ru": "Boeing сотрудничает в программе противоракетной обороны Arrow."
+    },
+    "name_i18n": {
+     "he": "בואינג – שותפה בפרויקט חץ",
+     "en": "Boeing – Arrow project partner",
+     "ar": "بوينغ – شريكة في مشروع حيتس",
+     "ru": "Boeing – партнер по проекту Arrow"
+    },
+    "price_at_alert": 173.57
+   },
+   {
+    "ticker": "RTX",
+    "direction": "up",
+    "t0": 1796212379,
+    "reason": "ביקושים גוברים למערכות יירוט מתקדמות תומכים בצבר ההזמנות של קבלניות ההגנה הגדולות.",
+    "reason_i18n": {
+     "he": "ביקושים גוברים למערכות יירוט מתקדמות תומכים בצבר ההזמנות של קבלניות ההגנה הגדולות.",
+     "en": "Increasing demand for advanced interceptor systems supports major defense contractors' backlogs.",
+     "ar": "الطلب المتزايد على أنظمة الاعتراض المتقدمة يدعم دفاتر طلبيات مقاولي الدفاع.",
+     "ru": "Растущий спрос на передовые системы перехвата поддерживает портфель заказов оборонных подрядчиков."
+    },
+    "name_i18n": {
+     "he": "RTX – קבלנית מערכות הגנה",
+     "en": "RTX – Defense systems contractor",
+     "ar": "RTX – مقاول أنظمة الدفاع",
+     "ru": "RTX – подрядчик систем обороны"
+    },
+    "price_at_alert": 200.21
+   }
+  ],
+  "id": "0edd47ee8d18"
+ },
+ {
+  "ts": 1796212379,
+  "time": "2026-12-02T11:52Z",
+  "title": "רפאל הישראלית תקים מיזם ביטחוני משותף במרוקו",
+  "summary": "חברת רפאל הישראלית חתמה על הסכם להקמת חברת אחזקות ומיזם משותף עם Al Nasr Industries במרוקו במטרה להרחיב פעילות טכנולוגית וביטחונית.",
+  "kid": "חברת הביטחון הישראלית 'רפאל' פותחת עסק משותף חדש במרוקו לפיתוח טכנולוגיות צבאיות. מכיוון שרפאל משתפת פעולה לעיתים קרובות עם חברות ענק בארה\"ב, הדבר עשוי לייצר הזדמנויות עסקיות חדשות.",
+  "i18n": {
+   "title": {
+    "he": "רפאל הישראלית תקים מיזם ביטחוני משותף במרוקו",
+    "en": "Israel's Rafael Establishes Defense Joint Venture in Morocco",
+    "ar": "شركة رفائيل الإسرائيلية تؤسس مشروعاً دفاعياً مشتركاً في المغرب",
+    "ru": "Израильская Rafael создает совместное оборонное предприятие в Марокко"
+   },
+   "summary": {
+    "he": "חברת רפאל הישראלית חתמה על הסכם להקמת חברת אחזקות ומיזם משותף עם Al Nasr Industries במרוקו במטרה להרחיב פעילות טכנולוגית וביטחונית.",
+    "en": "Israel's Rafael signed an agreement to establish a holding company and joint venture with Al Nasr Industries in Morocco to expand defense and technology activities.",
+    "ar": "وقعت شركة رفائيل الإسرائيلية اتفاقية لتأسيس شركة قابضة ومشروع مشترك مع النصر للصناعات في المغرب.",
+    "ru": "Израильская компания Rafael подписала соглашение о создании холдинговой компании и совместного предприятия с Al Nasr Industries в Марокко."
+   },
+   "kid": {
+    "he": "חברת הביטחון הישראלית 'רפאל' פותחת עסק משותף חדש במרוקו לפיתוח טכנולוגיות צבאיות. מכיוון שרפאל משתפת פעולה לעיתים קרובות עם חברות ענק בארה\"ב, הדבר עשוי לייצר הזדמנויות עסקיות חדשות.",
+    "en": "Israeli defense firm Rafael is opening a joint venture in Morocco. Since Rafael often works with large U.S. defense companies, this can create new business opportunities.",
+    "ar": "شركة الدفاع الإسرائيلية رفائيل تفتتح مشروعاً مشتركاً في المغرب لتطوير التقنيات العسكرية.",
+    "ru": "Израильская оборонная компания Rafael открывает совместное предприятие в Марокко для развития военных технологий."
+   }
+  },
+  "category": "contracts",
+  "severity": 3,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: Israeli defense",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZGZyM1pLd09VTUp0Mm1vaF9Gd1MzTEJIeVdxRVljb3V5S200QmNXTnA3c2NLRF9BbVdacWFnOXRadm9CUnVsblIzYmU1TDNtaVBfQ1FOYjhlOS1zVjh0M294MmNCNTlPTlBsaV9tdklMZWd1bHc3UnR6UjJZRTNFcVVOaDhwdDFlYWt4bEVtS0JqRUtI?oc=5"
+   },
+   {
+    "name": "Google News: Israeli defense",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaEtaaEFPUG5CQlFhaTlWVF9TMlhtdTVKdVdhYVZnNDl0T3dKeXc2bEk4aVY5VlZKa0Q4YnRHU1p3NVJyeE4tbU55ZV85dGRlSEl0TVEyYTlIdnBPckpOeFI1VjM4SkNZajk5TzUxVkJUTVEzQmVrdXExR0xrUEdxWklkZ3Z0ZDlLSjFKenpwZ1F2Ukl6SnR4aS1icnNGNUNUb0RpbmNjdHN6eXJzNzJGMlJhWEZuV1BZdFNRRGxaZkh6eDFEZnZYZjVZSUhNR1VwRTVsWHNpNnZyRmh0SGhkdVZUTDhneUh4dkNQRTdrWDRSQQ?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "ESLT",
+    "direction": "up",
+    "t0": 1796212379,
+    "reason": "התרחבות גלובלית של תעשיות הביטחון הישראליות משקפת ביקושים חזקים ומחזקת את כלל הסקטור.",
+    "reason_i18n": {
+     "he": "התרחבות גלובלית של תעשיות הביטחון הישראליות משקפת ביקושים חזקים ומחזקת את כלל הסקטור.",
+     "en": "Global expansion of Israeli defense industries reflects strong demand and bolsters the sector.",
+     "ar": "التوسع العالمي للصناعات الدفاعية الإسرائيلية يعكس طلباً قوياً ويعزز القطاع.",
+     "ru": "Глобальное расширение израильской оборонной промышленности отражает высокий спрос."
+    },
+    "name_i18n": {
+     "he": "אלביט מערכות – חברת ביטחונית נסחרת",
+     "en": "Elbit Systems – Defense company",
+     "ar": "إلبيت سيستمز – شركة دفاعية",
+     "ru": "Elbit Systems – оборонная компания"
+    },
+    "price_at_alert": 711.3
+   },
+   {
+    "ticker": "RTX",
+    "direction": "up",
+    "t0": 1796212379,
+    "reason": "שיתופי פעולה בין חברות ביטחון ישראליות לענקיות אמריקאיות יוצרים סינרגיה בהזמנות בינלאומיות.",
+    "reason_i18n": {
+     "he": "שיתופי פעולה בין חברות ביטחון ישראליות לענקיות אמריקאיות יוצרים סינרגיה בהזמנות בינלאומיות.",
+     "en": "Collaborations between Israeli defense firms and U.S. giants create synergy in international orders.",
+     "ar": "التعاون بين شركات الدفاع الإسرائيلية والعملاقة الأمريكية يخلق تداخلاً في الطلبات الدولية.",
+     "ru": "Сотрудничество между израильскими оборонными фирмами и американскими гигантами создает синергию."
+    },
+    "name_i18n": {
+     "he": "RTX – שותפה של רפאל בפרויקטים שונים",
+     "en": "RTX – Partner of Rafael in projects",
+     "ar": "RTX – شريكة رفائيل في مشاريع مختلفة",
+     "ru": "RTX – партнер Rafael в различных проектах"
+    },
+    "price_at_alert": 200.21
+   }
+  ],
+  "id": "174bdc6b5247"
+ },
+ {
+  "ts": 1796212379,
+  "time": "2026-12-02T11:52Z",
+  "title": "כללי האפס פליטה לספנות עולמית נדחו שוב בשל היעדר הסכמה",
+  "summary": "מדינות העולם נכשלו בהשגת הסכמה על רגולציית האפס פליטה לספנות, מה שהביא לדחייה נוספת של יישום הכללים הירוקים על צי הספנות העולמי.",
+  "kid": "מדינות העולם לא הצליחו להסכים על כללים חדשים ויקרים להפחתת זיהום האוויר באניות משא. המשמעות היא שחברות הספנות לא יצטרכו להוציא כסף רב מיד על שדרוג הציים שלהן.",
+  "i18n": {
+   "title": {
+    "he": "כללי האפס פליטה לספנות עולמית נדחו שוב בשל היעדר הסכמה",
+    "en": "Shipping's Net-Zero Rules Shelved Again as Countries Fail to Agree",
+    "ar": "تأجيل قواعد الحياد الكربوني للشحن العالمي مجدداً لعدم التوصل لاتفاق",
+    "ru": "Правила нулевых выбросов для судоходства снова отложены из-за отсутствия соглагласия"
+   },
+   "summary": {
+    "he": "מדינות העולם נכשלו בהשגת הסכמה על רגולציית האפס פליטה לספנות, מה שהביא לדחייה נוספת של יישום הכללים הירוקים על צי הספנות העולמי.",
+    "en": "Countries failed to reach an agreement on shipping net-zero regulations, leading to another delay in implementing green rules for the global shipping fleet.",
+    "ar": "فشلت الدول في التوصل إلى اتفاق بشأن لوائح الحياد الكربوني للشحن، مما أدى إلى تأجيل جديد.",
+    "ru": "Страны не смогли достичь соглашения по правилам нулевых выбросов для судоходства, что привело к очередной отсрочке."
+   },
+   "kid": {
+    "he": "מדינות העולם לא הצליחו להסכים על כללים חדשים ויקרים להפחתת זיהום האוויר באניות משא. המשמעות היא שחברות הספנות לא יצטרכו להוציא כסף רב מיד על שדרוג הציים שלהן.",
+    "en": "Countries failed to agree on expensive new rules to reduce pollution from cargo ships, meaning shipping companies won't have to spend heavily on upgrades right away.",
+    "ar": "فشلت الدول في الاتفاق على قواعد جديدة ومكلفة للتقليل من تلوث سفن الشحن.",
+    "ru": "Страны не смогли договориться о новых дорогостоящих правилах сокращения загрязнения от грузовых судов."
+   }
+  },
+  "category": "commodities",
+  "severity": 3,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSUR4SFh0STBaN25pX3Q3bDRlc0FvaUx4Q3N2MG5VMVRxNW5NdjB1SmQ2VUtGNE0yS0kwLUZoLVVyTVg4a2loYzFQV0FjVkFVMEttVHVLaEFuY0NCRGh6NkF5d2RicWRDd2lJUkpxcE9nVG1ONzVSemFzOVJxZzR2Y2NJWmVLakhseS0tYVdVU3NGeXZPLWJKejVod2c5R0E5TnJKOEc2TE0?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "ZIM",
+    "direction": "up",
+    "t0": 1796212379,
+    "reason": "דחיית רגולציות סביבתיות מחמירות חוסכת לחברות הספנות הוצאות הון עצומות בטווח הקצר.",
+    "reason_i18n": {
+     "he": "דחיית רגולציות סביבתיות מחמירות חוסכת לחברות הספנות הוצאות הון עצומות בטווח הקצר.",
+     "en": "Postponing strict environmental regulations saves shipping companies massive short-term capital expenditures.",
+     "ar": "تأجيل اللوائح البيئية الصارمة يوفر على شركات الشحن نفقات رأسمالية ضخمة على المدى القصير.",
+     "ru": "Отсрочка строгих экологических норм избавляет судоходные компании от крупных краткосрочных капитальных затрат."
+    },
+    "name_i18n": {
+     "he": "צים – חברת ספנות מכולות",
+     "en": "ZIM Integrated Shipping Services",
+     "ar": "צים – شركة شحن حاويات",
+     "ru": "ZIM – контейнерная судоходная компания"
+    },
+    "price_at_alert": 30.51
+   },
+   {
+    "ticker": "BDRY",
+    "direction": "up",
+    "t0": 1796212379,
+    "reason": "הקלת לחצי העלויות הרגולטוריות תומכת ברווחיות התפעולית של חברות התובלה הימית.",
+    "reason_i18n": {
+     "he": "הקלת לחצי העלויות הרגולטוריות תומכת ברווחיות התפעולית של חברות התובלה הימית.",
+     "en": "Easing regulatory cost pressures supports operating profitability for maritime transport companies.",
+     "ar": "تخفيف ضغوط التكاليف التنظيمية يدعم الربحية التشغيلية لشركات النقل البحري.",
+     "ru": "Ослабление давления регуляторных издержек поддерживает операционную прибыльность транспортных компаний."
+    },
+    "name_i18n": {
+     "he": "קרן סל על ספנות בתפזורת",
+     "en": "Breakwave Dry Bulk Shipping ETF",
+     "ar": "صندوق مؤشرات الشحن الجاف",
+     "ru": "ETF на сухогрузные перевозки"
+    },
+    "price_at_alert": 13.11
+   }
+  ],
+  "id": "ad31c7419dc5"
  }
 ]
