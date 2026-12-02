@@ -34835,7 +34835,18 @@
      "ar": "إلبيط سيستمز - شركة دفاع إسرائيلية",
      "ru": "Elbit Systems — израильская оборонная компания"
     },
-    "price_at_alert": 231630.0
+    "price_at_alert": 231630.0,
+    "entry_price": 231110.0,
+    "entry_time": "2026-12-01T07:50+00:00",
+    "exit_price": 233030.0,
+    "exit_date": "2026-12-02",
+    "change_pct": 0.83,
+    "bench": "TA35.TA",
+    "bench_change_pct": 1.68,
+    "excess_pct": -0.85,
+    "edge_pct": 0.85,
+    "hit": true,
+    "hit_raw": false
    }
   ],
   "id": "8912574d4772"
@@ -37343,7 +37354,18 @@
      "ar": "إلبيط سيستمز في بورصة تل أبيب",
      "ru": "Elbit Systems на бирже Тель-Авива"
     },
-    "price_at_alert": 230680.0
+    "price_at_alert": 230680.0,
+    "entry_price": 228630.0,
+    "entry_time": "2026-12-01T14:50+00:00",
+    "exit_price": 233030.0,
+    "exit_date": "2026-12-02",
+    "change_pct": 1.92,
+    "bench": "TA35.TA",
+    "bench_change_pct": -0.03,
+    "excess_pct": 1.95,
+    "edge_pct": 1.95,
+    "hit": true,
+    "hit_raw": true
    },
    {
     "ticker": "ITA",
@@ -40134,6 +40156,10 @@
    {
     "name": "Google News: geopolitics",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNemQ0d2FUNDd1NXpXMHFqM01sUWMxeGlsSC1Cc0dOSjJPUVJxTWFQXzFwTFFkSk40ZFdEckJ3Z3J0N0p5Y1pHUjgxRVdBR0pHZHpvSVhUbmpFZlV0TWx1VUxYWE1UcXdNOUwyWGw0bkxPd0NuUkNORDR2emhPb19FVTc5eGJ3VVVnV25tc3pVSE5vLUk5RHNBakZ5RDM5aGp0cGdTVHpCeUtmNng4Vi1VR3FrVW0xMGIwb0E?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPblMyRHVoVmtMekstSnE0Z1VMUXpoYWlNU2VFSGlrMm95Q0tEaUpHejk1c0htaWxWZE1BMDhIRENydlpLNkVJMzhSekRNQ255QTFERzJ6dTI5NWd0YkVoRmlYSFg4SVdLdXlqRDN6YV9lTFVLdWd0MV9MM2dLdXpfbjI0R1hISUxiV0lwOTU4TGxfd2w0dUNoVkZjdXJHS05aRWRHc0xsOHdaUm9ieUdvdEJQc2otMlV3QkpNNVdQZw?oc=5"
    }
   ],
   "impacts": [
@@ -40174,9 +40200,43 @@
      "ru": "RTX – подрядчик систем обороны"
     },
     "price_at_alert": 200.21
+   },
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1796236143,
+    "reason": "חדשנות טכנולוגית והתקדמות במערכות הגנה",
+    "reason_i18n": {
+     "he": "חדשנות טכנולוגית והתקדמות במערכות הגנה",
+     "en": "Technological innovation and progress in defense systems",
+     "ar": "ابتكار تكنولوجي وتقدم في أنظمة الدفاع",
+     "ru": "Технологические инновации и прогресс в системах обороны"
+    },
+    "name_i18n": {
+     "he": "תעודת סל לתעופה וביטחון בארה\"ב",
+     "en": "US Aerospace & Defense ETF",
+     "ar": "صندوق مؤشرات الطيران والدفاع الأمريكي",
+     "ru": "ETF аэрокосмической и оборонной промышленности США"
+    },
+    "price_at_alert": 72.92
    }
   ],
-  "id": "0edd47ee8d18"
+  "id": "0edd47ee8d18",
+  "updates": [
+   {
+    "ts": 1796236143,
+    "time": "2026-12-02T18:29Z",
+    "severity": 3,
+    "summary": "ישראל ערכה לראשונה ניסויים מוצלחים במערכת היירוט הטילים הבליסטיים החדשה חץ 4.",
+    "i18n": {
+     "he": "ישראל ערכה לראשונה ניסויים מוצלחים במערכת היירוט הטילים הבליסטיים החדשה חץ 4.",
+     "en": "Israel has conducted its first successful tests of the new Arrow 4 ballistic missile interceptor system.",
+     "ar": "أجرت إسرائيل بنجاح أول اختبارات لنظام اعتراض الصواريخ البالستية الجديد حيتس 4.",
+     "ru": "Израиль провел первые успешные испытания новой системы перехвата баллистических ракет Arrow 4."
+    }
+   }
+  ],
+  "last_update": 1796236143
  },
  {
   "ts": 1796212379,
@@ -40656,7 +40716,16 @@
   "category": "policy",
   "severity": 5,
   "confidence": "high",
-  "sources": [],
+  "sources": [
+   {
+    "name": "CNBC World",
+    "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
+   },
+   {
+    "name": "CNBC World",
+    "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+   }
+  ],
   "impacts": [
    {
     "ticker": "NVDA",
@@ -40697,7 +40766,22 @@
     "price_at_alert": 455.415
    }
   ],
-  "id": "10b2b6ce13d8"
+  "id": "10b2b6ce13d8",
+  "updates": [
+   {
+    "ts": 1796236143,
+    "time": "2026-12-02T18:29Z",
+    "severity": 5,
+    "summary": "בכירים באנבידיה וממשל ארה\"ב מתייצבים לשימועים בקונגרס ולחקירות סביב קשרי החברה וטיפול במידע הקשור לסין.",
+    "i18n": {
+     "he": "בכירים באנבידיה וממשל ארה\"ב מתייצבים לשימועים בקונגרס ולחקירות סביב קשרי החברה וטיפול במידע הקשור לסין.",
+     "en": "Nvidia's general counsel and commerce officials face congressional grilling and transcribed interviews regarding the chipmaker's ties and intelligence handling concerning China.",
+     "ar": "يواجه المستشار العام لشركة إنفيديا ومسؤولو التجارة استجوابات في الكونغرس بشأن روابط الشركة ومعالגת الاستخبارات المتعلقة بالصين.",
+     "ru": "Генеральный юрисконсульт Nvidia и чиновники Министерства торговли проходят допросы в Конгрессе относительно связей компании с Китаем."
+    }
+   }
+  ],
+  "last_update": 1796236143
  },
  {
   "ts": 1796229174,
@@ -40751,5 +40835,63 @@
    }
   ],
   "id": "88503fdfec5e"
+ },
+ {
+  "ts": 1796236143,
+  "time": "2026-12-02T18:29Z",
+  "title": "עסקת ענק של סינטאס ויוניפירסט בסך 5.5 מיליארד דולר עומדת בפני תביעת הגבלים עסקיים",
+  "summary": "עסקת المיזוג בגובה 5.5 מיליארד דולר בין Cintas ל-UniFirst צפויה לעמוד בפני תביעת הגבלים עסקיים מטעם רשות התחרות בארה\"ב (FTC).",
+  "kid": "רשות ההגבלים העסקיים בארה\"ב מתנגדת למיזוג ענק בין שתי חברות שירותים. זה עלול לגרום לביטול העסקה ולהשפיע על המניות המעורבות.",
+  "i18n": {
+   "title": {
+    "he": "עסקת ענק של סינטאס ויוניפירסט בסך 5.5 מיליארד דולר עומדת בפני תביעת הגבלים עסקיים",
+    "en": "Cintas-UniFirst $5.5B Deal Faces FTC Antitrust Lawsuit",
+    "ar": "صفقة سينتاس ويوніفيرست بقيمة 5.5 مليار دولار تواجه دعوى مكافحة الاحتكار",
+    "ru": "Сделка Cintas-UniFirst на $5,5 млрд сталкивается с антимонопольним иском FTC"
+   },
+   "summary": {
+    "he": "עסקת المיזוג בגובה 5.5 מיליארד דולר בין Cintas ל-UniFirst צפויה לעמוד בפני תביעת הגבלים עסקיים מטעם רשות התחרות בארה\"ב (FTC).",
+    "en": "The $5.5 billion merger deal between Cintas and UniFirst is facing an antitrust lawsuit from the Federal Trade Commission.",
+    "ar": "تواجه صفقة اندماج Cintas وUniFirst بقيمة 5.5 مليار دولار دعوى مكافحة احتكار من لجنة التجارة الفيدرالية.",
+    "ru": "Сделка по слиянию Cintas и UniFirst на сумму $5,5 млрд сталкивается с антимонопольним иском от Федеральной торговой комиссии США."
+   },
+   "kid": {
+    "he": "רשות ההגבלים העסקיים בארה\"ב מתנגדת למיזוג ענק בין שתי חברות שירותים. זה עלול לגרום לביטול העסקה ולהשפיע על המניות המעורבות.",
+    "en": "US antitrust regulators are challenging a massive corporate merger, which could block the deal and impact the companies' stock prices.",
+    "ar": "تعارض الجهات التنظيمية الأمريكية للاحتكار اندماجاً للشركات، مما قد يব্ল الكصفقة ويؤثر على أسهم الشركتين.",
+    "ru": "Антимонопольные регуляторы США оспаривают крупное слияние компаний, что может заблокировать сделку и повлиять на цены их акций."
+   }
+  },
+  "category": "policy",
+  "severity": 4,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: big deals",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNajkwLTZsYS1FaERGcl9iRGozalllc0pBRmktQUp6LThVMVIybjlLR3J2VEVOSk1hbUdUcjA3UDdoVlhwVGFHMmRwd1M0akNZcWRxckZycDdjcHEzY0t6cHRMQXVQNHAtVmN6c3FKekVQWS1ta25FRWx1MUY5LTdPV2V0MHNZb3RpZXJ6aG1CbE9FQ3RwQjZ3SFZaZE92ckUzakV5VEVUckc4U1ZDOGlv?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "SPY",
+    "direction": "down",
+    "t0": 1796236143,
+    "reason": "הגברת האכיפה נגד מיזוגים ורכישות ענק",
+    "reason_i18n": {
+     "he": "הגברת האכיפה נגד מיזוגים ורכישות ענק",
+     "en": "Increased enforcement against major M&A deals",
+     "ar": "زيادة إنفاذ القوانين ضد صفقة الاندماج الكبرى",
+     "ru": "Усиление контроля за крупными сделками M&A"
+    },
+    "name_i18n": {
+     "he": "מדד S&P 500",
+     "en": "S&P 500 Index",
+     "ar": "مؤشر S&P 500",
+     "ru": "Индекс S&P 500"
+    },
+    "price_at_alert": 740.23
+   }
+  ],
+  "id": "a33758bdebb1"
  }
 ]

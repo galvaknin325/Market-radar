@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T16:33Z",
+ "generated": "2026-12-02T18:29Z",
  "trade_size": 1000,
  "important": {
   "trades": 515,
@@ -722,11 +722,11 @@
   ]
  },
  "all": {
-  "trades": 1370,
-  "wins": 689,
-  "hits": 687,
-  "pnl": 1174.4,
-  "bench_pnl": -6920.2,
+  "trades": 1372,
+  "wins": 690,
+  "hits": 689,
+  "pnl": 1185.3,
+  "bench_pnl": -6903.7,
   "invested_per_trade": 1000,
   "best": {
    "date": "2026-11-05",
@@ -866,9 +866,52 @@
     "date": "2026-12-01",
     "equity": 1174.4,
     "bench": -6920.2
+   },
+   {
+    "date": "2026-12-02",
+    "equity": 1185.3,
+    "bench": -6903.7
    }
   ],
   "recent": [
+   {
+    "date": "2026-12-02",
+    "ticker": "ESLT.TA",
+    "dir": "up",
+    "severity": 5,
+    "cat": "contracts",
+    "id": "c69b2e2b2f52",
+    "title": "רפאל חשפה את מיירט הרחפנים Iron Hawk",
+    "title_i18n": {
+     "he": "רפאל חשפה את מיירט הרחפנים Iron Hawk",
+     "en": "Elbit unveils Iron Hawk drone interceptor",
+     "ar": "إلبيط تزيح الستار عن اعتراض الطائرات بدون طيار Iron Hawk",
+     "ru": "Elbit Systems представила перехватчик дронов Iron Hawk"
+    },
+    "change_pct": 1.92,
+    "hit": true,
+    "pnl": 19.2,
+    "bench_pnl": -0.3
+   },
+   {
+    "date": "2026-12-02",
+    "ticker": "ESLT.TA",
+    "dir": "down",
+    "severity": 3,
+    "cat": "geopolitics",
+    "id": "8912574d4772",
+    "title": "יו\"ר רפאל מזהיר כי חוב של 20 מיליארד ש\"ח תוקע את התעשייה הביטחונית",
+    "title_i18n": {
+     "he": "יו\"ר רפאל מזהיר כי חוב של 20 מיליארד ש\"ח תוקע את התעשייה הביטחונית",
+     "en": "Rafael chairman warns NIS 20 billion defense industry debt threatens Israel's economy",
+     "ar": "رئيس رافائيل يحذر من أن ديون الصناعة الدفاعية البالغة 20 مليار شيكل تهدد الاقتصاد الإسرائيלי",
+     "ru": "Глава Rafael предупреждает, что долг оборонной промышленности в 20 млрд шекелей угрожает экономике Израиля"
+    },
+    "change_pct": 0.83,
+    "hit": true,
+    "pnl": -8.3,
+    "bench_pnl": 16.8
+   },
    {
     "date": "2026-12-01",
     "ticker": "ZIM",
@@ -1399,44 +1442,6 @@
     "change_pct": 3.28,
     "hit": false,
     "pnl": -32.8,
-    "bench_pnl": 10.0
-   },
-   {
-    "date": "2026-12-01",
-    "ticker": "TRV",
-    "dir": "down",
-    "severity": 6,
-    "cat": "climate",
-    "id": "58723faa19fe",
-    "title": "סופת נור'איסטר מסוכנת גורמת להפסקות חשמל נרחבות בארה\"ב",
-    "title_i18n": {
-     "he": "סופת נור'איסטר מסוכנת גורמת להפסקות חשמל נרחבות בארה\"ב",
-     "en": "Dangerous Nor’easter Storm Triggers Widespread Power Outages in US",
-     "ar": "عاصفة نورئيستر خطيرة تتسبب في انقطاع واسع النطاق للكهرباء في أمريكا",
-     "ru": "Опасный шторм «Нор’истер» вызвал масштабные отключения света в США"
-    },
-    "change_pct": -1.44,
-    "hit": true,
-    "pnl": 14.4,
-    "bench_pnl": 10.0
-   },
-   {
-    "date": "2026-12-01",
-    "ticker": "TLT",
-    "dir": "down",
-    "severity": 6,
-    "cat": "macro",
-    "id": "1447199ad072",
-    "title": "הציפיות להעלאת ריבית בארה\"ב מתחזקות על רקע אינפלציה של 3.8%",
-    "title_i18n": {
-     "he": "הציפיות להעלאת ריבית בארה\"ב מתחזקות על רקע אינפלציה של 3.8%",
-     "en": "Fed Rate Hike Bets Harden as Inflation Hits 3.8% and Tech Stocks Slide",
-     "ar": "توقعات رفع الفائدة الأمريكية تزداد صلابة مع بلوغ التضخم 3.8%",
-     "ru": "Ожидания повышения ставки ФРС укрепляются на фоне инфляции в 3,8%"
-    },
-    "change_pct": -1.84,
-    "hit": true,
-    "pnl": 18.4,
     "bench_pnl": 10.0
    }
   ]
