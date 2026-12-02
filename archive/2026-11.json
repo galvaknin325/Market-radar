@@ -194519,7 +194519,7 @@
    }
   },
   "category": "contracts",
-  "severity": 3,
+  "severity": 4,
   "confidence": "medium",
   "sources": [
    {
@@ -194565,9 +194565,43 @@
      "ru": "Kratos Defense — производитель беспилотников и оборонных технологий"
     },
     "price_at_alert": 30.7
+   },
+   {
+    "ticker": "AVAV",
+    "direction": "up",
+    "t0": 1796178811,
+    "reason": "עלייה בביקוש הממשלתי לטכנולוגיות הגנה נגד רחפנים",
+    "reason_i18n": {
+     "he": "עלייה בביקוש הממשלתי לטכנולוגיות הגנה נגד רחפנים",
+     "en": "Spike in government demand for counter-drone technologies",
+     "ar": "ارتفاع الطلب الحكومي على تكنولوجيا مكافحة الطائرات بدون طيار",
+     "ru": "Рост государственного спроса на технологии борьбы с дронами"
+    },
+    "name_i18n": {
+     "he": "אירווירונמנט - יצרנית רחפנים צבאיים",
+     "en": "AeroVironment - Military drone maker",
+     "ar": "إيروفيرومنت - صانعة الطائرات بدون طيار العسكرية",
+     "ru": "AeroVironment - производитель военных дронов"
+    },
+    "price_at_alert": 102.93
    }
   ],
-  "id": "5b8df3050f0c"
+  "id": "5b8df3050f0c",
+  "updates": [
+   {
+    "ts": 1796178811,
+    "time": "2026-12-02T02:33Z",
+    "severity": 4,
+    "summary": "חברת DroneShield הבטיחה הזמנות בהיקף של מיליוני דולרים דרך שוק C-UAS של JIATF-401.",
+    "i18n": {
+     "he": "חברת DroneShield הבטיחה הזמנות בהיקף של מיליוני דולרים דרך שוק C-UAS של JIATF-401.",
+     "en": "DroneShield secured multimillion-dollar orders through the JIATF-401 C-UAS marketplace, prompting analyst upgrades.",
+     "ar": "حصلت درون شيلد على طلبيات بملايين الدولارات من خلال سوق مكافحة الطائرات بدون طيار.",
+     "ru": "DroneShield получила многомиллионные заказы через рынок борьбы с дронами JIATF-401."
+    }
+   }
+  ],
+  "last_update": 1796178811
  },
  {
   "ts": 1796073979,
