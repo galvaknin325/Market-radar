@@ -6627,7 +6627,7 @@
    }
   },
   "category": "geopolitics",
-  "severity": 7,
+  "severity": 8,
   "confidence": "medium",
   "sources": [
    {
@@ -6645,6 +6645,14 @@
    {
     "name": "Google News: geopolitics",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONUpyOE1sZUVFU3QtQUswS2k1Ukg1UkxHV1hJWHkwUk1qSDJMWDd1TDZaY1pNNWUwYmM0eFNlLWIxSV9fVndmVDZXWThGMFY0cmx2cEFGZ1p5eVhFVGdpWmFkU0p4RG1XbGpDUXNZY19vZGVrSkFHRFo3dzNnS3BkSVVLSWZiV2c5M1IxbHl1OVNwTFZ3dWVJUExXb3JEck9OQUc5NWFzOW5tM1RBMThDZUxVaGRscERlV0NrOHRXWS1zbVNONzBvbGFrdw?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPREJqYVhsbFZnNjZCeDhsOE91WHRhMUN5VFdtVEhSNjBHOXc4SHZuTVBNUzZBWUdQUFc3RUlhNGowVmhPbkR1b3BiLVVtUVIxeUR4c0l6YkMzYnVhVkpqWl82akNJRGdGNE13RjNpSnpLRjdvdllSU3dwMUVYUW1ST1lQaEFuYlE1aTlxVFdSdzVvV0p0bnRIdlo5V1NaSFlKaVM4ZmNpQlZvUkVNXzZtd2ZlTW1pbHdIbUIyamh3?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NeDdxRE9CbGNVNUNkVXNVVnFELURtcEdSU2MtV1lFbi1zenlObk5EX2gycVB0MDN3WmpnTWpFSHdPTm5aTUd4a2xOSG43djh5M3BDcFV3?oc=5"
    }
   ],
   "impacts": [
@@ -6687,7 +6695,22 @@
     "price_at_alert": 62.83
    }
   ],
-  "id": "8fc5c7a2c728"
+  "id": "8fc5c7a2c728",
+  "updates": [
+   {
+    "ts": 1796411507,
+    "time": "2026-12-04T19:11Z",
+    "severity": 8,
+    "summary": "משמרות המהפכה באיראן מדווחים כי שלוש מכליות נפט נפגעו ממוקשים ימיים במצרי הורמוז.",
+    "i18n": {
+     "he": "משמרות המהפכה באיראן מדווחים כי שלוש מכליות נפט נפגעו ממוקשים ימיים במצרי הורמוז.",
+     "en": "Iran's Revolutionary Guards report that three oil tankers were struck by naval mines in the Strait of Hormuz.",
+     "ar": "أفاد الحرس الثوري الإيراني أن ثلاث ناقلات نفط أصيبت بألغام بحرية في مضيق هرمز.",
+     "ru": "Корпус стражей исламской революции Ирана сообщает, что три нефтяных танкера были поражены морскими минами в Ормузском проливе."
+    }
+   }
+  ],
+  "last_update": 1796411507
  },
  {
   "ts": 1796379134,
@@ -6804,5 +6827,290 @@
    }
   ],
   "id": "9783ca7ef879"
+ },
+ {
+  "ts": 1796411507,
+  "time": "2026-12-04T19:11Z",
+  "title": "ירידות שערים במניות ה-AI וחששות בשוק",
+  "summary": "מניות אנבידיה יורדות על רקע עדות קונגרס של המנכ\"ל ג'נסן הואנג וחששות רחבים יותר לגבי תחום הבינה המלאכותית.",
+  "kid": "",
+  "i18n": {
+   "title": {
+    "he": "ירידות שערים במניות ה-AI וחששות בשוק",
+    "en": "AI stock slide and market concerns",
+    "ar": "تراجع أسهم الذكاء الاصطناعي ومخاوف السوق",
+    "ru": "Падение акций ИИ и опасения на рынке"
+   },
+   "summary": {
+    "he": "מניות אנבידיה יורדות על רקע עדות קונגרס של המנכ\"ל ג'נסן הואנג וחששות רחבים יותר לגבי תחום הבינה המלאכותית.",
+    "en": "Nvidia shares are falling amid congressional testimony by CEO Jensen Huang and broader concerns regarding the AI sector.",
+    "ar": "تتراجع أسهم إنفيديا وسط شهادة الرئيس التنفيذي جنسن هوانغ أمام الكونغرس ومخاوف أوسع بشأن قطاع الذكاء الاصطناعي.",
+    "ru": "Акции Nvidia падают на фоне показаний генерального директора Дженсена Хуанга в Конгрессе и более широких опасений по поводу сектора ИИ."
+   },
+   "kid": {
+    "he": ""
+   }
+  },
+  "category": "macro",
+  "severity": 7,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "name": "CNBC World",
+    "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "NVDA",
+    "direction": "down",
+    "t0": 1796411507,
+    "reason": "לחץ רגולטורי וחששות משקיעים",
+    "reason_i18n": {
+     "he": "לחץ רגולטורי וחששות משקיעים",
+     "en": "Regulatory pressure and investor concerns",
+     "ar": "ضغوط تنظيمية ومخاوف المستثمرين",
+     "ru": "Регуляторное давление и опасения инвесторов"
+    },
+    "name_i18n": {
+     "he": "אנבידיה",
+     "en": "Nvidia",
+     "ar": "إنفيديا",
+     "ru": "Nvidia"
+    },
+    "price_at_alert": 139.39
+   },
+   {
+    "ticker": "QQQ",
+    "direction": "down",
+    "t0": 1796411507,
+    "reason": "ירידה במניות הטכנולוגיה הגדולות",
+    "reason_i18n": {
+     "he": "ירידה במניות הטכנולוגיה הגדולות",
+     "en": "Decline in major tech stocks",
+     "ar": "انخفاض في أسهم التكنولوجيا الكبرى",
+     "ru": "Снижение крупных технологических акций"
+    },
+    "name_i18n": {
+     "he": "מדד נאסד\"ק 100",
+     "en": "Nasdaq 100 ETF",
+     "ar": "مؤشر ناسداك 100",
+     "ru": "Индекс Nasdaq 100"
+    },
+    "price_at_alert": 656.99
+   }
+  ],
+  "id": "8ed27285f77a"
+ },
+ {
+  "ts": 1796411507,
+  "time": "2026-12-04T19:11Z",
+  "title": "מתיחות סחר בין ארה\"ב לסין",
+  "summary": "המתיחות סביב דמי נמל וסחר בין ארה\"ב לסין גוברת לקראת פגישת ה-G20 במיאמי.",
+  "kid": "",
+  "i18n": {
+   "title": {
+    "he": "מתיחות סחר בין ארה\"ב לסין",
+    "en": "US-China trade tensions mounting",
+    "ar": "تصاعد توترات التجارة بين الولايات المتحدة والصين",
+    "ru": "Нарастание торговой напряженности между США и Китаем"
+   },
+   "summary": {
+    "he": "המתיחות סביב דמי נמל וסחר בין ארה\"ב לסין גוברת לקראת פגישת ה-G20 במיאמי.",
+    "en": "Trade and port-fee tensions between the US and China are mounting ahead of the G20 meeting in Miami.",
+    "ar": "تتصاعد التوترات التجارية ورسوم الموانئ بين الولايات المتحدة والصين قبل اجتماع مجموعة العشرين في ميامي.",
+    "ru": "Напряженность в торговле и портовых сборах между США и Китаем нарастает в преддверии встречи G20 в Майами."
+   },
+   "kid": {
+    "he": ""
+   }
+  },
+  "category": "trade",
+  "severity": 6,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdXlfVEx1Q1RJZkdvVE15TjNJNUFycVBSZjltTWJHd2drTEF0Qzl5SC15TmVyYWdwekhVSFNCNjI3blpNQ0FMM1FzQTh5TENyUUdUV1U1NnRUdmtTMnFULXExOHFhV0xRWnNuU0h2aXhMZXdtQ3FoaXBOVE12dnFGMXM1bzY0RnlqR2U0NHRzX3hiS0dtWUJMc3dPZDBBNlU4aURPUm1rRXJ0MW1ZZTUxUXd1OURXOGE3SkY1MWZVa1UtNXVLVW1GRFBNYUs2MFU5NXNyV2xWSWU?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "ZIM",
+    "direction": "down",
+    "t0": 1796411507,
+    "reason": "חשש משיבושים בנתיבי סחר בינלאומיים",
+    "reason_i18n": {
+     "he": "חשש משיבושים בנתיבי סחר בינלאומיים",
+     "en": "Fears of disruptions to international trade routes",
+     "ar": "مخاوف من تعطل طرق التجارة الدولية",
+     "ru": "Опасения по поводу сбоев на международных торговых путях"
+    },
+    "name_i18n": {
+     "he": "צים",
+     "en": "ZIM Shipping",
+     "ar": "شركة زيم للشحن",
+     "ru": "ZIM Shipping"
+    },
+    "price_at_alert": 30.885
+   },
+   {
+    "ticker": "FXI",
+    "direction": "down",
+    "t0": 1796411507,
+    "reason": "השפעה שלילית של מלחמת סחר",
+    "reason_i18n": {
+     "he": "השפעה שלילית של מלחמת סחר",
+     "en": "Negative impact of trade war",
+     "ar": "تأثير سلبي للحرب التجارية",
+     "ru": "Негативное влияние торговой войны"
+    },
+    "name_i18n": {
+     "he": "קרן סל סין",
+     "en": "China Large Cap ETF",
+     "ar": "صندوق الأسهم الصينية",
+     "ru": "Китайский ETF"
+    },
+    "price_at_alert": 31.155
+   }
+  ],
+  "id": "a6d53748bb4b"
+ },
+ {
+  "ts": 1796411507,
+  "time": "2026-12-04T19:11Z",
+  "title": "הבנק המרכזי של הודו מעלה ריבית",
+  "summary": "הבנק המרכזי של הודו העלה את הריבית ב-50 נקודות בסיס בשל עלייה באינפלציה.",
+  "kid": "",
+  "i18n": {
+   "title": {
+    "he": "הבנק המרכזי של הודו מעלה ריבית",
+    "en": "India's central bank raises interest rates",
+    "ar": "البنك المركزي الهندي يرفع أسعار الفائدة",
+    "ru": "Центральный банк Индии повышает процентные ставки"
+   },
+   "summary": {
+    "he": "הבנק המרכזי של הודו העלה את הריבית ב-50 נקודות בסיס בשל עלייה באינפלציה.",
+    "en": "The Reserve Bank of India raised interest rates by 50 basis points as inflation broadens.",
+    "ar": "رفع البنك المركزي الهندي أسعار الفائدة بمقدار 50 نقطة أساس مع اتساع نطاق التضخم.",
+    "ru": "Резервный банк Индии повысил процентные ставки на 50 базисных пунктов из-за роста инфляции."
+   },
+   "kid": {
+    "he": ""
+   }
+  },
+  "category": "macro",
+  "severity": 5,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdUh2TkVPRDNyazJqejB4NDJQXzZ2c25Ka2FSYUs1TElaLWYtWm5kVWVINkZoakRFdDN2RmFaR3lra1ktVWFOWFhLQ1h5dHZNSmVYTVNtdjVBYjJrd2Q5WjRTMnhhR3NfNl9rbWkyRmIwbldDYnVfNExyUGJndmtUb1B4bFZTSy1RLU1WTVpIdVVnbzRUWUFlNXNKR1k0OWZBSzQyaV9WUQ?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQblIwcmVfeHFFTjFWU3N4YW9EanFZLWJwdGRkWmJ5WUVtRmlxR2FJVGxUd0M4akx2U3pvNWxzdjRYWUsxY3g5UFpaUzdEdEZuSVUwVVp0Y2tHR2d3TFZZaTJLT3NUMDE0dlNnN3lqanNCeFdYMC1NaGNvUXBQdUxpSURMNldISnZDb2JYNU5tdHZad2p5SlIydG1lQjBKMEkzb3N0SkpvNGlWb0Z3anfSAbsBQVVfeXFMTjRDTkt1aHhlRlZJNHpPRTFRRUpvS2xhM1dkNUtTQlpucXFYOFJUWHdWaTdQaFlFYmxmVl9xVGtOcnVFaG1MZzFZZENTeUwwQ3VpbWlfOG5zRUk3VktYY0cwUU5VSkg3SVAybS1JR3lFOWlReC1PSkFtZUJKNnpzTl90amdxdTE2dF9tMUpRRF9YdC15MUpkRUUzU2dzVnQwaGZJTkRvekNta202ZXpWaE4zTGJBX0dJNzFicw?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "INDA",
+    "direction": "down",
+    "t0": 1796411507,
+    "reason": "העלאת ריבית עלולה להאט את הצמיחה",
+    "reason_i18n": {
+     "he": "העלאת ריבית עלולה להאט את הצמיחה",
+     "en": "Rate hikes may slow economic growth",
+     "ar": "رفع الفائدة قد يبطئ النمو الاقتصادي",
+     "ru": "Повышение ставок может замедлить экономический рост"
+    },
+    "name_i18n": {
+     "he": "קרן סל הודו",
+     "en": "India ETF",
+     "ar": "صندوق الهند",
+     "ru": "Индийский ETF"
+    },
+    "price_at_alert": 52.69
+   }
+  ],
+  "id": "5578d4e48777"
+ },
+ {
+  "ts": 1796411507,
+  "time": "2026-12-04T19:11Z",
+  "title": "הודו וקנדה צפויות לחתום על הסכם סחר",
+  "summary": "ראש ממשלת הודו, נרנדרה מודי, יבקר בקנדה ב-11-12 בדצמבר כדי לחתום על הסכם סחר דו-צדדי.",
+  "kid": "",
+  "i18n": {
+   "title": {
+    "he": "הודו וקנדה צפויות לחתום על הסכם סחר",
+    "en": "India and Canada to sign trade deal",
+    "ar": "الهند وكندا ستوقعان اتفاقية تجارية",
+    "ru": "Индия и Канада подпишут торговое соглашение"
+   },
+   "summary": {
+    "he": "ראש ממשלת הודו, נרנדרה מודי, יבקר בקנדה ב-11-12 בדצמבר כדי לחתום על הסכם סחר דו-צדדי.",
+    "en": "Indian PM Narendra Modi will visit Canada on December 11-12 to seal a bilateral trade deal.",
+    "ar": "سيزور رئيس الوزراء الهندي ناريندرا مودي كندا في 11-12 ديسمبر لإبرام اتفاقية تجارية ثنائية.",
+    "ru": "Премьер-министр Индии Нарендра Моди посетит Канаду 11-12 декабря для заключения двустороннего торгового соглашения."
+   },
+   "kid": {
+    "he": ""
+   }
+  },
+  "category": "trade",
+  "severity": 4,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVWViRFR0T0lYd09VSFJnUndHWGJjUW9qRm1wQkYwQkpMZzM1dDc2cmtpTUxMN0NEOHdUMjQzNHUwdjBwZmt0ZjZwSUR4S0RQc3hiTlpSWlI0dU8xWnF3V2luSkdJQXRINy1aRHNDamhUYktYVEN4S3BHSnJIMnJaZVY2cTVaQ0ItZnRsNW55Z2d1UFQ0aHg3c1NCOS1lOXBqRGpGSnhMdi1lUHlxZGRvMUd2R1hSN1VYNlZz0gHCAUFVX3lxTE9zVW9uYXZLaTFHdUtzdDRpRThuUG9LNjRkUF9EQ01KMVRwV3NsRVRFSXg2bUNlMFNFSHZDZ3pUR1JtcDR0cFdpWjY5ZlphOXV4bFpYTDQ2T2pTUU1renBfUW1SNlJ5TVR1VTZYUk1vYzllYVpSMEdSblZ5RzVSQktzNHpwWWpKN3pLWWFpODEzNzNEemEyQXRGRzJNa1J1Y0IxSV95UXFvVkhSVGVaRWlGWk9YREhVd2RRbzBXNEVkVEh3?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "INDA",
+    "direction": "up",
+    "t0": 1796411507,
+    "reason": "ציפייה להגדלת היקפי הסחר",
+    "reason_i18n": {
+     "he": "ציפייה להגדלת היקפי הסחר",
+     "en": "Expectation of increased trade volumes",
+     "ar": "توقعات بزيادة أحجام التجارة",
+     "ru": "Ожидание увеличения объемов торговли"
+    },
+    "name_i18n": {
+     "he": "קרן סל הודו",
+     "en": "India ETF",
+     "ar": "صندوق الهند",
+     "ru": "Индийский ETF"
+    },
+    "price_at_alert": 52.69
+   },
+   {
+    "ticker": "EWC",
+    "direction": "up",
+    "t0": 1796411507,
+    "reason": "חיזוק הקשרים הכלכליים",
+    "reason_i18n": {
+     "he": "חיזוק הקשרים הכלכליים",
+     "en": "Strengthening economic ties",
+     "ar": "تعزيز العلاقات الاقتصادية",
+     "ru": "Укрепление экономических связей"
+    },
+    "name_i18n": {
+     "he": "קרן סל קנדה",
+     "en": "Canada ETF",
+     "ar": "صندوق كندا",
+     "ru": "Канадский ETF"
+    },
+    "price_at_alert": 58.87
+   }
+  ],
+  "id": "2572dd5721b1"
  }
 ]
