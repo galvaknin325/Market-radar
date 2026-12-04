@@ -194196,7 +194196,18 @@
      "ar": "صندوق الأسهم الأوروبية",
      "ru": "ETF европейских акций"
     },
-    "price_at_alert": 86.5601
+    "price_at_alert": 86.5601,
+    "entry_price": 86.35,
+    "entry_time": "2026-12-02T17:30+00:00",
+    "exit_price": 86.405,
+    "exit_date": "2026-12-03",
+    "change_pct": 0.06,
+    "bench": "SPY",
+    "bench_change_pct": -0.08,
+    "excess_pct": 0.15,
+    "edge_pct": -0.15,
+    "hit": false,
+    "hit_raw": false
    }
   ],
   "id": "3d7be8ee46fd",
@@ -194226,7 +194237,8 @@
     }
    }
   ],
-  "last_update": 1796229174
+  "last_update": 1796229174,
+  "evaluated": true
  },
  {
   "ts": 1796070558,
@@ -194800,7 +194812,18 @@
      "ar": "إيروفيرومنت - صانعة الطائرات بدون طيار العسكرية",
      "ru": "AeroVironment - производитель военных дронов"
     },
-    "price_at_alert": 102.93
+    "price_at_alert": 102.93,
+    "entry_price": 101.18,
+    "entry_time": "2026-12-02T14:30+00:00",
+    "exit_price": 108.6,
+    "exit_date": "2026-12-03",
+    "change_pct": 7.33,
+    "bench": "SPY",
+    "bench_change_pct": 0.15,
+    "excess_pct": 7.19,
+    "edge_pct": 7.19,
+    "hit": true,
+    "hit_raw": true
    }
   ],
   "id": "5b8df3050f0c",
@@ -194818,7 +194841,8 @@
     }
    }
   ],
-  "last_update": 1796178811
+  "last_update": 1796178811,
+  "evaluated": true
  },
  {
   "ts": 1796073979,
