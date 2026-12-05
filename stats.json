@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-05T01:53Z",
+ "generated": "2026-12-05T10:30Z",
  "first_alert": "2026-11-02T13:37Z",
- "total_alerts": 1817,
+ "total_alerts": 1822,
  "overall": {
   "n": 1469,
   "hits": 744,
@@ -83,13 +83,13 @@
  },
  "by_ticker": {
   "USO": {
-   "mentions": 199,
+   "mentions": 201,
    "n": 198,
    "hits": 98,
    "name": {
     "he": "קרן סל נפט",
     "en": "Oil ETF",
-    "ar": "صندوق النفط",
+    "ar": "صندوق استثمار النفط",
     "ru": "Нефтяной ETF"
    },
    "avg_edge": -0.16
@@ -119,14 +119,14 @@
    "avg_edge": 0.88
   },
   "XOM": {
-   "mentions": 87,
+   "mentions": 88,
    "n": 87,
    "hits": 36,
    "name": {
-    "he": "אקסון מוביל - חברת אנרגיה ענקית",
-    "en": "ExxonMobil – a major energy company",
-    "ar": "إكسون موبيل - شركة طاقة كبرى",
-    "ru": "ExxonMobil — крупная энергетическая компания"
+    "he": "אקסון מוביל",
+    "en": "Exxon Mobil",
+    "ar": "إكسون موبيل",
+    "ru": "Exxon Mobil"
    },
    "avg_edge": -0.33
   },
@@ -155,26 +155,26 @@
    "avg_edge": -0.16
   },
   "ITA": {
-   "mentions": 316,
+   "mentions": 317,
    "n": 315,
    "hits": 228,
    "name": {
-    "he": "קרן סל ביטחון",
-    "en": "Defense ETF",
-    "ar": "صندوق الدفاع",
-    "ru": "Оборонный ETF"
+    "he": "קרן סל תעופה וביטחון",
+    "en": "Aerospace & Defense ETF",
+    "ar": "صندوق قطاع الطيران والدفاع",
+    "ru": "ETF аэрокосмической и оборонной промышленности"
    },
    "avg_edge": -0.24
   },
   "RTX": {
-   "mentions": 88,
+   "mentions": 89,
    "n": 88,
    "hits": 46,
    "name": {
-    "he": "RTX – שותפה של רפאל בפרויקטים שונים",
-    "en": "RTX – Partner of Rafael in projects",
-    "ar": "RTX – شريكة رفائيل في مشاريع مختلفة",
-    "ru": "RTX – партнер Rafael в различных проектах"
+    "he": "ריית'און (יצרנית הטילים)",
+    "en": "RTX (Missile manufacturer)",
+    "ar": "شركة رايثيون (مصنعة الصواريخ)",
+    "ru": "RTX (производитель ракет)"
    },
    "avg_edge": 0.47
   },
@@ -311,7 +311,7 @@
    "avg_edge": -0.06
   },
   "LMT": {
-   "mentions": 130,
+   "mentions": 131,
    "n": 129,
    "hits": 71,
    "name": {
@@ -1975,6 +1975,18 @@
     "en": "Barrick Gold",
     "ar": "باريك للذهب",
     "ru": "Barrick Gold"
+   },
+   "avg_edge": null
+  },
+  "RGTI": {
+   "mentions": 1,
+   "n": 0,
+   "hits": 0,
+   "name": {
+    "he": "ריגטי קומפיוטינג",
+    "en": "Rigetti Computing",
+    "ar": "ريجيتي للحوسبة",
+    "ru": "Rigetti Computing"
    },
    "avg_edge": null
   }
