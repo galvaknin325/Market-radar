@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-04T19:12Z",
+ "generated": "2026-12-05T01:53Z",
  "first_alert": "2026-11-02T13:37Z",
- "total_alerts": 1813,
+ "total_alerts": 1817,
  "overall": {
   "n": 1469,
   "hits": 744,
@@ -155,14 +155,14 @@
    "avg_edge": -0.16
   },
   "ITA": {
-   "mentions": 315,
+   "mentions": 316,
    "n": 315,
    "hits": 228,
    "name": {
-    "he": "תעודת סל לתעופה וביטחון בארה\"ב",
-    "en": "US Aerospace & Defense ETF",
-    "ar": "صندوق مؤشرات الطيران والدفاع الأمريكي",
-    "ru": "ETF аэрокосмической и оборонной промышленности США"
+    "he": "קרן סל ביטחון",
+    "en": "Defense ETF",
+    "ar": "صندوق الدفاع",
+    "ru": "Оборонный ETF"
    },
    "avg_edge": -0.24
   },
@@ -227,7 +227,7 @@
    "avg_edge": -0.83
   },
   "SPY": {
-   "mentions": 181,
+   "mentions": 182,
    "n": 181,
    "hits": 80,
    "name": {
@@ -287,14 +287,14 @@
    "avg_edge": 0.56
   },
   "TLT": {
-   "mentions": 61,
+   "mentions": 62,
    "n": 61,
    "hits": 35,
    "name": {
-    "he": "אג\"ח ממשלתיות ארוכות",
-    "en": "Long-term US Treasuries",
-    "ar": "سندات الخزانة طويلة الأجل",
-    "ru": "Длинные гособлигации США"
+    "he": "אג\"ח ממשלתי ארוך",
+    "en": "Long-term Treasury Bond ETF",
+    "ar": "صندوق السندات الحكومية طويلة الأجل",
+    "ru": "ETF долгосрочных гособлигаций"
    },
    "avg_edge": -0.04
   },
@@ -311,14 +311,14 @@
    "avg_edge": -0.06
   },
   "LMT": {
-   "mentions": 129,
+   "mentions": 130,
    "n": 129,
    "hits": 71,
    "name": {
-    "he": "LMT - לוקהיד מרטין",
-    "en": "LMT - Lockheed Martin",
-    "ar": "LMT - لوكهيد مارتن",
-    "ru": "LMT - Lockheed Martin"
+    "he": "לוקהיד מרטין",
+    "en": "Lockheed Martin",
+    "ar": "لوكهيد مارتن",
+    "ru": "Lockheed Martin"
    },
    "avg_edge": 0.17
   },
@@ -371,14 +371,14 @@
    "avg_edge": -0.35
   },
   "XLV": {
-   "mentions": 42,
+   "mentions": 43,
    "n": 42,
    "hits": 26,
    "name": {
-    "he": "קרן XLV – מניות הבריאות",
-    "en": "XLV – Health Care ETF",
-    "ar": "XLV - صندوق قطاع الرعاية الصحية",
-    "ru": "XLV — фонд сектора здравоохранения"
+    "he": "קרן סל בריאות",
+    "en": "Health Care ETF",
+    "ar": "صندوق الرعاية الصحية",
+    "ru": "ETF сектора здравоохранения"
    },
    "avg_edge": 0.57
   },
@@ -395,26 +395,26 @@
    "avg_edge": 0.14
   },
   "MRNA": {
-   "mentions": 28,
+   "mentions": 29,
    "n": 28,
    "hits": 13,
    "name": {
-    "he": "מודרנה - חברת ביוטכנולוגיה",
-    "en": "Moderna – biotech company",
-    "ar": "موديرنا - شركة التكنولوجيا الحيوية",
-    "ru": "Moderna — биотехнологическая компания"
+    "he": "מודרנה",
+    "en": "Moderna",
+    "ar": "موديرنا",
+    "ru": "Moderna"
    },
    "avg_edge": 0.57
   },
   "GLD": {
-   "mentions": 57,
+   "mentions": 58,
    "n": 57,
    "hits": 26,
    "name": {
-    "he": "זהב",
-    "en": "Gold",
-    "ar": "الذهب",
-    "ru": "Золото"
+    "he": "קרן סל זהב",
+    "en": "Gold ETF",
+    "ar": "صندوق الذهب",
+    "ru": "Золотой ETF"
    },
    "avg_edge": -0.26
   },
@@ -599,14 +599,14 @@
    "avg_edge": -0.18
   },
   "PLTR": {
-   "mentions": 8,
+   "mentions": 9,
    "n": 8,
    "hits": 7,
    "name": {
-    "he": "פלנטיר - תוכנות בינה מלאכותית ואבטחה",
-    "en": "Palantir Technologies - AI and data software",
-    "ar": "بالانتير - برمجيات الذكاء الاصطناعي والبيانات",
-    "ru": "Palantir - ПО для ИИ и аналитики данных"
+    "he": "פלנטיר",
+    "en": "Palantir",
+    "ar": "بالانتير",
+    "ru": "Palantir"
    },
    "avg_edge": 2.41
   },
@@ -1965,6 +1965,18 @@
     "ru": "ETF на испанские акции"
    },
    "avg_edge": -0.92
+  },
+  "GOLD": {
+   "mentions": 1,
+   "n": 0,
+   "hits": 0,
+   "name": {
+    "he": "באריק גולד",
+    "en": "Barrick Gold",
+    "ar": "باريك للذهب",
+    "ru": "Barrick Gold"
+   },
+   "avg_edge": null
   }
  }
 }
