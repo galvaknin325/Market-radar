@@ -267,248 +267,6 @@
   "last_update": 1796051126
  },
  {
-  "ts": 1795998112,
-  "time": "2026-11-30T00:21Z",
-  "title": "מתקפת סייבר על משרד ממשלתי מוביל בבריטניה",
-  "summary": "המחלקה הממשלתית בעלת תקציב ההוצאות הגבוה ביותר בבריטניה אישרה כי נפלה היעד למתקפת סייבר, מה שמעורר דאגה מפני פגיעה בתשתיות ציבוריות.",
-  "kid": "האקרים תקפו משרד ממשלתי חשוב בבריטניה. אירוע כזה מדגיש את החשיבות של אבטחת מידע ויכול לעזור לחברות שמגינות מפני פריצות סייבר.",
-  "i18n": {
-   "title": {
-    "he": "מתקפת סייבר על משרד ממשלתי מוביל בבריטניה",
-    "en": "Cyberattack Hits Major UK Government Department",
-    "ar": "هجوم سيبراني يضرب وزارة حكومية كبرى في بريطانيا",
-    "ru": "Кибератака на крупное правительственное ведомство Великобритании"
-   },
-   "summary": {
-    "he": "המחלקה הממשלתית בעלת תקציב ההוצאות הגבוה ביותר בבריטניה אישרה כי נפלה היעד למתקפת סייבר, מה שמעורר דאגה מפני פגיעה בתשתיות ציבוריות.",
-    "en": "The UK's biggest-spending government department confirmed it was targeted in a cyberattack, raising security and infrastructure concerns.",
-    "ar": "أكدت أكبر وزارة حكومية إنفاقاً في بريطانيا تعرضها لهجوم سيبراني، مما أثار المخاوف الأمنية.",
-    "ru": "Крупнейшее по расходам правительственное ведомство Великобритании подтвердило факт кибератаки, вызвав опасения по безопасности."
-   },
-   "kid": {
-    "he": "האקרים תקפו משרד ממשלתי חשוב בבריטניה. אירוע כזה מדגיש את החשיבות של אבטחת מידע ויכול לעזור לחברות שמגינות מפני פריצות סייבר.",
-    "en": "Hackers targeted an important UK government office. This highlights the need for cybersecurity and can draw attention to companies protecting computer networks.",
-    "ar": "استهدف قراصنة مكتباً حكومياً هاماً في بريطانيا، مما يسلط الضوء على أهمية الأمن السيبراني.",
-    "ru": "Хакеры атаковали важное правительственное ведомство в Великобритании, подчеркнув важность кибербезопасности."
-   }
-  },
-  "category": "cyber",
-  "severity": 4,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTzRxakNDZkZ0MW9hbGpSVTdGR2VrcDlsZXhCTlhTT3BsdEVNMzRQT29zbFM5QVloX1d0cTdiNmt6QklJc01OcmNMaVRiYTZpNkJrQ0I0dzRFM0hzR3ZpQ05BTWhCTXZqUHhqVTlmMWswVWNoV3NuQkxuclVfSDFiR2NyNjZXbHhwaGZLMHZ1Vi1hcWIzRk5aYjJ1UDIzODlrbzd3cTBBZC1QWm03aVBhTE50RFhLdw?oc=5"
-   },
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95UnptRmZfZ1o2RXczbXJBaDNUSllsZ2lsV0Z4Q3lFVHhWd0tQVUpZSEkyYy1uNHpaUWY4Z1h2el9KQjJnZG1NaFlpc2F5VEJEWEdWTTNFZEVSdmNq?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "CRWD",
-    "direction": "up",
-    "t0": 1795998112,
-    "reason": "מתקפות סייבר על גופים ממשלתיים מעלות את הביקוש לשירותי אבטחה",
-    "reason_i18n": {
-     "he": "מתקפות סייבר על גופים ממשלתיים מעלות את הביקוש לשירותי אבטחה",
-     "en": "Government cyber incidents increase demand for advanced cybersecurity solutions",
-     "ar": "الحوادث السيبرانية الحكومية تزيد الطلب على حلول الأمان",
-     "ru": "Инциденты в госсекторе повышают спрос на средства кибербезопасности"
-    },
-    "name_i18n": {
-     "he": "קראודסטרייק - חברת אבטחת סייבר",
-     "en": "CRWD – CrowdStrike Holdings cybersecurity",
-     "ar": "CRWD - شركة أمن سيبراني",
-     "ru": "CRWD – компания кибербезопасности"
-    },
-    "price_at_alert": 217.2,
-    "entry_price": 222.4,
-    "entry_time": "2026-11-30T14:30+00:00",
-    "exit_price": 232.94,
-    "exit_date": "2026-12-01",
-    "change_pct": 4.74,
-    "bench": "SPY",
-    "bench_change_pct": 1.0,
-    "excess_pct": 3.74,
-    "edge_pct": 3.74,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "EWU",
-    "direction": "down",
-    "t0": 1795998112,
-    "reason": "פרצות אבטחה במוסדות ציבוריים מעוררות חשש לפגיעה ביציבות",
-    "reason_i18n": {
-     "he": "פרצות אבטחה במוסדות ציבוריים מעוררות חשש לפגיעה ביציבות",
-     "en": "Public sector security breaches raise concerns over administrative stability",
-     "ar": "الخرق الأمني في المؤسسات العامة يثير المخاوف بشأن الاستقرار",
-     "ru": "Нарушения безопасности в госсекторе вызывают опасения"
-    },
-    "name_i18n": {
-     "he": "אי-דאב-יו - קרן סל על בריטניה",
-     "en": "EWU – iShares MSCI United Kingdom ETF",
-     "ar": "EWU - صندوق الاستثمار في بريطانيا",
-     "ru": "EWU – ETF акций Великобритании"
-    },
-    "price_at_alert": 46.84,
-    "entry_price": 46.582,
-    "entry_time": "2026-11-30T14:30+00:00",
-    "exit_price": 46.765,
-    "exit_date": "2026-12-01",
-    "change_pct": 0.39,
-    "bench": "SPY",
-    "bench_change_pct": 1.0,
-    "excess_pct": -0.61,
-    "edge_pct": 0.61,
-    "hit": true,
-    "hit_raw": false
-   }
-  ],
-  "id": "f3d754ca10dd",
-  "updates": [
-   {
-    "ts": 1796109474,
-    "time": "2026-12-01T07:17Z",
-    "severity": 4,
-    "summary": "רשויות בריטניה אישרו כי מתקפת סייבר מבוססת בינה מלאכותית כוונה נגד מחלקת הפנסיה הממשלתית.",
-    "i18n": {
-     "he": "רשויות בריטניה אישרו כי מתקפת סייבר מבוססת בינה מלאכותית כוונה נגד מחלקת הפנסיה הממשלתית.",
-     "en": "UK authorities confirmed an AI-assisted cyberattack targeted the government's pensions department.",
-     "ar": "أكدت السلطات البريطانية استهداف وزارة التقاعد الحكومية بهجوم سيبراني مدعوم بالذكاء الاصطناعي.",
-     "ru": "Власти Великобритании подтвердили, что министерство пенсий подверглось кибератаке с использованием ИИ."
-    }
-   }
-  ],
-  "last_update": 1796109474,
-  "evaluated": true
- },
- {
-  "ts": 1796007530,
-  "time": "2026-11-30T02:58Z",
-  "title": "מנהיג צפון קוריאה קים ג'ונג אונ צפוי לבקר בסין לבקשת הנשיא שי",
-  "summary": "מנהיג צפון קוריאה קים ג'ונג אונ צפוי לבקר בסין בהזמנת הנשיא שי ג'ינפינג, בפגישה שנייה בין השניים השנה.",
-  "kid": "מנהיג צפון קוריאה נוסע לבקר את נשיא סין. פגישות כאלה יכולות להשפיע על המתיחות באסיה ועל מניות באזור.",
-  "i18n": {
-   "title": {
-    "he": "מנהיג צפון קוריאה קים ג'ונג אונ צפוי לבקר בסין לבקשת הנשיא שי",
-    "en": "North Korean leader Kim Jong Un to visit China at Xi's invitation",
-    "ar": "زعيم كوريا الشمالية كيم جونغ أون يزور الصين بدعوة من شي",
-    "ru": "Лидер Северной Кореи Ким Чен Ын посетит Китай по приглашению Си"
-   },
-   "summary": {
-    "he": "מנהיג צפון קוריאה קים ג'ונג אונ צפוי לבקר בסין בהזמנת הנשיא שי ג'ינפינג, בפגישה שנייה בין השניים השנה.",
-    "en": "North Korean leader Kim Jong Un will pay a state visit to China at the invitation of President Xi Jinping, marking their second meeting this year.",
-    "ar": "سيقوم زعيم كوريا الشمالية كيم جونغ أون بزيارة دولة إلى الصين بدعوة من الرئيس شي جين بينغ، في لقائهما الثاني هذا العام.",
-    "ru": "Лидер Северной Кореи Ким Чен Ын нанесет государственный визит в Китай по приглашению председателя КНР Си Цзиньпина."
-   },
-   "kid": {
-    "he": "מנהיג צפון קוריאה נוסע לבקר את נשיא סין. פגישות כאלה יכולות להשפיע על המתיחות באסיה ועל מניות באזור.",
-    "en": "North Korea's leader is visiting China's president to talk. This can affect tensions in Asia and stocks in that region.",
-    "ar": "زعيم كوريا الشمالية يزور رئيس الصين. هذا قد يؤثر على التوتر في آسيا وعلى الأسهم في تلك المنطقة.",
-    "ru": "Лидер Северной Кореи едет в гости к председателю Китая. Это может повлиять на напряженность в Азии и акции в этом регионе."
-   }
-  },
-  "category": "geopolitics",
-  "severity": 5,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "CNBC World",
-    "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html"
-   },
-   {
-    "name": "BBC World",
-    "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "name": "CNBC World",
-    "url": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "FXI",
-    "direction": "down",
-    "t0": 1796007530,
-    "reason": "מתיחות גיאופוליטית באסיה",
-    "reason_i18n": {
-     "he": "מתיחות גיאופוליטית באסיה",
-     "en": "Geopolitical tensions in Asia",
-     "ar": "توترات جيوسياسية في آسيا",
-     "ru": "Геополитическая напряженность в Азии"
-    },
-    "name_i18n": {
-     "he": "קרן סל מניות סין הגדולות",
-     "en": "China Large-Cap ETF",
-     "ar": "صندوق استثمار الأسهم الصينية الكبرى",
-     "ru": "ETF крупных китайских акций"
-    },
-    "price_at_alert": 31.99,
-    "entry_price": 31.975,
-    "entry_time": "2026-11-30T14:30+00:00",
-    "exit_price": 31.7695,
-    "exit_date": "2026-12-01",
-    "change_pct": -0.64,
-    "bench": "SPY",
-    "bench_change_pct": 1.0,
-    "excess_pct": -1.64,
-    "edge_pct": 1.64,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "EWY",
-    "direction": "down",
-    "t0": 1796135126,
-    "reason": "הדקקות הקשרים בין צפון קוריאה לסין מעלה חששות לגבי יציבות האזור.",
-    "reason_i18n": {
-     "he": "הדקקות הקשרים בין צפון קוריאה לסין מעלה חששות לגבי יציבות האזור.",
-     "en": "Tighter ties between North Korea and China raise regional stability concerns.",
-     "ar": "العلاقات الوثيقة بين كوريا الشمالية والصين تثير مخاوف بشأن الاستقرار الإقليمي.",
-     "ru": "Укрепление связей между Северной Кореей и Китаем вызывает опасения по поводу стабильности."
-    },
-    "name_i18n": {
-     "he": "קרן סל דרום קוריאה",
-     "en": "South Korea ETF",
-     "ar": "صندوق استثمار كوريا الجنوبية",
-     "ru": "ETF Южной Кореи"
-    },
-    "price_at_alert": 144.75,
-    "entry_price": 147.16,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 148.27,
-    "exit_date": "2026-12-02",
-    "change_pct": 0.75,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": 0.3,
-    "edge_pct": -0.3,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "14fdc02eb8a7",
-  "updates": [
-   {
-    "ts": 1796135126,
-    "time": "2026-12-01T14:25Z",
-    "severity": 5,
-    "summary": "מנהיג צפון קוריאה קם ג'ונג אاون נפגש עם נשיא סין שי ג'ינפינג בבייג'ינג במסגרת ביקור ממלכתי היסטורי.",
-    "i18n": {
-     "he": "מנהיג צפון קוריאה קם ג'ונג אاون נפגש עם נשיא סין שי ג'ינפינג בבייג'ינג במסגרת ביקור ממלכתי היסטורי.",
-     "en": "North Korean leader Kim Jong Un met with Chinese President Xi Jinping in Beijing on a historic state visit.",
-     "ar": "التقى زعيم كوريا الشمالية كيم جونغ أون بالرئيس الصيني شي جين بينغ في بكين في زيارة دولة تاريخية.",
-     "ru": "Лидер КНДР Ким Ченын встретился с председателем КНР Си Цзиньпином в Пекине в ходе исторического государственного визита."
-    }
-   }
-  ],
-  "last_update": 1796135126,
-  "evaluated": true
- },
- {
   "ts": 1796041441,
   "time": "2026-11-30T12:24Z",
   "title": "סין מטילה פיקוח יצוא על רובוטים בעלי רגליים ופריטים נלווים",
@@ -667,336 +425,6 @@
    }
   ],
   "last_update": 1796170308,
-  "evaluated": true
- },
- {
-  "ts": 1796046963,
-  "time": "2026-11-30T13:56Z",
-  "title": "איראן מאיימת במשבר כלכלי עולמי; בנק ספה סוגר את פעילותו בבריטניה",
-  "summary": "איראן מאיימת בתגובה כלכלית חריפה נגד ארה\"ב במקרה של חידוש המלחמה, בעוד בנק ספה האיראני סוגר את סניפו בלונדון תחת לחץ סנקציות.",
-  "kid": "איראן מאיימת לפגוע בכלכלה העולמית אם תפרוץ מלחמה. בנק איראני נסגר בבריטניה בגלל עונשים כלכליים. זה עלול להדאיג משקיעים ולגרום למחירי הנפט לעלות.",
-  "i18n": {
-   "title": {
-    "he": "איראן מאיימת במשבר כלכלי עולמי; בנק ספה סוגר את פעילותו בבריטניה",
-    "en": "Iran threatens global economic crisis; Bank Sepah closes UK operations",
-    "ar": "إيران تهدد بأزمة اقتصادية عالمية وبنك سباه يغلق عملياته في المملكة المتحدة",
-    "ru": "Иран угрожает глобальным экономическим кризисом; банк Sepah закрывает операции в Великобритании"
-   },
-   "summary": {
-    "he": "איראן מאיימת בתגובה כלכלית חריפה נגד ארה\"ב במקרה של חידוש המלחמה, בעוד בנק ספה האיראני סוגר את סניפו בלונדון תחת לחץ סנקציות.",
-    "en": "Iran threatens a severe economic response against the US if war resumes, while Iranian Bank Sepah closes its London branch under sanctions pressure.",
-    "ar": "تهدد إيران برد اقتصادي حاد ضد الولايات المتحدة في حال استئناف الحرب، بينما يغلق بنك سباه الإيراني فرعه في لندن تحت ضغط العقوبات.",
-    "ru": "Иран угрожает жестким экономическим ответом США в случае возобновления войны, в то время как иранский банк Sepah закрывает свой лондонский филиал под давлением санкций."
-   },
-   "kid": {
-    "he": "איראן מאיימת לפגוע בכלכלה העולמית אם תפרוץ מלחמה. בנק איראני נסגר בבריטניה בגלל עונשים כלכליים. זה עלול להדאיג משקיעים ולגרום למחירי הנפט לעלות.",
-    "en": "Iran is threatening to hurt the world economy if war starts. An Iranian bank is closing in the UK because of financial penalties. This might worry investors and make oil prices go up.",
-    "ar": "تهدد إيران بإيذاء الاقتصاد العالمي إذا بدأت الحرب. يتم إغلاق بنك إيراني في المملكة المتحدة بسبب العقوبات المالية. هذا قد يقلق المستثمرين ويجعل أسعار النفط ترتفع.",
-    "ru": "Иран угрожает навредить мировой экономике, если начнется война. Иранский банк закрывается в Великобритании из-за финансовых санкций. Это может обеспокоить инвесторов и привести к росту цен на нефть."
-   }
-  },
-  "category": "geopolitics",
-  "severity": 6,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSkdWSnotcVhZekhqdjJrUjNQN1hBT0pxbGt4ckd2WXprWWx6UVRFR1dBR2xKNjF4dTE1M01wWlBBQkxBYkVOa3U3YnU1Ri0tVEFjU1NJYlEyQS1LR0J0dnllRnh5d0loWkZWeG0zcGt0VElRZlg1eVY1MmVMMjhFeVJRbXd0MGE1blNvZE90b1hTLTZnUXc?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb01QbktMaGg0RTdyUVhpc3NIUjJxZHN4MXo5UF9mem5LaWZvUFVycWpCUFJqQ2FxTldWS3FORnNkS09zbU1PeHhJQUdROFNxQWVRMzZ1ekRTakxpMDlfdWV4bnRIZVRWWnpwbmg2dHJxbUpIVzJHckFDLUdMc1V1SXFBVzN6SHh6N0RudXdfU2Y4Ti1IdURLT3BXcE9SWElKTmNRdW1CeklZdTJ2a3BXMnN5U2J3RTE4ZkQ4S2E1aFg3Vm9Zb0E?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTl4dHZXYW93eUV5eGFsUDk3NjVwb0tUc2o0OS10QllNS0pvT04ydzN6RXctdmY1NWJZMG5QVXlKZWhEVXlkcDItdm8wZ1VqMDIwTGFwTGZFbmNkN1kwbWZaZG0xbU03WjVnX0YwcWc4MVNBRmM2cU54U0stVnJ5NTgxQWFaaTZ3U0M4R2N6UjlrRmFkeVo0VzlqWFdoRVU3dmN3cFBCSUVRbUJiUFdz?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYXFyS2RKSlNLZmM3Zm9HczJfbDg1d3BwZWxhMWxidnNBZHZwZGQ5UktCamNOTFlHdHp5bzB3QlFvQlJnbTRnYnpFSjRYd04yd0NlcUlXbm5ZMDV3ZlVSc3lValpIVk1JdVRCSkx1RHNhYXZURVdZaWdMS19wenJEbmZBS2NnbkNXWERSMnhiY3B4dHZxZFJxSkxYc05ISV9iN2NwZVZwVGNtN3c?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0xDR29BOWZiWjJXWkk5MEVyeEdnLWYxd3RHYUI0dy12QUdMaWlZN013RHNiNnVsX0hCdS1ZMmlOMjNPRG55NzRnd3p6M2M1ODlDb1RUSmMtVEtqUHQzVW8zUUN5YjFObHRvRGo0Y2xTN3NrMFFKenRtSUthZ3p1QUVrV0Y2eWhiMkJtUXB5M3pzS095OVJsOTh4SjVNcmc0LXRsZHpjekJVOWpNTzVj?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MU25sOWNTd0Fqa3J1SHZpNV8zVUNHTWpCQWFTMURFcTVCM3JpQ2lldTd3T2JfOFViaDZ1dExyQm5TRzMzaTdpelBCWFB2V2lfQ0lCWlZvNnJoVEJta1ZTTTRXb2dseDMzU2lqYUpLOV90RWtxSDN1RUk5aw?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "USO",
-    "direction": "up",
-    "t0": 1796046963,
-    "reason": "עלייה במתיחות במזרח התיכון מעלה את מחירי הנפט.",
-    "reason_i18n": {
-     "he": "עלייה במתיחות במזרח התיכון מעלה את מחירי הנפט.",
-     "en": "Rising Middle East tensions increase oil prices.",
-     "ar": "تصاعد التوترات في الشرق الأوسط يرفع أسعار النفط.",
-     "ru": "Рост напряженности на Ближнем Востоке повышает цены на нефть."
-    },
-    "name_i18n": {
-     "he": "קרן סל נפט",
-     "en": "Oil ETF",
-     "ar": "صندوق النفط المتداول",
-     "ru": "Нефтяной ETF"
-    },
-    "price_at_alert": 137.77,
-    "entry_price": 141.03,
-    "entry_time": "2026-11-30T14:30+00:00",
-    "exit_price": 143.55,
-    "exit_date": "2026-12-01",
-    "change_pct": 1.79,
-    "bench": "SPY",
-    "bench_change_pct": 1.0,
-    "excess_pct": 0.79,
-    "edge_pct": 0.79,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "EWU",
-    "direction": "down",
-    "t0": 1796109474,
-    "reason": "חשיפה לסיכונים פיננסיים ורגולטוריים הקשורים לבנקים זרים מפוקפקים.",
-    "reason_i18n": {
-     "he": "חשיפה לסיכונים פיננסיים ורגולטוריים הקשורים לבנקים זרים מפוקפקים.",
-     "en": "Exposure to financial and regulatory risks tied to questionable foreign banks.",
-     "ar": "التعرض للمخاطر المالية التنظيمية المرتبطة ببنوك أجنبية مشبوهة.",
-     "ru": "Воздействие финансовых и регуляторных рисков, связанных с сомнительными банками."
-    },
-    "name_i18n": {
-     "he": "קרן סל על בריטניה",
-     "en": "UK ETF",
-     "ar": "صندوق استثمار بريطانيا",
-     "ru": "ETF на Великобританию"
-    },
-    "price_at_alert": 46.64,
-    "entry_price": 46.83,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 47.49,
-    "exit_date": "2026-12-02",
-    "change_pct": 1.41,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": 0.96,
-    "edge_pct": -0.96,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "d2881e511242",
-  "updates": [
-   {
-    "ts": 1796101269,
-    "time": "2026-12-01T05:01Z",
-    "severity": 4,
-    "summary": "איראן האשימה את ארה\"ב ב\"טרור כלכלי\", בעוד גורמים אמריקאים מזהירים מפני סגירת בנקאים ופעולות נוספות נגד מוסדות המקושרים לטרור פיננסי.",
-    "i18n": {
-     "he": "איראן האשימה את ארה\"ב ב\"טרור כלכלי\", בעוד גורמים אמריקאים מזהירים מפני סגירת בנקאים ופעולות נוספות נגד מוסדות המקושרים לטרור פיננסי.",
-     "en": "Iran accused the United States of 'economic terrorism' as US officials warned of further bank closures and actions targeting financial networks.",
-     "ar": "اتهمت إيران الولايات المتحدة بـ \"الإرهاب الاقتصادي\" بينما حذر مسؤولون أمريكيون من مزيد من إغلاق البنوك والتدابير المالية.",
-     "ru": "Иран обвинил США в «экономическом терроризме», в то время как официальные лица США предупредили о новых закрытиях банков."
-    }
-   },
-   {
-    "ts": 1796109474,
-    "time": "2026-12-01T07:17Z",
-    "severity": 4,
-    "summary": "על רקע הסנקציות האמריקאיות והמתיחות המתמשכת, בנק ספה האיראני הפסיק את פעילותו וקרס בבריטניה.",
-    "i18n": {
-     "he": "על רקע הסנקציות האמריקאיות והמתיחות המתמשכת, בנק ספה האיראני הפסיק את פעילותו וקרס בבריטניה.",
-     "en": "Amid US sanctions and ongoing tensions, Iran's Bank Sepah has collapsed and ceased operations in the UK.",
-     "ar": "وسط العقوبات الأمريكية والتوترات المستمرة، انهار بنك سباه الإيراني وأوقف عمليات في بريطانيا.",
-     "ru": "На фоне санкций США и напряженности иранский банк Sepah рухнул и прекратил работу в Великобритании."
-    }
-   }
-  ],
-  "last_update": 1796109474,
-  "evaluated": true
- },
- {
-  "ts": 1796051126,
-  "time": "2026-11-30T15:05Z",
-  "title": "רעידת אדמה בעוצמה 6.8 במקסיקו",
-  "summary": "רעידת אדמה בעוצמה של 6.8 דרגות התרחשה במקסיקו בעומק של כ-145 קילומטרים, ופוטנציאלית השפיעה על כ-1.4 מיליון תושבים באזורים הסמוכים.",
-  "kid": "היתה רעידת אדמה חזקה במקסיקו. הממשלה ובדיקות הנזקים נמצאות בעיצומן, וזה עשוי להשפיע מעט על עסקים מקומיים וקרנות סל של מקסיקו.",
-  "i18n": {
-   "title": {
-    "he": "רעידת אדמה בעוצמה 6.8 במקסיקו",
-    "en": "Magnitude 6.8 earthquake hits Mexico",
-    "ar": "زلزال بقوة 6.8 يضرب المكسيك",
-    "ru": "Землетрясение магнитудой 6.8 произошло в Мексике"
-   },
-   "summary": {
-    "he": "רעידת אדמה בעוצמה של 6.8 דרגות התרחשה במקסיקו בעומק של כ-145 קילומטרים, ופוטנציאלית השפיעה על כ-1.4 מיליון תושבים באזורים הסמוכים.",
-    "en": "An earthquake with a magnitude of 6.8 struck Mexico at a depth of roughly 145 kilometers, potentially affecting 1.4 million people in moderate-intensity zones.",
-    "ar": "ضرب زلزال بقوة 6.8 درجة المكسيك على عمق نحو 145 كيلومتراً، مما قد يكون أثر على 1.4 مليون شخص في مناطق الشدة المتوسطة.",
-    "ru": "Землетрясение магнитудой 6.8 произошло в Мексике на глубине около 145 километров, потенциально затронув 1.4 миллиона человек."
-   },
-   "kid": {
-    "he": "היתה רעידת אדמה חזקה במקסיקו. הממשלה ובדיקות הנזקים נמצאות בעיצומן, וזה עשוי להשפיע מעט על עסקים מקומיים וקרנות סל של מקסיקו.",
-    "en": "A strong earthquake shook Mexico. Authorities are checking for damages, which can create minor ripples for local business and Mexico stock ETFs.",
-    "ar": "ضرب زلزال قوي المكسيك وتقوم السلطات بتقييم الأضرار، مما قد تؤثر طفيفاً على الشركات المحلية والصناديق المرتبطة بالمكسيك.",
-    "ru": "Сильное землетрясение произошло в Мексике, власти оценивают ущерб, что может повлиять на местный бизнес и фондовые активы."
-   }
-  },
-  "category": "climate",
-  "severity": 5,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWGVMcWZVaEl3MXdNOFNjMWROR1hYZHlsQktyZnBDNFlrLVdCVFhUVVFkR3RVenJqYlFZbHBRN0hSUVExMERDSXptMXpBLVBpbFJOazNmQjhMNFp1YXVZY3gyZ0VWejNvdjJOSi1yTEJsVUZERDBTWGxkVjNpcERsTVYzM05GUTI4Z0RJVWFjRVZTRkxwSExKaGNwalBpUQ?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbzFIM0RCNjVRSHpiM2laMjZBdjRISTFrbXhRaHloZjJ3eERQMlpoS2dEV1lVUGpJdTg0X2NlaG1vbUN5Y3dmdURxZV9Eb3U0QmpCT0ZPVzJ2YUhkT2xpMXp4eUY3b1I5akY2dzhWekEyT1Exd01oeG85YWpKWF8xQ1BDUXBnZm9xb1YwcGV5cV9ZX1VGQl9PNUk1T3E0Si12QnJ4ZmlLeE5ob2tLWWdQdTZR0gG3AUFVX3lxTFBHUzNQSG9KcXNpLXprZ2FRN3ZRMEJUTE50ZGh4R2hMV1otaERscUZwZlRoR0lpeV80NUhDZ3VyNzVrMlZJR2NrZzNEQlp4M0ItbmZjdTlBUHNmQ2J3amcyaHdpZHYwMTFQWUQxeVBNdGRzS2hKaXd2T1llaHNmcFlHeUZ3cjN5X3UzTU9DSm9aT3NJRVZZeG5LQlZlOFh6RVZoT3R6UlF4SEJoeHY4TzNqOWNxTWZlVQ?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORlFSb05MVzNJeDBBOGNYaU9oOU93X3hURWRTRk1JWVcwd0hWWEZwX1lFS01hR1FJekQ4akttWHBHT0I1aDNHZjZmYW1BMEdDU3RnQWk1amQ5ZVYxWW5mNzZjOU9icmpnNmNiaXRzaGpCamJiVFJia3NPRkMwMkZmNW4zcjd2MXJCR1ZmUkp3WWFRZXVDVzl0QnZ6anRWbVlFNEtFcHQ2Mk9zczRlbTZCb1N6NGh6QUhpSXJIT29tRzZUQ0YzTzMwSDh3cm43b2ZOWVlDbE5SQTVfX0N3WlRqMnMtYTNsQzF6SWR5NmVIMVNYb2lXSnJn0gH8AUFVX3lxTE1XQm4ySVFVSVNZNmNlUHFsUXlDeW8wTmdfMmxKNU9ZajkycnBubkhXZllGdW9HX2hnME9FZE9ZR0MwazllYVhDa3dmeVF0T3BIVUhXYnBhWVN0bG1xbjFKSTc3Nlo5ZDFhWFI0NVJHcERieTE0U1pSS0VXLVpoaUg3QWJndHVNN2VrLWRBM1lEUUZhY0tQOFpnZ0RKVVhCZkRJNFUwNVhYdFJBNi1WQ0NIV1JSeHU0WnZtcG1icHlXTGZCejRhLXFpOWl2WGRRRXh0M29lMlBSRmtZTExwYTZxMlM1dkVHM0dkQU1fRzNfYUduQ0FGQU5ZdkUxaw?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVkFSRFc2NVBHR2xzTUZ1c05CaWZWT0JSUFhKeVJnQWg0N195aEItUVNIcTUyc0ttdEx1T3hCdjh0QnpLWE50eWQ1S21lbEFWNE43MldlOU80OEJNVG4za0N1ZXU4OXBfQ2M5ZWFsVmpqcGktTnBVQldjZnN3dHB0RWEzVl9KdFQzcWJVQ1VzOEQ4TU8xbFBEWjZmYWxFcF9ReW52RjMtb3BGQi1IZWFvUkUwQ19tRjlpU1RuTWZqalktUEF4UDV6SkhWUl9TMERXNFJ3cDJsajhxN2h1SlE?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUtsRDJaTjdnTlVVWG1QRld6ZTVXTGlEcXNOVlRadmI1WnpXX3gxQ0JCQThDSGNESXRiazhwVUNlZmVwUEo5ZWZRZnZrcXJNRW9lY2FTNHZHVU5veFM0V0c3eVo3cVFvWEx2Vy1OMHdRZWhKSFFGcDVlSGNJb05mbVFrMDB3RFlId2FuSUplRDFCdng4R0NDb2xPX3Fadw?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFZDdlRPaHpDWW1VVXVwMTRHYnJPMDA4a1U0UmhNMWozQlhPdnZ3d1JFNUgtRlZybUNaMm0xU3JaR28yNmxUVEZUTEdVSldPQUZ2ckIyaVFlRnhjeXdFVDF1QzZqek8zallUSVNYY2xmWG1LdXlaOHJINkNjc0E2M1BkZmd3VlJQXzRF?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "EWW",
-    "direction": "down",
-    "t0": 1796051126,
-    "reason": "השפעה שלילית זמנית מרעידת אדמה וחשש נזקים לתשתיות.",
-    "reason_i18n": {
-     "he": "השפעה שלילית זמנית מרעידת אדמה וחשש נזקים לתשתיות.",
-     "en": "Temporary negative impact from an earthquake and infrastructure concerns.",
-     "ar": "تأثير سلبي مؤقت من الزلزال ومخاوف على البنية التحتية.",
-     "ru": "Временное негативное влияние от землетрясения и опасения за инфраструктуру."
-    },
-    "name_i18n": {
-     "he": "קרן סל על מניות מקסיקו",
-     "en": "Mexico Stock ETF",
-     "ar": "صندوق أسهم المكسيك",
-     "ru": "ETF акций Мексики"
-    },
-    "price_at_alert": 73.17,
-    "entry_price": 72.84,
-    "entry_time": "2026-11-30T15:30+00:00",
-    "exit_price": 73.24,
-    "exit_date": "2026-12-01",
-    "change_pct": 0.55,
-    "bench": "SPY",
-    "bench_change_pct": 1.17,
-    "excess_pct": -0.63,
-    "edge_pct": 0.63,
-    "hit": true,
-    "hit_raw": false
-   },
-   {
-    "ticker": "XLE",
-    "direction": "up",
-    "t0": 1796109474,
-    "reason": "פגיעה בכושר הזיקוק עשויה להדק את היצע המוצרים המזוקקים.",
-    "reason_i18n": {
-     "he": "פגיעה בכושר הזיקוק עשויה להדק את היצע המוצרים המזוקקים.",
-     "en": "Disruption to refining capacity may tighten refined product supplies.",
-     "ar": "قد يؤدي تعطيل قدر التكرير إلى تشديد إمدادات المنتجات المكررة.",
-     "ru": "Нарушение мощностей переработки может ужесточить предложение нефтепродуктов."
-    },
-    "name_i18n": {
-     "he": "קרן סל אנרגיה",
-     "en": "Energy Sector ETF",
-     "ar": "صندوق قطاع الطاقة",
-     "ru": "ETF энергетического сектора"
-    },
-    "price_at_alert": 62.22,
-    "entry_price": 63.34,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 63.63,
-    "exit_date": "2026-12-02",
-    "change_pct": 0.46,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": 0.01,
-    "edge_pct": 0.01,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "e28532fa35a4",
-  "updates": [
-   {
-    "ts": 1796054942,
-    "time": "2026-11-30T16:09Z",
-    "severity": 5,
-    "summary": "רעידת אדמה עוצמתית בעוצמה 6.8 פקדה את מדינת צ'יאפאס בדרום מקסיקו, וענקית האנרגיה הממשלתית פמקס (Pemex) נאלצה להשבית חלק מיחידות הזיקוק שלה עקב הרעידה.",
-    "i18n": {
-     "he": "רעידת אדמה עוצמתית בעוצמה 6.8 פקדה את מדינת צ'יאפאס בדרום מקסיקו, וענקית האנרגיה הממשלתית פמקס (Pemex) נאלצה להשבית חלק מיחידות הזיקוק שלה עקב הרעידה.",
-     "en": "A powerful 6.8-magnitude earthquake struck Chiapas in southern Mexico, prompting state oil company Pemex to halt some of its refinery units.",
-     "ar": "ضرب زلزال قوي بقوة 6.8 درجة تشياباس في جنوب المكسيك، مما دفع شركة النفط الحكومية بيمكس إلى وقف بعض وحدات التكرير.",
-     "ru": "Мощное землетрясение магнитудой 6,8 произошло в штате Чьяпас на юге Мексики, вынудив госкомпанию Pemex остановить часть установок на НПЗ."
-    }
-   },
-   {
-    "ts": 1796082159,
-    "time": "2026-11-30T23:42Z",
-    "severity": 4,
-    "summary": "רעידת אדמה חזקה בעוצמה של 6.8 דרגות פקדה את אזור דרום מקסיקו, וגרמה לחרדה רבה בקרב התושבים.",
-    "i18n": {
-     "he": "רעידת אדמה חזקה בעוצמה של 6.8 דרגות פקדה את אזור דרום מקסיקו, וגרמה לחרדה רבה בקרב התושבים.",
-     "en": "A 6.8 magnitude earthquake struck southern Mexico, rattling nerves and prompting emergency tracking.",
-     "ar": "ضرب زلزال قوي بقوة 6.8 درجات جنوب المكسيك، مما أثار الذعر بين السكان.",
-     "ru": "Землетрясение магнитудой 6,8 произошло на юге Мексики, вызвав тревогу среди населения."
-    }
-   },
-   {
-    "ts": 1796101269,
-    "time": "2026-12-01T05:01Z",
-    "severity": 3,
-    "summary": "רעידת אדמה בעוצמה 6.8 פגעה בדרום מקסיקו, הורגשה גם בגואטמלה, ללא דיווחים מיידיים על נזק משמעותי.",
-    "i18n": {
-     "he": "רעידת אדמה בעוצמה 6.8 פגעה בדרום מקסיקו, הורגשה גם בגואטמלה, ללא דיווחים מיידיים על נזק משמעותי.",
-     "en": "A magnitude 6.8 earthquake struck southern Mexico and was felt in Guatemala, with no major damage reported immediately.",
-     "ar": "ضرب زلزال بقوة 6.8 درجات جنوب المكسيك وشعر به السكان في غواتيمالا، دون تسجيل أضرار جسيمة فورية.",
-     "ru": "Землетрясение магнитудой 6.8 произошло на юге Мексики и ощущалось в Гватемале, сообщений о серьезных разрушениях пока нет."
-    }
-   },
-   {
-    "ts": 1796109474,
-    "time": "2026-12-01T07:17Z",
-    "severity": 3,
-    "summary": "חברת פמקס עצרה את פעילות כל מתקני הזיקוק בסלינה קרוז בעקבות רעידת אדמה בצ'יאפאס.",
-    "i18n": {
-     "he": "חברת פמקס עצרה את פעילות כל מתקני הזיקוק בסלינה קרוז בעקבות רעידת אדמה בצ'יאפאס.",
-     "en": "Pemex halted all Salina Cruz refinery plants following an earthquake in Chiapas.",
-     "ar": "أوقفت شركة بيماكس جميع منشآت مصفاة سالينا كروز إثر زلزال في تشياباس.",
-     "ru": "Компания Pemex остановила все установки НПЗ Салина-Крус после землетрясения в Чьяпасе."
-    }
-   },
-   {
-    "ts": 1796142622,
-    "time": "2026-12-01T16:30Z",
-    "severity": 4,
-    "summary": "רעידת אדמה חזקה בעוצמה 6.8 הורגשה בדרום מקסיקו. רשויות החירום פתחו בסקירות נזק, כאשר בשלב זה לא דווח על הרוגים.",
-    "i18n": {
-     "he": "רעידת אדמה חזקה בעוצמה 6.8 הורגשה בדרום מקסיקו. רשויות החירום פתחו בסקירות נזק, כאשר בשלב זה לא דווח על הרוגים.",
-     "en": "A strong magnitude 6.8 earthquake shook southern Mexico. Emergency authorities launched damage inspections, with no immediate deaths reported.",
-     "ar": "הت هز ارضية قوية بقوة 6.8 درجة جنوب المكسيك. أطلقت سلطات الطوارئ عمليات تفقد للأضرار دون تسجيل وفيات فورية.",
-     "ru": "Сильное землетрясение магнитудой 6.8 сотрясло юг Мексики. Власти начали проверки ущерба, данных о погибших пока нет."
-    }
-   }
-  ],
-  "last_update": 1796142622,
   "evaluated": true
  },
  {
@@ -1646,302 +1074,6 @@
   "evaluated": true
  },
  {
-  "ts": 1796078418,
-  "time": "2026-11-30T22:40Z",
-  "title": "סערה מסוכנת וסיכון להצפות בדרום קליפורניה",
-  "summary": "דרום קליפורניה נערכת לסערה חזקה המאיימת להביא גשמים עזים וסיכון גבוה להצפות פתע ומבול מסוכן.",
-  "kid": "מזג אוויר קיצוני וגשמים מסוכנים צפויים בקליפורניה, מה שעלול לגרום לנזקים לרכוש ולפגוע בחברות הביטוח המקומיות.",
-  "i18n": {
-   "title": {
-    "he": "סערה מסוכנת וסיכון להצפות בדרום קליפורניה",
-    "en": "Dangerous Storm and Flood Risk in Southern California",
-    "ar": "عاصفة خطيرة وخطر الفيضانات في جنوب كاليفورنيا",
-    "ru": "Опасный шторм и риск наводнений в Южной Калифорнии"
-   },
-   "summary": {
-    "he": "דרום קליפורניה נערכת לסערה חזקה המאיימת להביא גשמים עזים וסיכון גבוה להצפות פתע ומבול מסוכן.",
-    "en": "Southern California is bracing for a powerful storm bringing extreme flash flood risk and heavy, life-threatening rains.",
-    "ar": "يستعد جنوب كاليفورنيا لعاصفة قوية تحمل مخاطر عالية للسيول المفاجئة والأمطار الغدد الخطيرة.",
-    "ru": "Южная Калифорния готовится к мощному шторму, несущему экстремальный риск внезапных наводнений и опасных дождей."
-   },
-   "kid": {
-    "he": "מזג אוויר קיצוני וגשמים מסוכנים צפויים בקליפורניה, מה שעלול לגרום לנזקים לרכוש ולפגוע בחברות הביטוח המקומיות.",
-    "en": "Extreme weather and dangerous rains are expected in California, which could cause property damage and hit local insurance companies.",
-    "ar": "متوقع طقس قاسي وأمطار خطيرة في كاليفورنيا، مما قد يسبب أضراراً بالممتلكات ويؤثر على شركات التأمين المحلية.",
-    "ru": "В Калифорнии ожидаются экстремальная погода и опасные дожди, что может нанести ущерб имуществу и ударить по местным страховым компаниям."
-   }
-  },
-  "category": "climate",
-  "severity": 6,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LSHpYUGxZYlVLbDNWaW5oVko3V0JpOUNGSFBDZllEeExwUWJpTDhBNDhqbGEzTzRheFFtQlNtMV8tMkRlSmdMTTRWMFpmYTFKdHk2LWU4UGIyQjAtTHhz0gFcQVVfeXFMTjZnYTFpUWFELURWVGI0Rll2cjZGeWFhOTFIMGJPN29qNFF1RXN3bVV1TUhxNjZoWnNzZG5iMTNFVzBua3RqUEprcjV6LW9sZndmdUMxdUIydE9xZ1U?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VUEtVcG82VkpYcVNNTWVoRHVMeElNaWJvbHJURjlQa3lSWXR2dnNXZDdnelpzTThfWFFXV1RwQXpWamdMTGt3U1RndTZtVGNyUldJeW9vWjFaZWN1Wi1INGZGUnBFRU5fcDFGYUlPWDlsQ3VPazVYVG1jNA?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYjEyeEw4Q0lwa3FTbWk2SmY3QU1HZkJHNXQxcTBsNmR1Wkg0Y0hrOEU5OE1wNm0yUEtwVV9oUlljWFVHdEJlN3FOaVdGZ1g5NmVpSzA1eVJRMnZzNkc3Q1BqbmstUkh1VHFPT005XzFBVENqNk84Y0pPeHhQeHc3YVVsYWtfeUZOdE01Vlh0NlZBR0pqbk9NbnBFdDhxeG1TbmpUN2g2S0JmVU1zZGlpQTVIMGhOMTk4?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSmJUakpXajlRT0RHNDhYbmh2bnR0dzB5NHc1bEFDMGhTRDRZNFZkdWpScUFVMVRlSTFoc1FIQmg5S3Z0TmYzRTlrZFV0anhXeG1WYThRMm80N3YtY0huUVc5RFJjZW0tS0VkWUpRY3M4QXJZRnBwZjFtRUxLWXZWMkVDakRoSDloMDQ4QmdqRjhLX0hubHhHTVYycU1qd0NrQ2FLT2xOX3phbzFlVGc?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTR2lGblZhRHNKV3pBdW5QUlRsQldLMzV5Zi1tQ3VjbVlWRDhKMElmX1lJSDF4RS15SjNtY1k4VW8xVmFjd3o5RzY0Tk9vTElnbVFiR3FnaVFyTzBIT1dTcXhPR3NyeU5ZakNlS1Q2TQ?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRUk2ejRCdEhYRVV6VFktWWZYMVFaSDFoYzZtZHI5SjA0Wi03Z0hEenkxVHJZR2txOVdVLW9FSVJQbTVYOUJjbkJOZVVDdF81NEl2Sjh4d3BfeGRPeXE0REo5dEJOSkJNOXU3RlNfTTVvYldTcE02UGNYTkJtT185NHhuM2tPdGZEWXZ3?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "ALL",
-    "direction": "down",
-    "t0": 1796078418,
-    "reason": "ציפייה לתביעות ביטוח רכוש גבוהות עקב נזקי סערה והצפות",
-    "reason_i18n": {
-     "he": "ציפייה לתביעות ביטוח רכוש גבוהות עקב נזקי סערה והצפות",
-     "en": "Expectation of high property insurance claims due to storm and flood damage",
-     "ar": "توقعات بارتفاع مطالبات تأمين الممتلكات بسبب أضرار العاصفة والفيضانات",
-     "ru": "Ожидание высоких страховых выплат из-за ущерба от шторма и наводнений"
-    },
-    "name_i18n": {
-     "he": "אולסטייט - חברת ביטוח רכוש",
-     "en": "Allstate - a major property and casualty insurer",
-     "ar": "أولستيت - شركة تأمين رئيسية على الممتلكات",
-     "ru": "Allstate - крупная страховая компания"
-    },
-    "price_at_alert": 265.95,
-    "entry_price": 266.81,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 265.97,
-    "exit_date": "2026-12-02",
-    "change_pct": -0.31,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": -0.77,
-    "edge_pct": 0.77,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "TRV",
-    "direction": "down",
-    "t0": 1796078418,
-    "reason": "סיכון לגידול בעלויות ביטוח בשל פגעי מזג האוויר בקליפורניה",
-    "reason_i18n": {
-     "he": "סיכון לגידול בעלויות ביטוח בשל פגעי מזג האוויר בקליפורניה",
-     "en": "Risk of increased insurance payout costs due to California weather events",
-     "ar": "خطر زيادة تكاليف التعويضات التأمينية بسبب أحداث الطقس في كاليفورنيا",
-     "ru": "Риск роста затрат на страховые выплаты из-за погодных условий в Калифорнии"
-    },
-    "name_i18n": {
-     "he": "טרוולרס - חברת ביטוח אמריקאית",
-     "en": "Travelers - a major US insurance company",
-     "ar": "ترافيلرز - شركة تأمين أمريكية كبرى",
-     "ru": "Travelers - крупная американская страховая компания"
-    },
-    "price_at_alert": 403.64,
-    "entry_price": 404.19,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 408.035,
-    "exit_date": "2026-12-02",
-    "change_pct": 0.95,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": 0.5,
-    "edge_pct": -0.5,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "768f7b067aed",
-  "updates": [
-   {
-    "ts": 1796082159,
-    "time": "2026-11-30T23:42Z",
-    "severity": 5,
-    "summary": "מיליוני תושבים בקליפורניה ניצבים בפני תחזית סופה מסכנת חיים והצפות פתע מלוות בשריפות חדשות, בזמן שעונת ההוריקנים האטלנטית הסתיימה כשקטה ביותר בהיסטוריה.",
-    "i18n": {
-     "he": "מיליוני תושבים בקליפורניה ניצבים בפני תחזית סופה מסכנת חיים והצפות פתע מלוות בשריפות חדשות, בזמן שעונת ההוריקנים האטלנטית הסתיימה כשקטה ביותר בהיסטוריה.",
-     "en": "Millions face life-threatening flood forecasts across Southern California from an El Niño-fed storm, while the Atlantic hurricane season ended as the quietest on record.",
-     "ar": "يواجه ملايين السكان في جنوب كاليفورنيا توقعات بعواصف مهددة للحياة وفيضانات، بينما انتهى موسم الأعاصير الأطلسية كأهدأ موسم في التاريخ.",
-     "ru": "Миллионы жителей Южной Калифорнии столкнулись с угрозой опасных для жизни наводнений из-за шторма, в то время как сезон атлантических ураганов завершился как самый тихий в истории."
-    }
-   },
-   {
-    "ts": 1796135126,
-    "time": "2026-12-01T14:25Z",
-    "severity": 6,
-    "summary": "רשויות לוס אנג'לס הורו על פינויים והוציאו אזהרות מפני סופת גשמים חזקה וסיכון נדיר להצפות ושיטפונות קתסטרופליים.",
-    "i18n": {
-     "he": "רשויות לוס אנג'לס הורו על פינויים והוציאו אזהרות מפני סופת גשמים חזקה וסיכון נדיר להצפות ושיטפונות קתסטרופליים.",
-     "en": "Los Angeles authorities ordered evacuations and issued warnings for a severe, rare Level 4 flood risk storm bringing life-threatening rain.",
-     "ar": "أصدرت سلطات لوس أنجلوس أوامر إخلاء وتحذيرات من عاصفة ممطرة شديدة وخطيرة تهدد الأرواح.",
-     "ru": "Власти Лос-Анджелеса объявили эвакуацию из-за мощного шторма, несущего угрозу сильных наводнений."
-    }
-   }
-  ],
-  "last_update": 1796135126,
-  "evaluated": true
- },
- {
-  "ts": 1796078418,
-  "time": "2026-11-30T22:40Z",
-  "title": "ספייס אקס ופיירפליי הוצאו ממירוץ מיירטי הטילים",
-  "summary": "ספייס אקס ופיירפליי ארוספייס הוסרו ממירוץ מערכות יירוט הטילים המבוססות בחלל של פרויקט 'כיפת זהב' עקב החמצת אבני דרך.",
-  "kid": "שתי חברות חלל גדולות הודחו מתחרות לבניית מערכת הגנה מטילים בחלל. זה יכול לעזור למתחרים שלהן בתחום הביטחוני להיראות טוב יותר למשקיעים.",
-  "i18n": {
-   "title": {
-    "he": "ספייס אקס ופיירפליי הוצאו ממירוץ מיירטי הטילים",
-    "en": "SpaceX and Firefly Cut from Missile Interceptor Race",
-    "ar": "استبعاد سبيس إكس وفيرفاي من سباق اعتراض الصواريخ",
-    "ru": "SpaceX и Firefly исключены из гонки перехватчиков ракет"
-   },
-   "summary": {
-    "he": "ספייס אקס ופיירפליי ארוספייס הוסרו ממירוץ מערכות יירוט הטילים המבוססות בחלל של פרויקט 'כיפת זהב' עקב החמצת אבני דרך.",
-    "en": "SpaceX and Firefly Aerospace were cut from the Golden Dome space-based missile interceptor race after missing a milestone.",
-    "ar": "تم استبعاد سبيس إكس وفيرفاي أيروسبيس من سباق اعتراض الصواريخ الفضائية لمشروع 'القبة الذهبية' بعد تفويت محطات رئيسية.",
-    "ru": "SpaceX и Firefly Aerospace были исключены из гонки космических перехватчиков ракет в рамках проекта 'Золотой купол' после пропуска вех."
-   },
-   "kid": {
-    "he": "שתי חברות חלל גדולות הודחו מתחרות לבניית מערכת הגנה מטילים בחלל. זה יכול לעזור למתחרים שלהן בתחום הביטחוני להיראות טוב יותר למשקיעים.",
-    "en": "Two major space companies were dropped from a missile defense race. This can help their defense competitors look better to investors.",
-    "ar": "تم إبعاد شركتين فضائيتين كبيرتين عن سباق دفاع صاروخي. هذا قد يساعد منافسيهما في قطاع الدفاع.",
-    "ru": "Две крупные космические компании выбыли из гонки систем противоракетной обороны. Это может помочь их оборонным конкурентам."
-   }
-  },
-  "category": "contracts",
-  "severity": 4,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQT3FTSUx2Tmk0Mm5qZ0pfM3ZrMnNobGRGVUpXU0NNMDdPZEZPRGxQYlRzcnA3MklRRnY0NlRaMy1McjJTZlVfOVFtZzRucUxhQ250eUlOZlNXRWswbXRZODB1ZnlzUjdmcTV5ME5Bck4wQVFaWTNyMllTRmRTNnpDdHFaNFdId2xYWHlpYUlreVk4cjVyWTExUkdkbU5IbDk1eUFFOW9ILUNKS2pzb25DS21QN3B3YTlFMEM4MDBTS1k2OE9KTEozMHRlajNpcm5LUWU2alhyeDdkYkdlZUFHNDAxczU4bHo4R2FSTHV2bGw0eXVDRDlvdmNzb3J3WU1pcm9SRmFn?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONXBhRkttZmlpcVBWUWczdjN4RTYxOGg3cWNreC1iU1BRNXdrRE1EeG5uN3RzUzdGeV9EZlludkNpZ0JKVGhnbnhzbXd4MDBKZDFFeDloT3R4NXhqcG00aFRRMWc4ZGlKVE03c01fRmpGbEFIbDFBclZFVjlIdmNKRlUtdV92dWJJRDR5RDY3TndwYWU0blFPbl9ZSHFPYnM3a05HczhjTUpMOXQ4Q2Y1SkJCeDJkM3M?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "ITA",
-    "direction": "up",
-    "t0": 1796078418,
-    "reason": "מיקוד חוזים ומשאבים בשאר חברות הביטחון המשתתפות בפרויקט",
-    "reason_i18n": {
-     "he": "מיקוד חוזים ומשאבים בשאר חברות הביטחון המשתתפות בפרויקט",
-     "en": "Concentration of contracts and resources into remaining defense firms",
-     "ar": "تركز العقود والموارد في شركات الدفاع المتبقية المشاركة في المشروع",
-     "ru": "Концентрация контрактов и ресурсов у оставшихся оборонных компаний"
-    },
-    "name_i18n": {
-     "he": "תעודת סל תעופה וביטחון",
-     "en": "Aerospace & Defense ETF",
-     "ar": "صندوق الطيران والدفاع المتداول",
-     "ru": "ETF аэрокосмической и оборонной промышленности"
-    },
-    "price_at_alert": 71.19,
-    "entry_price": 71.21,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 72.71,
-    "exit_date": "2026-12-02",
-    "change_pct": 2.11,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": 1.65,
-    "edge_pct": 1.65,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "LMT",
-    "direction": "up",
-    "t0": 1796078418,
-    "reason": "צמצום מתחרים במירוץ לפרויקטים ביטחוניים בחלל",
-    "reason_i18n": {
-     "he": "צמצום מתחרים במירוץ לפרויקטים ביטחוניים בחלל",
-     "en": "Reduction of competitors in the space defense project race",
-     "ar": "تقليص المنافسين في سباق مشاريع الدفاع الفضائي",
-     "ru": "Сокращение конкурентов в гонке космических оборонных проектов"
-    },
-    "name_i18n": {
-     "he": "לוקהיד מרטין - ענקית ביטחונית",
-     "en": "Lockheed Martin - a major defense contractor",
-     "ar": "لوكهيد مارتن - مقاول دفاعي رئيسي",
-     "ru": "Lockheed Martin - крупный оборонный подрядчик"
-    },
-    "price_at_alert": 610.65,
-    "entry_price": 609.0,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 606.64,
-    "exit_date": "2026-12-02",
-    "change_pct": -0.39,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": -0.84,
-    "edge_pct": -0.84,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "XAR",
-    "direction": "up",
-    "t0": 1796109474,
-    "reason": "חלוקה מחדש של תקציבי פיתוח ביטחוניים בחלל בין שחקני התעשייה.",
-    "reason_i18n": {
-     "he": "חלוקה מחדש של תקציבי פיתוח ביטחוניים בחלל בין שחקני התעשייה.",
-     "en": "Redistribution of space defense R&D budgets among industry players.",
-     "ar": "إعادة توزيع ميزانيات البحث والتطوير الدفاعي الفضائي.",
-     "ru": "Перераспределение бюджетов на НИОКР в сфере космической обороны."
-    },
-    "name_i18n": {
-     "he": "קרן סל תעופה וביטחון",
-     "en": "Aerospace & Defense ETF",
-     "ar": "صندوق قطاع الفضاء والدفاع",
-     "ru": "ETF аэрокосмической и оборонной промышленности"
-    },
-    "price_at_alert": 223.88,
-    "entry_price": 224.14,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 229.87,
-    "exit_date": "2026-12-02",
-    "change_pct": 2.56,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": 2.1,
-    "edge_pct": 2.1,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "b44506ab0c0b",
-  "updates": [
-   {
-    "ts": 1796109474,
-    "time": "2026-12-01T07:17Z",
-    "severity": 4,
-    "summary": "הפנטגון הסיר את חברת ספייס אקס מהפרויקט לפיתוח מיירטי טילים מבוססי חלל.",
-    "i18n": {
-     "he": "הפנטגון הסיר את חברת ספייס אקס מהפרויקט לפיתוח מיירטי טילים מבוססי חלל.",
-     "en": "The Pentagon has removed SpaceX from its project to develop space-based missile interceptors.",
-     "ar": "استبعد البنتاغون شركة سبيس إكس من مشروعه لتطوير صواريخ اعتراضية فضائية.",
-     "ru": "Пентагон исключил SpaceX из своего проекта по разработке космических ракет-перехватчиков."
-    }
-   }
-  ],
-  "last_update": 1796109474,
-  "evaluated": true
- },
- {
   "ts": 1796093921,
   "time": "2026-12-01T02:58Z",
   "title": "מתקפת סייבר מבוססת בינה מלאכותית על ממשלת קנדה",
@@ -2152,550 +1284,6 @@
    }
   ],
   "last_update": 1796178811,
-  "evaluated": true
- },
- {
-  "ts": 1796101269,
-  "time": "2026-12-01T05:01Z",
-  "title": "מחירי הנפט יורדים עקב חששות מיציאת עיראק מאופ\"ק ועליית היצוא במזרח התיכון",
-  "summary": "מחירי הנפט הגולמי רשמו ירידה בעקבות דיווחים על חששות סביב פרישת עיראק מאופ\"ק והגדלת היצוא ממדינות המזרח התיכון.",
-  "kid": "מחירי הנפט יורדים כי יש חשש שעיראק תעזוב את קבוצת יצואניות הנפט ויגדל ההיצע. זה עשוי להוזיל את עלויות האנרגיה.",
-  "i18n": {
-   "title": {
-    "he": "מחירי הנפט יורדים עקב חששות מיציאת עיראק מאופ\"ק ועליית היצוא במזרח התיכון",
-    "en": "Oil Prices Fall on Iraq OPEC Concerns and Middle East Exports",
-    "ar": "أسعار النفط تنخفض وسط مخاوف خروج العراق من أوبك وزيادة الصادرات",
-    "ru": "Цены на нефть падают из-за опасений выхода Ираку из ОПЕК и роста экспорта"
-   },
-   "summary": {
-    "he": "מחירי הנפט הגולמי רשמו ירידה בעקבות דיווחים על חששות סביב פרישת עיראק מאופ\"ק והגדלת היצוא ממדינות המזרח התיכון.",
-    "en": "Crude oil prices fell due to concerns regarding Iraq potentially exiting OPEC and rising export volumes from the Middle East.",
-    "ar": "انخفضت أسعار النفط الخام بسبب مخاوف تتعلق باحتمال انسحاب العراق من أوبك وزيادة أحجام الصادرات من الشرق الأوسط.",
-    "ru": "Цены на сырую нефть снизились на фоне опасений по поводу возможного выхода Ирака из ОПЕК и роста объемов экспорта с Ближнего Востока."
-   },
-   "kid": {
-    "he": "מחירי הנפט יורדים כי יש חשש שעיראק תעזוב את קבוצת יצואניות הנפט ויגדל ההיצע. זה עשוי להוזיל את עלויות האנרגיה.",
-    "en": "Oil prices dropped because of worries that Iraq might leave the oil exporters group and increase supply, which can lower energy costs.",
-    "ar": "انخفضت أسعار النفط بسبب مخاوف من ترك العراق لمجموعة مصدري النفط وزيادة المعروض، مما قد يخفض تكاليف الطاقة.",
-    "ru": "Цены на нефть упали из-за опасений, что Ирак покинет группу экспортеров нефти и увеличит поставки, что может снизить затраты на энергию."
-   }
-  },
-  "category": "commodities",
-  "severity": 6,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbTBqR3lyZG9TM1FoNmRMNHZ2SzNhc0trb1BxWkxLQlVWbW5TMC11dUgzRmFpeDFuLThTOGp5OFIwb3hFX2tqVDdDU0hYeWVRZnVKSnNQMlFlUzNSZWlXVmo1TFR3VkgzTkJRc1Y2QURqcnpuRTJmOGRicDJLZnVaNWFpSDdtb29uNmUwWTBkWnlnTGE2T1lEZkxubmcxMjdyUy0yQnVOQ0szallLbXE3YUFfdTdtZFl1Nk9hX3I1OWtfSDRscFVSMDhZeG45Y00?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQXU0Mlp2V0JVbE92T1YzQWs4R0gwd0VkVjRtU3hheXgzQnlUdDV3MHFoZk1ZVFFUWHBPRDdfTEFNaUxIaXhIblV0UXI0RGttX3E1WUM2akR5cTBEelgzV0NxaHdyUVpwNkhFVWVZYkZ0Qy1PU0pQMUpQMGpOWnhQWko5MGFtc3JlZFdyVS1oWXFYbFREQ0pENDd6ZjNheTNmbGJKSmx6ZmFULTN1Slh2Y3dHOTdqWl8yVC0yUHZ3azFCSHUwWnFjU1F4U3BpNFdpOHR4MA?oc=5"
-   },
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS2dOeHhtVFVhNm5kdmRpUVRKei1oUXNRSW9jZW5LRklyVU1LMXRIMkxDcW9UMHFTaVdoeExyWm9NYnFqVGxKWGpJN0tiUTFqRXN1U1ZMQ0c3T3kzVHI5OTV4cW5fMk4xMTlmQno3ZXBjbmo0MEUzZXpZQ1Z1TGxuOElDN0g3aGV6TmQ4VjM3NGROcVkwSEhqTmpDQjh1Zw?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "XLE",
-    "direction": "down",
-    "t0": 1796101269,
-    "reason": "ירידת מחירי הנפט פוגעת ברווחיות חברות האנרגיה והחיפושים",
-    "reason_i18n": {
-     "he": "ירידת מחירי הנפט פוגעת ברווחיות חברות האנרגיה והחיפושים",
-     "en": "Falling crude prices pressure profitability for energy and exploration firms",
-     "ar": "انخفاض أسعار النفط يضغط على ربحية شركات الطاقة والاستكشاف",
-     "ru": "Падение цен на нефть снижает рентабельность энергетических компаний"
-    },
-    "name_i18n": {
-     "he": "קרן סל אנרגיה אמריקאית",
-     "en": "Energy Select Sector SPDR Fund",
-     "ar": "صندوق قطاع الطاقة الأمريكي",
-     "ru": "Энергетический ETF"
-    },
-    "price_at_alert": 62.22,
-    "entry_price": 63.34,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 63.63,
-    "exit_date": "2026-12-02",
-    "change_pct": 0.46,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": 0.01,
-    "edge_pct": -0.01,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "USO",
-    "direction": "down",
-    "t0": 1796101269,
-    "reason": "מעקב ישיר אחר הירידה במחירי הנפט הגולמי",
-    "reason_i18n": {
-     "he": "מעקב ישיר אחר הירידה במחירי הנפט הגולמי",
-     "en": "Direct tracking of the drop in crude oil prices",
-     "ar": "تتبع مباشر لانخفاض أسعار النفط الخام",
-     "ru": "Прямое отслеживание падения цен на сырую нефть"
-    },
-    "name_i18n": {
-     "he": "קרן סל עוקבת אחר מחירי הנפט",
-     "en": "United States Oil Fund",
-     "ar": "صندوق النفط الأمريكي",
-     "ru": "Нефтяной фонд США"
-    },
-    "price_at_alert": 137.47,
-    "entry_price": 142.25,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 145.47,
-    "exit_date": "2026-12-02",
-    "change_pct": 2.26,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": 1.81,
-    "edge_pct": -1.81,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "INDA",
-    "direction": "down",
-    "t0": 1796142622,
-    "reason": "הודו תלויה ביבוא אנרגיה, ועליית הנפט מכבידה על השווקים שלה.",
-    "reason_i18n": {
-     "he": "הודו תלויה ביבוא אנרגיה, ועליית הנפט מכבידה על השווקים שלה.",
-     "en": "India is a major energy importer, and rising oil weighs heavily on its markets.",
-     "ar": "الهند مستورد رئيسي للطاقة، وارتفاع النفط يضغط بشدة على أسواقها.",
-     "ru": "Индия является крупным импортером энергии, и рост цен на нефть сильно давит на ее рынки."
-    },
-    "name_i18n": {
-     "he": "תעודת סל שוק המניות של הודו",
-     "en": "MSCI India ETF",
-     "ar": "صندوق مؤشر الهند",
-     "ru": "ETF индийского рынка"
-    },
-    "price_at_alert": 53.055,
-    "entry_price": 53.08,
-    "entry_time": "2026-12-01T17:30+00:00",
-    "exit_price": 52.79,
-    "exit_date": "2026-12-02",
-    "change_pct": -0.55,
-    "bench": "SPY",
-    "bench_change_pct": 0.05,
-    "excess_pct": -0.59,
-    "edge_pct": 0.59,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "0f1d2924db0e",
-  "updates": [
-   {
-    "ts": 1796119292,
-    "time": "2026-12-01T10:01Z",
-    "severity": 4,
-    "summary": "שר האנרגיה הסעודי הבהיר כי אופ\"ק נותר מאוחד וכי הדיווחים על פרישת עיראק אינם נכונים.",
-    "i18n": {
-     "he": "שר האנרגיה הסעודי הבהיר כי אופ\"ק נותר מאוחד וכי הדיווחים על פרישת עיראק אינם נכונים.",
-     "en": "The Saudi Energy Minister clarified that OPEC remains united and reports regarding Iraq's exit are incorrect.",
-     "ar": "أوضح وزير الطاقة السعودي أن أوبك لا تزال موحدة وأن التقارير المتعلقة بانسحاب العراق غير صحيحة.",
-     "ru": "Министр энергетики Саудовской Аравии заявил, что ОПЕК остается единой, а сообщения о выходе Ирака не соответствуют действительности."
-    }
-   },
-   {
-    "ts": 1796142622,
-    "time": "2026-12-01T16:30Z",
-    "severity": 6,
-    "summary": "מחירי נפט מסוג ברנט עלו בחדות בכמעט 5% ועשו דרכם חזרה לכיוון 95 דולר לחבית, מה שלחץ על שווקים גלובליים כמו הודו.",
-    "i18n": {
-     "he": "מחירי נפט מסוג ברנט עלו בחדות בכמעט 5% ועשו דרכם חזרה לכיוון 95 דולר לחבית, מה שלחץ על שווקים גלובליים כמו הודו.",
-     "en": "Brent crude prices rose sharply by nearly 5%, heading back toward $95 a barrel and pressuring global markets like India.",
-     "ar": "ارتفعت أسعار خام برنت بشكل حاد بنحو 5% متجهة نحو 95 دولاراً للبرميل، مما ضغط على الأسواق العالمية مثل الهند.",
-     "ru": "Цены на нефть марки Brent резко выросли почти на 5%, направляясь к отметке $95 за баррель и оказывая давление на мировые рынки, такие как Индия."
-    }
-   }
-  ],
-  "last_update": 1796142622,
-  "evaluated": true
- },
- {
-  "ts": 1796109474,
-  "time": "2026-12-01T07:17Z",
-  "title": "מניות הכרייה עולות לאחר התאוששות במחירי הנחושת",
-  "summary": "מחירי הנחושת רושמים עלייה לאחר ירידה חודשית חדה, בעוד חברות כרייה מובילות מדווחת על קידום פרויקטים חדשים.",
-  "kid": "מחירי הנחושת מתאוששים אחרי תקופה קשה, וחברות הכרייה מקדמות פרויקטים חדשים. זה יכול לדחוף כלפי מעלה את מניות החברות שמוכרות מתכות.",
-  "i18n": {
-   "title": {
-    "he": "מניות הכרייה עולות לאחר התאוששות במחירי הנחושת",
-    "en": "Mining stocks rebound as copper prices rise",
-    "ar": "أسهم التعدين ترتفع مع انتعاش أسعار النحاس",
-    "ru": "Горнодобывающие акции растут вслед за ценами на медь"
-   },
-   "summary": {
-    "he": "מחירי הנחושת רושמים עלייה לאחר ירידה חודשית חדה, בעוד חברות כרייה מובילות מדווחת על קידום פרויקטים חדשים.",
-    "en": "Copper prices are rising following a sharp monthly decline, while major mining companies advance new projects.",
-    "ar": "أسعار النحاس ترتفع بعد انخفاض شهري حاد، بينما تتقدم شركات التعدين الكبرى في مشاريع جديدة.",
-    "ru": "Цены на медь растут после резкого месячного снижения, в то время как крупные горнодобывающие компании продвигают новые проекты."
-   },
-   "kid": {
-    "he": "מחירי הנחושת מתאוששים אחרי תקופה קשה, וחברות הכרייה מקדמות פרויקטים חדשים. זה יכול לדחוף כלפי מעלה את מניות החברות שמוכרות מתכות.",
-    "en": "Copper prices are recovering after a rough patch, and mining companies are pushing new projects. This could push metal producer stocks higher.",
-    "ar": "أسعار النحاس تتعافى بعد فترة عصيبة، وتدفع شركات التعدين مشاريع جديدة. هذا قد يرفع أسهم منتجي المعادن.",
-    "ru": "Цены на медь восстанавливаются после тяжелого периода, а горняки продвигают новые проекты. Это может поднять акции металлургов."
-   }
-  },
-  "category": "commodities",
-  "severity": 4,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNDVxaHFLb2tUSWZIQWtQN3BPQlVMVHYtU2tQQW9BR1RTcEZGR0M5WEc1T3FZYlUxZnZCakE4eW9Hb1JyQkZQR01BNXhqUmdIMkhqdTRJYklZMkh5cUs2ZFRPWHNnMmJWT1BncmpMdW1wRUx6WHhEdDBmNzVUQTZ0M2VvV3lXNHlVdlZDX1VyWDMxSXdaVGVmVUNKYXJzMW5hcGEyMG9EN1lXZw?oc=5"
-   },
-   {
-    "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRzF5dVFRZlB3MHJhMkE1WmRtLXM2a0huY1JNY3NNWXZqamVLRG5KOTNReXRBWjh2b3JBam5jVjlXcWl3bHNLb25nSjdtYVRsRkE2bTlYUjlCMTJ4OTBPZ0xhb1dHSUZSMWtnSzQ5QVJKUVpTX0FDMFc3SkNoWTZNeEtKd1A4VkZwUVFYUXA3S1RtbnA0T2lOeTZ2YzVVaUFDaUVxaEh5bW1fNjY1UU9uaDJwRkdSS0QtTEI4?oc=5"
-   },
-   {
-    "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFd5TmlVZTd5aEF4WlhRT1BTX2FHVGk4ZXFNUTB6c1hiVlNhRXF4WkZaWEswaVJuNVYycEM3dmlPVU40bjRnZno1NmRFWmNwWFM1eGhRaC1KRWx5TlphQ3ZOOXJtOFRnRndJdmdBajgtOUxHeXNGMWR6M0VUYWlMRThLb2h5VmQzVUVSNUFXX0JMMU5waVN5TzlSTU5PREJUVmlwTFJNYkJva3g4Y3c?oc=5"
-   },
-   {
-    "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcXlsVmxSLVB2VGxEMWJTYTctZFN4cmxsWm9zYjB6bG9rZGJXVWVHdWt4M2NvQmhpc2wtXzh0bkFfRWRjY0xrbUhCbFhxOWNQZE9nTkNwcndoblptaFBFTk9TaUZibS1vTWRfM2ZEMHpPX2dYY2h4WUR4MnRuemlOcDJlNVZVMGJkOG9ZbUtnOXZsRml1RzNKbFJaeEU1aUd4Ml8wZnRDbWtaWHlYZVZna3gxdDdUOXdqU0pLVk50T0tyMjFsdGlwNWh1Zw?oc=5"
-   },
-   {
-    "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUXRTeFV0amNKMkdSTjFVdlh4eHRreHJFeGpxdVRZVVRINGZpN0J3YVIweWxIUW84QVhSOUdfTGtyNm9hOE5MME85MEcxT1dyenNhamhWcGZkQmxUcUNNVUdKbXA3Q3VWWWxzSFk0Mk5PZ1lQZmJHWDdfVUgtUnZsN1hCeTE3Ml9wbldUNlE3SUdlaXRZNGFYTmFlcTVjbHE5b3FINmR1Z3E4VjZ3ODdlZQ?oc=5"
-   },
-   {
-    "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORHd4d2paVnhTUDFsSHVJRDVtcE5MZ3Yxdklhd3BobDNQM1JJWmtqZjVudEU1LU1MVk1ldzBJbFNKSXFHQWY2SU5GbURscndfekpVRnpWQjJjSUlHaU5HTmI4RGpvaXcyMm9UcTZ2b3M4eDREMnhaRHctQUlCektTVjZsdXowaVFKMGlBVVlZVHpSeElHa2ZON2xlUmVnU1BmSXhSdmFkSm0wOGxaR2NjR2FUTkZDc2FEWFFPVlcxcTh2MHZMLThobGJNczR5LUF2TU93Qg?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "FCX",
-    "direction": "up",
-    "t0": 1796109474,
-    "reason": "עליית מחירי הנחושת תומכת בהכנסות החברה.",
-    "reason_i18n": {
-     "he": "עליית מחירי הנחושת תומכת בהכנסות החברה.",
-     "en": "Rising copper prices support company revenues.",
-     "ar": "ارتفاع أسعار النحاس يدعم إيرادات الشركة.",
-     "ru": "Рост цен на медь поддерживает доходы компании."
-    },
-    "name_i18n": {
-     "he": "פריפורטביורמו - ענקית כריית נחושת",
-     "en": "Freeport-McMoRan - copper miner",
-     "ar": "فريبورت-ماكموران – شركة تعدين النحاس",
-     "ru": "Freeport-McMoRan – добытчик меди"
-    },
-    "price_at_alert": 50.71,
-    "entry_price": 51.655,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 53.08,
-    "exit_date": "2026-12-02",
-    "change_pct": 2.76,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": 2.31,
-    "edge_pct": 2.31,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "CPER",
-    "direction": "up",
-    "t0": 1796109474,
-    "reason": "התאוששות במחיר המתכת האדומה במסחר הגלובלי.",
-    "reason_i18n": {
-     "he": "התאוששות במחיר המתכת האדומה במסחר הגלובלי.",
-     "en": "Recovery in the price of the red metal in global trading.",
-     "ar": "تعافي سعر المعدن الأحمر في التداول العالمي.",
-     "ru": "Восстановление цены красного металла в мировой торговле."
-    },
-    "name_i18n": {
-     "he": "קרן סל על נחושת",
-     "en": "Copper ETF",
-     "ar": "صندوق استثمار النحاس",
-     "ru": "ETF на медь"
-    },
-    "price_at_alert": 32.98,
-    "entry_price": 33.295,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 33.635,
-    "exit_date": "2026-12-02",
-    "change_pct": 1.02,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": 0.57,
-    "edge_pct": 0.57,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "8a2cd72db207",
-  "updates": [
-   {
-    "ts": 1796142622,
-    "time": "2026-12-01T16:30Z",
-    "severity": 4,
-    "summary": "מחירי הנחושת רושמים התאוששות לאחר החודש הגרוע ביותר מזה שנים, בזמן שסוחרים מנהלים מחדש את זרימת המלאים בין ארה\"ב לסין.",
-    "i18n": {
-     "he": "מחירי הנחושת רושמים התאוששות לאחר החודש הגרוע ביותר מזה שנים, בזמן שסוחרים מנהלים מחדש את זרימת המלאים בין ארה\"ב לסין.",
-     "en": "Copper prices are recovering following their worst monthly loss in years, while traders redirect inventory flows between the US and China.",
-     "ar": "تعود أسعار النحاس للارتفاع بعد أسوأ خسارة شهرية لها منذ سنوات، بينما يعيد المتداولون توجيه تدفقات المخزون بين الولايات المتحدة والصين.",
-     "ru": "Цены на медь восстанавливаются после худших месячных потерь за последние годы, в то время как трейдеры перенаправляют потоки запасов между США и Китаем."
-    }
-   }
-  ],
-  "last_update": 1796142622,
-  "evaluated": true
- },
- {
-  "ts": 1796109474,
-  "time": "2026-12-01T07:17Z",
-  "title": "אזהרה מפני מכסים אמריקאיים על סחורות ממלזיה",
-  "summary": "בכירים במלזיה מזהירים כי המכסים האמריקאיים על סחורות המדינה עלולים להגיע עד ל-28%.",
-  "kid": "ארצות הברית שוקלת להטיל מכסים גבוהים על מוצרים ממלזיה. זה עלול לפגוע בחברות שמייצרות שם ולייקר את הסחורות.",
-  "i18n": {
-   "title": {
-    "he": "אזהרה מפני מכסים אמריקאיים על סחורות ממלזיה",
-    "en": "Warning over potential US tariffs on Malaysian goods",
-    "ar": "تحذير من رسوم جمركية أمريكية المحتملة على السلع الماليزية",
-    "ru": "Предупреждение о возможных пошлинах США на товары из Малайзии"
-   },
-   "summary": {
-    "he": "בכירים במלזיה מזהירים כי המכסים האמריקאיים על סחורות המדינה עלולים להגיע עד ל-28%.",
-    "en": "Malaysian officials warn that US tariffs on the country's goods could reach up to 28%.",
-    "ar": "يحذر مسؤولون ماليزيون من أن الرسوم الجمركية الأمريكية على سلع البلاد قد تصل إلى 28%.",
-    "ru": "Малайзийские официальные лица предупреждают, что пошлины США на товары страны могут достичь 28%."
-   },
-   "kid": {
-    "he": "ארצות הברית שוקלת להטיל מכסים גבוהים על מוצרים ממלזיה. זה עלול לפגוע בחברות שמייצרות שם ולייקר את הסחורות.",
-    "en": "The US is considering high tariffs on products from Malaysia. This could hurt companies manufacturing there and raise prices.",
-    "ar": "تدرس الولايات المتحدة فرض رسوم جمركية عالية على المنتجات من ماليزيا. قد يضر ذلك الشركات هناك.",
-    "ru": "США рассматривают возможность введения высоких пошлин на товары из Малайзии. Это может навредить местным компаниям."
-   }
-  },
-  "category": "trade",
-  "severity": 4,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeDFJSGFjZVpSRU9MVnY5bzJEWDh3SUpNQVBqWXRYdmtzamZWRmRVaFBBWE9acTZwVmJmemxvNTZDeFlEcVBJRmxEN0lnUE8wSDktSE1QeGU5b1A0Y3Q3cGtxLXNyWDBCRmFuQTlBTnRZYTNXUTZDeWFyOFFzTlBKR2RQbFJNTzZfS2hEdnVNNndHZ0hzcmNrR191VVlFdTZUWnZ5ZWJXaWhiQnfSAbABQVVfeXFMUDRHYjROeUp6cV9UM0NEbkF5OUV4a0swR3k0eXNod0VOYmM4T2NXc3lJaWtrZFdNYlhDMV9EOGV1ZE0ydUFTRl9xZGU2di14QTBLc1hoaEdCOHZMazUzTnhXRi15XzVNUkliSTlXR3dDa0hQS1h5VFp2ODRldFZaN01zN3lPX0E5dkVJR1ozZmlDN1l1dEZxUnlkb3lraVhLQndoZTVZUjJCNHM0YTQ2QTk?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "EEM",
-    "direction": "down",
-    "t0": 1796109474,
-    "reason": "החמרת סחר ואיומי מכסים מכבידים על הכלכלה האסייתית.",
-    "reason_i18n": {
-     "he": "החמרת סחר ואיומי מכסים מכבידים על הכלכלה האסייתית.",
-     "en": "Trade tightening and tariff threats weigh on Asian economy.",
-     "ar": "تشديد التجارة وتهديدات الرسوم تضغط على الاقتصاد الآسيوي.",
-     "ru": "Ужесточение торговли и угрозы пошлин давят на азиатскую экономику."
-    },
-    "name_i18n": {
-     "he": "קרן סל שווקים מתעוררים",
-     "en": "Emerging Markets ETF",
-     "ar": "صندوق الأسواق الناشئة",
-     "ru": "ETF развивающихся рынков"
-    },
-    "price_at_alert": 59.76,
-    "entry_price": 60.27,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 59.98,
-    "exit_date": "2026-12-02",
-    "change_pct": -0.48,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": -0.93,
-    "edge_pct": 0.93,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "f52f178e03fb",
-  "evaluated": true
- },
- {
-  "ts": 1796109474,
-  "time": "2026-12-01T07:17Z",
-  "title": "תוכנית הצלה אחרונה לחברת המים תמז",
-  "summary": "מלוויה של חברת המים הבריטית תמז הציעו מתווה הצלה הכולל מחיקת חוב של 40% והזרמת הון חדש.",
-  "kid": "חברת מים בריטית גדולה מנסה להימנע מקריסה על ידי מחיקת חלק מהחובות שלה. חדשות כאלו עוזרות למשקיעים להרגיש רגועים יותר לגבי יציבות החברות באירופה.",
-  "i18n": {
-   "title": {
-    "he": "תוכנית הצלה אחרונה לחברת המים תמז",
-    "en": "Thames Water lenders submit rescue plan",
-    "ar": "مقرضو تيمز ووتر يقدمون خطة إنقاذ",
-    "ru": "Кредиторы Thames Water представили план спасения"
-   },
-   "summary": {
-    "he": "מלוויה של חברת המים הבריטית תמז הציעו מתווה הצלה הכולל מחיקת חוב של 40% והזרמת הון חדש.",
-    "en": "Lenders to UK water utility Thames Water offered a rescue plan involving a 40% debt write-off and new funding.",
-    "ar": "عرض مقرضو شركة مياه تيمز البريطانية خطة إنقاذ تتضمن شطب ديون بنسبة 40% وضخ أموال جديدة.",
-    "ru": "Кредиторы британской водной компании Thames Water предложили план спасения, предусматривающий списание 40% долга."
-   },
-   "kid": {
-    "he": "חברת מים בריטית גדולה מנסה להימנע מקריסה על ידי מחיקת חלק מהחובות שלה. חדשות כאלו עוזרות למשקיעים להרגיש רגועים יותר לגבי יציבות החברות באירופה.",
-    "en": "A major UK water company is trying to avoid collapse by writing off some debt. This news helps calm investor fears about European company stability.",
-    "ar": "شركة مياه بريطانية كبرى تحاول تجنب الانهيار من خلال شطب بعض ديونها. هذا الخبر يهدئ مخاوف المستثمرين بشأن استقرار الشركات.",
-    "ru": "Крупная британская водная компания пытается избежать краха, списав часть долгов. Эта новость успокаивает опасения инвесторов."
-   }
-  },
-  "category": "commodities",
-  "severity": 3,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "BBC Business",
-    "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "EWU",
-    "direction": "up",
-    "t0": 1796109474,
-    "reason": "הקלה בחששות לגבי קריסת תשתיות בבריטניה.",
-    "reason_i18n": {
-     "he": "הקלה בחששות לגבי קריסת תשתיות בבריטניה.",
-     "en": "Ease of concerns over UK infrastructure collapse.",
-     "ar": "تخفيف المخاوف بشأن انهيار البنية التحتية في بريطانيا.",
-     "ru": "Смягчение опасений по поводу коллапса инфраструктуры в Великобритании."
-    },
-    "name_i18n": {
-     "he": "קרן סל על בריטניה",
-     "en": "UK ETF",
-     "ar": "صندوق استثمار بريطانيا",
-     "ru": "ETF на Великобританию"
-    },
-    "price_at_alert": 46.64,
-    "entry_price": 46.83,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 47.49,
-    "exit_date": "2026-12-02",
-    "change_pct": 1.41,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": 0.96,
-    "edge_pct": 0.96,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "72c1701e004a",
-  "evaluated": true
- },
- {
-  "ts": 1796109474,
-  "time": "2026-12-01T07:17Z",
-  "title": "בריטניה תאריך את מערך מסוקי המרלין ותבחן מחדש את הרכש הביטחוני",
-  "summary": "בריטניה פועלת להאריך את שירות מסוקי המרלין עד 2040, תוך אזהרות כי יש לשנות את מודל הרכש הביטחוני שנתפס כמיושן.",
-  "kid": "בריטניה מאריכה את השימוש במסוקים קיימים ומבטיחה לשפר את אופן קניית הנשק שלה. חדשות טובות לחברות הביטחון הגדולות.",
-  "i18n": {
-   "title": {
-    "he": "בריטניה תאריך את מערך מסוקי המרלין ותבחן מחדש את הרכש הביטחוני",
-    "en": "UK to extend Merlin helicopter fleet and review procurement",
-    "ar": "بريطانيا تمدد أسطول مروحيات مرلين وتعيد النظر في المشتريات",
-    "ru": "Великобритания продлит срок службы вертолетов Merlin и пересмотрит закупки"
-   },
-   "summary": {
-    "he": "בריטניה פועלת להאריך את שירות מסוקי המרלין עד 2040, תוך אזהרות כי יש לשנות את מודל הרכש הביטחוני שנתפס כמיושן.",
-    "en": "The UK is moving to extend the Merlin helicopter fleet service to 2040, amid warnings to overhaul its procurement model.",
-    "ar": "تتحرك بريطانيا لتمديد خدمة أسطول مروحيات مرلين حتى عام 2040، وسط تحذيرات بتغيير نموذج المشتريات.",
-    "ru": "Великобритания намерена продлить срок службы парка вертолетов Merlin до 2040 года на фоне призывов реформировать закупки."
-   },
-   "kid": {
-    "he": "בריטניה מאריכה את השימוש במסוקים קיימים ומבטיחה לשפר את אופן קניית הנשק שלה. חדשות טובות לחברות הביטחון הגדולות.",
-    "en": "The UK is extending the use of existing helicopters and promising to improve weapons buying. Good news for major defense firms.",
-    "ar": "تمدد بريطانيا استخدام المروحيات الحالية وتتعهد بتحسين مشتريات الأسلحة. أخبار جيدة لشركات الدفاع الكبرى.",
-    "ru": "Великобритания продлевает использование существующих вертолетов и обещает улучшить закупки оружия."
-   }
-  },
-  "category": "contracts",
-  "severity": 3,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: big deals",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mRkFveFJfRC1kdHlyUHNKTlk5bWVGc1JhTkI0ZGJXUkEyRXlTU1lFYmY0YzMxNTVEUDc4MVlqQTFRbFR0S2hfbEdyQ2ltVkxJb1VMeWQ4bF8?oc=5"
-   },
-   {
-    "name": "Google News: big deals",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcXN1aDIwX3R2Y25FSlNLTzNiUy1LdkR5MmtteF93aThMVmtpSzRWcjNTbFp2SUFueU1aQmU1SXRTMDZHNkZSTm0zX191RjNQR3BmSXZFcWNIbkRrQ3FhWlZWdzdveW5nTExzUVUtYTdHaVR1ZG0zeVhwdm1SVGRQRWNETFJtZW5abGVSQVFmS0FSQkNxWGEwWEJrcTJabkp2ZmRMQUJyNWszWWVHXzVRUWV5NC03ZjNSczV2eGkxZUJ5NTNSbDZr?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "ITA",
-    "direction": "up",
-    "t0": 1796109474,
-    "reason": "התחייבות בריטית לעדכון והרחבת תקציבי התחזוקה והרכש הביטחוני.",
-    "reason_i18n": {
-     "he": "התחייבות בריטית לעדכון והרחבת תקציבי התחזוקה והרכש הביטחוני.",
-     "en": "UK commitment to update and expand defense maintenance and procurement budgets.",
-     "ar": "التزام بريطاني بتحديث وتوسيع ميزانيات صيانة ومشتريات الدفاع.",
-     "ru": "Обязательства Великобритании обновить и расширить бюджеты на закупки."
-    },
-    "name_i18n": {
-     "he": "קרן סל תעופה וביטחון אמריקאית",
-     "en": "US Aerospace & Defense ETF",
-     "ar": "صندوق الدفاع والفضاء الأمريكي",
-     "ru": "ETF аэрокосмической и оборонной промышленности США"
-    },
-    "price_at_alert": 71.19,
-    "entry_price": 71.21,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 72.71,
-    "exit_date": "2026-12-02",
-    "change_pct": 2.11,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": 1.65,
-    "edge_pct": 1.65,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "EWU",
-    "direction": "up",
-    "t0": 1796109474,
-    "reason": "התייעלות וחיזוק יכולות ההגנה של המדינה.",
-    "reason_i18n": {
-     "he": "התייעלות וחיזוק יכולות ההגנה של המדינה.",
-     "en": "Streamlining and strengthening the nation's defense capabilities.",
-     "ar": "تبسيط وتعزيز قدرات الدفاع الوطنية.",
-     "ru": "Оптимизация и укрепление обороноспособности страны."
-    },
-    "name_i18n": {
-     "he": "קרן סל על בריטניה",
-     "en": "UK ETF",
-     "ar": "صندوق استثمار بريطانيا",
-     "ru": "ETF на Великобританию"
-    },
-    "price_at_alert": 46.64,
-    "entry_price": 46.83,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 47.49,
-    "exit_date": "2026-12-02",
-    "change_pct": 1.41,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": 0.96,
-    "edge_pct": 0.96,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "7a6fe74020cd",
   "evaluated": true
  },
  {
@@ -2911,201 +1499,6 @@
    }
   ],
   "last_update": 1796204064,
-  "evaluated": true
- },
- {
-  "ts": 1796119292,
-  "time": "2026-12-01T10:01Z",
-  "title": "אמנטום זכתה בחוזה של 5.2 מיליארד דולר",
-  "summary": "חברת Amentum זכתה בחוזה ממשלתי אמריקאי בשווי של עד 5.2 מיליארד דולר עבור הנדסת טילים גרעיניים.",
-  "kid": "חברה בשם אמנטום קיבלה הרבה כסף מהממשלה כדי לעבוד על טילים. זה טוב למניות של חברות ביטחוניות.",
-  "i18n": {
-   "title": {
-    "he": "אמנטום זכתה בחוזה של 5.2 מיליארד דולר",
-    "en": "Amentum wins $5.2 billion nuclear missile contract",
-    "ar": "أمنتوم تفوز بعقد صواريخ نووية بقيمة 5.2 مليار دولار",
-    "ru": "Amentum получила контракт на 5,2 млрд долларов на ядерные ракеты"
-   },
-   "summary": {
-    "he": "חברת Amentum זכתה בחוזה ממשלתי אמריקאי בשווי של עד 5.2 מיליארד דולר עבור הנדסת טילים גרעיניים.",
-    "en": "Amentum has been awarded a U.S. government contract worth up to $5.2 billion for nuclear missile engineering.",
-    "ar": "فازت شركة أمنتوم بعقد حكومي أمريكي بقيمة تصل إلى 5.2 مليار دولار لهندسة الصواريخ النووية.",
-    "ru": "Компания Amentum получила контракт правительства США на сумму до 5,2 млрд долларов на проектирование ядерных ракет."
-   },
-   "kid": {
-    "he": "חברה בשם אמנטום קיבלה הרבה כסף מהממשלה כדי לעבוד על טילים. זה טוב למניות של חברות ביטחוניות.",
-    "en": "A company called Amentum got a lot of money from the government to work on missiles. This is good for defense company stocks.",
-    "ar": "حصلت شركة تسمى أمنتوم على الكثير من المال من الحكومة للعمل على الصواريخ. هذا جيد لأسهم شركات الدفاع.",
-    "ru": "Компания под названием Amentum получила много денег от правительства на работу над ракетами. Это хорошо для акций оборонных компаний."
-   }
-  },
-  "category": "contracts",
-  "severity": 6,
-  "confidence": "high",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "ITA",
-    "direction": "up",
-    "t0": 1796119292,
-    "reason": "הגדלת תקציבי הביטחון",
-    "reason_i18n": {
-     "he": "הגדלת תקציבי הביטחון",
-     "en": "Increased defense spending",
-     "ar": "زيادة الإنفاق الدفاعي",
-     "ru": "Увеличение оборонных расходов"
-    },
-    "name_i18n": {
-     "he": "תעשייה ביטחונית",
-     "en": "Aerospace & Defense",
-     "ar": "الفضاء والدفاع",
-     "ru": "Аэрокосмическая и оборонная промышленность"
-    },
-    "price_at_alert": 71.19,
-    "entry_price": 71.21,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 72.71,
-    "exit_date": "2026-12-02",
-    "change_pct": 2.11,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": 1.65,
-    "edge_pct": 1.65,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "077faa2dc590",
-  "evaluated": true
- },
- {
-  "ts": 1796119292,
-  "time": "2026-12-01T10:01Z",
-  "title": "חוזים ביטחוניים ותשתיות חדשים",
-  "summary": "חברת BAE Systems זכתה בחוזים בשווי 6 מיליארד דולר למסוקי קרב, וסעודיה חתמה על עסקאות אנרגיה בשווי 102 מיליארד ריאל.",
-  "kid": "חברות גדולות קיבלו עבודות חדשות לבניית רכבים צבאיים ותשתיות אנרגיה. זה מראה על הרבה פעילות כלכלית בתחומים האלו.",
-  "i18n": {
-   "title": {
-    "he": "חוזים ביטחוניים ותשתיות חדשים",
-    "en": "New defense and infrastructure contracts",
-    "ar": "عقود دفاعية وبنية تحتية جديدة",
-    "ru": "Новые оборонные и инфраструктурные контракты"
-   },
-   "summary": {
-    "he": "חברת BAE Systems זכתה בחוזים בשווי 6 מיליארד דולר למסוקי קרב, וסעודיה חתמה על עסקאות אנרגיה בשווי 102 מיליארד ריאל.",
-    "en": "BAE Systems won $6 billion in contracts for combat vehicles, and Saudi Arabia signed energy deals worth 102.6 billion SAR.",
-    "ar": "فازت شركة بي إيه إي سيستمز بعقود بقيمة 6 مليارات دولار لمركبات قتالية، ووقعت السعودية صفقات طاقة بقيمة 102.6 مليار ريال.",
-    "ru": "Компания BAE Systems получила контракты на 6 млрд долларов на боевые машины, а Саудовская Аравия подписала энергетические сделки на сумму 102,6 млрд риалов."
-   },
-   "kid": {
-    "he": "חברות גדולות קיבלו עבודות חדשות לבניית רכבים צבאיים ותשתיות אנרגיה. זה מראה על הרבה פעילות כלכלית בתחומים האלו.",
-    "en": "Big companies got new jobs to build military vehicles and energy infrastructure. This shows a lot of economic activity in these areas.",
-    "ar": "حصلت شركات كبيرة على وظائف جديدة لبناء مركبات عسكرية وبنية تحتية للطاقة. هذا يظهر الكثير من النشاط الاقتصادي في هذه المجالات.",
-    "ru": "Крупные компании получили новые заказы на строительство военной техники и энергетической инфраструктуры. Это свидетельствует о высокой экономической активности в этих секторах."
-   }
-  },
-  "category": "contracts",
-  "severity": 6,
-  "confidence": "medium",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "ITA",
-    "direction": "up",
-    "t0": 1796119292,
-    "reason": "פעילות עסקית חזקה במגזר",
-    "reason_i18n": {
-     "he": "פעילות עסקית חזקה במגזר",
-     "en": "Strong business activity in the sector",
-     "ar": "نشاط تجاري قوي في القطاع",
-     "ru": "Сильная деловая активность в секторе"
-    },
-    "name_i18n": {
-     "he": "תעשייה ביטחונית",
-     "en": "Aerospace & Defense",
-     "ar": "الفضاء والدفاع",
-     "ru": "Аэрокосмическая и оборонная промышленность"
-    },
-    "price_at_alert": 71.19,
-    "entry_price": 71.21,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 72.71,
-    "exit_date": "2026-12-02",
-    "change_pct": 2.11,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": 1.65,
-    "edge_pct": 1.65,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "a062b8b33d70",
-  "evaluated": true
- },
- {
-  "ts": 1796119292,
-  "time": "2026-12-01T10:01Z",
-  "title": "סיקורסקי זכתה בחוזה של 1.8 מיליארד דולר",
-  "summary": "חברת סיקורסקי (חברת בת של לוקהיד מרטין) זכתה בחוזה של 1.8 מיליארד דולר לייצור 25 מסוקים עבור משמר החופים האמריקאי.",
-  "kid": "חברת סיקורסקי תבנה מסוקים חדשים לממשלה. זה עוזר לחברה ולחברת האם שלה, לוקהיד מרטין.",
-  "i18n": {
-   "title": {
-    "he": "סיקורסקי זכתה בחוזה של 1.8 מיליארד דולר",
-    "en": "Sikorsky wins $1.8 billion helicopter contract",
-    "ar": "سيكورسكي تفوز بعقد مروحيات بقيمة 1.8 مليار دولار",
-    "ru": "Sikorsky получила контракт на 1,8 млрд долларов на вертолеты"
-   },
-   "summary": {
-    "he": "חברת סיקורסקי (חברת בת של לוקהיד מרטין) זכתה בחוזה של 1.8 מיליארד דולר לייצור 25 מסוקים עבור משמר החופים האמריקאי.",
-    "en": "Sikorsky (a Lockheed Martin subsidiary) won a $1.8 billion contract to build 25 helicopters for the U.S. Coast Guard.",
-    "ar": "فازت شركة سيكورسكي (شركة تابعة لشركة لوكهيد مارتن) بعقد بقيمة 1.8 مليار دولار لبناء 25 مروحية لخفر السواحل الأمريكي.",
-    "ru": "Компания Sikorsky (дочерняя компания Lockheed Martin) получила контракт на 1,8 млрд долларов на строительство 25 вертолетов для Береговой охраны США."
-   },
-   "kid": {
-    "he": "חברת סיקורסקי תבנה מסוקים חדשים לממשלה. זה עוזר לחברה ולחברת האם שלה, לוקהיד מרטין.",
-    "en": "Sikorsky will build new helicopters for the government. This helps the company and its parent company, Lockheed Martin.",
-    "ar": "ستقوم شركة سيكورسكي ببناء مروحيات جديدة للحكومة. هذا يساعد الشركة وشركتها الأم، لوكهيد مارتن.",
-    "ru": "Компания Sikorsky построит новые вертолеты для правительства. Это помогает компании и ее материнской компании, Lockheed Martin."
-   }
-  },
-  "category": "contracts",
-  "severity": 5,
-  "confidence": "high",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "LMT",
-    "direction": "up",
-    "t0": 1796119292,
-    "reason": "זכייה בחוזה ממשלתי משמעותי",
-    "reason_i18n": {
-     "he": "זכייה בחוזה ממשלתי משמעותי",
-     "en": "Winning a significant government contract",
-     "ar": "الفوز بعقد حكومي كبير",
-     "ru": "Получение крупного государственного контракта"
-    },
-    "name_i18n": {
-     "he": "לוקהיד מרטין",
-     "en": "Lockheed Martin",
-     "ar": "لوكهيد مارتن",
-     "ru": "Lockheed Martin"
-    },
-    "price_at_alert": 610.65,
-    "entry_price": 609.0,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 606.64,
-    "exit_date": "2026-12-02",
-    "change_pct": -0.39,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": -0.84,
-    "edge_pct": -0.84,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "11bfe4169389",
   "evaluated": true
  },
  {
@@ -3354,106 +1747,6 @@
  {
   "ts": 1796135126,
   "time": "2026-12-01T14:25Z",
-  "title": "אסטוניה סוגרת את מעבר הגבול הימתי/יבשתי עם רוסיה",
-  "summary": "ראש ממשלת אסטוניה הודיע על סגירת מעבר הגבול היבשתי עם רוסיה, וציין כי מדינות נוספות עשויות ללכת בעקבותיו.",
-  "kid": "אסטוניה סגרה את הגבול עם רוסיה וייתכן שמדינות נוספות יעשו זאת. זה מראה על מתח גובר באירופה שיכול להשפיע על השווקים.",
-  "i18n": {
-   "title": {
-    "he": "אסטוניה סוגרת את מעבר הגבול הימתי/יבשתי עם רוסיה",
-    "en": "Estonia closes road border with Russia",
-    "ar": "إستونيا تغلق حدودها البرية مع روسيا",
-    "ru": "Эстония закрывает сухопутную границу с Россией"
-   },
-   "summary": {
-    "he": "ראש ממשלת אסטוניה הודיע על סגירת מעבר הגבול היבשתי עם רוסיה, וציין כי מדינות נוספות עשויות ללכת בעקבותיו.",
-    "en": "Estonian Prime Minister Kristen Michal announced the closure of the road border with Russia, suggesting other countries might follow.",
-    "ar": "أعلن رئيس وزراء إستونيا عن إغلاق الحدود البرية مع روسيا، مشيراً إلى أن دولاً أخرى قد تحذو حذوها.",
-    "ru": "Премьер-министр Эстонии объявил о закрытии сухопутной границы с Россией и предположил, что другие страны могут последовать этому примеру."
-   },
-   "kid": {
-    "he": "אסטוניה סגרה את הגבול עם רוסיה וייתכן שמדינות נוספות יעשו זאת. זה מראה על מתח גובר באירופה שיכול להשפיע על השווקים.",
-    "en": "Estonia closed its border with Russia, and other countries might do the same. This shows rising tension in Europe that can affect markets.",
-    "ar": "أغلقت إستونيا حدودها مع روسيا، وقد تفعل دول أخرى نفس الشيء. هذا يظهر توترًا متزايدًا في أوروبا قد يؤثر على الأسواق.",
-    "ru": "Эстония закрыла границу с Россией, и другие страны могут сделать то же самое. Это говорит о росте напряженности в Европе, что может повлиять на рынки."
-   }
-  },
-  "category": "geopolitics",
-  "severity": 4,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "CNBC World",
-    "url": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "EWU",
-    "direction": "down",
-    "t0": 1796135126,
-    "reason": "עלייה במתיחות הגאופוליטית באירופה מעיבה על הסנטימנט הכללי.",
-    "reason_i18n": {
-     "he": "עלייה במתיחות הגאופוליטית באירופה מעיבה על הסנטימנט הכללי.",
-     "en": "Rising geopolitical tensions in Europe weigh on overall sentiment.",
-     "ar": "التوترات الجيوسياسية المتزايدة في أوروبا تؤثر على المعنويات العامة.",
-     "ru": "Растущая геополитическая напряженность в Европе давит на общие настроения."
-    },
-    "name_i18n": {
-     "he": "קרן סל בריטניה",
-     "en": "UK ETF",
-     "ar": "صندوق استثمار بريطانيا",
-     "ru": "ETF Великобритании"
-    },
-    "price_at_alert": 46.64,
-    "entry_price": 46.83,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 47.49,
-    "exit_date": "2026-12-02",
-    "change_pct": 1.41,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": 0.96,
-    "edge_pct": -0.96,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "VGK",
-    "direction": "down",
-    "t0": 1796135126,
-    "reason": "חשש מהתרחבויות ביטחוניות בגבול רוסיה-אירופה.",
-    "reason_i18n": {
-     "he": "חשש מהתרחבויות ביטחוניות בגבול רוסיה-אירופה.",
-     "en": "Concerns over security escalations on the Russia-Europe border.",
-     "ar": "مخاوف بشأن التصعيد الأمني على الحدود بين روسيا وأوروبا.",
-     "ru": "Опасения по поводу эскалации безопасности на границе России и Европы."
-    },
-    "name_i18n": {
-     "he": "קרן סל מניות אירופה",
-     "en": "European Stocks ETF",
-     "ar": "صندوق الأسهم الأوروبية",
-     "ru": "ETF европейских акций"
-    },
-    "price_at_alert": 85.46,
-    "entry_price": 85.66,
-    "entry_time": "2026-12-01T14:30+00:00",
-    "exit_price": 86.515,
-    "exit_date": "2026-12-02",
-    "change_pct": 1.0,
-    "bench": "SPY",
-    "bench_change_pct": 0.45,
-    "excess_pct": 0.55,
-    "edge_pct": -0.55,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "9dbc7b5d1fd0",
-  "evaluated": true
- },
- {
-  "ts": 1796135126,
-  "time": "2026-12-01T14:25Z",
   "title": "רפאל חשפה את מיירט הרחפנים Iron Hawk",
   "summary": "חברת רפאל חשפה את מערכת 'Iron Hawk' ליירוט רחפנים עבור כוחות ניידים והגנת מתחמים.",
   "kid": "חברת הביטחון רפאל השיקה מוצר חדש נגד רחפנים. זה יכול לעזור לחברה ולחברות שותפות להרוויח יותר.",
@@ -3611,106 +1904,6 @@
  {
   "ts": 1796142622,
   "time": "2026-12-01T16:30Z",
-  "title": "חברת BAE Systems סוגרת ענק של 6 מיליארד דולר על רכבי CV90",
-  "summary": "חברת הביטחון BAE Systems חתמה על עסקת ענק בשווי 6 מיליארד דולר לאספקת רכבי קרב משוריינים מסוג CV90, מה שמחזק את שרשרת האספקה הביטחונית באירופה.",
-  "kid": "חברת נשק ענקית זכתה בהזמנה עצומה במיליארדי דולרים לבניית כלי רכב צבאיים באירופה. זה עוזר לכלכלה ולמניות הביטחון.",
-  "i18n": {
-   "title": {
-    "he": "חברת BAE Systems סוגרת ענק של 6 מיליארד דולר על רכבי CV90",
-    "en": "BAE Systems closes $6bn CV90 deal building EU defence supply chain",
-    "ar": "BAE Systems تغلق صفقة بقيمة 6 مليارات دولار لمركبات CV90",
-    "ru": "BAE Systems закрывает сделку на $6 млрд по машинам CV90"
-   },
-   "summary": {
-    "he": "חברת הביטחון BAE Systems חתמה על עסקת ענק בשווי 6 מיליארד דולר לאספקת רכבי קרב משוריינים מסוג CV90, מה שמחזק את שרשרת האספקה הביטחונית באירופה.",
-    "en": "Defense firm BAE Systems has secured a massive $6 billion deal for CV90 armored combat vehicles, strengthening the European defense supply chain.",
-    "ar": "حصلت شركة الدفاع BAE Systems على صفقة ضخمة بقيمة 6 مليارات دولار لمركبات القتال المدرعة CV90، مما يعزز سلاسل الإمداد الدفاعي الأوروبية.",
-    "ru": "Оборонная компания BAE Systems заключила масштабную сделку на $6 млрд на поставку бронетранспортеров CV90, укрепляя европейскую цепочку поставок."
-   },
-   "kid": {
-    "he": "חברת נשק ענקית זכתה בהזמנה עצומה במיליארדי דולרים לבניית כלי רכב צבאיים באירופה. זה עוזר לכלכלה ולמניות הביטחון.",
-    "en": "A major defense firm won a huge multi-billion dollar order to build military vehicles in Europe. This helps the defense sector and stocks.",
-    "ar": "فازت شركة دفاع كبرى بطلب ضخم بمليارات الدولارات لبناء مركبات عسكرية في أوروبا. هذا يساعد قطاع الدفاع والأسهم.",
-    "ru": "Крупная оборонная компания выиграла огромный многомиллиардный заказ на строительство военной техники в Европе, поддерживая оборонные акции."
-   }
-  },
-  "category": "contracts",
-  "severity": 6,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "Google News: big deals",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMW5OU2NXUGtpOHZFSUdjWll1N19NemFZU2FqUUk3c0NFWHBtLWpCXy1sQ3pxMDRkV2VSOVRmOHdpZEs3SUNrLUU1d3BFSVJhQWdPNXF4WkJHQnpXSkZmaW15dTFYb0xQVG1SZUlVNFJsZV93WEZuSmRsQ2NCMGNKLTlpUUU3Yl9ndDF4R19YaHJZSzZjMFZjTlJJVTNVa2pVTWVVVHpCa21BMUdN?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "ITA",
-    "direction": "up",
-    "t0": 1796142622,
-    "reason": "חוזים צבאיים ענקיים מוכיחים ביקוש אדיר לציוד צבאי ותומכים במניות הסקטור.",
-    "reason_i18n": {
-     "he": "חוזים צבאיים ענקיים מוכיחים ביקוש אדיר לציוד צבאי ותומכים במניות הסקטור.",
-     "en": "Massive military contracts demonstrate huge ongoing demand for defense equipment.",
-     "ar": "العقود العسكرية الضخمة تثبت الطلب الهائل المستمر على المعدات العسكرية.",
-     "ru": "Масштабные военные контракты демонстрируют огромный устойчивый спрос на оборонное оборудование."
-    },
-    "name_i18n": {
-     "he": "תעודת סל תעופה וביטחון אמריקאית",
-     "en": "iShares U.S. Aerospace & Defense ETF",
-     "ar": "صندوق الطيران والدفاع الأمريكي",
-     "ru": "ETF аэрокосмической и оборонной промышленности США"
-    },
-    "price_at_alert": 71.8263,
-    "entry_price": 72.03,
-    "entry_time": "2026-12-01T17:30+00:00",
-    "exit_price": 72.71,
-    "exit_date": "2026-12-02",
-    "change_pct": 0.94,
-    "bench": "SPY",
-    "bench_change_pct": 0.05,
-    "excess_pct": 0.9,
-    "edge_pct": 0.9,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "GD",
-    "direction": "up",
-    "t0": 1796142622,
-    "reason": "עסקאות ענק בתחום הרכב הקרב מקרינות חיוביות על שחקניות ביטחוניות דומות.",
-    "reason_i18n": {
-     "he": "עסקאות ענק בתחום הרכב הקרב מקרינות חיוביות על שחקניות ביטחוניות דומות.",
-     "en": "Giant combat vehicle deals cast a positive light on major peer defense contractors.",
-     "ar": "صفقات مركبات القتال العملاقة تلقي بظلال إيجابية على مقاولي الدفاع المنافسين.",
-     "ru": "Гигантские сделки с боевыми машинами позитивно отражаются на других оборонных подрядчиках."
-    },
-    "name_i18n": {
-     "he": "ג'נרל דיינמיקס - יצרנית כלי רכב וציוד צבאי",
-     "en": "General Dynamics - defense and vehicle maker",
-     "ar": "جنرال دايناميكس - صانعة المعدات العسكرية",
-     "ru": "General Dynamics - производитель военной техники"
-    },
-    "price_at_alert": 366.01,
-    "entry_price": 366.11,
-    "entry_time": "2026-12-01T17:30+00:00",
-    "exit_price": 371.46,
-    "exit_date": "2026-12-02",
-    "change_pct": 1.46,
-    "bench": "SPY",
-    "bench_change_pct": 0.05,
-    "excess_pct": 1.41,
-    "edge_pct": 1.41,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "2c6356b5cb19",
-  "evaluated": true
- },
- {
-  "ts": 1796142622,
-  "time": "2026-12-01T16:30Z",
   "title": "ג'נסן הואנג העיד בפני הקונגרס על בקרת ייצוא וסין",
   "summary": "מנכ\"ל אנבידיה, ג'נסן הואנג, הופיע בפני ועדות בקונגרס האמריקאי להשיב על שאלות בנוגע לבקרת ייצוא לסין.",
   "kid": "מנהל חברת השבבים אנבידיה נשאל על ידי מחוקקים בארה\"ב על קשריו עם סין וכללי הייצוא. זה יכול להשפיע על מניות השבבים.",
@@ -3837,108 +2030,6 @@
    }
   ],
   "last_update": 1796212379,
-  "evaluated": true
- },
- {
-  "ts": 1796142622,
-  "time": "2026-12-01T16:30Z",
-  "title": "צ'אק שומר נבחר מחדש לראשות רוב הדמוקרטים בסנאט",
-  "summary": "הסנאטור צ'אק שומר גבר על אתגר פנימי ונבחר מחדש להנהגת הרוב הדמוקרטי בסנאט לקראת השנה הבאה.",
-  "kid": "מנהיג הסנאט הדמוקרטי צ'אק שומר ניצח בבחירות פנימיות וימשיך בתפקידו החזק בקונגרס. זה חשוב להעברת חוקים ומדיניות כלכלית בארה\"ב.",
-  "i18n": {
-   "title": {
-    "he": "צ'אק שומר נבחר מחדש לראשות רוב הדמוקרטים בסנאט",
-    "en": "Chuck Schumer re-elected as Senate Democratic leader",
-    "ar": "إعادة انتخاب تشاك شومر زعزماً للأغلبية الديمقراطية في الشيوخ",
-    "ru": "Чак Шумер переизбран лидером демократов в Сенате"
-   },
-   "summary": {
-    "he": "הסנאטור צ'אק שומר גבר על אתגר פנימי ונבחר מחדש להנהגת הרוב הדמוקרטי בסנאט לקראת השנה הבאה.",
-    "en": "Senator Chuck Schumer fended off an internal challenge to be re-elected as the Democratic Senate majority leader ahead of the next session.",
-    "ar": "تغلب السناتور تشاك شومر على تحدٍ داخلي ليُعاد انتخابه زعزماً للأغلبية الديمقراطية في مجلس الشيوخ قبل الدورة القادمة.",
-    "ru": "Сенатор Чак Шумер отразил внутренний вызов и был переизбран лидером демократического большинства в Сенате."
-   },
-   "kid": {
-    "he": "מנהיג הסנאט הדמוקרטי צ'אק שומר ניצח בבחירות פנימיות וימשיך בתפקידו החזק בקונגרס. זה חשוב להעברת חוקים ומדיניות כלכלית בארה\"ב.",
-    "en": "Democratic Senate leader Chuck Schumer won an internal election to keep his powerful congressional role. This is crucial for passing US laws and economic policy.",
-    "ar": "فاز زعيم الأغلبية الديمقراطية في الشيوخ تشاك شومر بانتخابات داخلية للاحتفاظ بدوره القوي في الكونغرس. هذا أمر بالغ الأهمية لإقرار القوانين والسياسة الاقتصادية في أمريكا.",
-    "ru": "Лидер демократов в Сенате Чак Шумер победил на внутренних выборах, сохранив свою влиятельную роль в Конгрессе для принятия законов и политики США."
-   }
-  },
-  "category": "policy",
-  "severity": 4,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "CNBC World",
-    "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQQzRMQWZOenJSUlRhMTRUazlrWWstbkRSX1dQRV9iSUM2enk5M1pmWnhIQ0pWSHRDVk1NU3Y4QjE4RUp6Y1c0NkM2QWN6UkYwcG9zWldYM0JWejJGVXBRTFRDUTdOYV9BNWIwYXNOdm1UclZJOGhycFIwa04?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWklsVUttVTJaN1FDVldkOUVqY2xValFSYlpEc05SR29JdU9QZU51aU5XdlVlMnZqaDJVdU9qSjVQZGdUMXZDY09DdWxtMDhfLWZObVVkSVZ2V2FFYTBkWXV5V0lKRC03R2RvcW0wT2MxR294MkVJX3M5QndOMHktOHc4TWxWUE0?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcGxuci1wbnRZYXV5RWp3Uy1ueVdPRUhobHl3RnRFX3oxT21EbkFzNGJoRkp3RW9pSXdKYlZvQkdnNmJRSkplSlo0eVFDSGI0Sk5oa05OTnhZTFZ6Y2pSdEdvcW5adUhVdjZJZDVnV0JwVE1vaGdYMnRTWElvTGZta3VPV2RxZzQyQTAxZGxEMnVvNXhnLTl1ZFJGT1VlVzdKVUVmZ0p1RQ?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ0Rld0tEaTFyX1NDSFFBY3BPZ19uUGRqWXVMeEp1cmM4NGhTRGIyUGxHWUtBdTF6LTJnSVNNbVhlbE03cld2T2VyN0l1Mm4zbGFuVmVodVlweEtBQ3Nnejh0eDNjbVdvSVZlZXp2S0hoMFFSbFBsMzQ4bHF1di04WlhvZEM0N0Jf?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMjBWeE5xcnZQSlVqZHdpb3QwVk5FZEhJTjhRUTM3QnZ2ZEtoam40bkJBNFNtOFdZMEhhRkU5VEF2aklmZ1BvTzBQVEpsbG54NEs0ZmtSbjdTVzJuX0dVUDJYY3p1UlRLbnI3NXJKVExxSEEwNUxwemR1TVFaTGpWbXhaUUcwclpzd0FsdFRrenBDM19RUEN3VEJuZXJvRzgzTnlySFIwV2kxWG84TmptYWZHek4yUmFoYXhn?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRlc0WXI0Mm5VeFg1NW5pMHoxcDNpd0JtWnk1WWxBaU9UbHJFV3pJZmZtaXVYdzFBUlpsdGRZQngwUlg4cDQ4clhvNUpSQ0pBRnFCdlpqWXRzTnJ0cVF4MHl1U3kxNld1SjJPeHBZZDJvZWt4bE5HWENSUEpfajdMNTlyMmRNcUZySVRjWUcxYW12VFJOak9ibg?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOREp5QkotT29nWG9OOHBuVzh3eXZMRW5EUmpsU2JONXNVTjlBOXhsMS1pV2k3TDdlM0h3UDJLSEd0ZnNVSmUtUERxNlY1cmVEdXNqNHNXVkE2Z09Jb0JUcVJURlNGTmtBNV9PNExSajhsWnlmQ2dNWHd3T3BBbk82VnpWbm53UQ?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93cXM1ZGprLUQ2dDNpbTVwYXVrMGwzcnNkVnQ0TFoyVzlwX1JqeTRnVEhSbWRIT243U21CMThlY053RFpUZENTNVduTVhxTW9SUl9Tek1mMF9rU0VsWVdiaUc5UnItRnlWMjdEUWVDTngzR2Qtc3FDb2dFSmvSAYIBQVVfeXFMUE1Fc1dhZktONmR2cTREM2tZc1ZOU2kwZU5ZMGJXSkcwUFptU2Y5SGo3VElxeE0yTzFINnQ0WXdob0dQLUhoSG13c1JUazg0ZHU1RGI0Y0JCeUZDRXNQaXBBVTkwRG9tVTZoaV9KSnVTQ081dHRtLW10OERNRWVsXzBFdw?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "SPY",
-    "direction": "up",
-    "t0": 1796142622,
-    "reason": "שמירת היציבות וההנהגה הוותיקה בקונגרס מרגיעה את המשקיעים לגבי חקיקה עתידית.",
-    "reason_i18n": {
-     "he": "שמירת היציבות וההנהגה הוותיקה בקונגרס מרגיעה את המשקיעים לגבי חקיקה עתידית.",
-     "en": "Continuity in congressional leadership reassures investors regarding upcoming legislative predictability.",
-     "ar": "الاستقرار في قيادة الكونغرس يطمئن المستثمرين بشأن القدرة على التنبؤ بالتشريعات القادمة.",
-     "ru": "Преемственность в руководстве Конгресса успокаивает инвесторов относительно предсказуемости законодательства."
-    },
-    "name_i18n": {
-     "he": "ספאיי - תעודת סל מדד S&P 500",
-     "en": "SPDR S&P 500 ETF Trust",
-     "ar": "صندوق مؤشر S&P 500",
-     "ru": "ETF индекса S&P 500"
-    },
-    "price_at_alert": 738.39,
-    "entry_price": 738.5,
-    "entry_time": "2026-12-01T17:30+00:00",
-    "exit_price": 738.85,
-    "exit_date": "2026-12-02",
-    "change_pct": 0.05,
-    "bench": null,
-    "bench_change_pct": 0.0,
-    "excess_pct": 0.05,
-    "edge_pct": 0.05,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "3a807032b36e",
   "evaluated": true
  },
  {
@@ -11567,7 +9658,22 @@
     "price_at_alert": 423.32
    }
   ],
-  "id": "d07d721e81ae"
+  "id": "d07d721e81ae",
+  "updates": [
+   {
+    "ts": 1796749553,
+    "time": "2026-12-08T17:05Z",
+    "severity": 4,
+    "summary": "רשויות האכיפה בארה\"ב הגישו כתב אישום פלילי ראשון מסוגו נגד מנכ\"ל חברה סינית, באשמת קנוניה להברחת והעברת מעבדים ושרתי בינה מלאכותית של אנבידיה לסין במעקי פיקוח הייצוא.",
+    "i18n": {
+     "he": "רשויות האכיפה בארה\"ב הגישו כתב אישום פלילי ראשון מסוגו נגד מנכ\"ל חברה סינית, באשמת קנוניה להברחת והעברת מעבדים ושרתי בינה מלאכותית של אנבידיה לסין במעקי פיקוח הייצוא.",
+     "en": "U.S. authorities filed criminal charges against a Chinese CEO for conspiring to divert Nvidia GPUs and AI servers to China, marking the first prosecution of its kind related to chip export controls.",
+     "ar": "وجهت السلطات الأمريكية اتهامات جنائية لرئيس تنفيذي صيني بالتآمر لتحويل وحدات معالجة الرسومات وخوادم الذكاء الاصطناعي التابعة لإنفيديا إلى الصين.",
+     "ru": "Власти США предъявили уголовные обвинения китайскому гендиректору за сговор с целью поставок графических процессоров и серверов Nvidia в Китай в обход экспортного контроля."
+    }
+   }
+  ],
+  "last_update": 1796749553
  },
  {
   "ts": 1796707350,
@@ -11854,5 +9960,255 @@
    }
   ],
   "id": "3194d112e051"
+ },
+ {
+  "ts": 1796749553,
+  "time": "2026-12-08T17:05Z",
+  "title": "ארה\"ב מטילה סנקציות חדשות על רשת הובלת נפט איראנית ומזהירה מתגובה קשה",
+  "summary": "ממשל ארה\"ב הרחיב את הסנקציות על רשת גלובלית שהעבירה נפט איראני, בעוד בכירים מדווחים כי כלכלת איראן במשבר עמוק ומזהירים מפני תגובה צבאית חריפה אם איראן תפגע בכוחות אמריקאיים.",
+  "kid": "ארה\"ב הטילה עונשים כלכליים נוספים כדי לעצור מכירות נפט של איראן. זה יכול להשפיע על מחירי הנפט בעולם, ולגרום למניות של חברות אנרגיה לזוז.",
+  "i18n": {
+   "title": {
+    "he": "ארה\"ב מטילה סנקציות חדשות על רשת הובלת נפט איראנית ומזהירה מתגובה קשה",
+    "en": "U.S. Imposes New Sanctions on Iran Oil Transport Network and Warns of Response",
+    "ar": "الولايات المتحدة تفرض عقوبات جديدة على شبكة نقل النفط الإيراني وتحذر من رد قاسي",
+    "ru": "США вводят новые санкции против сети транспортировки иранской нефти и предупреждают об ответе"
+   },
+   "summary": {
+    "he": "ממשל ארה\"ב הרחיב את הסנקציות על רשת גלובלית שהעבירה נפט איראני, בעוד בכירים מדווחים כי כלכלת איראן במשבר עמוק ומזהירים מפני תגובה צבאית חריפה אם איראן תפגע בכוחות אמריקאיים.",
+    "en": "The U.S. tightened economic pressure by sanctioning individuals and entities involved in transporting Iranian oil, while officials warned Iran of a devastating response if it retaliates.",
+    "ar": "فرضت الولايات المتحدة عقوبات جديدة على كيانات وأفراد سهلوا نقل النفط الإيراني، محذرة طهران من رد مدمر إذا هاجمت القوات الأمريكية.",
+    "ru": "США усилили экономическое давление, введя санкции против сети перевозки иранской нефти, и пригрозили жестким ответом в случае агрессии."
+   },
+   "kid": {
+    "he": "ארה\"ב הטילה עונשים כלכליים נוספים כדי לעצור מכירות נפט של איראן. זה יכול להשפיע על מחירי הנפט בעולם, ולגרום למניות של חברות אנרגיה לזוז.",
+    "en": "The U.S. added new penalties to stop Iran's oil sales. This can push oil prices around and affect energy company stocks.",
+    "ar": "فرضة الولايات المتحدة عقوبات لوقف مبيعات النفط الإيراني، مما قد يؤثر على أسعار النفط وأسهم الطاقة.",
+    "ru": "США ввели новые санкции для остановки продаж иранской нефти. Это может повлиять на цены на нефть и акции энергетических компаний."
+   }
+  },
+  "category": "geopolitics",
+  "severity": 5,
+  "confidence": "high",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "USO",
+    "direction": "up",
+    "t0": 1796749553,
+    "reason": "החמרת סנקציות על יצוא נפט איראני עלולה לצמצם את ההיצע העולמי.",
+    "reason_i18n": {
+     "he": "החמרת סנקציות על יצוא נפט איראני עלולה לצמצם את ההיצע העולמי.",
+     "en": "Stricter sanctions on Iranian oil exports could tighten global supply.",
+     "ar": "العقوبات على صادرات النفط الإيراني قد تقلص المعروض العالمي.",
+     "ru": "Ужесточение санкций против экспорта иранской нефти может сократить предложение."
+    },
+    "name_i18n": {
+     "he": "קרן סל נפט גולמי",
+     "en": "United States Oil Fund",
+     "ar": "صندوق النفط الخام",
+     "ru": "Нефтяной ETF"
+    },
+    "price_at_alert": 136.05
+   },
+   {
+    "ticker": "XLE",
+    "direction": "up",
+    "t0": 1796749553,
+    "reason": "מחירי נפט גבוהים יותר עשויים לחזק את רווחי חברות האנרגיה.",
+    "reason_i18n": {
+     "he": "מחירי נפט גבוהים יותר עשויים לחזק את רווחי חברות האנרגיה.",
+     "en": "Higher crude prices can boost profits for major oil producers.",
+     "ar": "ارتفاع أسعار النفط قد يعزز أرباح شركات الطاقة.",
+     "ru": "Более высокие цены на нефть могут поддержать прибыль энергетических компаний."
+    },
+    "name_i18n": {
+     "he": "קרן סל סקטור האנרגיה",
+     "en": "Energy Select Sector SPDR Fund",
+     "ar": "صندوق قطاع الطاقة",
+     "ru": "ETF энергетического сектора"
+    },
+    "price_at_alert": 62.565
+   }
+  ],
+  "id": "bb9440582ceb"
+ },
+ {
+  "ts": 1796749553,
+  "time": "2026-12-08T17:05Z",
+  "title": "LG Energy Solution מחדשת ייצור לאחר מתקפת סייבר שפגעה בספקיות רכב",
+  "summary": "חברת LG Energy Solution חידשה את הפעילות ברוב מתקניה לאחר מתקפת סייבר שהשביתה את מפעלי סוללות הרכב המספקים בין היתר לג'נרל מוטורס, טסלה ויונדאי.",
+  "kid": "מתקפת מחשב עצרה מפעלים שמייצרים סוללות למכוניות חשמליות של חברות כמו טסלה וג'נרל מוטורס, אך כעת הם מתחילים לחזור לעבוד. זה יכול לגרום לתנודות קלות במניות של יצרניות הרכב האלו.",
+  "i18n": {
+   "title": {
+    "he": "LG Energy Solution מחדשת ייצור לאחר מתקפת סייבר שפגעה בספקיות רכב",
+    "en": "LG Energy Solution Resumes Production After Cyberattack Disrupts Auto Suppliers",
+    "ar": "إل جي للطاقة تستأنف الإنتاج بعد هجوم سيبراني أثر على موردي السيارات",
+    "ru": "LG Energy Solution возобновляет производство после кибератаки, затронувшей поставщиков авто"
+   },
+   "summary": {
+    "he": "חברת LG Energy Solution חידשה את הפעילות ברוב מתקניה לאחר מתקפת סייבר שהשביתה את מפעלי סוללות הרכב המספקים בין היתר לג'נרל מוטורס, טסלה ויונדאי.",
+    "en": "LG Energy Solution resumed operations at 10 of its 15 facilities following a cyberattack that temporarily halted battery production for major automakers like GM and Tesla.",
+    "ar": "استأنفت شركة إل جي للطاقة العمل في معظم منشآتها بعد هجوم سيبراني أوقف مؤقتا إنتاج البطاريات لشركات كبرى مثل جنرال موتورز وتيسلا.",
+    "ru": "LG Energy Solution возобновила работу на большинстве предприятий после кибератаки, остановившей производство батарей для автоконцернов."
+   },
+   "kid": {
+    "he": "מתקפת מחשב עצרה מפעלים שמייצרים סוללות למכוניות חשמליות של חברות כמו טסלה וג'נרל מוטורס, אך כעת הם מתחילים לחזור לעבוד. זה יכול לגרום לתנודות קלות במניות של יצרניות הרכב האלו.",
+    "en": "A cyberattack paused EV battery factories supplying Tesla and GM, but they are now reopening. This can cause brief bumps in those automaker stocks.",
+    "ar": "أوقف هجوم سيبراني مصانع بطاريات السيارات الكهربائية، لكنها تعود للعمل الآن، مما قد يؤثر على أسهم شركات السيارات.",
+    "ru": "Кибератака приостановила работу заводов аккумуляторов для электромобилей, но они вновь открываются, что может повлиять на акции автопроизводителей."
+   }
+  },
+  "category": "cyber",
+  "severity": 4,
+  "confidence": "high",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "GM",
+    "direction": "down",
+    "t0": 1796749553,
+    "reason": "שיבושים בשרשרת אספקת הסוללות עלולים לעכב את ייצור הרכבים החשמליים.",
+    "reason_i18n": {
+     "he": "שיבושים בשרשרת אספקת הסוללות עלולים לעכב את ייצור הרכבים החשמליים.",
+     "en": "Battery supply chain disruptions could delay electric vehicle production schedules.",
+     "ar": "اضطرابات سلسلة توريد البطاريات قد تأخر إنتاج السيارات الكهربائية.",
+     "ru": "Сбои в цепочке поставок аккумуляторов могут задержать производство электромобилей."
+    },
+    "name_i18n": {
+     "he": "ג'נרל מוטורס - יצרנית רכב",
+     "en": "General Motors - Automaker",
+     "ar": "جنرال موتورز - صانعة سيارات",
+     "ru": "General Motors - автопроизводитель"
+    },
+    "price_at_alert": 83.6
+   }
+  ],
+  "id": "ec8243766210"
+ },
+ {
+  "ts": 1796749553,
+  "time": "2026-12-08T17:05Z",
+  "title": "ארה\"ב מאשרת עסקת מכירת טילי סיידווינדר לקטר בשווי 432 מיליון דולר",
+  "summary": "ממשלת ארה\"ב אישרה עסקת נשק רשמית הכוללת מכירת 400 טילי סיידווינדר לקטר בהיקף כספי של 432 מיליון דולר.",
+  "kid": "קטר תקנה טילי הגנה מארה\"ב בהרבה כסף. עסקאות כאלה עוזרות לחברות הביטחון הגדולות בארה\"ב לייצר רווחים ויכולות להעלות את המניות שלהן.",
+  "i18n": {
+   "title": {
+    "he": "ארה\"ב מאשרת עסקת מכירת טילי סיידווינדר לקטר בשווי 432 מיליון דולר",
+    "en": "U.S. Approves $432 Million Sidewinder Missile Sale to Qatar",
+    "ar": "الولايات المتحدة توافق على صفقة بيع صواريخ سايدوايندر لقتر بقيمة 432 مليون دولار",
+    "ru": "США одобряют продажу ракет Sidewinder Катара на сумму $432 миллиона"
+   },
+   "summary": {
+    "he": "ממשלת ארה\"ב אישרה עסקת נשק רשמית הכוללת מכירת 400 טילי סיידווינדר לקטר בהיקף כספי של 432 מיליון דולר.",
+    "en": "The U.S. government granted approval for a foreign military sale of 400 Sidewinder missiles to Qatar valued at $432 million.",
+    "ar": "وافقت الحكومة الأمريكية على صفقة بيع عسكرية تشمل 400 صاروخ سايدوايندر لدولة قطر بقيمة 432 مليون دولار.",
+    "ru": "Правительство США одобрило продажу 400 ракет Sidewinder Катару на сумму 432 миллиона долларов."
+   },
+   "kid": {
+    "he": "קטר תקנה טילי הגנה מארה\"ב בהרבה כסף. עסקאות כאלה עוזרות לחברות הביטחון הגדולות בארה\"ב לייצר רווחים ויכולות להעלות את המניות שלהן.",
+    "en": "Qatar is buying missiles from the U.S. in a massive deal. This kind of order helps large U.S. defense contractors grow their revenues.",
+    "ar": "قطر تشتري صواريخ من أمريكا بصفقة كبيرة، مما يساعد شركات الدفاع الكبرى على زيادة أرباحها.",
+    "ru": "Катар покупает ракеты у США по крупной сделке. Такие контракты помогают крупным оборонным подрядчикам США увеличивать доходы."
+   }
+  },
+  "category": "contracts",
+  "severity": 3,
+  "confidence": "high",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "RTX",
+    "direction": "up",
+    "t0": 1796749553,
+    "reason": "אישור עסקת טילי סיידווינדר תומך בצבר ההזמנות של החברה.",
+    "reason_i18n": {
+     "he": "אישור עסקת טילי סיידווינדר תומך בצבר ההזמנות של החברה.",
+     "en": "Approval of the missile sale adds to the company's defense backlog.",
+     "ar": "الموافقة على صفقة الصواريخ تعزز دفتر طلبات الشركة.",
+     "ru": "Одобрение продажи ракет увеличивает портфель заказов компании."
+    },
+    "name_i18n": {
+     "he": "ריית'און - יצרנית טילי סיידווינדר",
+     "en": "RTX Corporation - Defense contractor",
+     "ar": "آر تي إكس - مقاول دفاعي",
+     "ru": "RTX - оборонный подрядчик"
+    },
+    "price_at_alert": 203.47
+   },
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1796749553,
+    "reason": "הזמנות ביטחוניות זרות גדולות מחזקות את סקטור הביטחון.",
+    "reason_i18n": {
+     "he": "הזמנות ביטחוניות זרות גדולות מחזקות את סקטור הביטחון.",
+     "en": "Large foreign defense orders provide broad support for aerospace and defense ETFs.",
+     "ar": "طلبات الدفاع الأجنبية الكبيرة تدعم صناديق قطاع الدفاع.",
+     "ru": "Крупные зарубежные оборонные заказы поддерживают оборонные ETF."
+    },
+    "name_i18n": {
+     "he": "קרן סל תעופה וביטחון",
+     "en": "iShares Aerospace & Defense ETF",
+     "ar": "صندوق الطيران والدفاع",
+     "ru": "ETF аэрокосмической и оборонной промышленности"
+    },
+    "price_at_alert": 71.95
+   }
+  ],
+  "id": "b4db66c39d8f"
+ },
+ {
+  "ts": 1796749553,
+  "time": "2026-12-08T17:05Z",
+  "title": "חברת סאב השוודית זכתה בחוזה של עד 291.7 מיליון דולר מהצי האמריקאי",
+  "summary": "הצי האמריקאי העניק לחברת הביטחון השוודית סאב חוזה בהיקף של עד 291.7 מיליון דולר עבור ציוד ושירותים ביטחוניים.",
+  "kid": "חברת הביטחון סאב קיבלה חוזה גדול מהצי האמריקאי. זה מראה על פעילות חזקה בסקטור הביטחוני שיכולה להשפיע גם על מניות התחום.",
+  "i18n": {
+   "title": {
+    "he": "חברת סאב השוודית זכתה בחוזה של עד 291.7 מיליון דולר מהצי האמריקאי",
+    "en": "Saab Wins U.S. Navy Contract Worth Up to $291.7 Million",
+    "ar": "شركة ساب تفوز بعقد للبحرية الأمريكية بقيمة تصل إلى 291.7 مليون دولار",
+    "ru": "Saab получает контракт ВМС США на сумму до $291,7 миллиона"
+   },
+   "summary": {
+    "he": "הצי האמריקאי העניק לחברת הביטחון השוודית סאב חוזה בהיקף של עד 291.7 מיליון דולר עבור ציוד ושירותים ביטחוניים.",
+    "en": "The U.S. Navy awarded Saab a procurement contract valued at up to $291.7 million.",
+    "ar": "منحت البحرية الأمريكية شركة ساب عقداً لتوريد معدات دفاعية بقيمة تصل إلى 291.7 مليون دولار.",
+    "ru": "ВМС США присудили компании Saab контракт стоимостью до 291,7 миллиона долларов."
+   },
+   "kid": {
+    "he": "חברת הביטחון סאב קיבלה חוזה גדול מהצי האמריקאי. זה מראה על פעילות חזקה בסקטור הביטחוני שיכולה להשפיע גם על מניות התחום.",
+    "en": "Defense firm Saab secured a major contract from the U.S. Navy, reflecting active spending in the defense sector.",
+    "ar": "حصلت شركة ساب على عقد كبير من البحرية الأمريكية، مما يعكس نشاط الإنفاق في قطاع الدفاع.",
+    "ru": "Оборонная компания Saab получила крупный контракт от ВМС США, отражающий активность в секторе."
+   }
+  },
+  "category": "contracts",
+  "severity": 3,
+  "confidence": "high",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1796749553,
+    "reason": "חוזים חדשים של הצי האמריקאי תומכים בסקטור הביטחוני.",
+    "reason_i18n": {
+     "he": "חוזים חדשים של הצי האמריקאי תומכים בסקטור הביטחוני.",
+     "en": "New U.S. Navy contract awards provide a positive sentiment boost for defense equities.",
+     "ar": "عقود البحرية الأمريكية الجديدة تدعم معنويات قطاع الدفاع.",
+     "ru": "Новые контракты ВМС США поддерживают настроения в оборонном секторе."
+    },
+    "name_i18n": {
+     "he": "קרן סל תעופה וביטחון",
+     "en": "iShares Aerospace & Defense ETF",
+     "ar": "صندوق الطيران والدفاع",
+     "ru": "ETF аэрокосмической и оборонной промышленности"
+    },
+    "price_at_alert": 71.95
+   }
+  ],
+  "id": "c3651158093a"
  }
 ]
