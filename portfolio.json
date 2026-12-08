@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-07T04:42Z",
+ "generated": "2026-12-08T05:22Z",
  "trade_size": 1000,
  "important": {
-  "trades": 543,
-  "wins": 275,
-  "hits": 274,
-  "pnl": 1934.5,
-  "bench_pnl": -2436.5,
+  "trades": 548,
+  "wins": 277,
+  "hits": 278,
+  "pnl": 1987.3,
+  "bench_pnl": -2505.8,
   "invested_per_trade": 1000,
   "best": {
    "date": "2026-11-05",
@@ -156,9 +156,109 @@
     "date": "2026-12-03",
     "equity": 1934.5,
     "bench": -2436.5
+   },
+   {
+    "date": "2026-12-07",
+    "equity": 1987.3,
+    "bench": -2505.8
    }
   ],
   "recent": [
+   {
+    "date": "2026-12-07",
+    "ticker": "XLE",
+    "dir": "up",
+    "severity": 8,
+    "cat": "geopolitics",
+    "id": "8fc5c7a2c728",
+    "title": "הסלמה במתיחות הימית מול איראן",
+    "title_i18n": {
+     "he": "הסלמה במתיחות הימית מול איראן",
+     "en": "Escalating Naval Tensions with Iran",
+     "ar": "تصاعد التوترات البحرية مع إيران",
+     "ru": "Эскалация морской напряженности с Ираном"
+    },
+    "change_pct": -0.67,
+    "hit": true,
+    "pnl": -6.7,
+    "bench_pnl": -17.7
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "USO",
+    "dir": "up",
+    "severity": 8,
+    "cat": "geopolitics",
+    "id": "8fc5c7a2c728",
+    "title": "הסלמה במתיחות הימית מול איראן",
+    "title_i18n": {
+     "he": "הסלמה במתיחות הימית מול איראן",
+     "en": "Escalating Naval Tensions with Iran",
+     "ar": "تصاعد التوترات البحرية مع إيران",
+     "ru": "Эскалация морской напряженности с Ираном"
+    },
+    "change_pct": -1.46,
+    "hit": true,
+    "pnl": -14.6,
+    "bench_pnl": -17.7
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "QQQ",
+    "dir": "down",
+    "severity": 7,
+    "cat": "macro",
+    "id": "8ed27285f77a",
+    "title": "ירידות שערים במניות ה-AI וחששות בשוק",
+    "title_i18n": {
+     "he": "ירידות שערים במניות ה-AI וחששות בשוק",
+     "en": "AI stock slide and market concerns",
+     "ar": "تراجع أسهم الذكاء الاصطناعي ومخاوف السوق",
+     "ru": "Падение акций ИИ и опасения на рынке"
+    },
+    "change_pct": -1.98,
+    "hit": true,
+    "pnl": 19.8,
+    "bench_pnl": -11.3
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "NVDA",
+    "dir": "down",
+    "severity": 7,
+    "cat": "macro",
+    "id": "8ed27285f77a",
+    "title": "ירידות שערים במניות ה-AI וחששות בשוק",
+    "title_i18n": {
+     "he": "ירידות שערים במניות ה-AI וחששות בשוק",
+     "en": "AI stock slide and market concerns",
+     "ar": "تراجع أسهم الذكاء الاصطناعي ومخاوف السوق",
+     "ru": "Падение акций ИИ и опасения на рынке"
+    },
+    "change_pct": -5.93,
+    "hit": true,
+    "pnl": 59.3,
+    "bench_pnl": -11.3
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "FXI",
+    "dir": "down",
+    "severity": 6,
+    "cat": "trade",
+    "id": "a6d53748bb4b",
+    "title": "מתיחות סחר בין ארה\"ב לסין",
+    "title_i18n": {
+     "he": "מתיחות סחר בין ארה\"ב לסין",
+     "en": "US-China trade tensions mounting",
+     "ar": "تصاعد توترات التجارة بين الولايات المتحدة والصين",
+     "ru": "Нарастание торговой напряженности между США и Китаем"
+    },
+    "change_pct": 0.5,
+    "hit": false,
+    "pnl": -5.0,
+    "bench_pnl": -11.3
+   },
    {
     "date": "2026-12-03",
     "ticker": "XLU",
@@ -633,110 +733,15 @@
     "hit": false,
     "pnl": -14.1,
     "bench_pnl": 4.5
-   },
-   {
-    "date": "2026-12-02",
-    "ticker": "EWC",
-    "dir": "down",
-    "severity": 6,
-    "cat": "cyber",
-    "id": "df33ba86009e",
-    "title": "מתקפת סייבר מבוססת בינה מלאכותית על ממשלת קנדה",
-    "title_i18n": {
-     "he": "מתקפת סייבר מבוססת בינה מלאכותית על ממשלת קנדה",
-     "en": "AI-Assisted Cyberattack on Canadian Government Networks",
-     "ar": "هجوم سيبراني مدعوم بالذكاء الاصطناعي على الحكومة الكندية",
-     "ru": "Кибератака с использованием ИИ на правительство Канады"
-    },
-    "change_pct": 1.12,
-    "hit": false,
-    "pnl": -11.2,
-    "bench_pnl": 4.5
-   },
-   {
-    "date": "2026-12-02",
-    "ticker": "CRWD",
-    "dir": "up",
-    "severity": 6,
-    "cat": "cyber",
-    "id": "df33ba86009e",
-    "title": "מתקפת סייבר מבוססת בינה מלאכותית על ממשלת קנדה",
-    "title_i18n": {
-     "he": "מתקפת סייבר מבוססת בינה מלאכותית על ממשלת קנדה",
-     "en": "AI-Assisted Cyberattack on Canadian Government Networks",
-     "ar": "هجوم سيبراني مدعوم بالذكاء الاصطناعي على الحكومة الكندية",
-     "ru": "Кибератака с использованием ИИ на правительство Канады"
-    },
-    "change_pct": 3.95,
-    "hit": true,
-    "pnl": 39.5,
-    "bench_pnl": 4.5
-   },
-   {
-    "date": "2026-12-02",
-    "ticker": "ALL",
-    "dir": "down",
-    "severity": 6,
-    "cat": "climate",
-    "id": "768f7b067aed",
-    "title": "סערה מסוכנת וסיכון להצפות בדרום קליפורניה",
-    "title_i18n": {
-     "he": "סערה מסוכנת וסיכון להצפות בדרום קליפורניה",
-     "en": "Dangerous Storm and Flood Risk in Southern California",
-     "ar": "عاصفة خطيرة وخطر الفيضانات في جنوب كاليفورنيا",
-     "ru": "Опасный шторм и риск наводнений в Южной Калифорнии"
-    },
-    "change_pct": -0.31,
-    "hit": true,
-    "pnl": 3.1,
-    "bench_pnl": 4.5
-   },
-   {
-    "date": "2026-12-01",
-    "ticker": "ZIM",
-    "dir": "up",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "aed1b131b330",
-    "title": "איומים הדדיים: איראן מצהירה כוונה לפרוץ את המצור הימי האמריקאי בזמן שטראמפ נערך עם טילי 'Dark Eagle'",
-    "title_i18n": {
-     "he": "איומים הדדיים: איראן מצהירה כוונה לפרוץ את המצור הימי האמריקאי בזמן שטראמפ נערך עם טילי 'Dark Eagle'",
-     "en": "Iran Vows to Break US Naval Blockade as Trump Readies 'Dark Eagle' Missiles",
-     "ar": "إيران تتعهد بكسر الحصار البحري الأمريكي بينما يستعد ترامب بصواريخ 'دارك إيجل'",
-     "ru": "Иран обещает прорвать морскую блокаду США, пока Трамп готовит ракеты Dark Eagle"
-    },
-    "change_pct": 4.85,
-    "hit": true,
-    "pnl": 48.5,
-    "bench_pnl": 10.0
-   },
-   {
-    "date": "2026-12-01",
-    "ticker": "XOM",
-    "dir": "down",
-    "severity": 6,
-    "cat": "commodities",
-    "id": "bec8ccd8331a",
-    "title": "ארה\"ב לחצה על ונצואלה ועיראק לפרוש מאופ\"ק; עיראק דורשת העלאת מכסות",
-    "title_i18n": {
-     "he": "ארה\"ב לחצה על ונצואלה ועיראק לפרוש מאופ\"ק; עיראק דורשת העלאת מכסות",
-     "en": "US Pressured Venezuela and Iraq to Leave OPEC; Iraq Seeks Higher Ceiling",
-     "ar": "الولايات المتحدة تضغط على فنزويلا والعراق لمغادرة أوبك؛ والعراق يسعى لرفع سقف الإنتاج",
-     "ru": "США давили на Венесуэлу и Ирак с целью выхода из ОПЕК; Ирак добивается повышения квот"
-    },
-    "change_pct": 0.02,
-    "hit": true,
-    "pnl": -0.2,
-    "bench_pnl": 10.0
    }
   ]
  },
  "all": {
-  "trades": 1469,
-  "wins": 744,
-  "hits": 744,
-  "pnl": 1788.8,
-  "bench_pnl": -6635.1,
+  "trades": 1479,
+  "wins": 748,
+  "hits": 750,
+  "pnl": 1799.8,
+  "bench_pnl": -6773.7,
   "invested_per_trade": 1000,
   "best": {
    "date": "2026-11-05",
@@ -886,9 +891,204 @@
     "date": "2026-12-03",
     "equity": 1788.8,
     "bench": -6635.1
+   },
+   {
+    "date": "2026-12-07",
+    "equity": 1799.8,
+    "bench": -6773.7
    }
   ],
   "recent": [
+   {
+    "date": "2026-12-07",
+    "ticker": "ZIM",
+    "dir": "down",
+    "severity": 5,
+    "cat": "trade",
+    "id": "5fd6bddffa0b",
+    "title": "חקירה נגד חברות ספנות ZIM ו-MSC",
+    "title_i18n": {
+     "he": "חקירה נגד חברות ספנות ZIM ו-MSC",
+     "en": "FMC Investigates ZIM and MSC",
+     "ar": "تحقيق ضد شركات الشحن ZIM و MSC",
+     "ru": "Расследование против судоходных компаний ZIM и MSC"
+    },
+    "change_pct": 3.69,
+    "hit": false,
+    "pnl": -36.9,
+    "bench_pnl": -17.7
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "XLE",
+    "dir": "up",
+    "severity": 8,
+    "cat": "geopolitics",
+    "id": "8fc5c7a2c728",
+    "title": "הסלמה במתיחות הימית מול איראן",
+    "title_i18n": {
+     "he": "הסלמה במתיחות הימית מול איראן",
+     "en": "Escalating Naval Tensions with Iran",
+     "ar": "تصاعد التوترات البحرية مع إيران",
+     "ru": "Эскалация морской напряженности с Ираном"
+    },
+    "change_pct": -0.67,
+    "hit": true,
+    "pnl": -6.7,
+    "bench_pnl": -17.7
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "USO",
+    "dir": "up",
+    "severity": 8,
+    "cat": "geopolitics",
+    "id": "8fc5c7a2c728",
+    "title": "הסלמה במתיחות הימית מול איראן",
+    "title_i18n": {
+     "he": "הסלמה במתיחות הימית מול איראן",
+     "en": "Escalating Naval Tensions with Iran",
+     "ar": "تصاعد التوترات البحرية مع إيران",
+     "ru": "Эскалация морской напряженности с Ираном"
+    },
+    "change_pct": -1.46,
+    "hit": true,
+    "pnl": -14.6,
+    "bench_pnl": -17.7
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "QQQ",
+    "dir": "down",
+    "severity": 7,
+    "cat": "macro",
+    "id": "8ed27285f77a",
+    "title": "ירידות שערים במניות ה-AI וחששות בשוק",
+    "title_i18n": {
+     "he": "ירידות שערים במניות ה-AI וחששות בשוק",
+     "en": "AI stock slide and market concerns",
+     "ar": "تراجع أسهم الذكاء الاصطناعي ومخاوف السوق",
+     "ru": "Падение акций ИИ и опасения на рынке"
+    },
+    "change_pct": -1.98,
+    "hit": true,
+    "pnl": 19.8,
+    "bench_pnl": -11.3
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "NVDA",
+    "dir": "down",
+    "severity": 7,
+    "cat": "macro",
+    "id": "8ed27285f77a",
+    "title": "ירידות שערים במניות ה-AI וחששות בשוק",
+    "title_i18n": {
+     "he": "ירידות שערים במניות ה-AI וחששות בשוק",
+     "en": "AI stock slide and market concerns",
+     "ar": "تراجع أسهم الذكاء الاصطناعي ومخاوف السوق",
+     "ru": "Падение акций ИИ и опасения на рынке"
+    },
+    "change_pct": -5.93,
+    "hit": true,
+    "pnl": 59.3,
+    "bench_pnl": -11.3
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "INDA",
+    "dir": "up",
+    "severity": 4,
+    "cat": "trade",
+    "id": "2572dd5721b1",
+    "title": "הודו וקנדה צפויות לחתום על הסכם סחר",
+    "title_i18n": {
+     "he": "הודו וקנדה צפויות לחתום על הסכם סחר",
+     "en": "India and Canada to sign trade deal",
+     "ar": "الهند وكندا ستوقعان اتفاقية تجارية",
+     "ru": "Индия и Канада подпишут торговое соглашение"
+    },
+    "change_pct": 0.6,
+    "hit": true,
+    "pnl": 6.0,
+    "bench_pnl": -11.3
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "INDA",
+    "dir": "down",
+    "severity": 5,
+    "cat": "macro",
+    "id": "5578d4e48777",
+    "title": "הבנק המרכזי של הודו מעלה ריבית",
+    "title_i18n": {
+     "he": "הבנק המרכזי של הודו מעלה ריבית",
+     "en": "India's central bank raises interest rates",
+     "ar": "البنك المركزي الهندي يرفع أسعار الفائدة",
+     "ru": "Центральный банк Индии повышает процентные ставки"
+    },
+    "change_pct": 0.6,
+    "hit": false,
+    "pnl": -6.0,
+    "bench_pnl": -11.3
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "FXI",
+    "dir": "down",
+    "severity": 6,
+    "cat": "trade",
+    "id": "a6d53748bb4b",
+    "title": "מתיחות סחר בין ארה\"ב לסין",
+    "title_i18n": {
+     "he": "מתיחות סחר בין ארה\"ב לסין",
+     "en": "US-China trade tensions mounting",
+     "ar": "تصاعد توترات التجارة بين الولايات المتحدة والصين",
+     "ru": "Нарастание торговой напряженности между США и Китаем"
+    },
+    "change_pct": 0.5,
+    "hit": false,
+    "pnl": -5.0,
+    "bench_pnl": -11.3
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "EWC",
+    "dir": "up",
+    "severity": 4,
+    "cat": "trade",
+    "id": "2572dd5721b1",
+    "title": "הודו וקנדה צפויות לחתום על הסכם סחר",
+    "title_i18n": {
+     "he": "הודו וקנדה צפויות לחתום על הסכם סחר",
+     "en": "India and Canada to sign trade deal",
+     "ar": "الهند وكندا ستوقعان اتفاقية تجارية",
+     "ru": "Индия и Канада подпишут торговое соглашение"
+    },
+    "change_pct": -0.55,
+    "hit": true,
+    "pnl": -5.5,
+    "bench_pnl": -11.3
+   },
+   {
+    "date": "2026-12-07",
+    "ticker": "AAPL",
+    "dir": "down",
+    "severity": 5,
+    "cat": "cyber",
+    "id": "9783ca7ef879",
+    "title": "מתקפת סייבר על פוקסקון",
+    "title_i18n": {
+     "he": "מתקפת סייבר על פוקסקון",
+     "en": "Cyberattack on Foxconn",
+     "ar": "هجوم سيبراني على فوكسكون",
+     "ru": "Кибератака на Foxconn"
+    },
+    "change_pct": -0.06,
+    "hit": false,
+    "pnl": 0.6,
+    "bench_pnl": -17.7
+   },
    {
     "date": "2026-12-03",
     "ticker": "ZIM",
@@ -1268,196 +1468,6 @@
     "hit": true,
     "pnl": 8.3,
     "bench_pnl": -0.8
-   },
-   {
-    "date": "2026-12-03",
-    "ticker": "LMT",
-    "dir": "up",
-    "severity": 6,
-    "cat": "geopolitics",
-    "id": "91ab99eea431",
-    "title": "רוסיה מסייעת לאיראן בפיתוח רכיבי טילים לטווח רחוק",
-    "title_i18n": {
-     "he": "רוסיה מסייעת לאיראן בפיתוח רכיבי טילים לטווח רחוק",
-     "en": "Russia helps Iran develop long-range missile parts",
-     "ar": "روسيا تساعد إيران في تطوير أجزاء الصواريخ بعيدة المدى",
-     "ru": "Россия помогает Ирану в разработке компонентов ракет большой дальности"
-    },
-    "change_pct": 2.55,
-    "hit": true,
-    "pnl": 25.5,
-    "bench_pnl": 1.5
-   },
-   {
-    "date": "2026-12-03",
-    "ticker": "KSA",
-    "dir": "down",
-    "severity": 4,
-    "cat": "geopolitics",
-    "id": "66a094c33390",
-    "title": "איחוד האמירויות פורשת משיחות השלום בסודאן",
-    "title_i18n": {
-     "he": "איחוד האמירויות פורשת משיחות השלום בסודאן",
-     "en": "UAE withdraws from Sudan peace talks",
-     "ar": "الإمارات تنسحب من محادثات السلام بشأن السودان",
-     "ru": "ОАЭ выходят из мирных переговоров по Судану"
-    },
-    "change_pct": 0.24,
-    "hit": false,
-    "pnl": -2.4,
-    "bench_pnl": 1.5
-   },
-   {
-    "date": "2026-12-03",
-    "ticker": "KRE",
-    "dir": "down",
-    "severity": 5,
-    "cat": "macro",
-    "id": "153f9e7a56d3",
-    "title": "לחצי אינפלציה והחלטות ריבית בבנקים מרכזיים",
-    "title_i18n": {
-     "he": "לחצי אינפלציה והחלטות ריבית בבנקים מרכזיים",
-     "en": "Inflation Pressures and Central Bank Rate Decisions",
-     "ar": "ضغوط التضخم وقرارات أسعار الفائدة للبنوك المركزية",
-     "ru": "Инфляционное давление и решения центробанков по ставкам"
-    },
-    "change_pct": -2.86,
-    "hit": true,
-    "pnl": 28.6,
-    "bench_pnl": 1.5
-   },
-   {
-    "date": "2026-12-03",
-    "ticker": "ITA",
-    "dir": "up",
-    "severity": 4,
-    "cat": "contracts",
-    "id": "0da969321067",
-    "title": "איחוד האמירויות בשיחות לרכישת טילי ברהמוס",
-    "title_i18n": {
-     "he": "איחוד האמירויות בשיחות לרכישת טילי ברהמוס",
-     "en": "UAE in advanced talks to buy BrahMos missiles",
-     "ar": "الإمارات في محادثات متقدمة لشراء صواريخ براهاموس",
-     "ru": "ОАЭ ведут переговоры о покупке ракет БраМос"
-    },
-    "change_pct": 2.2,
-    "hit": true,
-    "pnl": 22.0,
-    "bench_pnl": 1.5
-   },
-   {
-    "date": "2026-12-03",
-    "ticker": "INDA",
-    "dir": "down",
-    "severity": 4,
-    "cat": "macro",
-    "id": "235c01976ea1",
-    "title": "אג\"ח הודו יורדות על רקע מכירות אג\"ח בארה\"ב וזהירות לקראת החלטת הבנק המרכזי",
-    "title_i18n": {
-     "he": "אג\"ח הודו יורדות על רקע מכירות אג\"ח בארה\"ב וזהירות לקראת החלטת הבנק המרכזי",
-     "en": "India Bonds Fall as US Treasury Selloff Adds to Caution Before RBI Decision",
-     "ar": "السندات الهندية تنخفض وسط عمليات بيع سندات الخزانة الأمريكية والحذر قبيل قرار المركزي الهندي",
-     "ru": "Индийские облигации падают на фоне распродажи казначейских облигаций США и осторожности перед решением ЦБ"
-    },
-    "change_pct": -0.04,
-    "hit": true,
-    "pnl": 0.4,
-    "bench_pnl": 1.5
-   },
-   {
-    "date": "2026-12-03",
-    "ticker": "IBIT",
-    "dir": "up",
-    "severity": 5,
-    "cat": "contracts",
-    "id": "f8d0e528e48d",
-    "title": "MARA Holdings משלימה עסקת ענק בסך 1.5 מיליארד דולר ומשנה כיוון",
-    "title_i18n": {
-     "he": "MARA Holdings משלימה עסקת ענק בסך 1.5 מיליארד דולר ומשנה כיוון",
-     "en": "MARA Holdings finalizes $1.5 billion deal and shifts direction",
-     "ar": "مارا هولدينغز تبرم صفقة بقيمة 1.5 مليار دولار وتغير اتجاهها",
-     "ru": "MARA Holdings закрывает сделку на $1,5 млрд и меняет стратегию"
-    },
-    "change_pct": -11.69,
-    "hit": false,
-    "pnl": -116.9,
-    "bench_pnl": 1.5
-   },
-   {
-    "date": "2026-12-03",
-    "ticker": "FXI",
-    "dir": "down",
-    "severity": 4,
-    "cat": "trade",
-    "id": "34d1acbeb542",
-    "title": "טראמפ מגן על מדיניות המכסים ומדווח על גידול בהכנסות",
-    "title_i18n": {
-     "he": "טראמפ מגן על מדיניות המכסים ומדווח על גידול בהכנסות",
-     "en": "Trump defends tariffs and claims financial gains",
-     "ar": "ترامب يدافع عن التعريفات الجمركية ويدعي تحقيق مكاسب مالية",
-     "ru": "Трамп защищает пошлины и заявляет о финансовых успехах"
-    },
-    "change_pct": -1.33,
-    "hit": true,
-    "pnl": 13.3,
-    "bench_pnl": 1.5
-   },
-   {
-    "date": "2026-12-03",
-    "ticker": "FCX",
-    "dir": "up",
-    "severity": 4,
-    "cat": "commodities",
-    "id": "0566aaa1877c",
-    "title": "התפתחויות בשוק הנחושת ומיזוגים בענף",
-    "title_i18n": {
-     "he": "התפתחויות בשוק הנחושת ומיזוגים בענף",
-     "en": "Copper Market Developments and Industry M&A",
-     "ar": "تطورات سوق النحاس وعمليات الاندماج في القطاع",
-     "ru": "Развитие рынка меди и сделки M&A в секторе"
-    },
-    "change_pct": 1.55,
-    "hit": true,
-    "pnl": 15.5,
-    "bench_pnl": 1.5
-   },
-   {
-    "date": "2026-12-03",
-    "ticker": "FCX",
-    "dir": "down",
-    "severity": 4,
-    "cat": "commodities",
-    "id": "280eb83c508c",
-    "title": "השקעת ענק של 351 מיליון דולר בחיבור רשת החשמל באזורי נחושת בזמביה וקונגו",
-    "title_i18n": {
-     "he": "השקעת ענק של 351 מיליון דולר בחיבור רשת החשמל באזורי נחושת בזמביה וקונגו",
-     "en": "$351M Power Grid Linking Zambia and DRC Copper Region Backed by Mercuria",
-     "ar": "استثمار ضخم بـ 351 مليون دولار لربط شبكة الكهرباء في منطقة النحاس بين زامبيا والكونغو",
-     "ru": "Инвестиции в размере $351 млн в энергосеть для медного региона Замбии и ДРК при поддержке Mercuria"
-    },
-    "change_pct": 1.55,
-    "hit": false,
-    "pnl": -15.5,
-    "bench_pnl": 1.5
-   },
-   {
-    "date": "2026-12-03",
-    "ticker": "EWZ",
-    "dir": "down",
-    "severity": 4,
-    "cat": "trade",
-    "id": "3b0e85d63f56",
-    "title": "ארה\"ב מתכננת להעלות מכסים על ייבוא סוכר כדי למנוע הסטת אספקה מברזיל",
-    "title_i18n": {
-     "he": "ארה\"ב מתכננת להעלות מכסים על ייבוא סוכר כדי למנוע הסטת אספקה מברזיל",
-     "en": "US plans higher sugar import tariffs to prevent Brazil from redirecting supplies",
-     "ar": "الولايات المتحدة تخطط لرفع تعريفات استيراد السكر لمنع إحماد الإمدادات من البرازيل",
-     "ru": "США планируют повысить импортные пошлины на сахар, чтобы помешать Бразилии перенаправлять поставки"
-    },
-    "change_pct": -3.02,
-    "hit": true,
-    "pnl": 30.2,
-    "bench_pnl": 1.5
    }
   ]
  }

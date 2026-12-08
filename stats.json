@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-07T04:42Z",
+ "generated": "2026-12-08T05:22Z",
  "first_alert": "2026-11-02T13:37Z",
- "total_alerts": 1845,
+ "total_alerts": 1850,
  "overall": {
-  "n": 1469,
-  "hits": 744,
+  "n": 1479,
+  "hits": 750,
   "avg_edge": 0.11
  },
  "by_category": {
@@ -29,13 +29,13 @@
    "avg_edge": 0.17
   },
   "cyber": {
-   "n": 98,
+   "n": 99,
    "hits": 44,
-   "avg_edge": 0.16
+   "avg_edge": 0.15
   },
   "geopolitics": {
-   "n": 233,
-   "hits": 118,
+   "n": 235,
+   "hits": 120,
    "avg_edge": 0.28
   },
   "health": {
@@ -44,9 +44,9 @@
    "avg_edge": 0.36
   },
   "macro": {
-   "n": 224,
-   "hits": 104,
-   "avg_edge": -0.17
+   "n": 227,
+   "hits": 106,
+   "avg_edge": -0.15
   },
   "policy": {
    "n": 96,
@@ -54,9 +54,9 @@
    "avg_edge": -0.33
   },
   "trade": {
-   "n": 181,
-   "hits": 102,
-   "avg_edge": 0.34
+   "n": 185,
+   "hits": 104,
+   "avg_edge": 0.31
   }
  },
  "by_severity": {
@@ -66,45 +66,45 @@
    "avg_edge": -0.24
   },
   "4-5": {
-   "n": 713,
-   "hits": 363,
-   "avg_edge": 0.11
+   "n": 718,
+   "hits": 365,
+   "avg_edge": 0.1
   },
   "6-7": {
-   "n": 424,
-   "hits": 209,
-   "avg_edge": 0.29
+   "n": 427,
+   "hits": 211,
+   "avg_edge": 0.3
   },
   "8-10": {
-   "n": 119,
-   "hits": 65,
-   "avg_edge": 0.09
+   "n": 121,
+   "hits": 67,
+   "avg_edge": 0.1
   }
  },
  "by_ticker": {
   "USO": {
    "mentions": 202,
-   "n": 198,
-   "hits": 98,
+   "n": 199,
+   "hits": 99,
    "name": {
     "he": "USO - קרן סל על נפט גולמי",
     "en": "USO - Crude Oil ETF",
     "ar": "USO - صندوق النفط الخام",
     "ru": "USO - ETF на сырую нефть"
    },
-   "avg_edge": -0.16
+   "avg_edge": -0.15
   },
   "XLE": {
    "mentions": 170,
-   "n": 167,
-   "hits": 104,
+   "n": 168,
+   "hits": 105,
    "name": {
     "he": "XLE - קרן סל מגזר האנרגיה בארה\"ב",
     "en": "XLE - US Energy Sector ETF",
     "ar": "XLE - صندوق قطاع الطاقة الأمريكي",
     "ru": "XLE - ETF энергетического сектора США"
    },
-   "avg_edge": -0.04
+   "avg_edge": -0.03
   },
   "IBIT": {
    "mentions": 49,
@@ -132,7 +132,7 @@
   },
   "ZIM": {
    "mentions": 78,
-   "n": 75,
+   "n": 77,
    "hits": 51,
    "name": {
     "he": "צים - חברת ספנות מכולות",
@@ -140,7 +140,7 @@
     "ar": "צים - شركة شحن حاويات",
     "ru": "ZIM - Судоходная компания"
    },
-   "avg_edge": 1.28
+   "avg_edge": 1.12
   },
   "XLP": {
    "mentions": 22,
@@ -155,26 +155,26 @@
    "avg_edge": -0.16
   },
   "ITA": {
-   "mentions": 322,
+   "mentions": 324,
    "n": 315,
    "hits": 228,
    "name": {
-    "he": "ETF תעופה וביטחון",
+    "he": "תעודת סל תעופה וביטחון",
     "en": "Aerospace & Defense ETF",
-    "ar": "صندوق استثمار الطيران والدفاع",
-    "ru": "ETF на аэрокосмическую и оборонную промышленность"
+    "ar": "صندوق الفضاء والدفاع",
+    "ru": "ETF аэрокосмической и оборонной промышленности"
    },
    "avg_edge": -0.24
   },
   "RTX": {
-   "mentions": 92,
+   "mentions": 93,
    "n": 88,
    "hits": 46,
    "name": {
-    "he": "RTX (יצרנית הפטריוט)",
-    "en": "RTX Corporation",
-    "ar": "شركة RTX",
-    "ru": "RTX Corporation"
+    "he": "- RTX שותפת רפאל",
+    "en": "RTX – Rafael partner",
+    "ar": "RTX - شريك رفائيل",
+    "ru": "RTX – партнер Rafael"
    },
    "avg_edge": 0.47
   },
@@ -215,16 +215,16 @@
    "avg_edge": -0.3
   },
   "NVDA": {
-   "mentions": 108,
-   "n": 105,
-   "hits": 49,
+   "mentions": 109,
+   "n": 106,
+   "hits": 50,
    "name": {
-    "he": "אנבידיה - יצרנית שבבי בינה מלאכותית",
-    "en": "Nvidia - AI chip manufacturer",
-    "ar": "إنفيديا - مصنعة رقائق الذكاء الاصطناعي",
-    "ru": "Nvidia - Производитель чипов ИИ"
+    "he": "אנבידיה – יצרנית שבבים",
+    "en": "Nvidia – chipmaker",
+    "ar": "نيفيديا - صانعة الرقائق",
+    "ru": "Nvidia – производитель чипов"
    },
-   "avg_edge": -0.83
+   "avg_edge": -0.78
   },
   "SPY": {
    "mentions": 184,
@@ -251,26 +251,26 @@
    "avg_edge": 0.38
   },
   "CPER": {
-   "mentions": 60,
+   "mentions": 61,
    "n": 60,
    "hits": 18,
    "name": {
-    "he": "CPER - קרן סל על מתכת נחושת",
-    "en": "CPER - Copper ETF",
-    "ar": "CPER - صندوق استثمار النحاس",
-    "ru": "CPER - ETF меди"
+    "he": "קרן נחושת",
+    "en": "Copper ETF",
+    "ar": "صندوق النحاس",
+    "ru": "Медный ETF"
    },
    "avg_edge": -0.52
   },
   "CRWD": {
-   "mentions": 123,
+   "mentions": 124,
    "n": 121,
    "hits": 58,
    "name": {
-    "he": "קראודסטרייק - חברת אבטחת סייבר",
-    "en": "CrowdStrike - Cybersecurity company",
-    "ar": "كراودسترايك - شركة أمن سيبراني",
-    "ru": "CrowdStrike - компания кибербезопасности"
+    "he": "קראודסטרייק – אבטחת סייבר",
+    "en": "CrowdStrike – cybersecurity",
+    "ar": "كراودسترايك - الأمن السيبراني",
+    "ru": "CrowdStrike – кибербезопасность"
    },
    "avg_edge": 0.06
   },
@@ -335,13 +335,13 @@
    "avg_edge": -0.57
   },
   "JETS": {
-   "mentions": 26,
+   "mentions": 27,
    "n": 26,
    "hits": 12,
    "name": {
-    "he": "תעודת סל חברות תעופה",
-    "en": "US Global Jets ETF",
-    "ar": "صندوق مؤشر قطاع الطيران",
+    "he": "תעודת סל תעופה",
+    "en": "Airlines ETF",
+    "ar": "صندوق الطيران",
     "ru": "ETF авиакомпаний"
    },
    "avg_edge": -0.39
@@ -360,15 +360,15 @@
   },
   "QQQ": {
    "mentions": 112,
-   "n": 109,
-   "hits": 37,
+   "n": 110,
+   "hits": 38,
    "name": {
     "he": "קרן סל נאסד\"ק 100",
     "en": "Invesco QQQ Trust",
     "ar": "صندوق ناسداك 100",
     "ru": "ETF Nasdaq 100"
    },
-   "avg_edge": -0.35
+   "avg_edge": -0.34
   },
   "XLV": {
    "mentions": 43,
@@ -420,8 +420,8 @@
   },
   "EWC": {
    "mentions": 40,
-   "n": 39,
-   "hits": 28,
+   "n": 40,
+   "hits": 29,
    "name": {
     "he": "קרן סל קנדה",
     "en": "Canada ETF",
@@ -431,14 +431,14 @@
    "avg_edge": 0.39
   },
   "FCX": {
-   "mentions": 81,
+   "mentions": 82,
    "n": 79,
    "hits": 33,
    "name": {
-    "he": "פריפורט מקמורן - חברת נחושת ענקית",
-    "en": "Freeport-McMoRan - A major copper producer",
-    "ar": "فريبورت-ماكموران - شركة إنتاج نحاس كبرى",
-    "ru": "Freeport-McMoRan - крупный производитель меди"
+    "he": "פריפורט – כריית נחושת",
+    "en": "Freeport – copper mining",
+    "ar": "فريبورت - تعدين النحاس",
+    "ru": "Freeport – добыча меди"
    },
    "avg_edge": -0.42
   },
@@ -516,15 +516,15 @@
   },
   "INDA": {
    "mentions": 54,
-   "n": 51,
-   "hits": 29,
+   "n": 53,
+   "hits": 30,
    "name": {
     "he": "אינדה - תעודת סל על מניות הודו",
     "en": "INDA - MSCI India ETF",
     "ar": "صندوق مؤشر الهند",
     "ru": "INDA - ETF акций Индии"
    },
-   "avg_edge": 0.39
+   "avg_edge": 0.37
   },
   "EWG": {
    "mentions": 19,
@@ -696,7 +696,7 @@
   },
   "AAPL": {
    "mentions": 6,
-   "n": 5,
+   "n": 6,
    "hits": 4,
    "name": {
     "he": "אפל",
@@ -704,7 +704,7 @@
     "ar": "أبل",
     "ru": "Apple"
    },
-   "avg_edge": 2.68
+   "avg_edge": 1.95
   },
   "BDRY": {
    "mentions": 17,
@@ -803,13 +803,13 @@
    "avg_edge": -1.4
   },
   "SMH": {
-   "mentions": 74,
+   "mentions": 75,
    "n": 74,
    "hits": 23,
    "name": {
-    "he": "קרן סל מוליכים למחצה",
-    "en": "VanEck Semiconductor ETF",
-    "ar": "صندوق قطاع أشباه الموصلات",
+    "he": "תעודת סל סמיקונדקטורס",
+    "en": "Semiconductors ETF",
+    "ar": "صندوق أشباه الموصلات",
     "ru": "ETF полупроводников"
    },
    "avg_edge": -0.76
@@ -984,7 +984,7 @@
   },
   "FXI": {
    "mentions": 52,
-   "n": 51,
+   "n": 52,
    "hits": 33,
    "name": {
     "he": "קרן סל סין",
@@ -992,7 +992,7 @@
     "ar": "صندوق الأسهم الصينية",
     "ru": "Китайский ETF"
    },
-   "avg_edge": 0.26
+   "avg_edge": 0.23
   },
   "EWS": {
    "mentions": 3,
