@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T15:35Z",
+ "generated": "2026-12-10T05:59Z",
  "trade_size": 1000,
  "important": {
-  "trades": 563,
-  "wins": 281,
-  "hits": 282,
-  "pnl": 1991.5,
-  "bench_pnl": -2514.8,
+  "trades": 566,
+  "wins": 284,
+  "hits": 284,
+  "pnl": 2030.7,
+  "bench_pnl": -2504.9,
   "invested_per_trade": 1000,
   "best": {
    "date": "2026-11-05",
@@ -166,9 +166,71 @@
     "date": "2026-12-08",
     "equity": 1991.5,
     "bench": -2514.8
+   },
+   {
+    "date": "2026-12-09",
+    "equity": 2030.7,
+    "bench": -2504.9
    }
   ],
   "recent": [
+   {
+    "date": "2026-12-09",
+    "ticker": "XLE",
+    "dir": "up",
+    "severity": 7,
+    "cat": "geopolitics",
+    "id": "bb9440582ceb",
+    "title": "ארה\"ב מטילה סנקציות חדשות על רשת הובלת נפט איראנית ומזהירה מתגובה קשה",
+    "title_i18n": {
+     "he": "ארה\"ב מטילה סנקציות חדשות על רשת הובלת נפט איראנית ומזהירה מתגובה קשה",
+     "en": "U.S. Imposes New Sanctions on Iran Oil Transport Network and Warns of Response",
+     "ar": "الولايات المتحدة تفرض عقوبات جديدة على شبكة نقل النفط الإيراني وتحذر من رد قاسي",
+     "ru": "США вводят новые санкции против сети транспортировки иранской нефти и предупреждают об ответе"
+    },
+    "change_pct": 0.27,
+    "hit": false,
+    "pnl": 2.7,
+    "bench_pnl": 3.7
+   },
+   {
+    "date": "2026-12-09",
+    "ticker": "USO",
+    "dir": "up",
+    "severity": 7,
+    "cat": "geopolitics",
+    "id": "bb9440582ceb",
+    "title": "ארה\"ב מטילה סנקציות חדשות על רשת הובלת נפט איראנית ומזהירה מתגובה קשה",
+    "title_i18n": {
+     "he": "ארה\"ב מטילה סנקציות חדשות על רשת הובלת נפט איראנית ומזהירה מתגובה קשה",
+     "en": "U.S. Imposes New Sanctions on Iran Oil Transport Network and Warns of Response",
+     "ar": "الولايات المتحدة تفرض عقوبات جديدة على شبكة نقل النفط الإيراني وتحذر من رد قاسي",
+     "ru": "США вводят новые санкции против сети транспортировки иранской нефти и предупреждают об ответе"
+    },
+    "change_pct": 0.8,
+    "hit": true,
+    "pnl": 8.0,
+    "bench_pnl": 3.7
+   },
+   {
+    "date": "2026-12-09",
+    "ticker": "ITA",
+    "dir": "up",
+    "severity": 7,
+    "cat": "commodities",
+    "id": "a462bb045e0b",
+    "title": "תקיפת מכליות ומטוס קרב אמריקאי במפרץ הפרסי",
+    "title_i18n": {
+     "he": "תקיפת מכליות ומטוס קרב אמריקאי במפרץ הפרסי",
+     "en": "Tanker strikes and US F-16 crash in the Persian Gulf",
+     "ar": "ضرب ناقلات ومقاتلة أمريكية في الخليج العربي",
+     "ru": "Удары по танкерам и крушение американского F-16 в Персидском заливе"
+    },
+    "change_pct": 2.85,
+    "hit": true,
+    "pnl": 28.5,
+    "bench_pnl": 2.5
+   },
    {
     "date": "2026-12-08",
     "ticker": "XOM",
@@ -681,72 +743,15 @@
     "hit": false,
     "pnl": -4.7,
     "bench_pnl": 0.9
-   },
-   {
-    "date": "2026-12-02",
-    "ticker": "XLE",
-    "dir": "down",
-    "severity": 6,
-    "cat": "commodities",
-    "id": "0f1d2924db0e",
-    "title": "מחירי הנפט יורדים עקב חששות מיציאת עיראק מאופ\"ק ועליית היצוא במזרח התיכון",
-    "title_i18n": {
-     "he": "מחירי הנפט יורדים עקב חששות מיציאת עיראק מאופ\"ק ועליית היצוא במזרח התיכון",
-     "en": "Oil Prices Fall on Iraq OPEC Concerns and Middle East Exports",
-     "ar": "أسعار النفط تنخفض وسط مخاوف خروج العراق من أوبك وزيادة الصادرات",
-     "ru": "Цены на нефть падают из-за опасений выхода Ираку из ОПЕК и роста экспорта"
-    },
-    "change_pct": 0.46,
-    "hit": false,
-    "pnl": -4.6,
-    "bench_pnl": 4.5
-   },
-   {
-    "date": "2026-12-02",
-    "ticker": "WEAT",
-    "dir": "up",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "901f9e6e6247",
-    "title": "הסלמה בתקיפות רוסיות באוקראינה",
-    "title_i18n": {
-     "he": "הסלמה בתקיפות רוסיות באוקראינה",
-     "en": "Escalation in Russian missile and drone attacks on Ukraine",
-     "ar": "تصعيد في الهجمات الصاروخية والطائرات بدون طيار الروسية على أوكرانيا",
-     "ru": "Эскалация российских ракетных и беспилотных атак на Украину"
-    },
-    "change_pct": -0.24,
-    "hit": false,
-    "pnl": -2.4,
-    "bench_pnl": 4.5
-   },
-   {
-    "date": "2026-12-02",
-    "ticker": "UUP",
-    "dir": "up",
-    "severity": 6,
-    "cat": "macro",
-    "id": "3d7be8ee46fd",
-    "title": "הסתברות של 95% להעלאת ריבית בארה\"ב בדצמבר",
-    "title_i18n": {
-     "he": "הסתברות של 95% להעלאת ריבית בארה\"ב בדצמבר",
-     "en": "95% probability of US rate hike in December",
-     "ar": "احتمال 95% لرفع أسعار الفائدة الأمريكية في ديسمبر",
-     "ru": "95% вероятность повышения ставки ФРС в декабре"
-    },
-    "change_pct": 0.15,
-    "hit": true,
-    "pnl": 1.5,
-    "bench_pnl": 0.5
    }
   ]
  },
  "all": {
-  "trades": 1517,
-  "wins": 762,
-  "hits": 765,
-  "pnl": 1840.9,
-  "bench_pnl": -6796.5,
+  "trades": 1528,
+  "wins": 769,
+  "hits": 771,
+  "pnl": 1888.7,
+  "bench_pnl": -6765.4,
   "invested_per_trade": 1000,
   "best": {
    "date": "2026-11-05",
@@ -906,9 +911,223 @@
     "date": "2026-12-08",
     "equity": 1840.9,
     "bench": -6796.5
+   },
+   {
+    "date": "2026-12-09",
+    "equity": 1888.7,
+    "bench": -6765.4
    }
   ],
   "recent": [
+   {
+    "date": "2026-12-09",
+    "ticker": "XLE",
+    "dir": "up",
+    "severity": 7,
+    "cat": "geopolitics",
+    "id": "bb9440582ceb",
+    "title": "ארה\"ב מטילה סנקציות חדשות על רשת הובלת נפט איראנית ומזהירה מתגובה קשה",
+    "title_i18n": {
+     "he": "ארה\"ב מטילה סנקציות חדשות על רשת הובלת נפט איראנית ומזהירה מתגובה קשה",
+     "en": "U.S. Imposes New Sanctions on Iran Oil Transport Network and Warns of Response",
+     "ar": "الولايات المتحدة تفرض عقوبات جديدة على شبكة نقل النفط الإيراني وتحذر من رد قاسي",
+     "ru": "США вводят новые санкции против сети транспортировки иранской нефти и предупреждают об ответе"
+    },
+    "change_pct": 0.27,
+    "hit": false,
+    "pnl": 2.7,
+    "bench_pnl": 3.7
+   },
+   {
+    "date": "2026-12-09",
+    "ticker": "USO",
+    "dir": "up",
+    "severity": 7,
+    "cat": "geopolitics",
+    "id": "bb9440582ceb",
+    "title": "ארה\"ב מטילה סנקציות חדשות על רשת הובלת נפט איראנית ומזהירה מתגובה קשה",
+    "title_i18n": {
+     "he": "ארה\"ב מטילה סנקציות חדשות על רשת הובלת נפט איראנית ומזהירה מתגובה קשה",
+     "en": "U.S. Imposes New Sanctions on Iran Oil Transport Network and Warns of Response",
+     "ar": "الولايات المتحدة تفرض عقوبات جديدة على شبكة نقل النفط الإيراني وتحذر من رد قاسي",
+     "ru": "США вводят новые санкции против сети транспортировки иранской нефти и предупреждают об ответе"
+    },
+    "change_pct": 0.8,
+    "hit": true,
+    "pnl": 8.0,
+    "bench_pnl": 3.7
+   },
+   {
+    "date": "2026-12-09",
+    "ticker": "SMH",
+    "dir": "down",
+    "severity": 5,
+    "cat": "trade",
+    "id": "d07d721e81ae",
+    "title": "עסקת אנבידיה בסין מעלה שאלות על פיקוח ייצוא שבבים",
+    "title_i18n": {
+     "he": "עסקת אנבידיה בסין מעלה שאלות על פיקוח ייצוא שבבים",
+     "en": "Nvidia’s China tech deal raises questions over US chip export controls",
+     "ar": "صفقة تكنولوجيا نيفيديا في الصين تثير تساؤلات حول ضوابط تصدير الرقائق الأمريكية",
+     "ru": "Технологическая сделка Nvidia в Китае вызывает вопросы об экспортном контроле США"
+    },
+    "change_pct": 2.05,
+    "hit": false,
+    "pnl": -20.5,
+    "bench_pnl": 2.5
+   },
+   {
+    "date": "2026-12-09",
+    "ticker": "RTX",
+    "dir": "up",
+    "severity": 4,
+    "cat": "contracts",
+    "id": "82de558617a6",
+    "title": "רפאל ואלקטרוניקס סנטום מכריזות על מיזם משותף בהודו",
+    "title_i18n": {
+     "he": "רפאל ואלקטרוניקס סנטום מכריזות על מיזם משותף בהודו",
+     "en": "Centum Electronics announces defence JV with Israel's Rafael",
+     "ar": "سنتوم للإلكترونيات تعلن عن مشروع مشترك دفاعي مع رفائيل الإسرائيلية",
+     "ru": "Centum Electronics объявляет о создании оборонного совместного предприятия с израильской Rafael"
+    },
+    "change_pct": 1.41,
+    "hit": true,
+    "pnl": 14.1,
+    "bench_pnl": 2.5
+   },
+   {
+    "date": "2026-12-09",
+    "ticker": "NVDA",
+    "dir": "down",
+    "severity": 5,
+    "cat": "trade",
+    "id": "d07d721e81ae",
+    "title": "עסקת אנבידיה בסין מעלה שאלות על פיקוח ייצוא שבבים",
+    "title_i18n": {
+     "he": "עסקת אנבידיה בסין מעלה שאלות על פיקוח ייצוא שבבים",
+     "en": "Nvidia’s China tech deal raises questions over US chip export controls",
+     "ar": "صفقة تكنولوجيا نيفيديا في الصين تثير تساؤلات حول ضوابط تصدير الرقائق الأمريكية",
+     "ru": "Технологическая сделка Nvidia в Китае вызывает вопросы об экспортном контроле США"
+    },
+    "change_pct": 1.28,
+    "hit": false,
+    "pnl": -12.8,
+    "bench_pnl": 2.5
+   },
+   {
+    "date": "2026-12-09",
+    "ticker": "JETS",
+    "dir": "down",
+    "severity": 3,
+    "cat": "macro",
+    "id": "3194d112e051",
+    "title": "חברת התעופה ההודית SpiceJet מקרקעת טיסות עקב השפעת המלחמה",
+    "title_i18n": {
+     "he": "חברת התעופה ההודית SpiceJet מקרקעת טיסות עקב השפעת המלחמה",
+     "en": "Indian carrier SpiceJet grounds flights as Iran war takes a toll",
+     "ar": "شركة الطيران الهندية سبايس جيت תעקר رحلاتها بسبب تأثير الحرب",
+     "ru": "Индийский авиаперевозчик SpiceJet отменяет рейсы из-за последствий войны"
+    },
+    "change_pct": 0.57,
+    "hit": false,
+    "pnl": -5.7,
+    "bench_pnl": 2.5
+   },
+   {
+    "date": "2026-12-09",
+    "ticker": "ITA",
+    "dir": "up",
+    "severity": 7,
+    "cat": "commodities",
+    "id": "a462bb045e0b",
+    "title": "תקיפת מכליות ומטוס קרב אמריקאי במפרץ הפרסי",
+    "title_i18n": {
+     "he": "תקיפת מכליות ומטוס קרב אמריקאי במפרץ הפרסי",
+     "en": "Tanker strikes and US F-16 crash in the Persian Gulf",
+     "ar": "ضرب ناقلات ومقاتلة أمريكية في الخليج العربي",
+     "ru": "Удары по танкерам и крушение американского F-16 в Персидском заливе"
+    },
+    "change_pct": 2.85,
+    "hit": true,
+    "pnl": 28.5,
+    "bench_pnl": 2.5
+   },
+   {
+    "date": "2026-12-09",
+    "ticker": "GM",
+    "dir": "down",
+    "severity": 4,
+    "cat": "cyber",
+    "id": "ec8243766210",
+    "title": "LG Energy Solution מחדשת ייצור לאחר מתקפת סייבר שפגעה בספקיות רכב",
+    "title_i18n": {
+     "he": "LG Energy Solution מחדשת ייצור לאחר מתקפת סייבר שפגעה בספקיות רכב",
+     "en": "LG Energy Solution Resumes Production After Cyberattack Disrupts Auto Suppliers",
+     "ar": "إل جي للطاقة تستأنف الإنتاج بعد هجوم سيبراني أثر على موردي السيارات",
+     "ru": "LG Energy Solution возобновляет производство после кибератаки, затронувшей поставщиков авто"
+    },
+    "change_pct": -0.51,
+    "hit": true,
+    "pnl": 5.1,
+    "bench_pnl": 3.7
+   },
+   {
+    "date": "2026-12-09",
+    "ticker": "FCX",
+    "dir": "up",
+    "severity": 4,
+    "cat": "commodities",
+    "id": "ebb3f24fd718",
+    "title": "ארה\"ב בשיחות עם גלנקור ופירסט קוואנטום להקמת מכתשת נחושת",
+    "title_i18n": {
+     "he": "ארה\"ב בשיחות עם גלנקור ופירסט קוואנטום להקמת מכתשת נחושת",
+     "en": "US in talks with Glencore, First Quantum to build copper smelter",
+     "ar": "الولايات المتحدة في محادثات مع جلينكور وفيرست كوانتوم لبناء صهر نحاس",
+     "ru": "США ведут переговоры с Glencore и First Quantum о строительстве медеплавильного завода"
+    },
+    "change_pct": 1.25,
+    "hit": true,
+    "pnl": 12.5,
+    "bench_pnl": 2.5
+   },
+   {
+    "date": "2026-12-09",
+    "ticker": "CRWD",
+    "dir": "up",
+    "severity": 4,
+    "cat": "cyber",
+    "id": "025effe98061",
+    "title": "מתקפות סייבר ודרישות כופר פוגעות בתאגידים עולמיים גדולים",
+    "title_i18n": {
+     "he": "מתקפות סייבר ודרישות כופר פוגעות בתאגידים עולמיים גדולים",
+     "en": "Cyberattacks and ransomware demands hit major global corporations",
+     "ar": "هجمات سيبرانية ومطالب فدية تضرب كبرى الشركات العالمية",
+     "ru": "Кибератаки и требования выкупа затронули крупные глобальные корпорации"
+    },
+    "change_pct": -0.53,
+    "hit": false,
+    "pnl": -5.3,
+    "bench_pnl": 2.5
+   },
+   {
+    "date": "2026-12-09",
+    "ticker": "CPER",
+    "dir": "up",
+    "severity": 4,
+    "cat": "commodities",
+    "id": "ebb3f24fd718",
+    "title": "ארה\"ב בשיחות עם גלנקור ופירסט קוואנטום להקמת מכתשת נחושת",
+    "title_i18n": {
+     "he": "ארה\"ב בשיחות עם גלנקור ופירסט קוואנטום להקמת מכתשת נחושת",
+     "en": "US in talks with Glencore, First Quantum to build copper smelter",
+     "ar": "الولايات المتحدة في محادثات مع جلينكور وفيرست كوانتوم لبناء صهر نحاس",
+     "ru": "США ведут переговоры с Glencore и First Quantum о строительстве медеплавильного завода"
+    },
+    "change_pct": 2.12,
+    "hit": true,
+    "pnl": 21.2,
+    "bench_pnl": 2.5
+   },
    {
     "date": "2026-12-08",
     "ticker": "ZIM",
@@ -1268,215 +1487,6 @@
     "change_pct": 0.09,
     "hit": false,
     "pnl": -0.9,
-    "bench_pnl": -0.6
-   },
-   {
-    "date": "2026-12-08",
-    "ticker": "NOC",
-    "dir": "up",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "22e6aef963a2",
-    "title": "סין ביצעה ניסוי בנשק חלל",
-    "title_i18n": {
-     "he": "סין ביצעה ניסוי בנשק חלל",
-     "en": "China conducts space weapon test",
-     "ar": "الصين تجري اختباراً لسلاح فضائي",
-     "ru": "Китай провел испытание космического оружия"
-    },
-    "change_pct": -2.59,
-    "hit": false,
-    "pnl": -25.9,
-    "bench_pnl": -0.6
-   },
-   {
-    "date": "2026-12-08",
-    "ticker": "MRNA",
-    "dir": "up",
-    "severity": 4,
-    "cat": "health",
-    "id": "c90344526dcd",
-    "title": "התפרצות חצבת בארה\"ב",
-    "title_i18n": {
-     "he": "התפרצות חצבת בארה\"ב",
-     "en": "Measles outbreak in the US",
-     "ar": "تفشي الحصبة في الولايات المتحدة",
-     "ru": "Вспышка кори в США"
-    },
-    "change_pct": 3.4,
-    "hit": true,
-    "pnl": 34.0,
-    "bench_pnl": -0.6
-   },
-   {
-    "date": "2026-12-08",
-    "ticker": "LMT",
-    "dir": "up",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "22e6aef963a2",
-    "title": "סין ביצעה ניסוי בנשק חלל",
-    "title_i18n": {
-     "he": "סין ביצעה ניסוי בנשק חלל",
-     "en": "China conducts space weapon test",
-     "ar": "الصين تجري اختباراً لسلاح فضائي",
-     "ru": "Китай провел испытание космического оружия"
-    },
-    "change_pct": -0.34,
-    "hit": false,
-    "pnl": -3.4,
-    "bench_pnl": -0.6
-   },
-   {
-    "date": "2026-12-08",
-    "ticker": "LIT",
-    "dir": "down",
-    "severity": 7,
-    "cat": "cyber",
-    "id": "0d9a7df3de8a",
-    "title": "עצירת ייצור גלובלית ב-LG Energy Solution עקב מתקפת סייבר",
-    "title_i18n": {
-     "he": "עצירת ייצור גלובלית ב-LG Energy Solution עקב מתקפת סייבר",
-     "en": "LG Energy Solution halts global production after cyberattack",
-     "ar": "توقف الإنتاج العالمي لشركة LG Energy Solution بعد هجوم سيبراني",
-     "ru": "LG Energy Solution приостанавливает мировое производство после кибератаки"
-    },
-    "change_pct": 0.31,
-    "hit": false,
-    "pnl": -3.1,
-    "bench_pnl": -0.6
-   },
-   {
-    "date": "2026-12-08",
-    "ticker": "KSA",
-    "dir": "down",
-    "severity": 5,
-    "cat": "geopolitics",
-    "id": "efd3b968389b",
-    "title": "מתקפת חות'ים על מתקן אנרגיה באי פראסאן בסעודיה",
-    "title_i18n": {
-     "he": "מתקפת חות'ים על מתקן אנרגיה באי פראסאן בסעודיה",
-     "en": "Houthi drone/missile attack targets power plant on Farasan Island in Saudi Arabia",
-     "ar": "هجوم حوثي يستهدف محطة طاقة في جزيرة جازان وفارسان بالسعودية",
-     "ru": "Хуситы атаковали электростанцию на острове Фарасан в Саудовской Аравии"
-    },
-    "change_pct": -0.27,
-    "hit": true,
-    "pnl": 2.7,
-    "bench_pnl": -0.6
-   },
-   {
-    "date": "2026-12-08",
-    "ticker": "ITA",
-    "dir": "up",
-    "severity": 8,
-    "cat": "geopolitics",
-    "id": "8fc5c7a2c728",
-    "title": "הסלמה במתיחות הימית מול איראן",
-    "title_i18n": {
-     "he": "הסלמה במתיחות הימית מול איראן",
-     "en": "Escalating Naval Tensions with Iran",
-     "ar": "تصاعد التوترات البحرية مع إيران",
-     "ru": "Эскалация морской напряженности с Ираном"
-    },
-    "change_pct": -0.4,
-    "hit": false,
-    "pnl": -4.0,
-    "bench_pnl": -0.6
-   },
-   {
-    "date": "2026-12-08",
-    "ticker": "INDA",
-    "dir": "up",
-    "severity": 4,
-    "cat": "trade",
-    "id": "970250bc7272",
-    "title": "הודו וארה\"ב מחדשות את שיחות הסחר והתקווה להסכם",
-    "title_i18n": {
-     "he": "הודו וארה\"ב מחדשות את שיחות הסחר והתקווה להסכם",
-     "en": "India and US Resume Trade Talks With Hopes for an Agreement",
-     "ar": "الهند والولايات المتحدة تستأنفان محادثات التجارة وسط آمال التوصل لاتفاق",
-     "ru": "Индия и США возобновили торговые переговоры в надежде на соглашение"
-    },
-    "change_pct": 0.69,
-    "hit": true,
-    "pnl": 6.9,
-    "bench_pnl": -0.6
-   },
-   {
-    "date": "2026-12-08",
-    "ticker": "GOLD",
-    "dir": "up",
-    "severity": 5,
-    "cat": "commodities",
-    "id": "30ec8978ab34",
-    "title": "מתקפת טרור על מכרה זהב ונחושת בפקיסטן",
-    "title_i18n": {
-     "he": "מתקפת טרור על מכרה זהב ונחושת בפקיסטן",
-     "en": "Terrorist attack on gold-copper mine in Pakistan",
-     "ar": "هجوم إرهابي على منجم ذهب ونحاس في باكستان",
-     "ru": "Террористическая атака на золото-медный рудник в Пакистане"
-    },
-    "change_pct": -1.26,
-    "hit": false,
-    "pnl": -12.6,
-    "bench_pnl": -0.6
-   },
-   {
-    "date": "2026-12-08",
-    "ticker": "GLD",
-    "dir": "up",
-    "severity": 5,
-    "cat": "commodities",
-    "id": "30ec8978ab34",
-    "title": "מתקפת טרור על מכרה זהב ונחושת בפקיסטן",
-    "title_i18n": {
-     "he": "מתקפת טרור על מכרה זהב ונחושת בפקיסטן",
-     "en": "Terrorist attack on gold-copper mine in Pakistan",
-     "ar": "هجوم إرهابي على منجم ذهب ونحاس في باكستان",
-     "ru": "Террористическая атака на золото-медный рудник в Пакистане"
-    },
-    "change_pct": -0.02,
-    "hit": true,
-    "pnl": -0.2,
-    "bench_pnl": -0.6
-   },
-   {
-    "date": "2026-12-08",
-    "ticker": "FXY",
-    "dir": "up",
-    "severity": 6,
-    "cat": "macro",
-    "id": "6816d7a6585a",
-    "title": "הבנק של יפן שוקל העלאת ריבית ל-1.5%",
-    "title_i18n": {
-     "he": "הבנק של יפן שוקל העלאת ריבית ל-1.5%",
-     "en": "Bank of Japan Plans Rate Hike to 1.5%",
-     "ar": "بنك اليابان يخطط لرفع أسعار الفائدة إلى 1.5%",
-     "ru": "Банк Японии планирует повышение ставки до 1,5%"
-    },
-    "change_pct": -0.23,
-    "hit": false,
-    "pnl": -2.3,
-    "bench_pnl": -0.6
-   },
-   {
-    "date": "2026-12-08",
-    "ticker": "FDX",
-    "dir": "down",
-    "severity": 4,
-    "cat": "cyber",
-    "id": "eae230fff27e",
-    "title": "מתקפת סייבר משביתה מסופי מטען בדרום אפריקה וחושפת נתונים בקנדה",
-    "title_i18n": {
-     "he": "מתקפת סייבר משביתה מסופי מטען בדרום אפריקה וחושפת נתונים בקנדה",
-     "en": "Cyberattacks hit Transnet terminals in South Africa and Interac in Canada",
-     "ar": "هجمات سيبرانية تعطل محطات في جنوب أفريقيا وتكشف بيانات في كندا",
-     "ru": "Кибератаки поразили терминалы Transnet в ЮАР и Interac в Канаде"
-    },
-    "change_pct": -4.96,
-    "hit": true,
-    "pnl": 49.6,
     "bench_pnl": -0.6
    }
   ]

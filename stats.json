@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-09T15:35Z",
+ "generated": "2026-12-10T05:59Z",
  "first_alert": "2026-11-02T13:37Z",
- "total_alerts": 1861,
+ "total_alerts": 1865,
  "overall": {
-  "n": 1517,
-  "hits": 765,
+  "n": 1528,
+  "hits": 771,
   "avg_edge": 0.11
  },
  "by_category": {
@@ -19,23 +19,23 @@
    "avg_edge": -0.07
   },
   "commodities": {
-   "n": 238,
-   "hits": 123,
-   "avg_edge": 0.12
+   "n": 241,
+   "hits": 126,
+   "avg_edge": 0.15
   },
   "contracts": {
-   "n": 294,
-   "hits": 154,
+   "n": 295,
+   "hits": 155,
    "avg_edge": 0.17
   },
   "cyber": {
-   "n": 104,
-   "hits": 46,
+   "n": 106,
+   "hits": 47,
    "avg_edge": 0.15
   },
   "geopolitics": {
-   "n": 243,
-   "hits": 122,
+   "n": 245,
+   "hits": 123,
    "avg_edge": 0.27
   },
   "health": {
@@ -44,7 +44,7 @@
    "avg_edge": 0.39
   },
   "macro": {
-   "n": 232,
+   "n": 233,
    "hits": 108,
    "avg_edge": -0.15
   },
@@ -54,25 +54,25 @@
    "avg_edge": -0.33
   },
   "trade": {
-   "n": 186,
+   "n": 188,
    "hits": 105,
-   "avg_edge": 0.31
+   "avg_edge": 0.29
   }
  },
  "by_severity": {
   "1-3": {
-   "n": 215,
+   "n": 216,
    "hits": 109,
    "avg_edge": -0.22
   },
   "4-5": {
-   "n": 739,
-   "hits": 374,
+   "n": 746,
+   "hits": 378,
    "avg_edge": 0.1
   },
   "6-7": {
-   "n": 439,
-   "hits": 215,
+   "n": 442,
+   "hits": 217,
    "avg_edge": 0.3
   },
   "8-10": {
@@ -84,8 +84,8 @@
  "by_ticker": {
   "USO": {
    "mentions": 204,
-   "n": 202,
-   "hits": 99,
+   "n": 203,
+   "hits": 100,
    "name": {
     "he": "קרן סל נפט",
     "en": "Oil ETF",
@@ -96,7 +96,7 @@
   },
   "XLE": {
    "mentions": 172,
-   "n": 170,
+   "n": 171,
    "hits": 105,
    "name": {
     "he": "סקטור האנרגיה",
@@ -156,27 +156,27 @@
   },
   "ITA": {
    "mentions": 328,
-   "n": 322,
-   "hits": 228,
+   "n": 326,
+   "hits": 232,
    "name": {
     "he": "ITA - קרן סל תעופה וביטחון",
     "en": "ITA - iShares U.S. Aerospace & Defense ETF",
     "ar": "ITA - صندوق قطاع الطيران والدفاع الأمريكي",
     "ru": "ITA - ETF аэрокосмической и оборонной промышленности США"
    },
-   "avg_edge": -0.24
+   "avg_edge": -0.2
   },
   "RTX": {
    "mentions": 94,
-   "n": 92,
-   "hits": 46,
+   "n": 94,
+   "hits": 48,
    "name": {
     "he": "ריית'און - יצרנית טילי סיידווינדר",
     "en": "RTX Corporation - Defense contractor",
     "ar": "آر تي إكس - مقاول دفاعي",
     "ru": "RTX - оборонный подрядчик"
    },
-   "avg_edge": 0.4
+   "avg_edge": 0.41
   },
   "ESLT.TA": {
    "mentions": 20,
@@ -215,14 +215,14 @@
    "avg_edge": -0.26
   },
   "NVDA": {
-   "mentions": 110,
-   "n": 108,
+   "mentions": 111,
+   "n": 109,
    "hits": 50,
    "name": {
-    "he": "NVDA - אנבידיה, מעבדי בינה מלאכותית",
-    "en": "NVDA - NVIDIA Corporation",
-    "ar": "NVDA - إنفيديا لرقائق الذكاء الاصطناعي",
-    "ru": "NVDA - NVIDIA, ИИ-чипы"
+    "he": "אנובידיה",
+    "en": "Nvidia",
+    "ar": "إنفيديا",
+    "ru": "Nvidia"
    },
    "avg_edge": -0.77
   },
@@ -239,40 +239,40 @@
    "avg_edge": -0.12
   },
   "KRE": {
-   "mentions": 27,
+   "mentions": 28,
    "n": 26,
    "hits": 15,
    "name": {
-    "he": "KRE - קרן סל על בנקים אזוריים",
-    "en": "KRE - Regional Banking ETF",
-    "ar": "KRE - صندوق المصارف الإقليمية",
-    "ru": "KRE - ETF региональных банков"
+    "he": "בנקים אזוריים",
+    "en": "Regional Banking ETF",
+    "ar": "صندوق البنوك الإقليمية",
+    "ru": "ETF региональных банков"
    },
    "avg_edge": 0.38
   },
   "CPER": {
    "mentions": 61,
-   "n": 60,
-   "hits": 18,
+   "n": 61,
+   "hits": 19,
    "name": {
     "he": "קרן נחושת",
     "en": "Copper ETF",
     "ar": "صندوق النحاس",
     "ru": "Медный ETF"
    },
-   "avg_edge": -0.52
+   "avg_edge": -0.48
   },
   "CRWD": {
-   "mentions": 125,
-   "n": 123,
+   "mentions": 126,
+   "n": 124,
    "hits": 58,
    "name": {
-    "he": "CrowdStrike (אבטחת סייבר)",
-    "en": "CrowdStrike (Cybersecurity)",
-    "ar": "كراود سترايك (أمن سيبراني)",
-    "ru": "CrowdStrike (кибербезопасность)"
+    "he": "קראודסטרייק",
+    "en": "CrowdStrike",
+    "ar": "كراودسترايك",
+    "ru": "CrowdStrike"
    },
-   "avg_edge": -0.01
+   "avg_edge": -0.02
   },
   "AVAV": {
    "mentions": 24,
@@ -336,7 +336,7 @@
   },
   "JETS": {
    "mentions": 27,
-   "n": 26,
+   "n": 27,
    "hits": 12,
    "name": {
     "he": "תעודת סל תעופה",
@@ -395,14 +395,14 @@
    "avg_edge": 0.14
   },
   "MRNA": {
-   "mentions": 30,
+   "mentions": 31,
    "n": 30,
    "hits": 15,
    "name": {
-    "he": "מודרנה - חברת ביוטכנולוגיה וחיסונים",
-    "en": "Moderna - Biotech and vaccine company",
-    "ar": "موديرنا - شركة التكنولوجيا الحيوية واللقاحات",
-    "ru": "Moderna - биотехнологическая и вакцинная компания"
+    "he": "מודרנה",
+    "en": "Moderna",
+    "ar": "موديرنا",
+    "ru": "Moderna"
    },
    "avg_edge": 0.76
   },
@@ -431,25 +431,25 @@
   },
   "FCX": {
    "mentions": 82,
-   "n": 81,
-   "hits": 34,
+   "n": 82,
+   "hits": 35,
    "name": {
     "he": "פריפורט – כריית נחושת",
     "en": "Freeport – copper mining",
     "ar": "فريبورت - تعدين النحاس",
     "ru": "Freeport – добыча меди"
    },
-   "avg_edge": -0.41
+   "avg_edge": -0.39
   },
   "FDX": {
-   "mentions": 49,
+   "mentions": 50,
    "n": 49,
    "hits": 31,
    "name": {
-    "he": "פדדקס - חברת שילוח ולוגיסטיקה עולמית",
-    "en": "FedEx - Global shipping and logistics",
-    "ar": "فيديكس - الشحن والخدمات اللوجستية العالمية",
-    "ru": "FedEx - глобальная логистическая компания"
+    "he": "פדדקס",
+    "en": "FedEx",
+    "ar": "فيديكس",
+    "ru": "FedEx"
    },
    "avg_edge": 0.39
   },
@@ -562,14 +562,14 @@
    "avg_edge": 1.48
   },
   "TSM": {
-   "mentions": 18,
+   "mentions": 19,
    "n": 18,
    "hits": 9,
    "name": {
-    "he": "TSMC - יצרנית השבבים הגדולה בעולם",
-    "en": "TSMC – giant chip manufacturer",
-    "ar": "TSMC - شركة تصنيع الرقاقات العملاقة",
-    "ru": "TSMC – крупнейший производитель чипов"
+    "he": "TSMC",
+    "en": "TSMC",
+    "ar": "تي إس إم سي",
+    "ru": "TSMC"
    },
    "avg_edge": -0.4
   },
@@ -802,15 +802,16 @@
    "avg_edge": -1.4
   },
   "SMH": {
-   "mentions": 76,
-   "n": 74,
+   "mentions": 77,
+   "n": 75,
    "hits": 23,
    "name": {
-    "he": "SMH - קרן סל מוליכים למחצה",
-    "en": "SMH - VanEck Semiconductor ETF",
-    "ar": "SMH - صندوق قطاع أشباه الموصلات"
+    "he": "קרן סל סמיקונדקטורס",
+    "en": "Semiconductor ETF",
+    "ar": "صندوق أشباه الموصلات",
+    "ru": "ETF полупроводников"
    },
-   "avg_edge": -0.76
+   "avg_edge": -0.77
   },
   "BA": {
    "mentions": 25,
@@ -1402,15 +1403,15 @@
   },
   "GM": {
    "mentions": 4,
-   "n": 3,
-   "hits": 2,
+   "n": 4,
+   "hits": 3,
    "name": {
     "he": "ג'נרל מוטורס - יצרנית רכב",
     "en": "General Motors - Automaker",
     "ar": "جنرال موتورز - صانعة سيارات",
     "ru": "General Motors - автопроизводитель"
    },
-   "avg_edge": 1.17
+   "avg_edge": 1.1
   },
   "NBIS": {
    "mentions": 1,
