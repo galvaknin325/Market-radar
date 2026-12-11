@@ -11751,7 +11751,18 @@
      "ar": "مؤشر إس آند بي 500",
      "ru": "Индекс S&P 500"
     },
-    "price_at_alert": 724.36
+    "price_at_alert": 724.36,
+    "entry_price": 722.22,
+    "entry_time": "2026-12-09T14:30+00:00",
+    "exit_price": 703.42,
+    "exit_date": "2026-12-10",
+    "change_pct": -2.6,
+    "bench": null,
+    "bench_change_pct": 0.0,
+    "excess_pct": -2.6,
+    "edge_pct": 2.6,
+    "hit": true,
+    "hit_raw": true
    },
    {
     "ticker": "TLT",
@@ -11770,7 +11781,18 @@
      "ar": "سندات الخزانة طويلة الأجل",
      "ru": "Долгосрочные гособлигации США"
     },
-    "price_at_alert": 80.38
+    "price_at_alert": 80.38,
+    "entry_price": 80.89,
+    "entry_time": "2026-12-09T14:30+00:00",
+    "exit_price": 81.555,
+    "exit_date": "2026-12-10",
+    "change_pct": 0.82,
+    "bench": "SPY",
+    "bench_change_pct": -2.6,
+    "excess_pct": 3.43,
+    "edge_pct": -3.43,
+    "hit": false,
+    "hit_raw": false
    },
    {
     "ticker": "KRE",
@@ -11894,7 +11916,18 @@
      "ar": "صندوق النفط المتداول",
      "ru": "ETF на нефть"
     },
-    "price_at_alert": 137.17
+    "price_at_alert": 137.17,
+    "entry_price": 137.96,
+    "entry_time": "2026-12-09T14:30+00:00",
+    "exit_price": 136.39,
+    "exit_date": "2026-12-10",
+    "change_pct": -1.14,
+    "bench": "SPY",
+    "bench_change_pct": -2.6,
+    "excess_pct": 1.47,
+    "edge_pct": 1.47,
+    "hit": true,
+    "hit_raw": false
    },
    {
     "ticker": "XLE",
@@ -11913,7 +11946,18 @@
      "ar": "قطاع الطاقة",
      "ru": "Сектор энергетики"
     },
-    "price_at_alert": 62.66
+    "price_at_alert": 62.66,
+    "entry_price": 62.51,
+    "entry_time": "2026-12-09T14:30+00:00",
+    "exit_price": 61.78,
+    "exit_date": "2026-12-10",
+    "change_pct": -1.17,
+    "bench": "SPY",
+    "bench_change_pct": -2.6,
+    "excess_pct": 1.44,
+    "edge_pct": 1.44,
+    "hit": true,
+    "hit_raw": false
    },
    {
     "ticker": "ITA",
@@ -11932,7 +11976,18 @@
      "ar": "ITA - صندوق قطاع الطيران والدفاع الأمريكي",
      "ru": "ITA - ETF аэрокосмической и оборонной промышленности США"
     },
-    "price_at_alert": 73.79
+    "price_at_alert": 73.79,
+    "entry_price": 73.535,
+    "entry_time": "2026-12-09T16:30+00:00",
+    "exit_price": 72.4,
+    "exit_date": "2026-12-10",
+    "change_pct": -1.54,
+    "bench": "SPY",
+    "bench_change_pct": -2.88,
+    "excess_pct": 1.34,
+    "edge_pct": 1.34,
+    "hit": true,
+    "hit_raw": false
    }
   ],
   "id": "ed264f041650",
@@ -11950,7 +12005,8 @@
     }
    }
   ],
-  "last_update": 1796830491
+  "last_update": 1796830491,
+  "evaluated": true
  },
  {
   "ts": 1796784123,
@@ -12009,7 +12065,18 @@
      "ar": "قطاع التكنولوجيا",
      "ru": "Сектор технологий"
     },
-    "price_at_alert": 159.55
+    "price_at_alert": 159.55,
+    "entry_price": 158.38,
+    "entry_time": "2026-12-09T14:30+00:00",
+    "exit_price": 154.25,
+    "exit_date": "2026-12-10",
+    "change_pct": -2.61,
+    "bench": "SPY",
+    "bench_change_pct": -2.6,
+    "excess_pct": -0.0,
+    "edge_pct": -0.0,
+    "hit": false,
+    "hit_raw": false
    },
    {
     "ticker": "NVDA",
@@ -12027,7 +12094,18 @@
      "ar": "NVDA - إنفيديا لرقائق الذكاء الاصطناعي",
      "ru": "NVDA - NVIDIA, ИИ-чипы"
     },
-    "price_at_alert": 132.13
+    "price_at_alert": 132.13,
+    "entry_price": 132.99,
+    "entry_time": "2026-12-09T16:30+00:00",
+    "exit_price": 125.435,
+    "exit_date": "2026-12-10",
+    "change_pct": -5.68,
+    "bench": "SPY",
+    "bench_change_pct": -2.88,
+    "excess_pct": -2.8,
+    "edge_pct": -2.8,
+    "hit": false,
+    "hit_raw": false
    },
    {
     "ticker": "SMH",
@@ -12044,7 +12122,18 @@
      "en": "SMH - VanEck Semiconductor ETF",
      "ar": "SMH - صندوق قطاع أشباه الموصلات"
     },
-    "price_at_alert": 431.02
+    "price_at_alert": 431.02,
+    "entry_price": 431.2426,
+    "entry_time": "2026-12-09T16:30+00:00",
+    "exit_price": 413.45,
+    "exit_date": "2026-12-10",
+    "change_pct": -4.13,
+    "bench": "SPY",
+    "bench_change_pct": -2.88,
+    "excess_pct": -1.24,
+    "edge_pct": -1.24,
+    "hit": false,
+    "hit_raw": false
    }
   ],
   "id": "54e5c1fd5299",
@@ -12062,7 +12151,8 @@
     }
    }
   ],
-  "last_update": 1796830491
+  "last_update": 1796830491,
+  "evaluated": true
  },
  {
   "ts": 1796784123,
@@ -12137,7 +12227,18 @@
      "ar": "كراود سترايك (أمن سيبراني)",
      "ru": "CrowdStrike (кибербезопасность)"
     },
-    "price_at_alert": 257.23
+    "price_at_alert": 257.23,
+    "entry_price": 247.875,
+    "entry_time": "2026-12-09T14:30+00:00",
+    "exit_price": 234.66,
+    "exit_date": "2026-12-10",
+    "change_pct": -5.33,
+    "bench": "SPY",
+    "bench_change_pct": -2.6,
+    "excess_pct": -2.73,
+    "edge_pct": -2.73,
+    "hit": false,
+    "hit_raw": false
    },
    {
     "ticker": "DAL",
@@ -12155,7 +12256,18 @@
      "ar": "DAL - خطوط دلتا الجوية",
      "ru": "DAL - Delta Air Lines, авиакомпания"
     },
-    "price_at_alert": 81.5
+    "price_at_alert": 81.5,
+    "entry_price": 80.68,
+    "entry_time": "2026-12-09T16:30+00:00",
+    "exit_price": 80.18,
+    "exit_date": "2026-12-10",
+    "change_pct": -0.62,
+    "bench": "SPY",
+    "bench_change_pct": -2.88,
+    "excess_pct": 2.26,
+    "edge_pct": -2.26,
+    "hit": false,
+    "hit_raw": true
    }
   ],
   "id": "41cce71e29ee",
@@ -12172,7 +12284,8 @@
     }
    }
   ],
-  "last_update": 1796830491
+  "last_update": 1796830491,
+  "evaluated": true
  },
  {
   "ts": 1796830491,
@@ -12239,10 +12352,22 @@
      "en": "EWC - iShares MSCI Canada ETF",
      "ar": "EWC - صندوق الاستثمار المتداول للأسهم الكندية"
     },
-    "price_at_alert": 58.95
+    "price_at_alert": 58.95,
+    "entry_price": 58.82,
+    "entry_time": "2026-12-09T16:30+00:00",
+    "exit_price": 57.085,
+    "exit_date": "2026-12-10",
+    "change_pct": -2.95,
+    "bench": "SPY",
+    "bench_change_pct": -2.88,
+    "excess_pct": -0.07,
+    "edge_pct": 0.07,
+    "hit": true,
+    "hit_raw": true
    }
   ],
-  "id": "63f66581baa6"
+  "id": "63f66581baa6",
+  "evaluated": true
  },
  {
   "ts": 1796830491,
@@ -12295,10 +12420,22 @@
      "ar": "UBER - أوبر لخدمات النقل",
      "ru": "UBER - Uber Technologies, сервис поездок"
     },
-    "price_at_alert": 62.175
+    "price_at_alert": 62.175,
+    "entry_price": 61.675,
+    "entry_time": "2026-12-09T16:30+00:00",
+    "exit_price": 60.54,
+    "exit_date": "2026-12-10",
+    "change_pct": -1.84,
+    "bench": "SPY",
+    "bench_change_pct": -2.88,
+    "excess_pct": 1.04,
+    "edge_pct": 1.04,
+    "hit": true,
+    "hit_raw": false
    }
   ],
-  "id": "bb9f62252db5"
+  "id": "bb9f62252db5",
+  "evaluated": true
  },
  {
   "ts": 1796830491,
@@ -12351,10 +12488,22 @@
      "ar": "ITA - صندوق قطاع الطيران والدفاع الأمريكي",
      "ru": "ITA - ETF аэрокосмической и оборонной промышленности США"
     },
-    "price_at_alert": 73.79
+    "price_at_alert": 73.79,
+    "entry_price": 73.535,
+    "entry_time": "2026-12-09T16:30+00:00",
+    "exit_price": 72.4,
+    "exit_date": "2026-12-10",
+    "change_pct": -1.54,
+    "bench": "SPY",
+    "bench_change_pct": -2.88,
+    "excess_pct": 1.34,
+    "edge_pct": 1.34,
+    "hit": true,
+    "hit_raw": false
    }
   ],
-  "id": "957a85f8aaed"
+  "id": "957a85f8aaed",
+  "evaluated": true
  },
  {
   "ts": 1796882341,
@@ -12638,30 +12787,6 @@
   "sources": [
    {
     "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSzF3TUdtTElTSURVZWxHNWN6SjlnQXJMUGpwZklGRVRua2NXVkFLU2JoNjZ5d0ROa1o0eHc2eTBiYm1XN0N4QWhmWDJwV19MNXU3Mkg5UW9SWlhPaG8wX0pnRUROM3dUNVZ1V2ZabVozRjItTVNGVmpjZS05WXV4TjBDUXY0XzBaaTVKVDhrSzVJTW9BU1kyeGQ1MmRUU05DQ1pNN01JRTQwdDRXMVl0bDBqWlhVampITGFYNkNUY3ZWRmcyTXRoajhHNzN0VjN5U2VRQ0lQVk1XWFo5b0FwaUYyajlDU013UVlZQjVFZ1l0Tk5m?oc=5"
-   },
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcFA3Y0QxNEgwcHg0NUlhb3FIWjVUYkFkMndLb3F4UER5VEhYc0ltdTFoaVpIenh1Skdpa1owNTFPZ0NpaW1zV05Mb29KWUlZeV85S1FRLXRTQTd6bGFVSl96d3g0ZUZDVnp5bktaSkZ3WjY0ZF9tOTdnbHE1WnRTWTF5YzJBRmhFTlYwSU0yZW5xb0MtbzNGNlV4X25tUDN1RGw3T3FQRFJhRHBXMUUteEVaTDdoV2VZN0kzeHVOWDZmanNGaGE2dGdqdVc2UEEybVI5TjhDQzNJd0s0MmxhcTFIbi1INUE?oc=5"
-   },
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcWttZldfbVowZ3o2YU9FYzdqbGdCRkZjclJVbjdvMXU1cTUwM2JyT0RzX2VIRENQYXZFNGpteEU3aHh5TWloSFNYcHBpNXFoVlJzeDZhdmVNdmRYclpOazNnX2dPTzhrdGpNcVpMamc2NGU3WVF5dmVLQ3g3Ti1kUmdzdExlcjNLYUxoV0hoNkRLSzUwWFBxWEFoSU9tcHVpd1dZSEE4TWZPeWNzaGJBbUtkQTBiX1c4VnZ6ZmJldnE4aWtoNVFMZlFOOHFHWmhE?oc=5"
-   },
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZWZ5ODV2RkIxZDRVcU1laE9nMVNnbEs1a1RldzNJUGJvOERDM3lnT3dxSHZONkwyM0ViQlZDbTM1UjE4dnNrTDlTRGw4ZW40TXZ2YVdjOTNvQ1AzVGUtRVI1Y2psNDZ2OFJiZVlIR2NMa0JlQ213RWxTU3FpVWVnMEdUYl95dUtQS09yWnpab3ZOV0tLZkJtYUdn?oc=5"
-   },
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ0FvZHpTV0k4MkhEalpzN21wZWlENHE3anpGeHcwNDNpSTZWeUR3V2dhZVFaZHRkQ19mQXIxN1ZKZTdHWnAtdUF6VnhNWW0yWk00SUQ4b3V5TUt3WG9EcXZSTkUxdlp2WXg1V2xSYXZ1aU5iRWd1bW5xTURINFZxdzJKWU4zUTFEcl9Ea2VaSWNRYlpFaS16Z0FnaFVVZm43MmhhTDFobGtiZjJRUW1FS2hOa29ZdmdnYjFrMm1pLWhQVHNNWUlvX3JHOWxnZDdlVTVNUDJfMU1UWG9DY1E?oc=5"
-   },
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vdDNpdjRZbGR0SFZ3WTdfT2VvSnBFQ3NqUklZblc3TEJwSGtOMlRJZDRTbHNEellOZm1IMFc1bGZHTkFmRXFjbjZfSWdsUEhyN211QW5fbzQ?oc=5"
-   },
-   {
-    "name": "Google News: central banks",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON3A1SmdIY2E1RGlMVUY3ckxVZXRveXZxLWI1MllKWlREMnBqaVpwMTNmS085NTN2RnFkdDFVa0RlN0NYM3pKWmNaQ192OUJ2ZGdyNXhwdjJtVkJCZ2J1bktMSGNOWHNqR2Q2N1c1bGxsS3d6Sk8yajZVTHgtbFZTNDI3aElsRVZCcmhpcWxvSTZ4ZU11SXhTQ0JSSE5TQ1hqUU9qUjlJbnlVMTRRYktjWnRpeU9JSEQzXzdaQjhNN1NJUQ?oc=5"
    },
    {
@@ -12744,7 +12869,22 @@
     "price_at_alert": 26.755
    }
   ],
-  "id": "90870369a117"
+  "id": "90870369a117",
+  "updates": [
+   {
+    "ts": 1796989495,
+    "time": "2026-12-11T11:44Z",
+    "severity": 8,
+    "summary": "דוח מדד המחירים לצרכן (CPI) הראו חודש נוסף של עליית אינפלציה, מה שגרם לגל מכירות חד בוול סטריט ולחששות מהמשך העלאות ריבית.",
+    "i18n": {
+     "he": "דוח מדד המחירים לצרכן (CPI) הראו חודש נוסף של עליית אינפלציה, מה שגרם לגל מכירות חד בוול סטריט ולחששות מהמשך העלאות ריבית.",
+     "en": "Fresh CPI reports showed another month of rising inflation, triggering a sharp Wall Street selloff and reviving fears of Federal Reserve rate hikes.",
+     "ar": "أظهرت تقارير مؤشر أسعار المستهلكين شهراً آخر من ارتفاع التضخم، مما أثار موجة بيع حادة في وول ستريت ومخاوف بشأن أسعار الفائدة.",
+     "ru": "Свежие данные по ИПЦ показали очередной рост инфляции, вызвав резкую распродажу на Уолл-стрит и опасения повышения ставок ФРС."
+    }
+   }
+  ],
+  "last_update": 1796989495
  },
  {
   "ts": 1796941417,
@@ -12831,9 +12971,43 @@
      "ru": "Elbit Systems - израильская оборонная компания"
     },
     "price_at_alert": 249920.0
+   },
+   {
+    "ticker": "ESLT",
+    "direction": "up",
+    "t0": 1796989495,
+    "reason": "מדיניות ממשלתית חדשה ועסקאות ביטחוניות פוטנציאליות.",
+    "reason_i18n": {
+     "he": "מדיניות ממשלתית חדשה ועסקאות ביטחוניות פוטנציאליות.",
+     "en": "New government policies and potential defense deals.",
+     "ar": "سياسات الحكومة الجديدة والصفقات الدفاعية المحتملة.",
+     "ru": "Новая политика правительства и потенциальные оборонные сделки."
+    },
+    "name_i18n": {
+     "he": "אלביט מערכות – חברת ביטחונית",
+     "en": "Elbit Systems – defense company",
+     "ar": "إلبيط سيستمز – شركة دفاعية",
+     "ru": "Elbit Systems – оборонная компания"
+    },
+    "price_at_alert": 762.2
    }
   ],
-  "id": "44a84dc32dd0"
+  "id": "44a84dc32dd0",
+  "updates": [
+   {
+    "ts": 1796989495,
+    "time": "2026-12-11T11:44Z",
+    "severity": 4,
+    "summary": "הנשיא ארה\"ב הזמין את ראש ממשלת ישראל החדש גדי איזנקוט לביקור בבית הלבן לאחר הדחת בנימין נתניהו, בזמן שנתניהו נשבע להמשיך להיאחז בשלטון.",
+    "i18n": {
+     "he": "הנשיא ארה\"ב הזמין את ראש ממשלת ישראל החדש גדי איזנקוט לביקור בבית הלבן לאחר הדחת בנימין נתניהו, בזמן שנתניהו נשבע להמשיך להיאחז בשלטון.",
+     "en": "The US president invited new Israeli PM Gadi Eisenkot to the White House as the new government takes office after ousting Benjamin Netanyahu, while Netanyahu vows to fight on.",
+     "ar": "دعا الرئيس الأمريكي رئيس وزراء إسرائيل الجديد جادي آيزنكوت لزيارة البيت الأبيض بعد الإطاحة ببنيامين نتنياهو، بينما تعهد نتنياهو بمواصلة القتال.",
+     "ru": "Президент США пригласил нового премьер-министра Израиля Гади Айзенкоута в Белый дом после отстранения Биньямина Нетаньяху, в то время как Нетаньяху пообещал бороться дальше."
+    }
+   }
+  ],
+  "last_update": 1796989495
  },
  {
   "ts": 1796941417,
@@ -12865,10 +13039,6 @@
   "severity": 5,
   "confidence": "high",
   "sources": [
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTzZkUE54MUQwbTM0ZUp5ZlpWRVlqbUdyaV9MZGVMQURjR19zZFV0eVpFRzlvZjFaTi0yZVM1eDZVYXRpb2pONU5BYWZXNTNuVVVwbFlhc3hlRjNWZm1ZUUdsR1RZZ0VNNXlnVVlYano5cGZOWDZSMmp6SWdvVkhwenc1X18yZXhUMHN4QXhESmYwemw0MHR2ODV5ZzNZYzBRRkxJeDVtWEpqQQ?oc=5"
-   },
    {
     "name": "Google News: health & cyber",
     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSlhvREFpNFhTdU5DMjVLRjVLNXVteEE5NmpsOE1fYlljVGVqYkNwemQ2eGJNUzY4VDdQZ2VZdzVUNkVGUndRbUdxY1N3NDZkWFhpZFlwZFI1ZlFfak1nTy1UbjJ0UmNadEp5SkJud2ZiZW5JcFZ0LWlhT1ZNTHBHN1d3MkpUa05RT1BFdnFSQ0l4VzV1b2lRRjg5SzU2QmNUX0dUOEJhMWFscXA3UWZoQW8wZGNGMV9kWkd3YWtEemQ1N05lMnVDQ2VwTFZqeWxGUkRUc3RERlQ3VTNqbkRadlJVR3RkZFkxWjQxRUZiSXZFeFlsZ0JnNkZDWmYxVEVPZmZr?oc=5"
@@ -12913,9 +13083,42 @@
      "ru": "CrowdStrike - компания кибербезопасности"
     },
     "price_at_alert": 234.57
+   },
+   {
+    "ticker": "XLK",
+    "direction": "down",
+    "t0": 1796989495,
+    "reason": "חששות מפני פגיעויות אבטחה ורגולציה מחמירה בעקבות מתקפות רשת.",
+    "reason_i18n": {
+     "he": "חששות מפני פגיעויות אבטחה ורגולציה מחמירה בעקבות מתקפות רשת.",
+     "en": "Fears over security vulnerabilities and stricter regulation from cyber breaches.",
+     "ar": "مخاوف بشأن الثغرات الأمنية وتشديد اللوائح التنظيمية.",
+     "ru": "Опасения уязвимостей безопасности и жесткого регулирования из-за атак."
+    },
+    "name_i18n": {
+     "he": "קרן סל למגזר הטכנולוגיה",
+     "en": "Technology Sector ETF",
+     "ar": "صندوق قطاع التكنولوجيا",
+     "ru": "ETF технологического сектора"
+    },
+    "price_at_alert": 154.2
    }
   ],
-  "id": "30c10785ef3e"
+  "id": "30c10785ef3e",
+  "updates": [
+   {
+    "ts": 1796989495,
+    "time": "2026-12-11T11:44Z",
+    "severity": 5,
+    "summary": "גל של מתקפות סייבר חמורות פגע במוסדות פיננסיים גדולים, מערכות פנסיה ורשויות הגירה באוסטרליה, ארה\"ב וקנדה, וגרם לשיבושים מתמשכים.",
+    "i18n": {
+     "he": "גל של מתקפות סייבר חמורות פגע במוסדות פיננסיים גדולים, מערכות פנסיה ורשויות הגירה באוסטרליה, ארה\"ב וקנדה, וגרם לשיבושים מתמשכים.",
+     "en": "A wave of serious cyberattacks has targeted major financial retirement giants, immigration databases, and advisors in the US, Canada, and Australia.",
+     "ar": "ضربت موجة من الهجمات السيبرانية الخطيرة مؤسسات مالية كبرى وأنظمة تقاعد وقواعد بيانات الهجرة في أمريكا وكندا وأستراليا."
+    }
+   }
+  ],
+  "last_update": 1796989495
  },
  {
   "ts": 1796941417,
@@ -13032,5 +13235,507 @@
    }
   ],
   "id": "1126043ac8b0"
+ },
+ {
+  "ts": 1796989495,
+  "time": "2026-12-11T11:44Z",
+  "title": "הסוכנות הבינלאומית לאנרגיה מורידה את תחזית אספקת הנפט העולמית",
+  "summary": "הסוכנות הבינלאומית לאנרגיה (IEA) חתכה את תחזית אספקת הנפט העולמית לשנת 2027 ב-1.3 מיליון חביות ביום, למרות עלייה בביקוש.",
+  "kid": "יש פחות נפט בשוק ממה שחשבו, למרות שאנשים עדיין רוצים לקנות אותו. זה יכול להעלות את מחיר הנפט ולעזור לחברות האנרגיה.",
+  "i18n": {
+   "title": {
+    "he": "הסוכנות הבינלאומית לאנרגיה מורידה את תחזית אספקת הנפט העולמית",
+    "en": "IEA Cuts Global Oil Supply Forecast",
+    "ar": "وكالة الطاقة الدولية تخفض توقعات إمدادات النفط العالمية",
+    "ru": "МЭА снижает прогноз мировых поставок нефти"
+   },
+   "summary": {
+    "he": "הסוכנות הבינלאומית לאנרגיה (IEA) חתכה את תחזית אספקת הנפט העולמית לשנת 2027 ב-1.3 מיליון חביות ביום, למרות עלייה בביקוש.",
+    "en": "The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day despite a hike in demand, as total supply drops globally.",
+    "ar": "خفضت وكالة الطاقة الدولية توقعات إمدادات النفط العالمية لعام 2027 بمقدار 1.3 مليون برميل يومياً على الرغم من ارتفاع الطلب.",
+    "ru": "МЭА снизило прогноз глобальных поставок нефти на 2027 год на 1,3 млн баррелей в сутки несмотря на рост спроса."
+   },
+   "kid": {
+    "he": "יש פחות נפט בשוק ממה שחשבו, למרות שאנשים עדיין רוצים לקנות אותו. זה יכול להעלות את מחיר הנפט ולעזור לחברות האנרגיה.",
+    "en": "There is less oil available globally than expected, even though demand is rising. This can push oil prices higher and help energy stocks.",
+    "ar": "هناك نفط أقل في السوق مما كان متوقعاً رغم زيادة الطلب. هذا قد يرفع أسعار النفط ويساعد شركات الطاقة.",
+    "ru": "На рынке меньше нефти, чем ожидалось, несмотря на рост спроса. Это может поднять цены на нефть и помочь энергетическим компаниям."
+   }
+  },
+  "category": "commodities",
+  "severity": 6,
+  "confidence": "high",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "XLE",
+    "direction": "up",
+    "t0": 1796989495,
+    "reason": "הירידה בצפי אספקת הנפט תומכת במחירי האנרגיה וברווחי החברות.",
+    "reason_i18n": {
+     "he": "הירידה בצפי אספקת הנפט תומכת במחירי האנרגיה וברווחי החברות.",
+     "en": "Lower supply forecasts support energy prices and company earnings.",
+     "ar": "توقعات انخفاض الإمدادات تدعم أسعار الطاقة وأرباح الشركات.",
+     "ru": "Снижение прогнозов поставок поддерживает цены на энергоносители и доходы компаний."
+    },
+    "name_i18n": {
+     "he": "קרן סל למגזר האנרגיה",
+     "en": "Energy Sector ETF",
+     "ar": "صندوق قطاع الطاقة",
+     "ru": "ETF энергетического сектора"
+    },
+    "price_at_alert": 61.79
+   },
+   {
+    "ticker": "USO",
+    "direction": "up",
+    "t0": 1796989495,
+    "reason": "גירעון באספקה מול ביקוש גבוה מעלה את ערך הנפט.",
+    "reason_i18n": {
+     "he": "גירעון באספקה מול ביקוש גבוה מעלה את ערך הנפט.",
+     "en": "Supply deficit versus high demand drives up crude value.",
+     "ar": "عجز الإمدادات مقابل الطلب المرتفع يدفع قيمة الخام للارتفاع.",
+     "ru": "Дефицит поставок при высоком спросе повышает стоимость нефти."
+    },
+    "name_i18n": {
+     "he": "קרן סל על מחירי הנפט הגולמי",
+     "en": "United States Oil Fund",
+     "ar": "صندوق النفط الأمريكي",
+     "ru": "Нефтяной фонд США"
+    },
+    "price_at_alert": 136.33
+   }
+  ],
+  "id": "d1d55f8c5eed"
+ },
+ {
+  "ts": 1796989495,
+  "time": "2026-12-11T11:44Z",
+  "title": "מנכ\"ל אנבידיה מעורר זעם בקונגרס לאחר הודאה בהברחת שבבים",
+  "summary": "עדותו של מנכ\"ל אנבידיה ג'נסן הואנג בפני מחוקקים אמריקאים עוררה כעס, ימים ספורים לאחר שהודה כי שבבי הבינה המלאכותית של החברה הוברחו לסין.",
+  "kid": "חברת השבבים אנבידיה נמצאת תחת לחץ פוליטי בארה\"ב בגלל דיווחים על הברחת רכיבי מחשב מתקדמים לסין. זה עלול לגרום לתנודתיות במניות הטכנולוגיה.",
+  "i18n": {
+   "title": {
+    "he": "מנכ\"ל אנבידיה מעורר זעם בקונגרס לאחר הודאה בהברחת שבבים",
+    "en": "Nvidia CEO Huang Angers US Lawmakers After Chip Smuggling Admission",
+    "ar": "رئيس نيفيديا يثير غضب المشرعين الأمريكيين بعد الاعتراف بتهريب الرقائق",
+    "ru": "Глава Nvidia вызвал гнев конгрессменов после признания в контрабанде чипов"
+   },
+   "summary": {
+    "he": "עדותו של מנכ\"ל אנבידיה ג'נסן הואנג בפני מחוקקים אמריקאים עוררה כעס, ימים ספורים לאחר שהודה כי שבבי הבינה המלאכותית של החברה הוברחו לסין.",
+    "en": "Huang's testimony to US lawmakers angered officials just days after he admitted that the firm's AI chips were smuggled into China, fueling national security concerns.",
+    "ar": "أثار شهادة رئيس نيفيديا أمام المشرعين الأمريكيين غضباً، بعد أيام من اعترافه بتهريب رقائق الذكاء الاصطناعي للشركة إلى الصين."
+   },
+   "kid": {
+    "he": "חברת השבבים אנבידיה נמצאת תחת לחץ פוליטי בארה\"ב בגלל דיווחים על הברחת רכיבי מחשב מתקדמים לסין. זה עלול לגרום לתנודתיות במניות הטכנולוגיה.",
+    "en": "Chipmaker Nvidia faces political scrutiny in the US over smuggled AI components to China. This could cause volatility in tech stocks.",
+    "ar": "تواجه شركة نيفيديا تدقيقاً سياسياً في أمريكا بسبب تهريب مكونات الذكاء الاصطناعي للصين، مما قد يسبب تقلبات في أسهم التكنولوجيا.",
+    "ru": "Производитель чипов Nvidia сталкивается с политическим давлением в США из-за контрабанды ИИ-компонентов в Китай, что может вызвать волатильность в техсекторе."
+   }
+  },
+  "category": "policy",
+  "severity": 6,
+  "confidence": "high",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "NVDA",
+    "direction": "down",
+    "t0": 1796989495,
+    "reason": "חשש מהחמרת רגולציה אמריקאית על ייצוא שבבים לסין.",
+    "reason_i18n": {
+     "he": "חשש מהחמרת רגולציה אמריקאית על ייצוא שבבים לסין.",
+     "en": "Concerns over tighter US regulation on chip exports to China.",
+     "ar": "مخاوف من تشديد اللوائح الأمريكية على تصدير الرقائق للصين.",
+     "ru": "Опасения ужесточения регулирования США экспорта чипов в Китай."
+    },
+    "name_i18n": {
+     "he": "אנבידיה – יצרנית שבבי בינה מלאכותית",
+     "en": "Nvidia – AI chip maker",
+     "ar": "نيفيديا – صانعة رقائق الذكاء الاصطناعي",
+     "ru": "Nvidia – производитель ИИ-чипов"
+    },
+    "price_at_alert": 125.57
+   },
+   {
+    "ticker": "SMH",
+    "direction": "down",
+    "t0": 1796989495,
+    "reason": "בדיקות רגולטוריות ומתיחות גיאו-טכנולוגית פוגעות בסקטור.",
+    "reason_i18n": {
+     "he": "בדיקות רגולטוריות ומתיחות גיאו-טכנולוגית פוגעות בסקטור.",
+     "en": "Regulatory scrutiny and tech tensions weigh on the sector.",
+     "ar": "التدقيق التنظيمي والتوترات التكنولوجية تضغط على القطاع.",
+     "ru": "Регулирование и технологическая напряженность давят на сектор."
+    },
+    "name_i18n": {
+     "he": "קרן סל למניות חברות השבבים",
+     "en": "Semiconductor Sector ETF",
+     "ar": "صندوق قطاع أشباه الموصلات",
+     "ru": "ETF полупроводникового сектора"
+    },
+    "price_at_alert": 413.49
+   }
+  ],
+  "id": "13b17791b970"
+ },
+ {
+  "ts": 1796989495,
+  "time": "2026-12-11T11:44Z",
+  "title": "תקיפות רוסיות קטלניות באוקראינה ופגיעה במפעל שבבים",
+  "summary": "מתקפת טילים רוסית כבדה כללה עשרות טילים והכתה באזורים באוקראינה, כולל פגיעה במפעל שבבים שסיפק רכיבים ליצרני טילי איסקנדר וקינז'אל.",
+  "kid": "המלחמה באוקראינה מחמירה עם מתקפות טילים קשות שפגעו גם بمפעל רכיבים אלקטרוניים. זה מעלה את המתיחות הגיאו-פוליטית ומדגיש את הצורך בטכנולוגיות הגנה.",
+  "i18n": {
+   "title": {
+    "he": "תקיפות רוסיות קטלניות באוקראינה ופגיעה במפעל שבבים",
+    "en": "Deadly Russian Strikes in Ukraine Target Kyiv and Semiconductor Plant",
+    "ar": "ضربات روسية مميتة في أوكرانيا تستهدف كييف ومصنع أشباه موصلات",
+    "ru": "Смертельные российские удары по Украине нацелены на Киев и завод чипов"
+   },
+   "summary": {
+    "he": "מתקפת טילים רוסית כבדה כללה עשרות טילים והכתה באזורים באוקראינה, כולל פגיעה במפעל שבבים שסיפק רכיבים ליצרני טילי איסקנדר וקינז'אל.",
+    "en": "A heavy Russian missile barrage hit Ukraine's Kyiv region, targeting infrastructure and a semiconductor plant supplying missile makers.",
+    "ar": "ضربة صاروخية روسية كثيفة استهدفت منطقة كييف ومصنع أشباه موصلات يزود صناع الصواريخ بالمكونات.",
+    "ru": "Мощный российский ракетный удар поразил Киевскую область Украины, задев завод полупроводников, снабжавший производителей ракет."
+   },
+   "kid": {
+    "he": "המלחמה באוקראינה מחמירה עם מתקפות טילים קשות שפגעו גם بمפעל רכיבים אלקטרוניים. זה מעלה את המתיחות הגיאו-פוליטית ומדגיש את הצורך בטכנולוגיות הגנה.",
+    "en": "The war in Ukraine escalates with heavy missile strikes hitting infrastructure and a chip plant. This increases geopolitical tensions and boosts defense focus.",
+    "ar": "تشتد الحرب في أوكرانيا بضربات صاروخية ثقيلة تصيب البنية التحتية ومصنع رقائق، مما يزيد التوترات الجيوسياسية."
+   }
+  },
+  "category": "geopolitics",
+  "severity": 6,
+  "confidence": "high",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1796989495,
+    "reason": "הסלמה בלחימה באוקראינה תומכת בהמשך הביקוש למערכות הגנה.",
+    "reason_i18n": {
+     "he": "הסלמה בלחימה באוקראינה תומכת בהמשך הביקוש למערכות הגנה.",
+     "en": "Escalation in Ukraine conflict supports ongoing defense system demand.",
+     "ar": "التصعيد في أوكرانيا يدعم استمرار الطلب على أنظمة الدفاع.",
+     "ru": "Эскалация конфликта в Украине поддерживает спрос на системы обороны."
+    },
+    "name_i18n": {
+     "he": "קרן סל לביטחון ותעופה בארה\"ב",
+     "en": "US Aerospace & Defense ETF",
+     "ar": "صندوق الطيران والدفاع الأمريكي",
+     "ru": "Американский оборонный ETF"
+    },
+    "price_at_alert": 72.42
+   },
+   {
+    "ticker": "LMT",
+    "direction": "up",
+    "t0": 1796989495,
+    "reason": "דגש מחודש על חימוש ומערכות הגנה נגד טילים עקב ההסלמה.",
+    "reason_i18n": {
+     "he": "דגש מחודש על חימוש ומערכות הגנה נגד טילים עקב ההסלמה.",
+     "en": "Renewed focus on armaments and missile defense systems amid escalation.",
+     "ar": "تركيز متجدد على التسلح وأنظمة الدفاع الصاروخي وسط التصعيد.",
+     "ru": "Возобновление внимания к вооружениям и ПВО на фоне эскалации."
+    },
+    "name_i18n": {
+     "he": "לוקהיד מרטין – חברת ביטחונית",
+     "en": "Lockheed Martin – defense firm",
+     "ar": "لوكهيد مارتن – شركة دفاعية",
+     "ru": "Lockheed Martin – оборонная компания"
+    },
+    "price_at_alert": 618.35
+   }
+  ],
+  "id": "c9b41cdc34e0"
+ },
+ {
+  "ts": 1796989495,
+  "time": "2026-12-11T11:44Z",
+  "title": "בריטניה מתכננת להטיל מכסים גבוהים על רכבים חשמליים מסין",
+  "summary": "שרי הממשלה בבריטניה מכינים מכסים גבוהים יותר על רכבים חשמליים מסין כדי ליישר קו עם תוכנית 'תוצרת אירופה' של האיחוד האירופי.",
+  "kid": "בריטניה רוצה להטיל מסים גבוהים על מכוניות חשמליות המגיעות מסין כדי להגן על התעשייה המקומית. זה עשוי להשפיע על חברות רכב בינלאומיות ועל מדדי המניות.",
+  "i18n": {
+   "title": {
+    "he": "בריטניה מתכננת להטיל מכסים גבוהים על רכבים חשמליים מסין",
+    "en": "UK Prepares Higher Tariffs on Chinese EVs",
+    "ar": "بريطانيا تستعد لفرض رسوم جمركية أعلى على السيارات الكهربائية الصينية",
+    "ru": "Великобритания готовится ввести более высокие пошлины на китайские электромобили"
+   },
+   "summary": {
+    "he": "שרי הממשלה בבריטניה מכינים מכסים גבוהים יותר על רכבים חשמליים מסין כדי ליישר קו עם תוכנית 'תוצרת אירופה' של האיחוד האירופי.",
+    "en": "UK ministers prepare higher tariffs on Chinese EVs to join the EU's 'Made in Europe' scheme, increasing trade protectionism.",
+    "ar": "يعد وزراء بريطانيا رسوماً جمركية أعلى على السيارات الكهربائية الصينية للانضمام لخطة الاتحاد الأوروبي.",
+    "ru": "Министры Великобритании готовят более высокие пошлины на китайские электромобили, чтобы присоединиться к плану ЕС."
+   },
+   "kid": {
+    "he": "בריטניה רוצה להטיל מסים גבוהים על מכוניות חשמליות המגיעות מסין כדי להגן על התעשייה המקומית. זה עשוי להשפיע על חברות רכב בינלאומיות ועל מדדי המניות.",
+    "en": "The UK plans to tax Chinese electric cars more heavily to protect local makers. This affects global automakers and trade flows.",
+    "ar": "تخطط بريطانيا لفرض ضرائب أعلى على السيارات الكهربائية الصينية لحماية الصناعة المحلية.",
+    "ru": "Великобритания планирует ввести более высокие налоги на китайские электромобили для защиты местных производителей."
+   }
+  },
+  "category": "trade",
+  "severity": 5,
+  "confidence": "medium",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "FXI",
+    "direction": "down",
+    "t0": 1796989495,
+    "reason": "מכסים חדשים עלולים לפגוע ביצוא הרכב הסיני לאירופה ולבריטניה.",
+    "reason_i18n": {
+     "he": "מכסים חדשים עלולים לפגוע ביצוא הרכב הסיני לאירופה ולבריטניה.",
+     "en": "New tariffs threaten Chinese auto exports to Europe and the UK.",
+     "ar": "الرسوم الجديدة تهدد صادرات السيارات الصينية إلى أوروبا وبريطانيا.",
+     "ru": "Новые пошлины угрожают экспорту китайских авто в Европу и Великобританию."
+    },
+    "name_i18n": {
+     "he": "קרן סל למניות ענק סיניות",
+     "en": "iShares China Large-Cap ETF",
+     "ar": "صندوق الأسهم الصينية الكبرى",
+     "ru": "ETF крупных китайских компаний"
+    },
+    "price_at_alert": 30.9
+   },
+   {
+    "ticker": "EWG",
+    "direction": "up",
+    "t0": 1796989495,
+    "reason": "הגנה מפני תחרות זולה של רכבים סיניים מסייעת ליצרניות הרכב האירופאיות.",
+    "reason_i18n": {
+     "he": "הגנה מפני תחרות זולה של רכבים סיניים מסייעת ליצרניות הרכב האירופאיות.",
+     "en": "Protection from cheap Chinese EV competition aids European automakers.",
+     "ar": "الحماية من منافسة السيارات الصينية الرخيصة تساعد صانعي السيارات الأوروبيين.",
+     "ru": "Защита от дешевой конкуренции китайских электрокаров помогает автопроизводителям ЕС."
+    },
+    "name_i18n": {
+     "he": "קרן סל למניות גרמניה",
+     "en": "Germany ETF",
+     "ar": "صندوق الأسهم الألمانية",
+     "ru": "ETF Германии"
+    },
+    "price_at_alert": 39.57
+   }
+  ],
+  "id": "5db23936c77f"
+ },
+ {
+  "ts": 1796989495,
+  "time": "2026-12-11T11:44Z",
+  "title": "איראן מטילה איסור ממושך על כניסת סניות לבקר בנמלי ישראל",
+  "summary": "איראן הודיעה על איסור בן 24 חודשים במצרי הורמוז על ספינות המבקרות בנמלים בישראל, מה שמגביר את המתיחות הימית באזור.",
+  "kid": "איראן מקשיחה את הכללים למעבר ספינות הקשורות לישראל בנתיב הסחר החשוב במצרי הורמוז. זה עלול לייקר את עלויות ההובלה הימית והאנרגיה.",
+  "i18n": {
+   "title": {
+    "he": "איראן מטילה איסור ממושך על כניסת סניות לבקר בנמלי ישראל",
+    "en": "Iran Imposes Extended Ban on Ships Visiting Israeli Ports",
+    "ar": "إيران تفرض حظراً طويل الأجل على السفن التي تزور الموانئ الإسرائيلية",
+    "ru": "Иран вводит длительный запрет на посещение израильских портов судами"
+   },
+   "summary": {
+    "he": "איראן הודיעה על איסור בן 24 חודשים במצרי הורמוז על ספינות המבקרות בנמלים בישראל, מה שמגביר את המתיחות הימית באזור.",
+    "en": "Iran announced a 24-month ban through the Strait of Hormuz for ships visiting Israeli ports, intensifying regional maritime friction.",
+    "ar": "أعلنت إيران عن حظر لمدة 24 شهراً في مضيق هرمز على السفن التي تزور الموانئ الإسرائيلية.",
+    "ru": "Иран объявил о 24-месячном запрете в Ормузском проливе для судов, заходящих в израильские порты."
+   },
+   "kid": {
+    "he": "איראן מקשיחה את הכללים למעבר ספינות הקשורות לישראל בנתיב הסחר החשוב במצרי הורמוז. זה עלול לייקר את עלויות ההובלה הימית והאנרגיה.",
+    "en": "Iran tightens rules for ships tied to Israel in the vital Strait of Hormuz shipping lane, which can raise freight and energy shipping costs.",
+    "ar": "تتشدد إيران في قواعد مرور السفن المرتبطة بإسرائيل في ممر هرمز المائي الحيوي.",
+    "ru": "Иран ужесточает правила для судов, связанных с Израилем, в важном Ормузском проливе, что может поднять стоимость перевозок."
+   }
+  },
+  "category": "geopolitics",
+  "severity": 5,
+  "confidence": "medium",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "ZIM",
+    "direction": "up",
+    "t0": 1796989495,
+    "reason": "שינויים בנתיבי הספנות ועלויות עקב חרמות אזוריים.",
+    "reason_i18n": {
+     "he": "שינויים בנתיבי הספנות ועלויות עקב חרמות אזוריים.",
+     "en": "Rerouting and shipping costs driven by regional choke-points.",
+     "ar": "تغيير مسارات الشحن والتكاليف بسبب الاختناقات الإقليمية.",
+     "ru": "Изменение маршрутов и рост расходов из-за региональных ограничений."
+    },
+    "name_i18n": {
+     "he": "צים – חברת ספנות ישראלית",
+     "en": "ZIM Integrated Shipping",
+     "ar": "צים – شركة الشحن البحري الإسرائيلية",
+     "ru": "ZIM – израильская судоходная компания"
+    },
+    "price_at_alert": 32.57
+   },
+   {
+    "ticker": "XLE",
+    "direction": "up",
+    "t0": 1796989495,
+    "reason": "חשש משיבושים באספקת הנפט דרך מצרי הורמוז.",
+    "reason_i18n": {
+     "he": "חשש משיבושים באספקת הנפט דרך מצרי הורמוז.",
+     "en": "Concerns over oil supply disruptions through the Strait of Hormuz.",
+     "ar": "مخاوف من اضطرابات إمدادات النفط عبر مضيق هرمز.",
+     "ru": "Опасения сбоев поставок нефти через Ормузский пролив."
+    },
+    "name_i18n": {
+     "he": "קרן סל למגזר האנרגיה",
+     "en": "Energy Sector ETF",
+     "ar": "صندوق قطاع الطاقة",
+     "ru": "ETF энергетического сектора"
+    },
+    "price_at_alert": 61.79
+   }
+  ],
+  "id": "56fa35b329a0"
+ },
+ {
+  "ts": 1796989495,
+  "time": "2026-12-11T11:44Z",
+  "title": "BAE Systems חותמת על חוזה בהיקף 4.6 מיליארד ליש\"ט עם ממשלת בריטניה",
+  "summary": "חברת הביטחון BAE Systems חתמה על חוזה ענק בשווי 4.6 מיליארד ליש\"ט עם ממשלת בריטניה עבור מטוסי הקרב טייפון.",
+  "kid": "חברת הנשק BAE Systems קיבלה הזמנה עצומה מממשלת בריטניה לייצור מטוסי קרב. זה מחזק את מניות חברות הביטחון הגדולות.",
+  "i18n": {
+   "title": {
+    "he": "BAE Systems חותמת על חוזה בהיקף 4.6 מיליארד ליש\"ט עם ממשלת בריטניה",
+    "en": "BAE Systems Signs £4.6 Billion Typhoon Contract with UK Government",
+    "ar": "بي إيه إي سيستمز توقّع عقداً بقيمة 4.6 مليار جنيه إسترليني مع حكومة بريطانيا",
+    "ru": "BAE Systems подписывает контракт на 4,6 млрд фунтов с правительством Великобритании"
+   },
+   "summary": {
+    "he": "חברת הביטחון BAE Systems חתמה על חוזה ענק בשווי 4.6 מיליארד ליש\"ט עם ממשלת בריטניה עבור מטוסי הקרב טייפון.",
+    "en": "BAE Systems has signed a £4.6 billion contract with the British Government for the Typhoon fighter jets, boosting order books.",
+    "ar": "وقعت شركة الدفاع بي إيه إي سيستمز عقداً ضخماً بقيمة 4.6 مليار جنيه إسترليني مع الحكومة البريطانية لمقاتلات تايفون.",
+    "ru": "Оборонная компания BAE Systems подписала крупный контракт на 4,6 млрд фунтов стерлингов с правительством Великобритании на истребители Typhoon."
+   },
+   "kid": {
+    "he": "חברת הנשק BAE Systems קיבלה הזמנה עצומה מממשלת בריטניה לייצור מטוסי קרב. זה מחזק את מניות חברות הביטחון הגדולות.",
+    "en": "Defense contractor BAE Systems received a massive jet fighter order from the UK, boosting major defense sector stocks.",
+    "ar": "حصلت شركة الدفاع بي إيه إي سيستمز على طلبية ضخمة للطائرات المقاتلة من بريطانيا.",
+    "ru": "Оборонный подрядчик BAE Systems получил крупный заказ на истребители от Великобритании."
+   }
+  },
+  "category": "contracts",
+  "severity": 5,
+  "confidence": "high",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1796989495,
+    "reason": "השפעת חוזי ענק ביטחוניים על כל סקטור התעופה והביטחון העולמי.",
+    "reason_i18n": {
+     "he": "השפעת חוזי ענק ביטחוניים על כל סקטור התעופה והביטחון העולמי.",
+     "en": "Spillover effect of massive defense contracts on the global sector.",
+     "ar": "تأثير العقود الدفاعية الضخمة على قطاع الدفاع العالمي.",
+     "ru": "Влияние крупных оборонных контрактов на мировой сектор."
+    },
+    "name_i18n": {
+     "he": "קרן סל לביטחון ותעופה בארה\"ב",
+     "en": "US Aerospace & Defense ETF",
+     "ar": "صندوق الطيران والدفاع الأمريكي",
+     "ru": "Американский оборонный ETF"
+    },
+    "price_at_alert": 72.42
+   },
+   {
+    "ticker": "LMT",
+    "direction": "up",
+    "t0": 1796989495,
+    "reason": "סנטימנט חיובי כללי לענף הביטחון בעקבות תקציבי הצטיידות.",
+    "reason_i18n": {
+     "he": "סנטימנט חיובי כללי לענף הביטחון בעקבות תקציבי הצטיידות.",
+     "en": "Positive industry sentiment driven by military procurement budgets.",
+     "ar": "معنويات إيجابية لقطاع الدفاع مدفوعة بميزانيات التسلح.",
+     "ru": "Позитивные настроения в секторе на фоне бюджетов закупок."
+    },
+    "name_i18n": {
+     "he": "לוקהיד מרטין – יצרנית ביטחונית",
+     "en": "Lockheed Martin – defense manufacturer",
+     "ar": "لوكهيد مارتن – مصنعة معدات دفاعية",
+     "ru": "Lockheed Martin – производитель оружия"
+    },
+    "price_at_alert": 618.35
+   }
+  ],
+  "id": "8a6aeeefe11b"
+ },
+ {
+  "ts": 1796989495,
+  "time": "2026-12-11T11:44Z",
+  "title": "צרפת חותמת על חוזה טילי שיוט עם MBDA",
+  "summary": "צרפת חתמה על חוזה עבור טיל השיוט המתקדם NCM Mk 2 מתוצרת MBDA, המסוגל לפגוע במטרות במרחק של מעל 1,000 ק\"מ.",
+  "kid": "חברת הנשק MBDA קיבלה הזמנה גדולה ממשלת צרפת לייצור טילי שיוט. זה עשוי להעלות את ערך מניות הביטחון והתעשייה באירופה ובארה\"ב.",
+  "i18n": {
+   "title": {
+    "he": "צרפת חותמת על חוזה טילי שיוט עם MBDA",
+    "en": "France Signs Cruise Missile Contract with MBDA",
+    "ar": "فرنسا توقيع عقد صواريخ كروز مع MBDA",
+    "ru": "Франция подписывает контракт на крылатые ракеты с MBDA"
+   },
+   "summary": {
+    "he": "צרפת חתמה על חוזה עבור טיל השיוט המתקדם NCM Mk 2 מתוצרת MBDA, המסוגל לפגוע במטרות במרחק של מעל 1,000 ק\"מ.",
+    "en": "France has signed a contract with MBDA for the stealthier NCM Mk 2 cruise missile, capable of hitting targets over 1,000 km away.",
+    "ar": "وقعت فرنسا عقداً مع MBDA لصواريخ كروز NCM Mk 2 الأكثر خفاءً، القادرة على إصابة أهداف تبعد أكثر من 1000 كم.",
+    "ru": "Франция подписала контракт с MBDA на стелс-крылатые ракеты NCM Mk 2, способные поражать цели на расстоянии более 1000 км."
+   },
+   "kid": {
+    "he": "חברת הנשק MBDA קיבלה הזמנה גדולה ממשלת צרפת לייצור טילי שיוט. זה עשוי להעלות את ערך מניות הביטחון והתעשייה באירופה ובארה\"ב.",
+    "en": "Weapons maker MBDA received a large order from France for cruise missiles. This could lift defense and aerospace stocks.",
+    "ar": "حصلت شركة الأسلحة MBDA على طلبية كبيرة من فرنسا لصواريخ كروز. هذا قد يرفع الأسهم الدفاعية.",
+    "ru": "Производитель оружия MBDA получил крупный заказ от Франции на крылатые ракеты. Это может поддержать акции оборонного сектора."
+   }
+  },
+  "category": "contracts",
+  "severity": 4,
+  "confidence": "high",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1796989495,
+    "reason": "גידול בהזמנות ביטחוניות ובתקציבי חימוש באירופה.",
+    "reason_i18n": {
+     "he": "גידול בהזמנות ביטחוניות ובתקציבי חימוש באירופה.",
+     "en": "Growth in defense orders and European armaments budgets.",
+     "ar": "نمو الطلبات الدفاعية وميزانيات التسليح الأوروبية.",
+     "ru": "Рост оборонных заказов и европейских бюджетов на вооружение."
+    },
+    "name_i18n": {
+     "he": "קרן סל לביטחון ותעופה בארה\"ב",
+     "en": "US Aerospace & Defense ETF",
+     "ar": "صندوق الطيران والدفاع الأمريكي",
+     "ru": "Американский оборонный ETF"
+    },
+    "price_at_alert": 72.42
+   },
+   {
+    "ticker": "RTX",
+    "direction": "up",
+    "t0": 1796989495,
+    "reason": "תעשיית הביטחון העולמית נהנית מחוזים ממשלתיים חדשים.",
+    "reason_i18n": {
+     "he": "תעשיית הביטחון העולמית נהנית מחוזים ממשלתיים חדשים.",
+     "en": "Global defense industry benefits from new government contracts.",
+     "ar": "قطاع الدفاع العالمي يستفيد من العقود الحكومية الجديدة.",
+     "ru": "Мировая оборонная промышленность выигрывает от новых госконтрактов."
+    },
+    "name_i18n": {
+     "he": "ארטִיֶיקְס – ענקית ביטחונית אמריקאית",
+     "en": "RTX – major US defense contractor",
+     "ar": "آر تي إكس – مقاول دفاعي أمريكي كبي",
+     "ru": "RTX – крупный оборонный подрядчик США"
+    },
+    "price_at_alert": 204.72
+   }
+  ],
+  "id": "c38b440d8b68"
  }
 ]

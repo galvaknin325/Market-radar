@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-10T22:23Z",
+ "generated": "2026-12-11T11:45Z",
  "first_alert": "2026-11-02T13:37Z",
- "total_alerts": 1870,
+ "total_alerts": 1877,
  "overall": {
-  "n": 1528,
-  "hits": 771,
+  "n": 1540,
+  "hits": 777,
   "avg_edge": 0.11
  },
  "by_category": {
@@ -24,19 +24,19 @@
    "avg_edge": 0.15
   },
   "contracts": {
-   "n": 295,
-   "hits": 155,
-   "avg_edge": 0.17
+   "n": 299,
+   "hits": 156,
+   "avg_edge": 0.16
   },
   "cyber": {
-   "n": 106,
+   "n": 108,
    "hits": 47,
-   "avg_edge": 0.15
+   "avg_edge": 0.1
   },
   "geopolitics": {
-   "n": 245,
-   "hits": 123,
-   "avg_edge": 0.27
+   "n": 248,
+   "hits": 126,
+   "avg_edge": 0.28
   },
   "health": {
    "n": 57,
@@ -44,8 +44,8 @@
    "avg_edge": 0.39
   },
   "macro": {
-   "n": 233,
-   "hits": 108,
+   "n": 236,
+   "hits": 110,
    "avg_edge": -0.15
   },
   "policy": {
@@ -66,45 +66,45 @@
    "avg_edge": -0.22
   },
   "4-5": {
-   "n": 746,
-   "hits": 378,
-   "avg_edge": 0.1
+   "n": 750,
+   "hits": 380,
+   "avg_edge": 0.09
   },
   "6-7": {
-   "n": 442,
-   "hits": 217,
+   "n": 448,
+   "hits": 220,
    "avg_edge": 0.3
   },
   "8-10": {
-   "n": 124,
-   "hits": 67,
-   "avg_edge": 0.08
+   "n": 126,
+   "hits": 68,
+   "avg_edge": 0.07
   }
  },
  "by_ticker": {
   "USO": {
-   "mentions": 204,
-   "n": 203,
-   "hits": 100,
+   "mentions": 205,
+   "n": 204,
+   "hits": 101,
    "name": {
-    "he": "קרן סל נפט",
-    "en": "Oil ETF",
-    "ar": "صندوق النفط المتداول",
-    "ru": "ETF на нефть"
+    "he": "קרן סל על מחירי הנפט הגולמי",
+    "en": "United States Oil Fund",
+    "ar": "صندوق النفط الأمريكي",
+    "ru": "Нефтяной фонд США"
    },
-   "avg_edge": -0.17
+   "avg_edge": -0.16
   },
   "XLE": {
-   "mentions": 172,
-   "n": 171,
-   "hits": 105,
+   "mentions": 174,
+   "n": 172,
+   "hits": 106,
    "name": {
-    "he": "סקטור האנרגיה",
-    "en": "Energy Sector",
-    "ar": "قطاع الطاقة",
-    "ru": "Сектор энергетики"
+    "he": "קרן סל למגזר האנרגיה",
+    "en": "Energy Sector ETF",
+    "ar": "صندوق قطاع الطاقة",
+    "ru": "ETF энергетического сектора"
    },
-   "avg_edge": -0.04
+   "avg_edge": -0.03
   },
   "IBIT": {
    "mentions": 50,
@@ -131,14 +131,14 @@
    "avg_edge": -0.33
   },
   "ZIM": {
-   "mentions": 78,
+   "mentions": 79,
    "n": 78,
    "hits": 52,
    "name": {
-    "he": "צים - חברת ספנות מכולות",
-    "en": "ZIM Integrated Shipping Services",
-    "ar": "צים - شركة شحن حاويات",
-    "ru": "ZIM - Судоходная компания"
+    "he": "צים – חברת ספנות ישראלית",
+    "en": "ZIM Integrated Shipping",
+    "ar": "צים – شركة الشحن البحري الإسرائيلية",
+    "ru": "ZIM – израильская судоходная компания"
    },
    "avg_edge": 1.16
   },
@@ -155,26 +155,26 @@
    "avg_edge": -0.16
   },
   "ITA": {
-   "mentions": 328,
-   "n": 326,
-   "hits": 232,
+   "mentions": 331,
+   "n": 328,
+   "hits": 234,
    "name": {
-    "he": "ITA - קרן סל תעופה וביטחון",
-    "en": "ITA - iShares U.S. Aerospace & Defense ETF",
-    "ar": "ITA - صندوق قطاع الطيران والدفاع الأمريكي",
-    "ru": "ITA - ETF аэрокосмической и оборонной промышленности США"
+    "he": "קרן סל לביטחון ותעופה בארה\"ב",
+    "en": "US Aerospace & Defense ETF",
+    "ar": "صندوق الطيران والدفاع الأمريكي",
+    "ru": "Американский оборонный ETF"
    },
    "avg_edge": -0.2
   },
   "RTX": {
-   "mentions": 94,
+   "mentions": 95,
    "n": 94,
    "hits": 48,
    "name": {
-    "he": "ריית'און - יצרנית טילי סיידווינדר",
-    "en": "RTX Corporation - Defense contractor",
-    "ar": "آر تي إكس - مقاول دفاعي",
-    "ru": "RTX - оборонный подрядчик"
+    "he": "ארטִיֶיקְס – ענקית ביטחונית אמריקאית",
+    "en": "RTX – major US defense contractor",
+    "ar": "آر تي إكس – مقاول دفاعي أمريكي كبي",
+    "ru": "RTX – крупный оборонный подрядчик США"
    },
    "avg_edge": 0.41
   },
@@ -191,52 +191,52 @@
    "avg_edge": -0.09
   },
   "ESLT": {
-   "mentions": 40,
+   "mentions": 41,
    "n": 40,
    "hits": 19,
    "name": {
-    "he": "אלביט מערכות - חברת ביטחונית ישראלית",
-    "en": "Elbit Systems – an Israeli defense company",
-    "ar": "إلبิท سيستمز - شركة دفاع إسرائيلية",
-    "ru": "Elbit Systems — израильская оборонная компания"
+    "he": "אלביט מערכות – חברת ביטחונית",
+    "en": "Elbit Systems – defense company",
+    "ar": "إلبيط سيستمز – شركة دفاعية",
+    "ru": "Elbit Systems – оборонная компания"
    },
    "avg_edge": 0.21
   },
   "XLK": {
-   "mentions": 39,
-   "n": 38,
+   "mentions": 40,
+   "n": 39,
    "hits": 15,
    "name": {
-    "he": "סקטור הטכנולוגיה",
-    "en": "Technology Sector",
-    "ar": "قطاع التكنولوجيا",
-    "ru": "Сектор технологий"
+    "he": "קרן סל למגזר הטכנולוגיה",
+    "en": "Technology Sector ETF",
+    "ar": "صندوق قطاع التكنولوجيا",
+    "ru": "ETF технологического сектора"
    },
-   "avg_edge": -0.26
+   "avg_edge": -0.25
   },
   "NVDA": {
-   "mentions": 111,
-   "n": 109,
+   "mentions": 112,
+   "n": 110,
    "hits": 50,
    "name": {
-    "he": "אנובידיה",
-    "en": "Nvidia",
-    "ar": "إنفيديا",
-    "ru": "Nvidia"
+    "he": "אנבידיה – יצרנית שבבי בינה מלאכותית",
+    "en": "Nvidia – AI chip maker",
+    "ar": "نيفيديا – صانعة رقائق الذكاء الاصطناعي",
+    "ru": "Nvidia – производитель ИИ-чипов"
    },
-   "avg_edge": -0.77
+   "avg_edge": -0.79
   },
   "SPY": {
    "mentions": 186,
-   "n": 184,
-   "hits": 81,
+   "n": 185,
+   "hits": 82,
    "name": {
     "he": "אספאיי – קרן סל מדד S&P 500",
     "en": "SPY - S&P 500 ETF",
     "ar": "SPY - صندوق مؤشر S&P 500",
     "ru": "SPY - ETF индекса S&P 500"
    },
-   "avg_edge": -0.12
+   "avg_edge": -0.1
   },
   "KRE": {
    "mentions": 28,
@@ -264,7 +264,7 @@
   },
   "CRWD": {
    "mentions": 127,
-   "n": 124,
+   "n": 125,
    "hits": 58,
    "name": {
     "he": "קראודסטרייק – חברת אבטחת סייבר",
@@ -272,7 +272,7 @@
     "ar": "كراودسترايك - شركة أمن سيبراني",
     "ru": "CrowdStrike - компания кибербезопасности"
    },
-   "avg_edge": -0.02
+   "avg_edge": -0.04
   },
   "AVAV": {
    "mentions": 24,
@@ -288,7 +288,7 @@
   },
   "TLT": {
    "mentions": 63,
-   "n": 62,
+   "n": 63,
    "hits": 35,
    "name": {
     "he": "אג\"ח ממשלתי ארוך",
@@ -296,7 +296,7 @@
     "ar": "سندات الخزانة طويلة الأجل",
     "ru": "Долгосрочные гособлигации США"
    },
-   "avg_edge": -0.04
+   "avg_edge": -0.1
   },
   "EWU": {
    "mentions": 33,
@@ -311,14 +311,14 @@
    "avg_edge": -0.04
   },
   "LMT": {
-   "mentions": 135,
+   "mentions": 137,
    "n": 134,
    "hits": 71,
    "name": {
-    "he": "לוקהיד מרטין – ענקית ביטחונית",
-    "en": "Lockheed Martin - defense giant",
-    "ar": "لوكهيد مارتن - عملاق الدفاع",
-    "ru": "Lockheed Martin - оборонный гигант"
+    "he": "לוקהיד מרטין – יצרנית ביטחונית",
+    "en": "Lockheed Martin – defense manufacturer",
+    "ar": "لوكهيد مارتن – مصنعة معدات دفاعية",
+    "ru": "Lockheed Martin – производитель оружия"
    },
    "avg_edge": 0.16
   },
@@ -348,7 +348,7 @@
   },
   "DAL": {
    "mentions": 22,
-   "n": 21,
+   "n": 22,
    "hits": 7,
    "name": {
     "he": "DAL - דלתא איירליינס, חברת תעופה",
@@ -356,7 +356,7 @@
     "ar": "DAL - خطوط دلتا الجوية",
     "ru": "DAL - Delta Air Lines, авиакомпания"
    },
-   "avg_edge": -0.48
+   "avg_edge": -0.56
   },
   "QQQ": {
    "mentions": 113,
@@ -420,14 +420,14 @@
   },
   "EWC": {
    "mentions": 41,
-   "n": 40,
-   "hits": 29,
+   "n": 41,
+   "hits": 30,
    "name": {
     "he": "EWC - קרן סל מניות קנדה",
     "en": "EWC - iShares MSCI Canada ETF",
     "ar": "EWC - صندوق الاستثمار المتداول للأسهم الكندية"
    },
-   "avg_edge": 0.39
+   "avg_edge": 0.38
   },
   "FCX": {
    "mentions": 82,
@@ -526,14 +526,14 @@
    "avg_edge": 0.38
   },
   "EWG": {
-   "mentions": 19,
+   "mentions": 20,
    "n": 19,
    "hits": 7,
    "name": {
-    "he": "קרן סל על מניות גרמניה",
+    "he": "קרן סל למניות גרמניה",
     "en": "Germany ETF",
-    "ar": "صندوق استثمار الأسهم الألمانية",
-    "ru": "ETF акций Германии"
+    "ar": "صندوق الأسهم الألمانية",
+    "ru": "ETF Германии"
    },
    "avg_edge": -0.54
   },
@@ -802,16 +802,16 @@
    "avg_edge": -1.4
   },
   "SMH": {
-   "mentions": 77,
-   "n": 75,
+   "mentions": 78,
+   "n": 76,
    "hits": 23,
    "name": {
-    "he": "קרן סל סמיקונדקטורס",
-    "en": "Semiconductor ETF",
-    "ar": "صندوق أشباه الموصلات",
-    "ru": "ETF полупроводников"
+    "he": "קרן סל למניות חברות השבבים",
+    "en": "Semiconductor Sector ETF",
+    "ar": "صندوق قطاع أشباه الموصلات",
+    "ru": "ETF полупроводникового сектора"
    },
-   "avg_edge": -0.77
+   "avg_edge": -0.78
   },
   "BA": {
    "mentions": 25,
@@ -982,14 +982,14 @@
    "avg_edge": 13.58
   },
   "FXI": {
-   "mentions": 52,
+   "mentions": 53,
    "n": 52,
    "hits": 33,
    "name": {
-    "he": "קרן סל סין",
-    "en": "China Large Cap ETF",
-    "ar": "صندوق الأسهم الصينية",
-    "ru": "Китайский ETF"
+    "he": "קרן סל למניות ענק סיניות",
+    "en": "iShares China Large-Cap ETF",
+    "ar": "صندوق الأسهم الصينية الكبرى",
+    "ru": "ETF крупных китайских компаний"
    },
    "avg_edge": 0.23
   },
@@ -2015,15 +2015,15 @@
   },
   "UBER": {
    "mentions": 1,
-   "n": 0,
-   "hits": 0,
+   "n": 1,
+   "hits": 1,
    "name": {
     "he": "UBER - אובר טכנולוגיות, שירותי הסעות",
     "en": "UBER - Uber Technologies",
     "ar": "UBER - أوبر لخدمات النقل",
     "ru": "UBER - Uber Technologies, сервис поездок"
    },
-   "avg_edge": null
+   "avg_edge": 1.04
   }
  }
 }
