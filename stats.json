@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11T11:45Z",
+ "generated": "2026-12-12T04:32Z",
  "first_alert": "2026-11-02T13:37Z",
- "total_alerts": 1877,
+ "total_alerts": 1881,
  "overall": {
-  "n": 1540,
-  "hits": 777,
-  "avg_edge": 0.11
+  "n": 1547,
+  "hits": 781,
+  "avg_edge": 0.1
  },
  "by_category": {
   "big deals": {
@@ -19,8 +19,8 @@
    "avg_edge": -0.07
   },
   "commodities": {
-   "n": 241,
-   "hits": 126,
+   "n": 244,
+   "hits": 128,
    "avg_edge": 0.15
   },
   "contracts": {
@@ -34,24 +34,24 @@
    "avg_edge": 0.1
   },
   "geopolitics": {
-   "n": 248,
+   "n": 249,
    "hits": 126,
-   "avg_edge": 0.28
+   "avg_edge": 0.26
   },
   "health": {
-   "n": 57,
+   "n": 58,
    "hits": 26,
-   "avg_edge": 0.39
+   "avg_edge": 0.34
   },
   "macro": {
-   "n": 236,
-   "hits": 110,
+   "n": 237,
+   "hits": 111,
    "avg_edge": -0.15
   },
   "policy": {
-   "n": 97,
-   "hits": 46,
-   "avg_edge": -0.33
+   "n": 98,
+   "hits": 47,
+   "avg_edge": -0.32
   },
   "trade": {
    "n": 188,
@@ -66,31 +66,31 @@
    "avg_edge": -0.22
   },
   "4-5": {
-   "n": 750,
-   "hits": 380,
-   "avg_edge": 0.09
+   "n": 753,
+   "hits": 381,
+   "avg_edge": 0.08
   },
   "6-7": {
-   "n": 448,
-   "hits": 220,
+   "n": 451,
+   "hits": 222,
    "avg_edge": 0.3
   },
   "8-10": {
-   "n": 126,
-   "hits": 68,
-   "avg_edge": 0.07
+   "n": 127,
+   "hits": 69,
+   "avg_edge": 0.08
   }
  },
  "by_ticker": {
   "USO": {
-   "mentions": 205,
+   "mentions": 206,
    "n": 204,
    "hits": 101,
    "name": {
-    "he": "קרן סל על מחירי הנפט הגולמי",
-    "en": "United States Oil Fund",
-    "ar": "صندوق النفط الأمريكي",
-    "ru": "Нефтяной фонд США"
+    "he": "טอดלס - קרן נפט גולמי",
+    "en": "USO - Crude Oil ETF",
+    "ar": "USO - صندوق النفط الخام",
+    "ru": "USO — ETF на сырую нефть"
    },
    "avg_edge": -0.16
   },
@@ -216,7 +216,7 @@
   },
   "NVDA": {
    "mentions": 112,
-   "n": 110,
+   "n": 111,
    "hits": 50,
    "name": {
     "he": "אנבידיה – יצרנית שבבי בינה מלאכותית",
@@ -224,31 +224,31 @@
     "ar": "نيفيديا – صانعة رقائق الذكاء الاصطناعي",
     "ru": "Nvidia – производитель ИИ-чипов"
    },
-   "avg_edge": -0.79
+   "avg_edge": -0.78
   },
   "SPY": {
-   "mentions": 186,
+   "mentions": 187,
    "n": 185,
    "hits": 82,
    "name": {
-    "he": "אספאיי – קרן סל מדד S&P 500",
+    "he": "ספיי - קרן סל מדד S&P 500",
     "en": "SPY - S&P 500 ETF",
     "ar": "SPY - صندوق مؤشر S&P 500",
-    "ru": "SPY - ETF индекса S&P 500"
+    "ru": "SPY — ETF на индекс S&P 500"
    },
    "avg_edge": -0.1
   },
   "KRE": {
    "mentions": 28,
-   "n": 26,
-   "hits": 15,
+   "n": 27,
+   "hits": 16,
    "name": {
     "he": "בנקים אזוריים",
     "en": "Regional Banking ETF",
     "ar": "صندوق البنوك الإقليمية",
     "ru": "ETF региональных банков"
    },
-   "avg_edge": 0.38
+   "avg_edge": 0.41
   },
   "CPER": {
    "mentions": 61,
@@ -264,7 +264,7 @@
   },
   "CRWD": {
    "mentions": 127,
-   "n": 125,
+   "n": 126,
    "hits": 58,
    "name": {
     "he": "קראודסטרייק – חברת אבטחת סייבר",
@@ -272,7 +272,7 @@
     "ar": "كراودسترايك - شركة أمن سيبراني",
     "ru": "CrowdStrike - компания кибербезопасности"
    },
-   "avg_edge": -0.04
+   "avg_edge": -0.07
   },
   "AVAV": {
    "mentions": 24,
@@ -396,7 +396,7 @@
   },
   "MRNA": {
    "mentions": 31,
-   "n": 30,
+   "n": 31,
    "hits": 15,
    "name": {
     "he": "מודרנה",
@@ -404,7 +404,7 @@
     "ar": "موديرنا",
     "ru": "Moderna"
    },
-   "avg_edge": 0.76
+   "avg_edge": 0.65
   },
   "GLD": {
    "mentions": 59,
@@ -443,8 +443,8 @@
   },
   "FDX": {
    "mentions": 50,
-   "n": 49,
-   "hits": 31,
+   "n": 50,
+   "hits": 32,
    "name": {
     "he": "פדדקס",
     "en": "FedEx",
@@ -563,15 +563,15 @@
   },
   "TSM": {
    "mentions": 19,
-   "n": 18,
-   "hits": 9,
+   "n": 19,
+   "hits": 10,
    "name": {
     "he": "TSMC",
     "en": "TSMC",
     "ar": "تي إس إم سي",
     "ru": "TSMC"
    },
-   "avg_edge": -0.4
+   "avg_edge": -0.33
   },
   "EZA": {
    "mentions": 3,
@@ -742,14 +742,14 @@
    "avg_edge": -1.71
   },
   "WEAT": {
-   "mentions": 38,
+   "mentions": 39,
    "n": 38,
    "hits": 15,
    "name": {
-    "he": "קרן סל חיטה",
-    "en": "Teucrium Wheat Fund",
-    "ar": "صندوق القمح",
-    "ru": "ETF пшеницы"
+    "he": "וואט - קרן חיטה",
+    "en": "WEAT - Wheat ETF",
+    "ar": "WEAT - صندوق القمح",
+    "ru": "WEAT — ETF на пшеницу"
    },
    "avg_edge": -0.17
   },
@@ -803,15 +803,15 @@
   },
   "SMH": {
    "mentions": 78,
-   "n": 76,
-   "hits": 23,
+   "n": 77,
+   "hits": 24,
    "name": {
     "he": "קרן סל למניות חברות השבבים",
     "en": "Semiconductor Sector ETF",
     "ar": "صندوق قطاع أشباه الموصلات",
     "ru": "ETF полупроводникового сектора"
    },
-   "avg_edge": -0.78
+   "avg_edge": -0.74
   },
   "BA": {
    "mentions": 25,
@@ -1006,14 +1006,14 @@
    "avg_edge": 0.56
   },
   "ICLN": {
-   "mentions": 14,
+   "mentions": 15,
    "n": 14,
    "hits": 5,
    "name": {
-    "he": "קרן סל על אנרגיה נקייה",
-    "en": "ICLN - iShares Global Clean Energy ETF",
-    "ar": "صندوق الطاقة النظيفة العالمي",
-    "ru": "ICLN - глобальный ETF чистой энергетики"
+    "he": "איי-קלין - קרן סל אנרגיה נקייה",
+    "en": "ICLN - Clean Energy ETF",
+    "ar": "ICLN - صندوق الطاقة النظيفة",
+    "ru": "ICLN — ETF чистой энергии"
    },
    "avg_edge": -0.9
   },
@@ -2024,6 +2024,18 @@
     "ru": "UBER - Uber Technologies, сервис поездок"
    },
    "avg_edge": 1.04
+  },
+  "NFLX": {
+   "mentions": 1,
+   "n": 0,
+   "hits": 0,
+   "name": {
+    "he": "נטפליקס - שירות סטרימינג עולמי",
+    "en": "Netflix - Global Streaming Giant",
+    "ar": "Netflix - عملاق البث العالمي",
+    "ru": "Netflix — глобальный стриминговый гигант"
+   },
+   "avg_edge": null
   }
  }
 }

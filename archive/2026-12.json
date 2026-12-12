@@ -11811,7 +11811,18 @@
      "ar": "صندوق البنوك الإقليمية",
      "ru": "ETF региональных банков"
     },
-    "price_at_alert": 65.15
+    "price_at_alert": 65.15,
+    "entry_price": 64.61,
+    "entry_time": "2026-12-10T14:30+00:00",
+    "exit_price": 62.52,
+    "exit_date": "2026-12-11",
+    "change_pct": -3.23,
+    "bench": "SPY",
+    "bench_change_pct": -2.02,
+    "excess_pct": -1.22,
+    "edge_pct": 1.22,
+    "hit": true,
+    "hit_raw": true
    }
   ],
   "id": "9208561603dc",
@@ -11841,7 +11852,8 @@
     }
    }
   ],
-  "last_update": 1796882341
+  "last_update": 1796882341,
+  "evaluated": true
  },
  {
   "ts": 1796784123,
@@ -12553,7 +12565,18 @@
      "ar": "تي إس إم سي",
      "ru": "TSMC"
     },
-    "price_at_alert": 341.43
+    "price_at_alert": 341.43,
+    "entry_price": 334.5,
+    "entry_time": "2026-12-10T14:30+00:00",
+    "exit_price": 330.83,
+    "exit_date": "2026-12-11",
+    "change_pct": -1.1,
+    "bench": "SPY",
+    "bench_change_pct": -2.02,
+    "excess_pct": 0.92,
+    "edge_pct": 0.92,
+    "hit": true,
+    "hit_raw": false
    },
    {
     "ticker": "NVDA",
@@ -12572,7 +12595,18 @@
      "ar": "إنفيديا",
      "ru": "Nvidia"
     },
-    "price_at_alert": 132.82
+    "price_at_alert": 132.82,
+    "entry_price": 130.77,
+    "entry_time": "2026-12-10T14:30+00:00",
+    "exit_price": 127.44,
+    "exit_date": "2026-12-11",
+    "change_pct": -2.55,
+    "bench": "SPY",
+    "bench_change_pct": -2.02,
+    "excess_pct": -0.53,
+    "edge_pct": -0.53,
+    "hit": false,
+    "hit_raw": false
    },
    {
     "ticker": "SMH",
@@ -12591,10 +12625,22 @@
      "ar": "صندوق أشباه الموصلات",
      "ru": "ETF полупроводников"
     },
-    "price_at_alert": 435.76
+    "price_at_alert": 435.76,
+    "entry_price": 428.64,
+    "entry_time": "2026-12-10T14:30+00:00",
+    "exit_price": 427.315,
+    "exit_date": "2026-12-11",
+    "change_pct": -0.31,
+    "bench": "SPY",
+    "bench_change_pct": -2.02,
+    "excess_pct": 1.71,
+    "edge_pct": 1.71,
+    "hit": true,
+    "hit_raw": false
    }
   ],
-  "id": "dca8177a2f92"
+  "id": "dca8177a2f92",
+  "evaluated": true
  },
  {
   "ts": 1796882341,
@@ -12644,10 +12690,22 @@
      "ar": "كراودسترايك",
      "ru": "CrowdStrike"
     },
-    "price_at_alert": 246.37
+    "price_at_alert": 246.37,
+    "entry_price": 246.475,
+    "entry_time": "2026-12-10T14:30+00:00",
+    "exit_price": 231.24,
+    "exit_date": "2026-12-11",
+    "change_pct": -6.18,
+    "bench": "SPY",
+    "bench_change_pct": -2.02,
+    "excess_pct": -4.17,
+    "edge_pct": -4.17,
+    "hit": false,
+    "hit_raw": false
    }
   ],
-  "id": "b369d7354ab8"
+  "id": "b369d7354ab8",
+  "evaluated": true
  },
  {
   "ts": 1796882341,
@@ -12697,10 +12755,22 @@
      "ar": "فيديكس",
      "ru": "FedEx"
     },
-    "price_at_alert": 307.16
+    "price_at_alert": 307.16,
+    "entry_price": 302.37,
+    "entry_time": "2026-12-10T14:30+00:00",
+    "exit_price": 297.66,
+    "exit_date": "2026-12-11",
+    "change_pct": -1.56,
+    "bench": "SPY",
+    "bench_change_pct": -2.02,
+    "excess_pct": 0.46,
+    "edge_pct": 0.46,
+    "hit": true,
+    "hit_raw": false
    }
   ],
-  "id": "41eaf646e1b1"
+  "id": "41eaf646e1b1",
+  "evaluated": true
  },
  {
   "ts": 1796882341,
@@ -12750,10 +12820,22 @@
      "ar": "موديرنا",
      "ru": "Moderna"
     },
-    "price_at_alert": 250.36
+    "price_at_alert": 250.36,
+    "entry_price": 247.0,
+    "entry_time": "2026-12-10T14:30+00:00",
+    "exit_price": 235.25,
+    "exit_date": "2026-12-11",
+    "change_pct": -4.76,
+    "bench": "SPY",
+    "bench_change_pct": -2.02,
+    "excess_pct": -2.74,
+    "edge_pct": -2.74,
+    "hit": false,
+    "hit_raw": false
    }
   ],
-  "id": "b0fae107c705"
+  "id": "b0fae107c705",
+  "evaluated": true
  },
  {
   "ts": 1796941417,
@@ -13041,27 +13123,27 @@
   "sources": [
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSlhvREFpNFhTdU5DMjVLRjVLNXVteEE5NmpsOE1fYlljVGVqYkNwemQ2eGJNUzY4VDdQZ2VZdzVUNkVGUndRbUdxY1N3NDZkWFhpZFlwZFI1ZlFfak1nTy1UbjJ0UmNadEp5SkJud2ZiZW5JcFZ0LWlhT1ZNTHBHN1d3MkpUa05RT1BFdnFSQ0l4VzV1b2lRRjg5SzU2QmNUX0dUOEJhMWFscXA3UWZoQW8wZGNGMV9kWkd3YWtEemQ1N05lMnVDQ2VwTFZqeWxGUkRUc3RERlQ3VTNqbkRadlJVR3RkZFkxWjQxRUZiSXZFeFlsZ0JnNkZDWmYxVEVPZmZr?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeU1Lb0QteXhVT2NyaXltSVd6MjR2Zy1zRWRvYzlkb2NzTFJxQ0dBVlhhN19xbDQ4dmU0Q0F2MG1HcHNrLUkwUzFFU0t2dTU3dzNSd0wwTGFQQVRBdmFDQjFPRGJnMXp5VUMzMkZFNV9odkI5UU84aEdsSlp3RlRzYg?oc=5"
    },
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWjhFd3BtM1lqa3pVWnV6eGJPbUNMRUdkdl95djY4Y3IxZ1Joa1lkeVBHZl9Gall4UHpLdjRfZkdkZ19jcm9IMjQ5Q1RCMXN6WDFoV3U5c0hPSTU5Y18xN1NXQU41UEEtNUZpVjFUWWdSQkJrQlctdGRQMFFlQzc5Qk1WRjRnWWttUU5tSGlrbTJEendfUzRoT3pTcm5ZUmJUMWQxLXRLSEY?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaFVha3dwU0lWRmpYeVJqZ0FtcWNVangzcXJrbzhhckZHY2h6SUJUMWNqZ2N6LXZOSHJSVi1XWE1HWUtWQkU2cHpXcFU3TXF0RDdHSXVCRHFHaml5d3R4ZG1BUElGUklySF9zNTN1cHptNmVlZjRUbTEzY0hWdE9idU9hSG1ud3ExWEtZSVh0WUNqQWV4Qkw4TXdObw?oc=5"
    },
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM2ZsM0g5WjZXVFRQMV8wNmdFaVZjQ3dQd0JpTEVqdFJLb0NfOE1abG1mSVlTNEVvRTRjbmpBdXd6dVFtYmxWZ3BWb1hHNl9KUV9EeUpxTjF3MDNKUlhrZkVGRkJCQ0ozQ3h5SjZkUTJHVGx3d2J0MGR2d3BYckhhaFZ3cHN1ZmFSTkJLZQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS1dUUWtuUmdVTTNYcmVjaGVDZkRTNU5iMm1HWXdEcWRZU2UzYlpsdDR4ZmNfbmFZSFBUWmpINll5VGNWSFdnZDdjYnRjT09lQmFtd1FqY2xkclBmUXZlZEg2WU1zbmhiQzZUQzY2dXBfUVYxWDVpX2hMN0ZDcHE2TmVfN0xrR1J6a252cDAzSEpfSWk0UEFSY0ZPTEJKaktLMUpjc3hJazZiaDFieE10Z3MydXFaczFrMGsxbWtuZFdqUjVTVkxUREZEWETSAdIBQVVfeXFMUGJGb3NjNTNFYlVwdkFsYTMyXzVfTjkwNVA5eXM3ckdyZ19tbkdhLU45RHJISWFNelhWRTRBQURGQWFfRUUtS2tYa2xzWEZJSFFjVWhmRFRGZWFnNFVqeFRpSVo2QjFsX0t0QWx1b2VDbjQwTzJZTnJ6UW8xQ3NmNnNYaHUzYkNoNzNkZlJBSUk3V0hNaVBSYWdlMHU0OUpLN2RfVU1ZVmtlVFdjV2VpLXNyVjhvenhHMjRRdWdlYlhUQTFKVTQxNUhGeVhfSXE4M3pB?oc=5"
    },
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQWJxblp5LVpfWUtFQmRVZ3UzV2MxM0xkWUZNUzFTYjBDd19wMU1kX3F2SGhXQlNHb2RpVUR2bXJtZkRfT2lkb0ZNbk93MjFIWXR3eENNVms2VDN6ZnJtQUU1bFZ5QnBEYS1fR1VqU2o5U2ZSaS1Sb1o2YmVqZGR5VWk3U3NIangzak00STRNakJkOGctZ3FaQXBPOTkyNk1rZ0w4b0NUalY0OUloZEE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZUs3cFZmWnNTTWtEMVlqR0RGTllPSmwwVUxoUVhkVFJRN3NhdTAtODZyRTNHSFJMUEQ3ZGpSakhBZnh0bGg5QkItakNYbnIwME5TRF84NDItLWJRSTgxaXFJV3F2UGJWVWFpSlJfTzV6bnExbGw3ZHE0eng5dkRHSHhDOUo3eVJ3T1BUTG9VdGZPdG9QWWJqT2s2amhmcU9sUnJ4QUNLRHNsSUdFTzNR?oc=5"
    },
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMF9uVGdzd3VuRkZMV3R4UjdVNlMtN0w4OU9FT25rVXA4WkM2eUdxeXRZZ2NqWWR6ZU13aXZKTDJ6cTdUbENaZEtpc0NRVXJLRlhrZFMyRFVDbHVyUzlGN1dlLXVidTU1NHlLMDc4ME5pOXlwYWRNQXVGZlYzVHdpdE9SdmFwbXRIWVNlMUhsTHJFMUN1NW15eVFPaDFDQmJEX0ZHSTAyakFJSkpObmE2R2pjczI5SGU1M1RXZjBoRl9Rc2NReUxF?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ2hGemw4MUM3OTZMZFZyMEx2ODBSLUtPZTc1VmJ1QnJ6SUQ1RV9GS0hFaFZDZGt4bnBzMXpOVGR4SC1ZTVY5RGdKVE5zYmx6dXBiSjM0Zndhc1lmWE9ZU25yUkNzQVRvc0taSFJTNlAxZjVlUzlxd29HRktJVHFpTHp0RTlJeG43VDgxeW1MWXVvM01QZ3N6QVNVS3Jzdy14X0oyTTZUZzQ4endySHRwZ3kwZ0FuNkhWSy1OSUljdDlTWUdMN3c?oc=5"
    },
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFBjeDZJVFJXN1Q5S0w4bEN0RHhrX2ZHdDczWXdGbURZb0ctRzRZRHFuUmZGRWpWYlN0aTFKMFB4LWtnMk5EOTVJc0I0YUVPZVhDcmFZTzR6T2dLNzJaVU8yVWNaeHBaZ0oyUzlHSVBKbkZTWjJ4b0NyUDR2T3piTkc1U3pacjI2WTFneDhlajQ0V0E3VnliVHBqRGo?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS2hIZS16Q2NUdjI4QWZCaDVjMmp1cTc3VnNPTElrWW5sN2VXRjNobWhHc285VGpMczI1OEJGOWhqVTFCdE1fN2Z5QkdhTUhKSm04Wm53N29VT2I4ZmhrUDZVa2Q3dGhyWGcxM1ZBWWlvSFpJVU1PWGlLMjdlcU9YUzZ5SVBubENYbUtwc3BBMml0WmNocWtJTXc2RzQwaF9jUXNmcnlKTnhxcl9wdGZodkhuRjFHbi1CM3ZzdkJESU9JR2QwbGJEaWNZaw?oc=5"
    }
   ],
   "impacts": [
@@ -13116,9 +13198,21 @@
      "en": "A wave of serious cyberattacks has targeted major financial retirement giants, immigration databases, and advisors in the US, Canada, and Australia.",
      "ar": "ضربت موجة من الهجمات السيبرانية الخطيرة مؤسسات مالية كبرى وأنظمة تقاعد وقواعد بيانات الهجرة في أمريكا وكندا وأستراليا."
     }
+   },
+   {
+    "ts": 1797049967,
+    "time": "2026-12-12T04:32Z",
+    "severity": 5,
+    "summary": "מדינת מרילנד הכריזה על מצב חירום בעקבות מתקפת סייבר שהשביתה מערכות ביטוח ואבטלה, כאשר דיווחים מצביעים על שיבושים ב-9 מדינות ופגיעה בחברות כמו LG Energy Solution.",
+    "i18n": {
+     "he": "מדינת מרילנד הכריזה על מצב חירום בעקבות מתקפת סייבר שהשביתה מערכות ביטוח ואבטלה, כאשר דיווחים מצביעים על שיבושים ב-9 מדינות ופגיעה בחברות כמו LG Energy Solution.",
+     "en": "Maryland declared a state of emergency after a cyberattack hit insurance and jobless benefits systems across multiple US states, while incidents also affected LG Energy Solution.",
+     "ar": "أعلنت ميرلاند حالة الطوارئ بعد أن ضرب هجوم سيبراني أنظمة التأمين وإعانة البطالة عبر عدة ولايات أمريكية.",
+     "ru": "Мэриленд объявил чрезвычайное положение после того, как кибератака поразила системы страхования и пособий по безработице в нескольких штатах США."
+    }
    }
   ],
-  "last_update": 1796989495
+  "last_update": 1797049967
  },
  {
   "ts": 1796941417,
@@ -13737,5 +13831,272 @@
    }
   ],
   "id": "c38b440d8b68"
+ },
+ {
+  "ts": 1797049967,
+  "time": "2026-12-12T04:32Z",
+  "title": "רוסיה ואוקראינה הסכימו להפסקת אש בחגים בתיווך טראמפ",
+  "summary": "נשיא ארה\"ב דונלד טראמפ הודיע כי רוסיה وأוקראינה הסכימו להפסקות אש סביב חג המולד והשנייה בראש השנה האזרחית, מהלך שזכה לתמיכת פוטין וזלנסקי.",
+  "kid": "רוסיה ואוקראינה הסכימו לעצור את הלחימה לכמה ימים בחגים. זה עשוי להרגיע את השווקים ולהוריד את מחירי האנרגיה והדגן.",
+  "i18n": {
+   "title": {
+    "he": "רוסיה ואוקראינה הסכימו להפסקת אש בחגים בתיווך טראמפ",
+    "en": "Russia and Ukraine Agree to Holiday Ceasefire Mediated by Trump",
+    "ar": "روسيا وأوكرانيا توافقان على وقف إطلاق نار في العطلات بوساطة ترامب",
+    "ru": "Россия и Украина согласились на праздничное перемирие при посредничестве Трампа"
+   },
+   "summary": {
+    "he": "נשיא ארה\"ב דונלד טראמפ הודיע כי רוסיה وأוקראינה הסכימו להפסקות אש סביב חג המולד והשנייה בראש השנה האזרחית, מהלך שזכה לתמיכת פוטין וזלנסקי.",
+    "en": "US President Donald Trump announced that Russia and Ukraine have agreed to holiday ceasefires over Christmas and New Year, following calls backed by Putin and Zelenskyy.",
+    "ar": "أعلن الرئيس الأمريكي دونالد ترامب أن روسيا وأوكرانيا وافقتا على هدن خلال عطلة عيد الميلاد والرأس السنة، بدعم من بوتين وزيلينسكي.",
+    "ru": "Президент США Дональд Трамп объявил, что Россия и Украина согласились на праздничное перемирие на Рождество и Новый год при поддержке Путина и Зеленского."
+   },
+   "kid": {
+    "he": "רוסיה ואוקראינה הסכימו לעצור את הלחימה לכמה ימים בחגים. זה עשוי להרגיע את השווקים ולהוריד את מחירי האנרגיה והדגן.",
+    "en": "Russia and Ukraine agreed to stop fighting for a few days during the holidays. This could calm markets and lower energy and grain prices.",
+    "ar": "وافقت روسيا وأوكرانيا على وقف القتال لبضعة أيام خلال العطلات. قد يؤدي ذلك إلى تهدئة الأسواق وخفض أسعار الطاقة والحبوب.",
+    "ru": "Россия и Украина договорились прекратить боевые действия на несколько дней во время праздников. Это может успокоить рынки и снизить цены на энергоносители и зерно."
+   }
+  },
+  "category": "geopolitics",
+  "severity": 6,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjBnT1F6NlF5Nko1QnZqSkxEd1RGZFBBcWJLVFpXbG5oNUE3R1c2M0laZ3R3UkNBNHpLZ2N2S1BSQS1pZGVEM0FJbmlDMTM0QmZ6VC1IdXNjbVdrZDgtMjJTU0ZKWm00WEYtLWV6WUEwVDFRNUthZVB1WUd6c3VXZjhiTm9ELV81d1VKamtXalRLSk4yNHB0WERyaUh1dkhCb2VzZ3B6TVIzNWJNVXdGWQ?oc=5"
+   },
+   {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQm5qNVBCbWZqVjdINWloc0x6Q01fSDN3OVNuMUlSZnhZR0FibVhiMklxOHZvYXBxOWc3dkowVFliQlAxemx2OV9ac0JsY3NmcWpVbWE3U0QyNnR4cUNLRzVwNXRtX3ctc3lQQkRVeElhY2t2VDE0WmtuMy0tZDQ0a1Y2YnM2Q3M5SGpQMC1QcXg0QW9JTVZaOS1HRG9zeDA1R0hzNE42dkpvZzdWNXZyNkY3Ulk5UXdPeldpbkx1UmF5YjVzbU16bWYyMGlvWk1xcHZvekVjT3lKYzI4cUgwTg?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNem9IOEwzUC1SaHNRLWZTQ3dsaE4zNjhJeWxyX2VXcGZTRjU0bkZWNk1RWFJNVjJpaUdhZkcwcUlSZWlsSTZ6dXZCdDhFYVlLWjZnZVZtTXJnNGZhRnBIamJyR3FkQ3laRW9JMG1pbGxHcjhiRXZDOXRsdXAyUHNJQm5vUHVxc0ppcWRERGNxeXNIY3oyR2c?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVjZTNzRNSTN3TmZVQWRQZjZPUWtNT180Y0lYclc4NURsMTVKcEljR1UtVXdHNnNFS3RhNFlGWXgwb2w4SDhHc012SGtiblJDc0R2dDRVdGE5ZlFTdUtkMW1nVDlVYU9icFZqMEotY3ZxbmtrLWpvR2dSdkUzT1pQRHQ3V1dodXB6ODE1aVNKZGNlZDZlODBmOXZwUEJhaUdDdFB3eXo0SThqY0xTc2dSR2FDUXoyOUNwTUJSZE00ZXhoSjhEV05pOWRn0gHPAUFVX3lxTE5ybW1IQ1ZxTFBVdUN1VzVadHpocndFNXc4QzdNTGZTMXphZF9rRGtWc1lRUVExdDVhUkJSQURPZ2JMRHI2RGNZOWZUYXBvbHJYYk0zZHBXa3VFRGpoSjYzMThWQWx2TVhjM0J6bEFlU0s5U1k1eWNXWnhNWk5NSjl4MG05ZzluZmZvZXM4d3phc3JQZF9kanlROG9NTkxWLWhIT2JNWlp6Z05VWS1FRTh0czV1SDZKSmw3U1RTaDZsd1YwZWg5cWh2WU5NYzAwVQ?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "USO",
+    "direction": "down",
+    "t0": 1797049967,
+    "reason": "הפסקת האש מפחיתה את הסיכון לשיבושי אספקה באזור.",
+    "reason_i18n": {
+     "he": "הפסקת האש מפחיתה את הסיכון לשיבושי אספקה באזור.",
+     "en": "The ceasefire reduces supply disruption risks in the region.",
+     "ar": "وقف إطلاق النار يقلل من مخاطر تعطيل الإمدادات في المنطقة.",
+     "ru": "Перемирие снижает риски перебоев с поставками в регионе."
+    },
+    "name_i18n": {
+     "he": "טอดלס - קרן נפט גולמי",
+     "en": "USO - Crude Oil ETF",
+     "ar": "USO - صندوق النفط الخام",
+     "ru": "USO — ETF на сырую нефть"
+    },
+    "price_at_alert": 128.87
+   },
+   {
+    "ticker": "WEAT",
+    "direction": "down",
+    "t0": 1797049967,
+    "reason": "סיכוי טוב יותר לייצוא דגן חלק יותר מים הסוף.",
+    "reason_i18n": {
+     "he": "סיכוי טוב יותר לייצוא דגן חלק יותר מים הסוף.",
+     "en": "Better prospects for smoother grain exports from the Black Sea region.",
+     "ar": "آفاق أفضل لتصدير الحبوب بشكل أكثر سلاسة من منطقة البحر الأسود.",
+     "ru": "Лучшие перспективы для беспрепятственного экспорта зерна из Черноморского региона."
+    },
+    "name_i18n": {
+     "he": "וואט - קרן חיטה",
+     "en": "WEAT - Wheat ETF",
+     "ar": "WEAT - صندوق القمح",
+     "ru": "WEAT — ETF на пшеницу"
+    },
+    "price_at_alert": 20.41
+   }
+  ],
+  "id": "24f0caa54d6e"
+ },
+ {
+  "ts": 1797049967,
+  "time": "2026-12-12T04:32Z",
+  "title": "הסנאט אישר את הצעת החוק למניעת השבתת הממשל בארה\"ב",
+  "summary": "הסנאט אישר חקיקת הוצאות שכבר עברה בבית הנבחרים, והעביר את הצעת החוק לחתימת הנשיא טראמפ כדי למנוע השבתה ממשלתית.",
+  "kid": "המחוקקים בארה\"ב מצאו פתרון שימנע את סגירת מוסדות הממשלה. זה שומר על יציבות בשוק המניות.",
+  "i18n": {
+   "title": {
+    "he": "הסנאט אישר את הצעת החוק למניעת השבתת הממשל בארה\"ב",
+    "en": "Senate Passes Funding Bill to Avert US Government Shutdown",
+    "ar": "الشيوخ يقر مشروع قانون التمويل لتجنب إغلاق الحكومة الأمريكية",
+    "ru": "Сенат принял законопроект о финансировании во избежание шатдауна правительства США"
+   },
+   "summary": {
+    "he": "הסנאט אישר חקיקת הוצאות שכבר עברה בבית הנבחרים, והעביר את הצעת החוק לחתימת הנשיא טראמפ כדי למנוע השבתה ממשלתית.",
+    "en": "The US Senate voted in favor of spending legislation already passed by the House, sending the bill to President Trump to avert a government shutdown.",
+    "ar": "وافق مجلس الشيوخ الأمريكي على تشريعات الإنفاق التي أقرها مجلس النواب بالفعل، وأرسل المشروع إلى الرئيس ترامب لتجنب إغلاق حكومي.",
+    "ru": "Сенат США проголосовал за расходное законодательство, ранее принятое Палатой представителей, и направил законопроект президенту Трампу во избежание шатдауна."
+   },
+   "kid": {
+    "he": "המחוקקים בארה\"ב מצאו פתרון שימנע את סגירת מוסדות הממשלה. זה שומר על יציבות בשוק המניות.",
+    "en": "US lawmakers found a solution to prevent government offices from closing. This keeps the stock market stable.",
+    "ar": "وجد المشرعون الأمريكيون حلاً لمنع إغلاق المؤسسات الحكومية. هذا يحافظ على استقرار سوق الأسهم.",
+    "ru": "Законодатели США нашли решение, чтобы предотвратить закрытие госучреждений. Это поддерживает стабильность фондового рынка."
+   }
+  },
+  "category": "policy",
+  "severity": 4,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "SPY",
+    "direction": "up",
+    "t0": 1797049967,
+    "reason": "מניעת השבתת ממשל מסירה אי-ודאות כלכלית גדולה ומעודדת את המשקיעים.",
+    "reason_i18n": {
+     "he": "מניעת השבתת ממשל מסירה אי-ודאות כלכלית גדולה ומעודדת את המשקיעים.",
+     "en": "Averting a government shutdown removes major economic uncertainty and boosts investor confidence.",
+     "ar": "تجنب الإغلاق الحكومي يزيل عدم اليقين الاقتصادي الكبير ويعزز ثقة المستثمرين.",
+     "ru": "Предотвращение шатдауна устраняет крупную экономическую неопределенность и повышает уверенность инвесторов."
+    },
+    "name_i18n": {
+     "he": "ספיי - קרן סל מדד S&P 500",
+     "en": "SPY - S&P 500 ETF",
+     "ar": "SPY - صندوق مؤشر S&P 500",
+     "ru": "SPY — ETF на индекс S&P 500"
+    },
+    "price_at_alert": 705.29
+   }
+  ],
+  "id": "80537e828178"
+ },
+ {
+  "ts": 1797049967,
+  "time": "2026-12-12T04:32Z",
+  "title": "ארה\"ב פותחת בחקירה על יבוא סוללות שעלולה להעלות מכסים",
+  "summary": "ארצות הברית פתחה בחקירה רשמית בנוגע ליבוא סוללות, צעד שעשוי לסלול את הדרך להטלת מכסים גבוהים יותר על רכיבים קריטיים לרכבים חשמליים ואנרגיה מתחדשת.",
+  "kid": "ממשלת ארה\"ב בודקת את יבוא הסוללות מחוץ למדינה, דבר שעלול לייקר סוללות לרכבים חשמליים ולהשפיע על חברות אנרגיה ירוקה.",
+  "i18n": {
+   "title": {
+    "he": "ארה\"ב פותחת בחקירה על יבוא סוללות שעלולה להעלות מכסים",
+    "en": "US Opens Probe Into Battery Imports, Raising Prospect of Higher Tariffs",
+    "ar": "الولايات المتحدة تفتح تحقيقا في واردات البطاريات مما يرفع احتمالية زيادة الرسوم الجمركية",
+    "ru": "США начали расследование в отношении импорта батарей, повышая вероятность роста пошлин"
+   },
+   "summary": {
+    "he": "ארצות הברית פתחה בחקירה רשמית בנוגע ליבוא סוללות, צעד שעשוי לסלול את הדרך להטלת מכסים גבוהים יותר על רכיבים קריטיים לרכבים חשמליים ואנרגיה מתחדשת.",
+    "en": "The United States has opened a probe into battery imports, raising the prospect of higher tariffs on components critical to electric vehicles and energy storage.",
+    "ar": "فتحت الولايات المتحدة تحقيقا رسميا في واردات البطاريات، مما قد يمهد الطريق لفرض رسوم جمركية أعلى.",
+    "ru": "США начали официальное расследование в отношении импорта батарей, что может проложить путь к введению более высоких пошлин."
+   },
+   "kid": {
+    "he": "ממשלת ארה\"ב בודקת את יבוא הסוללות מחוץ למדינה, דבר שעלול לייקר סוללות לרכבים חשמליים ולהשפיע על חברות אנרגיה ירוקה.",
+    "en": "The US government is examining battery imports, which could make electric vehicle batteries more expensive and impact clean energy firms.",
+    "ar": "تدرس الحكومة الأمريكية واردات البطاريات، مما قد يجعل بطاريات السيارات الكهربائية أكثر تكلفة ويؤثر على شركات الطاقة النظيفة.",
+    "ru": "Правительство США изучает импорт батарей, что может сделать батареи для электромобилей дороже и повлиять на компании чистой энергии."
+   }
+  },
+  "category": "trade",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXhSNTZGNkhSNEhJWEU4RWRlMV9VQXR3dG1qc213cEFRUEhwQ29BOG9jWnAxNWpIekpuSUM3dkdWMnJzODhuR3h5LUM5ZlVXTExWTHB6bThXOHdTU1Y4d3dkOUdMNDI2bWxxa0RmZ3JiM2RSZ1N3UWxITGp6N1oxMHUtdEpIT3hGSF9yWmNjRWwxdGh5UnNrMDNFZjlqcXVGRG1venBpdF9UV0g4eV96ZlJNVjJJQQ?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "ICLN",
+    "direction": "down",
+    "t0": 1797049967,
+    "reason": "אפשרות למכסים גבוהים יותר עלולה להגדיל את העלויות ליצרני רכבים חשמליים ואנרגיה סולארית.",
+    "reason_i18n": {
+     "he": "אפשרות למכסים גבוהים יותר עלולה להגדיל את העלויות ליצרני רכבים חשמליים ואנרגיה סולארית.",
+     "en": "Potential higher tariffs could increase input costs for electric vehicle makers and renewable energy developers.",
+     "ar": "قد تؤدي الرسوم الجمركية الأعلى المحتملة إلى زيادة تكاليف المدخلات لمصنعي السيارات الكهربائية.",
+     "ru": "Потенциально более высокие пошлины могут увеличить затраты производителей электромобилей."
+    },
+    "name_i18n": {
+     "he": "איי-קלין - קרן סל אנרגיה נקייה",
+     "en": "ICLN - Clean Energy ETF",
+     "ar": "ICLN - صندوق الطاقة النظيفة",
+     "ru": "ICLN — ETF чистой энергии"
+    },
+    "price_at_alert": 14.4
+   }
+  ],
+  "id": "2c64b8e1b246"
+ },
+ {
+  "ts": 1797049967,
+  "time": "2026-12-12T04:32Z",
+  "title": "נטפליקס זכתה בזכויות השידור של מונדיאל 2024 בעסקה של 3.5 מיליארד דולר",
+  "summary": "נטפליקס הבטיחה את זכויות השידור בארה\"ב למשחקי גביע העולם של פיפ\"א בעסקת ענק בהיקף של 3.5 מיליארד דולר.",
+  "kid": "חברת הסטרימינג נטפליקס קנתה את הזכויות לשדר את משחקי המונדיאל בארה\"ב בסכום עצום. זה מראה שהיא נכנסת חזק לשידורי ספורט חיים.",
+  "i18n": {
+   "title": {
+    "he": "נטפליקס זכתה בזכויות השידור של מונדיאל 2024 בעסקה של 3.5 מיליארד דולר",
+    "en": "Netflix Wins US Broadcast Rights for Men's FIFA World Cup in $3.5B Deal",
+    "ar": "نتفليكس تفوز بحقوق البث الأمريكية لكأس العالم لكرة القدم في صفقة بـ 3.5 مليار دولار",
+    "ru": "Netflix получила права на трансляцию мужского чемпионата мира по футболу в США на сумму $3,5 млрд"
+   },
+   "summary": {
+    "he": "נטפליקס הבטיחה את זכויות השידור בארה\"ב למשחקי גביע העולם של פיפ\"א בעסקת ענק בהיקף של 3.5 מיליארד דולר.",
+    "en": "Netflix has secured US broadcast rights for the men's FIFA World Cup in a record-breaking $3.5 billion deal.",
+    "ar": "حازت نتفليكس على حقوق البث الأمريكية لمباريات كأس العالم لكرة القدم في صفقة قياسية بقيمة 3.5 مليار دولار.",
+    "ru": "Netflix получила права на трансляцию в США матчей чемпионата мира по футболу FIFA в рамках рекордной сделки на $3,5 млрд."
+   },
+   "kid": {
+    "he": "חברת הסטרימינג נטפליקס קנתה את הזכויות לשדר את משחקי המונדיאל בארה\"ב בסכום עצום. זה מראה שהיא נכנסת חזק לשידורי ספורט חיים.",
+    "en": "Streaming giant Netflix bought the rights to air World Cup matches in the US for a huge sum, boosting its live sports strategy.",
+    "ar": "اشترت شركة البث نتفليكس حقوق بث مباريات كأس العالم في الولايات المتحدة بمبلغ ضخم، مما يعزز استراتيجيتها في الرياضة الحية.",
+    "ru": "Стриминговый гигант Netflix купил права на трансляцию матчей чемпионата мира в США за огромную сумму, усиливая свою стратегию в спорте."
+   }
+  },
+  "category": "contracts",
+  "severity": 4,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: big deals",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVEFuY09vd0UyVkY2cHZVS0ozbWdZWjJYREo4Z19PTThqOHIyTjVtRWxaRzZEcjRCQ2xxcGRseXJsMnJTeVNkcWFYRHFJdGd4dWk3cW1SNXBvMlM4Rk1iVnNTUHRJYTBLdGdVUTVWc1h0eW9jQmFIdkhtd3hSQUNQSFUxNG80bHNUZ1NWb2l5S19OWTRtZXJTODVJX3lldHhpYThrX0Qzcm91Z1dtQjlkcldWN0fSAcIBQVVfeXFMTjB1MmN3NmJQWGJjai1SNjZZdzhHRGxubUV5WlladHE3OVoxVDNtMGFyT1RiN055ZDdxeXJyc0VZUnRNZ29WYlBBdm5QeXRHam9HVkpDWENEN2J0UjJyU25rZDU4M294WXpUbG8tZjYxcWU5VmpmR0ozaHl2djc0clFZSVVZQnhKUy1uSUQydFk3X2RHWHU4VXVJam51WVJQenBJLVNteHlfY3VSRFV3Z0ZObi1BYmFweVAtSVNwaU5WVmc?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "NFLX",
+    "direction": "up",
+    "t0": 1797049967,
+    "reason": "כניסה גדולה לשידורי ספורט חיים עשויה להגדיל את בסיס המנויים ואת הכנסות הפרסום.",
+    "reason_i18n": {
+     "he": "כניסה גדולה לשידורי ספורט חיים עשויה להגדיל את בסיס המנויים ואת הכנסות הפרסום.",
+     "en": "Major entry into live sports streaming can expand subscriber acquisition and advertising revenue.",
+     "ar": "يمكن أن يؤدي الدخول الكبير في بث الرياضات الحية إلى توسيع قاعدة المشتركين وعائدات الإعلانات.",
+     "ru": "Крупный выход в стриминг спортивных трансляций в прямом эфире может увеличить базу подписчиков."
+    },
+    "name_i18n": {
+     "he": "נטפליקס - שירות סטרימינג עולמי",
+     "en": "Netflix - Global Streaming Giant",
+     "ar": "Netflix - عملاق البث العالمي",
+     "ru": "Netflix — глобальный стриминговый гигант"
+    },
+    "price_at_alert": 61.89
+   }
+  ],
+  "id": "122be7b64740"
  }
 ]
