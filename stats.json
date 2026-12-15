@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-14T13:53Z",
+ "generated": "2026-12-15T11:20Z",
  "first_alert": "2026-11-02T13:37Z",
- "total_alerts": 1892,
+ "total_alerts": 1897,
  "overall": {
-  "n": 1547,
-  "hits": 781,
-  "avg_edge": 0.1
+  "n": 1566,
+  "hits": 794,
+  "avg_edge": 0.11
  },
  "by_category": {
   "big deals": {
@@ -19,24 +19,24 @@
    "avg_edge": -0.07
   },
   "commodities": {
-   "n": 244,
-   "hits": 128,
+   "n": 247,
+   "hits": 130,
    "avg_edge": 0.15
   },
   "contracts": {
-   "n": 299,
-   "hits": 156,
+   "n": 301,
+   "hits": 158,
    "avg_edge": 0.16
   },
   "cyber": {
-   "n": 108,
+   "n": 110,
    "hits": 47,
-   "avg_edge": 0.1
+   "avg_edge": 0.08
   },
   "geopolitics": {
-   "n": 249,
-   "hits": 126,
-   "avg_edge": 0.26
+   "n": 254,
+   "hits": 131,
+   "avg_edge": 0.3
   },
   "health": {
    "n": 58,
@@ -44,18 +44,18 @@
    "avg_edge": 0.34
   },
   "macro": {
-   "n": 237,
-   "hits": 111,
+   "n": 240,
+   "hits": 112,
    "avg_edge": -0.15
   },
   "policy": {
-   "n": 98,
-   "hits": 47,
-   "avg_edge": -0.32
+   "n": 100,
+   "hits": 48,
+   "avg_edge": -0.31
   },
   "trade": {
-   "n": 188,
-   "hits": 105,
+   "n": 190,
+   "hits": 107,
    "avg_edge": 0.29
   }
  },
@@ -66,37 +66,37 @@
    "avg_edge": -0.22
   },
   "4-5": {
-   "n": 753,
-   "hits": 381,
-   "avg_edge": 0.08
+   "n": 764,
+   "hits": 390,
+   "avg_edge": 0.1
   },
   "6-7": {
-   "n": 451,
-   "hits": 222,
+   "n": 456,
+   "hits": 225,
    "avg_edge": 0.3
   },
   "8-10": {
-   "n": 127,
-   "hits": 69,
-   "avg_edge": 0.08
+   "n": 130,
+   "hits": 70,
+   "avg_edge": 0.07
   }
  },
  "by_ticker": {
   "USO": {
    "mentions": 206,
-   "n": 204,
-   "hits": 101,
+   "n": 205,
+   "hits": 102,
    "name": {
     "he": "טอดלס - קרן נפט גולמי",
     "en": "USO - Crude Oil ETF",
     "ar": "USO - صندوق النفط الخام",
     "ru": "USO — ETF на сырую нефть"
    },
-   "avg_edge": -0.16
+   "avg_edge": -0.15
   },
   "XLE": {
    "mentions": 174,
-   "n": 172,
+   "n": 174,
    "hits": 106,
    "name": {
     "he": "קרן סל למגזר האנרגיה",
@@ -104,11 +104,11 @@
     "ar": "صندوق قطاع الطاقة",
     "ru": "ETF энергетического сектора"
    },
-   "avg_edge": -0.03
+   "avg_edge": -0.05
   },
   "IBIT": {
    "mentions": 50,
-   "n": 49,
+   "n": 50,
    "hits": 32,
    "name": {
     "he": "אייביט – קרן סל ביטקוין",
@@ -116,7 +116,7 @@
     "ar": "IBIT - صندوق بيتكوين المتداول",
     "ru": "IBIT - биткоин ETF"
    },
-   "avg_edge": 0.88
+   "avg_edge": 0.84
   },
   "XOM": {
    "mentions": 89,
@@ -132,8 +132,8 @@
   },
   "ZIM": {
    "mentions": 79,
-   "n": 78,
-   "hits": 52,
+   "n": 79,
+   "hits": 53,
    "name": {
     "he": "צים – חברת ספנות ישראלית",
     "en": "ZIM Integrated Shipping",
@@ -155,56 +155,56 @@
    "avg_edge": -0.16
   },
   "ITA": {
-   "mentions": 333,
-   "n": 328,
-   "hits": 234,
+   "mentions": 334,
+   "n": 331,
+   "hits": 237,
    "name": {
-    "he": "תעודת סל של חברות ביטחוניות אמריקאיות",
-    "en": "US Aerospace & Defense ETF",
-    "ar": "صندوق استثمار لشركات الدفاع الأمريكية",
-    "ru": "ETF аэрокосмической и оборонной промышленности США"
+    "he": "קרן סל תעופה וביטחון",
+    "en": "Aerospace & Defense ETF",
+    "ar": "صندوق استثمار في قطاع الطيران والدفاع",
+    "ru": "ETF на аэрокосмический и оборонный сектор"
    },
-   "avg_edge": -0.2
+   "avg_edge": -0.19
   },
   "RTX": {
-   "mentions": 95,
-   "n": 94,
-   "hits": 48,
+   "mentions": 96,
+   "n": 95,
+   "hits": 49,
    "name": {
-    "he": "ארטִיֶיקְס – ענקית ביטחונית אמריקאית",
-    "en": "RTX – major US defense contractor",
-    "ar": "آر تي إكس – مقاول دفاعي أمريكي كبي",
-    "ru": "RTX – крупный оборонный подрядчик США"
+    "he": "ריית'און (יצרנית פטריוט)",
+    "en": "RTX (Patriot manufacturer)",
+    "ar": "شركة RTX (مصنعة صواريخ باتريوت)",
+    "ru": "RTX (производитель Patriot)"
    },
    "avg_edge": 0.41
   },
   "ESLT.TA": {
    "mentions": 21,
-   "n": 20,
-   "hits": 10,
+   "n": 21,
+   "hits": 11,
    "name": {
     "he": "אלביט מערכות – חברת ביטחונית ישראלית",
     "en": "Elbit Systems - Israeli defense company",
     "ar": "أنظمة إلبايت - شركة دفاع إسرائيلية",
     "ru": "Elbit Systems - израильская оборонная компания"
    },
-   "avg_edge": -0.09
+   "avg_edge": 0.04
   },
   "ESLT": {
    "mentions": 41,
-   "n": 40,
-   "hits": 19,
+   "n": 41,
+   "hits": 20,
    "name": {
     "he": "אלביט מערכות – חברת ביטחונית",
     "en": "Elbit Systems – defense company",
     "ar": "إلبيط سيستمز – شركة دفاعية",
     "ru": "Elbit Systems – оборонная компания"
    },
-   "avg_edge": 0.21
+   "avg_edge": 0.35
   },
   "XLK": {
    "mentions": 40,
-   "n": 39,
+   "n": 40,
    "hits": 15,
    "name": {
     "he": "קרן סל למגזר הטכנולוגיה",
@@ -216,25 +216,25 @@
   },
   "NVDA": {
    "mentions": 112,
-   "n": 111,
-   "hits": 50,
+   "n": 112,
+   "hits": 51,
    "name": {
     "he": "אנבידיה – יצרנית שבבי בינה מלאכותית",
     "en": "Nvidia – AI chip maker",
     "ar": "نيفيديا – صانعة رقائق الذكاء الاصطناعي",
     "ru": "Nvidia – производитель ИИ-чипов"
    },
-   "avg_edge": -0.78
+   "avg_edge": -0.77
   },
   "SPY": {
-   "mentions": 188,
-   "n": 185,
-   "hits": 82,
+   "mentions": 189,
+   "n": 186,
+   "hits": 83,
    "name": {
-    "he": "SPY – מדד המניות הראשי בארה\"ב",
-    "en": "SPY - major US stock market ETF",
-    "ar": "SPY - صندوق مؤشر الأسهم الأمريكية الرئيسي",
-    "ru": "SPY - основной ETF фондового рынка США"
+    "he": "מדד S&P 500",
+    "en": "S&P 500",
+    "ar": "مؤشر S&P 500",
+    "ru": "Индекс S&P 500"
    },
    "avg_edge": -0.1
   },
@@ -264,7 +264,7 @@
   },
   "CRWD": {
    "mentions": 128,
-   "n": 126,
+   "n": 127,
    "hits": 58,
    "name": {
     "he": "קראודסטרייק",
@@ -272,7 +272,7 @@
     "ar": "كراود سترايك",
     "ru": "CrowdStrike"
    },
-   "avg_edge": -0.07
+   "avg_edge": -0.08
   },
   "AVAV": {
    "mentions": 24,
@@ -312,8 +312,8 @@
   },
   "LMT": {
    "mentions": 138,
-   "n": 134,
-   "hits": 71,
+   "n": 137,
+   "hits": 74,
    "name": {
     "he": "לוקהיד מרטין – חברת ביטחון וחלל מובילה",
     "en": "Lockheed Martin - leading defense and aerospace firm",
@@ -360,7 +360,7 @@
   },
   "QQQ": {
    "mentions": 113,
-   "n": 112,
+   "n": 113,
    "hits": 38,
    "name": {
     "he": "קיובקיוב – קרן סל מדד נאסד\"ק",
@@ -368,7 +368,7 @@
     "ar": "QQQ - صندوق مؤشر ناسداك 100",
     "ru": "QQQ - ETF индекса Nasdaq 100"
    },
-   "avg_edge": -0.34
+   "avg_edge": -0.35
   },
   "XLV": {
    "mentions": 43,
@@ -383,14 +383,14 @@
    "avg_edge": 0.55
   },
   "DBA": {
-   "mentions": 24,
+   "mentions": 25,
    "n": 24,
    "hits": 10,
    "name": {
-    "he": "קרן סל חקלאות",
-    "en": "Invesco Agriculture ETF",
-    "ar": "صندوق الزراعة",
-    "ru": "ETF сельского хозяйства"
+    "he": "קרן סל סחורות",
+    "en": "Commodities ETF",
+    "ar": "صندوق استثمار في السلع",
+    "ru": "ETF на сырьевые товары"
    },
    "avg_edge": 0.14
   },
@@ -515,27 +515,28 @@
    "avg_edge": -0.08
   },
   "INDA": {
-   "mentions": 55,
+   "mentions": 56,
    "n": 54,
    "hits": 31,
    "name": {
-    "he": "קרן סל על שוק המניות ההודי",
-    "en": "ETF на фондовый рынок Индии",
-    "ar": "صندوق استثمار في الأسهم الهندية"
+    "he": "קרן סל על מניות הודו",
+    "en": "India ETF",
+    "ar": "صندوق استثمار في الأسهم الهندية",
+    "ru": "ETF на индийские акции"
    },
    "avg_edge": 0.38
   },
   "EWG": {
    "mentions": 20,
-   "n": 19,
-   "hits": 7,
+   "n": 20,
+   "hits": 8,
    "name": {
     "he": "קרן סל למניות גרמניה",
     "en": "Germany ETF",
     "ar": "صندوق الأسهم الألمانية",
     "ru": "ETF Германии"
    },
-   "avg_edge": -0.54
+   "avg_edge": -0.5
   },
   "VGK": {
    "mentions": 65,
@@ -803,7 +804,7 @@
   },
   "SMH": {
    "mentions": 78,
-   "n": 77,
+   "n": 78,
    "hits": 24,
    "name": {
     "he": "קרן סל למניות חברות השבבים",
@@ -983,8 +984,8 @@
   },
   "FXI": {
    "mentions": 53,
-   "n": 52,
-   "hits": 33,
+   "n": 53,
+   "hits": 34,
    "name": {
     "he": "קרן סל למניות ענק סיניות",
     "en": "iShares China Large-Cap ETF",
@@ -1211,15 +1212,15 @@
   },
   "EIS": {
    "mentions": 23,
-   "n": 22,
-   "hits": 16,
+   "n": 23,
+   "hits": 17,
    "name": {
     "he": "קרן סל ישראל – השקעה במניות ישראליות",
     "en": "Israel ETF - investing in Israeli stocks",
     "ar": "صندوق الاستثمار المتداول لإسرائيل - الاستثمار في الأسهم الإسرائيلية",
     "ru": "ETF Израиля - инвестиции в израильские акции"
    },
-   "avg_edge": 0.77
+   "avg_edge": 0.8
   },
   "SLV": {
    "mentions": 11,
@@ -1703,15 +1704,15 @@
   },
   "CORN": {
    "mentions": 2,
-   "n": 1,
-   "hits": 0,
+   "n": 2,
+   "hits": 1,
    "name": {
     "he": "קורן – קרן סל חוזי תירס",
     "en": "CORN - Corn fund ETF",
     "ar": "CORN - صندوق عقود الذرة",
     "ru": "CORN - ETF на кукурузу"
    },
-   "avg_edge": -5.78
+   "avg_edge": -2.72
   },
   "ABBV": {
    "mentions": 1,
@@ -2070,6 +2071,18 @@
     "en": "Baker Hughes",
     "ar": "بيكر هيوز",
     "ru": "Baker Hughes"
+   },
+   "avg_edge": null
+  },
+  "IBM": {
+   "mentions": 1,
+   "n": 0,
+   "hits": 0,
+   "name": {
+    "he": "IBM",
+    "en": "IBM",
+    "ar": "IBM",
+    "ru": "IBM"
    },
    "avg_edge": null
   }
