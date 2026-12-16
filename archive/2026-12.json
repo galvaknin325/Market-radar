@@ -15733,7 +15733,7 @@
    }
   },
   "category": "geopolitics",
-  "severity": 4,
+  "severity": 5,
   "confidence": "medium",
   "sources": [
    {
@@ -15747,6 +15747,18 @@
    {
     "name": "Google News: geopolitics",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkJzdU9kOVFNbk5jMEVIQldiR3RuLXpkMHlnMDJxQUZRWWcwZGV0T3E4U3FMQldzQ3FXWUg2ME1VWHlUbTA0cnlERTRkZTJCb1BCVXpqR1M2cGVKQUlwZ3hNMTBydjdQcVRlTXJWaHdiVHFqWVN5aFFCUVZ5UTRyS0ZXOEtUenNZZkVRVFo4ai0xVC13WXRqcnI5anRsSFUzZkxvUk53X1oxdWc?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW9xUjE2VzlpSi1XMUlPOVRxbWxYZzRxeEZILWxBU21paEpaX0tqUlV5ZDB0VUNNaUl6MzJBdzg1V2lyMjk5Rm1rWi1NQm1HVkdUcEFIR0VzWkFUSmN4emxOdGI3bVZ5dXNWZE8wdWloc1dnRkZteHIzY2VITUJHSHdLeHBhdkNsWWdaRFVDUFpXUVVYMWlGUHM0WnhEOHloX19GMUdUanhkeldVT1E?oc=5"
+   },
+   {
+    "name": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcFdXYlJNM1M5clBKZ1NzdkNEVVBGZml6cXdUWHpjeDg0VGRtRHFmQkRwMkpxQXktM3Zmd3pTemIwaXV3bllBWEp6SG1YUHQ1aHFNOWVIMGZkemZzSFE0YjBCMUpUWnJfNFY3ZDVWYXVkRF9YSEVlUWI1ME54VmUtUUJib1d4UzlEeHhSeDVuVmZJcVhFWUpPV0JHcTVXeGhPZFRyZTVoV2ZCNUdtRk5kTXU2bFhvbzNOR3p5bUZMY1V3RDJES0J0SThSMFZHUmE4Ry1sU1IwMUR1N3MwRXpMYUpIX19ZTlJwS0dV?oc=5"
    }
   ],
   "impacts": [
@@ -15770,7 +15782,22 @@
     "price_at_alert": 697.43
    }
   ],
-  "id": "4110eee15a46"
+  "id": "4110eee15a46",
+  "updates": [
+   {
+    "ts": 1797436926,
+    "time": "2026-12-16T16:02Z",
+    "severity": 5,
+    "summary": "הנשיא טראמפ הכריז על הפסקת אש חדשה לחג המולד במלחמת רוסיה-אוקראינה, בעוד בית המשפט העליון בארה\"ב הסכים לדון בערעורו בתיק אי-ג'יין קאר.",
+    "i18n": {
+     "he": "הנשיא טראמפ הכריז על הפסקת אש חדשה לחג המולד במלחמת רוסיה-אוקראינה, בעוד בית המשפט העליון בארה\"ב הסכים לדון בערעורו בתיק אי-ג'יין קאר.",
+     "en": "President Trump announced a new holiday ceasefire in the Russia-Ukraine war, while the U.S. Supreme Court agreed to hear his appeal in the E. Jean Carroll defamation case.",
+     "ar": "أعلن الرئيس ترامب عن وقف إطلاق نار جديد لعطلة عيد الميلاد في حرب روسيا وأوكرانيا، بينما وافقت المحكمة العليا على الاستماع لطعنه.",
+     "ru": "Президент Трамп объявил о новом праздничном перемирии в войне на Украине, а Верховный суд США согласился рассмотреть его апелляцию."
+    }
+   }
+  ],
+  "last_update": 1797436926
  },
  {
   "ts": 1797333571,
@@ -15917,7 +15944,32 @@
   "category": "cyber",
   "severity": 6,
   "confidence": "high",
-  "sources": [],
+  "sources": [
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTjM4VHMxSDhSSllJcGhYM3lMazA3amRTbnN1ZmdoVVlPYy14X0NQSTBiQ3hpUlo2SGQ2TW9mX0lnNGowRUMxUHRYSUlqSlBNZEZZSUYxNFg5b3dIaTBRdkdEc20zUHdtdUtrdks0cmJ4LWRQU2RReEtMRFJncm10UlFYWG41R0dkTUtMaUl2RVFXbTBobE5nTVpUOWxUUQ?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd1g1YTdvdlF2M04yRzAyMDlQX1owU3NJNlRCeFllN3Fodmd2S0VIb1h4cnFzVXMzWGEwc09KS25qaG9CZ3BRbFJ5Vl84N01WZ3d5SUFDU2cwOVBOQnBBTGhvZW9meVpwZl9aT1hqeEVfcG1tREFDVUpjSlkyVHpydUh1WEVSRHZMUGdidHhpR24tdEdHSDhwVTE3VGVVT2pORTBRZHFlbl81Vkhlc1N3S2x0TklUd2pIR3JNctIBwgFBVV95cUxOaUNJZTFWR2I3WjgtOF9ucWtuWFowSHRnbnczUGVRRDA2Ml9kWFhOdEtrdDlQOHFxZ0V1ZDVobW4yMy00WnFXeFpzSGJndElBRmhucFlhel8zRTh1blRhc1VMdi11VV8ydG13WUpLMnEySF9hYW1xeHZqdFhKSGozYk9razVvSnpHa1c5b0xRVE9FbDNLUW9yeW9aZkoyczJEbmxiZllLNWhRRmExRnNBc2NEQkp3NEUyNXdFWnZOdng2Zw?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRDg0RkUtX3lvT3dnVGR1MS1FU0pHOGs1ZVlpSkMtMmlzQ1BNN3d1eVg4WlljSkU0eWtoMHNRVjBoak1PdGhKWGxsd3ppdHE2aEZQMTV4alpmcEhjcGdwamY0c2VoTjRDUXM0dk8zTWJlR3hSV3FoTVlpZmZHTjJQd3RvYkZvSk9jQ0JzU21hQjVQd0RLM1pwX0NVOGdtcVhHNTdxQg?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd2NMdzlDdE5WSC1aVVlpS0ZtM3Q1MlpSUVUyZ2hsaG13bHJpa2VVcUhBcjRYMm5LVS1wZE9PeHlWUEEzS2pISW9sNGFJRzU0NTMzS1Y2S0VxdkdzSFVkR1p1bGtVSUVJcC1sTkNWZzJ1MFllN3ZkRS12TUp0VXpMUEFUSGpRODZ5Z2N0WjVBMlhEOWM3ejBEMy1YTTZWN3BfRWp6dmdQaldFRVZtQnUtZ2VnUXo1QjdWeHItY2stSnNWMmRVZkt6Rw?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTFJPYUNnWllmX2VNUURKcVVGOXBWaHlPRTZsQmgzbmJWU2R3dmZUdGV4VE9Eb3pZeE5aenFnM1U2NWhmR1ZfTnVVeDVjclZoMXMwWWxuNlh4Q0ZkNnNrcHZmak1rTllCZGxyTC1MdUZXUU9zcTFXQXljT2FaWUx4S1lRcC1uRDVzOWVtOHpIQkFEN1RHSjNGZDNuVmEycDFCSmFr?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaVlfOEtYaHFjWENoYklXOF8zUFdnSXRRSmg1NGNQZUdxa0VUM0NBR1hhVHNkaU1rMGVTVE4zdkhMb29lcjNsVVBqZzVsM0tiT2liajZMVW1nQ2k0VXEwU1NjT0JIT0FZZmdtNUw5RnhoY1ZnVkxhVzV3OFdrWWNsRVIwMThBZHM?oc=5"
+   }
+  ],
   "impacts": [
    {
     "ticker": "CRWD",
@@ -15937,9 +15989,43 @@
      "ru": "CrowdStrike – компания кибербезопасности"
     },
     "price_at_alert": 231.75
+   },
+   {
+    "ticker": "ALL",
+    "direction": "down",
+    "t0": 1797436926,
+    "reason": "החברה אישרה רשמית מתקפת סייבר ושיבושים טכנולוגיים חמורים.",
+    "reason_i18n": {
+     "he": "החברה אישרה רשמית מתקפת סייבר ושיבושים טכנולוגיים חמורים.",
+     "en": "Official confirmation of a severe AI-driven cyberattack and tech outage.",
+     "ar": "التأكيد الرسمي لهجوم سيبراني وانقطاع تقني حاد.",
+     "ru": "Официальное подтверждение кибератаки и технического сбоя."
+    },
+    "name_i18n": {
+     "he": "אלסטייט – חברת ביטוח גדולה",
+     "en": "Allstate – major insurance company",
+     "ar": "ألستايت - شركة تأمين كبرى",
+     "ru": "Allstate — крупная страховая компания"
+    },
+    "price_at_alert": 245.51
    }
   ],
-  "id": "9b03bd7c9388"
+  "id": "9b03bd7c9388",
+  "updates": [
+   {
+    "ts": 1797436926,
+    "time": "2026-12-16T16:02Z",
+    "severity": 6,
+    "summary": "חברת הביטוח אלסטייט אישרה סוף סוף לרשות ניירות הערך האמריקאית כי מתקפת סייבר שנעתרה בינה מלאכותית גרמה לשיבושים טכנולוגיים של שבוע, בעוד חברות ענק נוספות כמו מטלייף מדווחות על פריצות נתונים ודליפות מידע.",
+    "i18n": {
+     "he": "חברת הביטוח אלסטייט אישרה סוף סוף לרשות ניירות הערך האמריקאית כי מתקפת סייבר שנעתרה בינה מלאכותית גרמה לשיבושים טכנולוגיים של שבוע, בעוד חברות ענק נוספות כמו מטלייף מדווחות על פריצות נתונים ודליפות מידע.",
+     "en": "Allstate confirmed to the SEC that an AI-driven cyberattack caused a weeklong tech outage, while other financial and healthcare entities including MetLife report data breaches and security incidents.",
+     "ar": "أكدت شركة التأمين ألستايت لهيئة الأوراق المالية أن هجوماً سيبرانياً تسبب في انقطاع تقني، بينما أبلغت شركات أخرى مثل ميتلايف عن خروقات في البيانات.",
+     "ru": "Компания Allstate подтвердила SEC, что кибератака вызвала технический сбой, в то время как другие финансовые и медицинские организации, включая MetLife, сообщают об утечках данных."
+    }
+   }
+  ],
+  "last_update": 1797436926
  },
  {
   "ts": 1797397567,
@@ -15970,7 +16056,12 @@
   "category": "geopolitics",
   "severity": 5,
   "confidence": "high",
-  "sources": [],
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTFU3MnNvZ1puaEo1SVl3R2FxWGpfSDN2YjhJcGtlUUd5MWhJemRoaUt6MkFFMmVvTkttVEdzY1VkdGVLRlpfSWM1VkJlYkhPRExVV2VPcm9wT2UySVdSdDVxZFltY2pwRmEtZEZ4MkpfTE1uUlRzb2Q2aWctVXBEUzE3VkhReFAxd2VuT2gwY3poanlfN0M5OGxJZVZaVDZJT25ZVzF4QnVvbGM2UUdnRTlFY0lpT1lYQ1A1VXkwZ0d6WmttcDROQnZsOHVVQVU1SGZJ?oc=5"
+   }
+  ],
   "impacts": [
    {
     "ticker": "ITA",
@@ -16009,9 +16100,43 @@
      "ru": "ETF европейских акций"
     },
     "price_at_alert": 82.53
+   },
+   {
+    "ticker": "USO",
+    "direction": "up",
+    "t0": 1797436926,
+    "reason": "פגיעות בתשתיות דלק ומתקנים אסטרטגיים ברוסיה מעוררות חשש להידלדלות אספקת האנרגיה.",
+    "reason_i18n": {
+     "he": "פגיעות בתשתיות דלק ומתקנים אסטרטגיים ברוסיה מעוררות חשש להידלדלות אספקת האנרגיה.",
+     "en": "Strikes on Russian fuel and rocket facilities heighten energy supply disruption fears.",
+     "ar": "الضربات على منشآت الوقود الروسية تزيد مخاوف تعطل إمدادات الطاقة.",
+     "ru": "Удары по топливным объектам РФ усиливают опасения сбоев поставок."
+    },
+    "name_i18n": {
+     "he": "קרן סל על נפט גולמי",
+     "en": "US Oil Fund – crude oil ETF",
+     "ar": "صندوق النفط الخام",
+     "ru": "ETF сырой нефти"
+    },
+    "price_at_alert": 130.57
    }
   ],
-  "id": "58cfbb1f4e65"
+  "id": "58cfbb1f4e65",
+  "updates": [
+   {
+    "ts": 1797436926,
+    "time": "2026-12-16T16:02Z",
+    "severity": 5,
+    "summary": "אוקראינה ביצעה תקיפה באמצעות טיל ה'פלמינגו' שלה שהגיע למרחק שיא של 2,185 ק\"מ ופגע במפעל דלק רקטי בשטח רוסיה.",
+    "i18n": {
+     "he": "אוקראינה ביצעה תקיפה באמצעות טיל ה'פלמינגו' שלה שהגיע למרחק שיא של 2,185 ק\"מ ופגע במפעל דלק רקטי בשטח רוסיה.",
+     "en": "Ukraine struck a Russian rocket fuel plant using its Flamingo missile, setting a new range record of 2,185 kilometers.",
+     "ar": "ضربت أوروكرانيا مصنع وقود صاروخي روسي باستخدام صاروخ 'فلامنغو' محققة رقماً قياسياً بمدى 2185 كم.",
+     "ru": "Украина нанесла удар по заводу ракетного топлива в РФ с помощью ракеты «Фламинго», установив рекорд дальности в 2185 км."
+    }
+   }
+  ],
+  "last_update": 1797436926
  },
  {
   "ts": 1797397567,
@@ -16406,5 +16531,306 @@
    }
   ],
   "id": "6e2f31d64264"
+ },
+ {
+  "ts": 1797436926,
+  "time": "2026-12-16T16:02Z",
+  "title": "מתיחות במפרץ ובאמצע הים: תקיפת ספינה ואיומי איראן על רקע מצור ימי",
+  "summary": "ספינה מסחרית הותקפה מול חופי עומאן ושלושה מלחים נפצעו, בעוד בכירים באיראן מאיימים בפעולות צבאיות נגד ארה\"ב על רקע עימות סביב מצור ימי ומתיחות גוברת באזור, מה שדוחף את מחירי הנפט כלפי מעלה.",
+  "kid": "ספינה נפגעה ליד עומאן ואיראן מאיימת על ארה\"ב בגלל סכנת חסימת ים, מה שגורם למחירי הנפט לעלות ולמניות חברות האנרגיה להגיב.",
+  "i18n": {
+   "title": {
+    "he": "מתיחות במפרץ ובאמצע הים: תקיפת ספינה ואיומי איראן על רקע מצור ימי",
+    "en": "Gulf and Sea Tensions: Vessel Attack and Iranian Threats Amid Naval Blockade",
+    "ar": "توترات الخليج والبحار: هجوم على سفينة وتهديدات إيرانية وسط حصار بحري",
+    "ru": "Напряженность в Персидском заливе: нападение на судно и угрозы Ирана на фоне морской блокады"
+   },
+   "summary": {
+    "he": "ספינה מסחרית הותקפה מול חופי עומאן ושלושה מלחים נפצעו, בעוד בכירים באיראן מאיימים בפעולות צבאיות נגד ארה\"ב על רקע עימות סביב מצור ימי ומתיחות גוברת באזור, מה שדוחף את מחירי הנפט כלפי מעלה.",
+    "en": "A commercial vessel was struck off Oman injuring three sailors, while Iranian officials threatened offensive operations against the US over a naval blockade, driving oil prices higher amid escalating Mideast tensions.",
+    "ar": "تعرضت سفينة تجارية لهجوم قبالة عمان وأصيب ثلاثة بحارة، بينما هدد مسؤولون إيرانيون بعمليات هجومية ضد أمريكا بسبب حصار بحري، مما دفع أسعار النفط للارتفاع وسط تصاعد التوترات.",
+    "ru": "Коммерческое судно подверглось удару у берегов Омана, трое моряков ранены, в то время как иранские чиновники угрожают США военными действиями из-за морской блокады, что подталкивает цены на нефть вверх."
+   },
+   "kid": {
+    "he": "ספינה נפגעה ליד עומאן ואיראן מאיימת על ארה\"ב בגלל סכנת חסימת ים, מה שגורם למחירי הנפט לעלות ולמניות חברות האנרגיה להגיב.",
+    "en": "A ship was hit near Oman and Iran is threatening the US over sea routes, which makes oil prices go up and can push energy company stocks higher.",
+    "ar": "تعرضت سفينة لهجوم وإيران تهدد بسبب طرق البحر، مما يجعل أسعار النفط ترتفع وقد يؤدي لصعود أسهم شركات الطاقة.",
+    "ru": "Судно было атаковано у Омана, а Иран угрожает США из-за морских путей, из-за чего цены на нефть растут, а акции энергетических компаний могут подорожать."
+   }
+  },
+  "category": "geopolitics",
+  "severity": 7,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVVNFYmZOeUlsUWpEUjZEcHVNc0lfdUE0WVNJM01acGQ3WEZZaVh2ZkRTOTQzMzBGdUM4RFNEYjQzcVdGb2VCWW9HQXRBWWVlamJndmZXOUNBM3kwc3JTeDE1X0VEbXpnOE1uRndZLTdYN0FxZ2R3UGVZaml1aEY5d1ViY3laaW1OZmJaRGVEOTlJMHIweTAyTFZWSGZUMXlqNENmWFVQV3dyN0E0Yml4YW5XYzFxNVJnRjRHSXNVLUsyNTlBOXRtQ2E0LU5wdw?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTBReTBTWVBYcGRlUnBVMTlMRjUtRTEtMVB3M3NuMWFxakZJZkgtZVd2M0g1emNoZHdHQThLSTRfZ2dXcGswMU1hUFQ1VVJYQU11MkZkYkpac1pEVXVKeGJ1N2RZVDBEN1VLaV9XUFY5OFNXczBJdFdaSHZHdlQ3OTE0bU94SzlJbFYyM19OLVB5QXN4TDBWTnVkZ2VUeUdEd2N2TnRmeTFkWEpGM1E4SmdpNmdwdw?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMXBJcVBTa2xtdm9yMmNRdVR4M3ZvVHZqZGJ5Tk16cGpIb1dvYlNwNVNWbGFKanBHWG9xanRXcFBsWGdLTG8tSkl4X2N6b0VOaUZoLVFRSHdiRkMyc0pHT08xMnE1dDRYSHdJYXV1SXo5NnZvdHUwRG5fTXVOb3czbENqd1liMkpmVnVnZURLb3pMRjM0NTJDVEJBVndlTVlqTnpSb2NsUERVOGNMQklF0gG0AUFVX3lxTE9kSHhfdUM5bFlELXFCbjU0RWFCS19NSjBYYmVMYmxyNDRkS1hqTlB3U2FsMHVuZUh6aW5GaTFXNnlqM2Z6dzVhNzc4LWpLZ2NsYkxheWlINk10cFpxVnRuNXNSNFBYMGoyMjZuZDVyTmpmb3FhTXhfYkNQSEdkeU1HLWNSNnhsSk1Qa0hONVVTSWpGUmtOUHhOcC1qSi0zYS1jNjV2RzQwLVVZWVZVb2dZMmJBNw?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcnhUbmRXWDRkWU9PTzB3Zk1vX3Utd1lEbXpZeWxaWFBRMEwxZlhZVGlFb01MdlpyR2FHMjd6Z2hRcmZZeFg5bFFxSi1TTTBlR1B0UVBRNWFlV0RaOEUtZmNtbER3NFZSSXhpRUhOSEtuLTdmSExZLTBDTVhTRkwza2xpZW0wMWxMM3d5VU1sTV9od1J0aGkwaW9yYVFkYjcyUDJMdXdwS1A5NXUydC1GR0xheWNaeTRTZ2RkUUt3?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZHhLUmY1NzBqZkNRTE9SWmlpX01hbmxicVdZN1lDbkxCTU5ndlVDX00tRmRtcDNoSE9nRHVKOXR6TDZqc0xPNUpfVWVPNEh2TkFEV285MXFEQ052TkhzbVZWblUwZ0tBN2wxeEQxTWg3ckZTM2FFdXQ2NFpNaHdZaXZBbmpXbHUwaHhYdFlGWjRJTlFsTjNUdG5Feld4bnA3N0lEUHh0UWE1TEdEbGpOMmYxZnA1Sm8tS1Y4YnBJMlVJejlaU2RB?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "USO",
+    "direction": "up",
+    "t0": 1797436926,
+    "reason": "חשש שיבושים באספקת הנפט במפרץ מעלה את המחירים.",
+    "reason_i18n": {
+     "he": "חשש שיבושים באספקת הנפט במפרץ מעלה את המחירים.",
+     "en": "Mideast tensions and shipping attacks raise oil supply disruption fears.",
+     "ar": "مخاوف تعطل إمدادات النفط ترفع الأسعار.",
+     "ru": "Опасения перебоев с поставками нефти поднимают цены."
+    },
+    "name_i18n": {
+     "he": "קרן סל על נפט גולמי",
+     "en": "US Oil Fund – crude oil ETF",
+     "ar": "صندوق النفط الخام",
+     "ru": "ETF нефти"
+    },
+    "price_at_alert": 130.57
+   },
+   {
+    "ticker": "XOM",
+    "direction": "up",
+    "t0": 1797436926,
+    "reason": "מחירי נפט גבוהים יותר מחזקים את רווחי חברות האנרגיה.",
+    "reason_i18n": {
+     "he": "מחירי נפט גבוהים יותר מחזקים את רווחי חברות האנרגיה.",
+     "en": "Higher crude oil prices boost profits for major oil producers.",
+     "ar": "أسعار النفط الأعلى تدعم أرباح شركات الطاقة.",
+     "ru": "Более высокие цены на нефть увеличивают прибыль нефтяников."
+    },
+    "name_i18n": {
+     "he": "אקסון מוביל – חברת אנרגיה ענקית",
+     "en": "ExxonMobil – major energy company",
+     "ar": "إكسون موبيل - شركة طاقة كبرى",
+     "ru": "ExxonMobil — крупная энергетическая компания"
+    },
+    "price_at_alert": 145.885
+   },
+   {
+    "ticker": "CVX",
+    "direction": "up",
+    "t0": 1797436926,
+    "reason": "עליית מחירי הנפט העולמיים תומכת במניות האנרגיה.",
+    "reason_i18n": {
+     "he": "עליית מחירי הנפט העולמיים תומכת במניות האנרגיה.",
+     "en": "Global crude price gains support energy sector stocks.",
+     "ar": "مكاسب أسعار النفط تدعم أسهم قطاع الطاقة.",
+     "ru": "Рост мировых цен на нефть поддерживает акции энергетики."
+    },
+    "name_i18n": {
+     "he": "שברון – חברת אנרגיה ענקית",
+     "en": "Chevron – major energy company",
+     "ar": "شيفرون - شركة طاقة كبرى",
+     "ru": "Chevron — крупная энергетическая компания"
+    },
+    "price_at_alert": 191.355
+   }
+  ],
+  "id": "8bcdd052744a"
+ },
+ {
+  "ts": 1797436926,
+  "time": "2026-12-16T16:02Z",
+  "title": "האינפלציה בבריטניה מתייצבת על 3.6% לקראת החלטת הבנק המרכזי",
+  "summary": "מחירי הדלק הנמוכים סייעו לשמור על אינפלציית ה-CPIH בבריטניה ברמה של 3.6% כאשר עלויות הדיור התמתנו, מה ששולח את הפאונד לשפל של 20 חודשים לקראת מדיניות הריבית של הבנק המרכזי.",
+  "kid": "קצב עליית המחירים בבריטניה נשאר על 3.6% והמטבע המקומי נחלש, מה שנותן רמזים לבנק המרכזי האם להוריד או להשאיר את הריבית.",
+  "i18n": {
+   "title": {
+    "he": "האינפלציה בבריטניה מתייצבת על 3.6% לקראת החלטת הבנק המרכזי",
+    "en": "UK Inflation Holds at 3.6% Ahead of Bank of England Decision",
+    "ar": "التضخم في بريطانيا يستقر عند 3.6% قبيل قرار المركزي",
+    "ru": "Инфляция в Великобритании держится на уровне 3.6% в преддверии решения Банка Англии"
+   },
+   "summary": {
+    "he": "מחירי הדלק הנמוכים סייעו לשמור על אינפלציית ה-CPIH בבריטניה ברמה של 3.6% כאשר עלויות הדיור התמתנו, מה ששולח את הפאונד לשפל של 20 חודשים לקראת מדיניות הריבית של הבנק המרכזי.",
+    "en": "Lower fuel prices kept UK inflation steady at 3.6% as housing costs cooled, pushing the British pound near a 20-month low ahead of the Bank of England's rate decision.",
+    "ar": "أسعار الوقود المنخفضة أبقت التضخم في بريطانيا مستقراً عند 3.6% بينما هدأت تكاليف الإسكان، مما دفع الجنيه الإسترليني قرب أدنى مستوى في 20 شهراً.",
+    "ru": "Низкие цены на топливо помогли удержать инфляцию в Великобритании на уровне 3.6%, а британский фунт оказался у 20-месячного минимума в преддверии решения Банка Англии."
+   },
+   "kid": {
+    "he": "קצב עליית המחירים בבריטניה נשאר על 3.6% והמטבע המקומי נחלש, מה שנותן רמזים לבנק המרכזי האם להוריד או להשאיר את הריבית.",
+    "en": "UK price growth stayed at 3.6% and the local currency dropped, giving clues to the central bank on whether to change interest rates.",
+    "ar": "تضخم الأسعار في بريطانيا استقر عند 3.6% وتراجع العملة المحلية، مما يعطي مؤشرات للبنك المركزي بشأن أسعار الفائدة.",
+    "ru": "Рост цен в Великобритании остался на уровне 3.6%, а фунт снизился, давая Центральному банку пищу для размышлений об изменении процентных ставок."
+   }
+  },
+  "category": "macro",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWm1ueVE0OVBaWUdwdXJOUHdfNUJRM1h3VUQxbWUxUDhMb0UwbEoxbk9UR2R2Q0I3cmstYzJ3UXZUbkJYVG00X3h1Q1NRSFUyQW1WVGNlWkE4TE9QSmZHWGphaU5vZVF1TDlxNk5qWnQwaVdQdEt2SkJRd0MyYUw4NFlYbDRsSVp5RzU4?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQjZtR2Jaak4yeEREMTB1YkdYTnhudjZJekpOSXVZblcyNVJpU3p2X1VjVUJSNWMtWXpaX04xTjJhNHl2dlNBcGVfZW15TjFVOGw3Q3ZKSGZkSHpVWS1lUDdjRTJYQW9HVU1VaGNfR000cFltNUVvWUY1V2Rva0tmNVpTRW5SUHB0dFRYYU54WkxjUQ?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaHdsZUREQzk2M0RnRGhMU0VpYTVCSXVlQkE5LUlHUG5mdGw4S1gxZF9yX0dZN3lKNTZPS1dxbWVHRmJ2VVNScEIydnp1bTJlaDlidDhlU204N1pZNDROR211UVo1WXZWQlFOVTlCYzJwbm5DSUNDTDhNSF9jeUNJZ3VENW1mYjQxSERfdTd6UzFjSl96VzVERkprRHkxUTFUSllzR3B1RmRKVldsTGVSa0MyNzVzZDR3QVlOeGtmQkVNZw?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUVNzNTVpTFFtWXMxSHJZclNvODVWNFQ1YTVJbDZLUUtLLTRJVGNZQWpWOEJ2aXVqZTlXcWY2WDRhbkN2amFvT19MdmtieFhKRXBfXzdtc2tib1NJcjBEenEzQWlGSFdRTi16M2ZvMlNhQ0dIZFZHbTFTWGJfa3ExeVZCa241anpUS2VjMzRHVmM4YW9CY1c5aw?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa2JUX2czeUpsZkNUSGNSVktvQU92dDBQQUFNNlhDOVB6RERfeG1ib1ZMbE4wcUgtYjRnbVlkVVdTaGZ2UmN3REdQSDhjUTBremFuNmxSbUR3NGpnWXdKZDlLZUVuVEc5bFFTbEx3cHBIUkduSUFVX2lXd2VWSndXdndhdkdlS0tFSHNGblVlX1hTSkdsSXR0c3NfbGJWbWRJNUkwRWpQLWYzUWo3M240RGo4RzlhOTNZTlE?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "EWU",
+    "direction": "down",
+    "t0": 1797436926,
+    "reason": "היחלשות הפאונד ואינפלציה עיקשת מעיקות על הסנטימנט בבריטניה.",
+    "reason_i18n": {
+     "he": "היחלשות הפאונד ואינפלציה עיקשת מעיקות על הסנטימנט בבריטניה.",
+     "en": "Weaker currency and persistent inflation weigh on UK market sentiment.",
+     "ar": "ضعف العملة والتضخم المستمر يضغطان على معنويات السوق في بريطانيا.",
+     "ru": "Слабая валюта и устойчивая инфляция давят на настроения рынка."
+    },
+    "name_i18n": {
+     "he": "קרן סל על מניות בריטניה",
+     "en": "iShares MSCI United Kingdom ETF",
+     "ar": "صندوق أسهم بريطانيا",
+     "ru": "ETF акций Великобритании"
+    },
+    "price_at_alert": 44.155
+   },
+   {
+    "ticker": "FXE",
+    "direction": "up",
+    "t0": 1797436926,
+    "reason": "החלשות הפאונד הבריטי מחזקת יחסית את מטבעות אירופה האחרים.",
+    "reason_i18n": {
+     "he": "החלשות הפאונד הבריטי מחזקת יחסית את מטבעות אירופה האחרים.",
+     "en": "British pound weakness relative to peers benefits alternative FX exposures.",
+     "ar": "ضعف الجنيه الإسترليني يدعم العملات الأخرى.",
+     "ru": "Слабость фунта стерлингов поддерживает другие валюты."
+    },
+    "name_i18n": {
+     "he": "קרן סל על האירו מול הדולר",
+     "en": "CurrencyShares Euro Trust",
+     "ar": "صندوق اليورو",
+     "ru": "ETF евро"
+    },
+    "price_at_alert": 98.62
+   }
+  ],
+  "id": "b37c766ee6b4"
+ },
+ {
+  "ts": 1797436926,
+  "time": "2026-12-16T16:02Z",
+  "title": "נורת'רופ גראמן מדווחת על הסמכת צבא ארה\"ב לסוללת פטריוט הראשונה עם מערכת IBCS",
+  "summary": "חברת נורת'רופ גראמן הודיעה כי צבא ארה\"ב הסמיך רשמית את סוללת הפטריוט המבצעית הראשונה הפועלת על גבי ארכיטקטורת הפיקוד והשליטה המתקדמת שלה מסוג IBCS.",
+  "kid": "נורת'רופ גראמן הצליחה לחבר בהצלחה את טילי הפטריוט למערכת הפיקוד החדשה של צבא ארה\"ב, מה שמחזק את מעמדה כספקית ביטחונית מובילה ומדגיש הזמנות עתידיות.",
+  "i18n": {
+   "title": {
+    "he": "נורת'רופ גראמן מדווחת על הסמכת צבא ארה\"ב לסוללת פטריוט הראשונה עם מערכת IBCS",
+    "en": "Northrop Grumman Announces US Army Certification of First IBCS Patriot Battery",
+    "ar": "نورثروب غرومان تعلن اعتماد الجيش الأمريكي لأول بطارية باتريوت بنظام IBCS",
+    "ru": "Northrop Grumman сообщает о сертификации армией США первой батареи Patriot с системой IBCS"
+   },
+   "summary": {
+    "he": "חברת נורת'רופ גראמן הודיעה כי צבא ארה\"ב הסמיך רשמית את סוללת הפטריוט המבצעית הראשונה הפועלת על גבי ארכיטקטורת הפיקוד והשליטה המתקדמת שלה מסוג IBCS.",
+    "en": "Northrop Grumman announced that the U.S. Army certified its first operational Patriot missile battery integrated with the IBCS command-and-control architecture.",
+    "ar": "أعلنت شركة نورثروب غرومان أن الجيش الأمريكي اعتمد رسمياً أول بطارية صواريخ باتريوت تعمل بنظام القيادة والسيطرة IBCS.",
+    "ru": "Компания Northrop Grumman объявила, что армия США сертифицировала первую оперативная батарея Patriot, интегрированную с командной архитектурой IBCS."
+   },
+   "kid": {
+    "he": "נורת'רופ גראמן הצליחה לחבר בהצלחה את טילי הפטריוט למערכת הפיקוד החדשה של צבא ארה\"ב, מה שמחזק את מעמדה כספקית ביטחונית מובילה ומדגיש הזמנות עתידיות.",
+    "en": "Northrop Grumman successfully linked Patriot missiles to the US Army's new command system, strengthening its position as a top defense supplier.",
+    "ar": "نجحت شركة نورثروب غرومان في ربط صواريخ باتريوت بنظام القيادة الجديد للجيش الأمريكي، مما يعزز مكانتها كمورد دفاعي رئيسي.",
+    "ru": "Northrop Grumman успешно связала ракеты Patriot с новой командной системой армии США, укрепив свои позиции ведущего оборонного подрядчика."
+   }
+  },
+  "category": "contracts",
+  "severity": 4,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU1dOZWgxWUlpMVFMeGtBNmZSbHJ2M2cySTMtR3NyU3J1dW9YYy1wcEJWeWM5eFpFN0l2d0VIN3J3QTRiOWFBQ2Q2aWQ1dUd5OW9qRGRJX2locjVJcXpNc3c3V1pNZHlPd29XazJwWGtKN0daeXVGTnBuSzlLZWEydXpwTF80elVrNnl6T0NWdHBmcGQ0bTJObnh5akpiWUk2OVI0aUtpUU1EOFdLZnhfRkd4bVhNdkF0MlZuWS1BSkZZX0NqQ19CLTJn?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "NOC",
+    "direction": "up",
+    "t0": 1797436926,
+    "reason": "הצלחה טכנולוגית ושילוב מערכת ה-IBCS בצבא ארה\"ב תומכים בתיק ההזמנות.",
+    "reason_i18n": {
+     "he": "הצלחה טכנולוגית ושילוב מערכת ה-IBCS בצבא ארה\"ב תומכים בתיק ההזמנות.",
+     "en": "Milestone certification for the IBCS defense command system boosts growth outlook.",
+     "ar": "شهادة الاعتماد لنظام القيادة الدفاعية تعزز توقعات النمو.",
+     "ru": "Сертификация оборонной системы управления улучшает перспективы роста."
+    },
+    "name_i18n": {
+     "he": "נורת'רופ גראמן – ענקית ביטחונית",
+     "en": "Northrop Grumman – defense contractor",
+     "ar": "نورثروب غرومان - مقاول دفاعي",
+     "ru": "Northrop Grumman — оборонный подрядчик"
+    },
+    "price_at_alert": 545.225
+   },
+   {
+    "ticker": "RTX",
+    "direction": "up",
+    "t0": 1797436926,
+    "reason": "התקדמות בפריסת סוללות הפטריוט המבצעיות תומכת בביקוש למערכות טילים.",
+    "reason_i18n": {
+     "he": "התקדמות בפריסת סוללות הפטריוט המבצעיות תומכת בביקוש למערכות טילים.",
+     "en": "Progress in operational deployment of Patriot systems supports missile demand.",
+     "ar": "التقدم في نشر أنظمة باتريوت يدعم الطلب على الصواريخ.",
+     "ru": "Прогресс в развертывании систем Patriot поддерживает спрос на ракеты."
+    },
+    "name_i18n": {
+     "he": "אר.טי.איקס – יצרנית טילי פטריוט ומערכות הגנה",
+     "en": "RTX – manufacturer of Patriot missiles",
+     "ar": "آر تي إكس - مصنعة صواريخ باتريوت",
+     "ru": "RTX — производитель ракет Patriot"
+    },
+    "price_at_alert": 194.94
+   },
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1797436926,
+    "reason": "חדשות חיוביות על חוזים ואספקה טכנולוגית בצבא ארה\"ב מחזקות את סקטור הביטחון.",
+    "reason_i18n": {
+     "he": "חדשות חיוביות על חוזים ואספקה טכנולוגית בצבא ארה\"ב מחזקות את סקטור הביטחון.",
+     "en": "Positive defense contract and operational milestones support sector ETFs.",
+     "ar": "الأخبار الإيجابية للعقود العسكرية تدعم صناديق قطاع الدفاع.",
+     "ru": "Позитивные новости по оборонным контрактам поддерживают сектор."
+    },
+    "name_i18n": {
+     "he": "קרן סל על תעופה וביטחון בארה\"ב",
+     "en": "iShares U.S. Aerospace & Defense ETF",
+     "ar": "صندوق الطيران والدفاع الأمريكي",
+     "ru": "ETF аэрокосмической и оборонной промышленности США"
+    },
+    "price_at_alert": 69.68
+   }
+  ],
+  "id": "6798f7d3e1ff"
  }
 ]
