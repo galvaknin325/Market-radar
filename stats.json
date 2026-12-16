@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-15T11:20Z",
+ "generated": "2026-12-16T05:06Z",
  "first_alert": "2026-11-02T13:37Z",
- "total_alerts": 1897,
+ "total_alerts": 1905,
  "overall": {
-  "n": 1566,
-  "hits": 794,
-  "avg_edge": 0.11
+  "n": 1582,
+  "hits": 797,
+  "avg_edge": 0.1
  },
  "by_category": {
   "big deals": {
@@ -14,29 +14,29 @@
    "avg_edge": -1.45
   },
   "climate": {
-   "n": 58,
+   "n": 59,
    "hits": 32,
-   "avg_edge": -0.07
+   "avg_edge": -0.1
   },
   "commodities": {
-   "n": 247,
+   "n": 249,
    "hits": 130,
-   "avg_edge": 0.15
+   "avg_edge": 0.14
   },
   "contracts": {
-   "n": 301,
+   "n": 304,
    "hits": 158,
-   "avg_edge": 0.16
+   "avg_edge": 0.13
   },
   "cyber": {
-   "n": 110,
-   "hits": 47,
-   "avg_edge": 0.08
+   "n": 111,
+   "hits": 48,
+   "avg_edge": 0.12
   },
   "geopolitics": {
-   "n": 254,
+   "n": 258,
    "hits": 131,
-   "avg_edge": 0.3
+   "avg_edge": 0.28
   },
   "health": {
    "n": 58,
@@ -49,31 +49,31 @@
    "avg_edge": -0.15
   },
   "policy": {
-   "n": 100,
+   "n": 101,
    "hits": 48,
-   "avg_edge": -0.31
+   "avg_edge": -0.33
   },
   "trade": {
-   "n": 190,
-   "hits": 107,
+   "n": 194,
+   "hits": 109,
    "avg_edge": 0.29
   }
  },
  "by_severity": {
   "1-3": {
-   "n": 216,
-   "hits": 109,
+   "n": 220,
+   "hits": 110,
    "avg_edge": -0.22
   },
   "4-5": {
-   "n": 764,
+   "n": 770,
    "hits": 390,
-   "avg_edge": 0.1
+   "avg_edge": 0.08
   },
   "6-7": {
-   "n": 456,
-   "hits": 225,
-   "avg_edge": 0.3
+   "n": 462,
+   "hits": 227,
+   "avg_edge": 0.29
   },
   "8-10": {
    "n": 130,
@@ -84,7 +84,7 @@
  "by_ticker": {
   "USO": {
    "mentions": 206,
-   "n": 205,
+   "n": 206,
    "hits": 102,
    "name": {
     "he": "טอดלס - קרן נפט גולמי",
@@ -92,7 +92,7 @@
     "ar": "USO - صندوق النفط الخام",
     "ru": "USO — ETF на сырую нефть"
    },
-   "avg_edge": -0.15
+   "avg_edge": -0.16
   },
   "XLE": {
    "mentions": 174,
@@ -155,14 +155,14 @@
    "avg_edge": -0.16
   },
   "ITA": {
-   "mentions": 334,
-   "n": 331,
+   "mentions": 335,
+   "n": 333,
    "hits": 237,
    "name": {
-    "he": "קרן סל תעופה וביטחון",
-    "en": "Aerospace & Defense ETF",
-    "ar": "صندوق استثمار في قطاع الطيران والدفاع",
-    "ru": "ETF на аэрокосмический и оборонный сектор"
+    "he": "קרן סל ביטחונית אמריקאית",
+    "en": "US Aerospace & Defense ETF",
+    "ar": "صندوق الدفاع الأمريكي",
+    "ru": "ETF аэрокосмической и оборонной промышленности США"
    },
    "avg_edge": -0.19
   },
@@ -227,16 +227,16 @@
    "avg_edge": -0.77
   },
   "SPY": {
-   "mentions": 189,
-   "n": 186,
+   "mentions": 190,
+   "n": 188,
    "hits": 83,
    "name": {
-    "he": "מדד S&P 500",
-    "en": "S&P 500",
-    "ar": "مؤشر S&P 500",
-    "ru": "Индекс S&P 500"
+    "he": "קרן סל S&P 500",
+    "en": "S&P 500 ETF",
+    "ar": "صندوق مؤشر S&P 500",
+    "ru": "ETF индекса S&P 500"
    },
-   "avg_edge": -0.1
+   "avg_edge": -0.12
   },
   "KRE": {
    "mentions": 28,
@@ -251,28 +251,28 @@
    "avg_edge": 0.41
   },
   "CPER": {
-   "mentions": 61,
+   "mentions": 62,
    "n": 61,
    "hits": 19,
    "name": {
-    "he": "קרן נחושת",
+    "he": "קרן סל נחושת",
     "en": "Copper ETF",
     "ar": "صندوق النحاس",
-    "ru": "Медный ETF"
+    "ru": "ETF меди"
    },
    "avg_edge": -0.48
   },
   "CRWD": {
-   "mentions": 128,
-   "n": 127,
-   "hits": 58,
+   "mentions": 129,
+   "n": 128,
+   "hits": 59,
    "name": {
-    "he": "קראודסטרייק",
-    "en": "CrowdStrike",
-    "ar": "كراود سترايك",
-    "ru": "CrowdStrike"
+    "he": "קראודסטרייק – חברת אבטחת סייבר",
+    "en": "CrowdStrike – Cybersecurity firm",
+    "ar": "كراودسترايك – شركة الأمن السيبراني",
+    "ru": "CrowdStrike – компания кибербезопасности"
    },
-   "avg_edge": -0.08
+   "avg_edge": -0.04
   },
   "AVAV": {
    "mentions": 24,
@@ -287,14 +287,14 @@
    "avg_edge": 0.56
   },
   "TLT": {
-   "mentions": 63,
+   "mentions": 64,
    "n": 63,
    "hits": 35,
    "name": {
-    "he": "אג\"ח ממשלתי ארוך",
-    "en": "Long-term Treasury bonds",
-    "ar": "سندات الخزانة طويلة الأجل",
-    "ru": "Долгосрочные гособлигации США"
+    "he": "קרן סל אג\"ח ממשלתי ארוך",
+    "en": "Long-Term Treasury ETF",
+    "ar": "صندوق السندات الحكومية طويلة الأجل",
+    "ru": "ETF длинных гособлигаций США"
    },
    "avg_edge": -0.1
   },
@@ -312,7 +312,7 @@
   },
   "LMT": {
    "mentions": 138,
-   "n": 137,
+   "n": 138,
    "hits": 74,
    "name": {
     "he": "לוקהיד מרטין – חברת ביטחון וחלל מובילה",
@@ -320,15 +320,15 @@
     "ar": "Lockheed Martin - شركة رائدة في مجال الدفاع والفضاء",
     "ru": "Lockheed Martin - ведущая оборонная и аэрокосмическая компания"
    },
-   "avg_edge": 0.16
+   "avg_edge": 0.15
   },
   "FXE": {
-   "mentions": 32,
+   "mentions": 33,
    "n": 32,
    "hits": 14,
    "name": {
-    "he": "תעודת סל מעקב אירו",
-    "en": "Invesco CurrencyShares Euro Trust",
+    "he": "קרן סל אירו",
+    "en": "Euro Currency Trust",
     "ar": "صندوق اليورو",
     "ru": "ETF евро"
    },
@@ -420,27 +420,27 @@
   },
   "EWC": {
    "mentions": 43,
-   "n": 41,
-   "hits": 30,
+   "n": 43,
+   "hits": 32,
    "name": {
     "he": "קרן סל קנדה",
     "en": "Canada ETF",
     "ar": "صندوق المؤشرات المتداولة لكندا",
     "ru": "ETF на Канаду"
    },
-   "avg_edge": 0.38
+   "avg_edge": 0.39
   },
   "FCX": {
-   "mentions": 83,
-   "n": 82,
+   "mentions": 85,
+   "n": 83,
    "hits": 35,
    "name": {
-    "he": "פריפורט-מקמורן",
-    "en": "Freeport-McMoRan",
-    "ar": "فريبورت-ماكموران",
-    "ru": "Freeport-McMoRan"
+    "he": "פריפורט מקמורן – חברת כרייה",
+    "en": "Freeport-McMoRan – Mining company",
+    "ar": "فريبورت מקמורן – شركة تعدين",
+    "ru": "Freeport-McMoRan – горнодобывающая компания"
    },
-   "avg_edge": -0.39
+   "avg_edge": -0.4
   },
   "FDX": {
    "mentions": 50,
@@ -467,14 +467,14 @@
    "avg_edge": -1.08
   },
   "ALL": {
-   "mentions": 29,
+   "mentions": 30,
    "n": 29,
    "hits": 15,
    "name": {
-    "he": "אולסטייט - חברת ביטוח",
-    "en": "Allstate - an insurance company",
-    "ar": "أولستيت - شركة تأمين",
-    "ru": "Allstate - страховая компания"
+    "he": "אלסטייט – חברת ביטוח",
+    "en": "Allstate – Insurance company",
+    "ar": "ألستيت – شركة تأمين",
+    "ru": "Allstate – страховая компания"
    },
    "avg_edge": 0.31
   },
@@ -516,15 +516,15 @@
   },
   "INDA": {
    "mentions": 56,
-   "n": 54,
-   "hits": 31,
+   "n": 55,
+   "hits": 32,
    "name": {
     "he": "קרן סל על מניות הודו",
     "en": "India ETF",
     "ar": "صندوق استثمار في الأسهم الهندية",
     "ru": "ETF на индийские акции"
    },
-   "avg_edge": 0.38
+   "avg_edge": 0.41
   },
   "EWG": {
    "mentions": 20,
@@ -539,12 +539,12 @@
    "avg_edge": -0.5
   },
   "VGK": {
-   "mentions": 65,
+   "mentions": 67,
    "n": 65,
    "hits": 31,
    "name": {
     "he": "קרן סל מניות אירופה",
-    "en": "European Stocks ETF",
+    "en": "Vanguard FTSE Europe ETF",
     "ar": "صندوق الأسهم الأوروبية",
     "ru": "ETF европейских акций"
    },
@@ -587,16 +587,16 @@
    "avg_edge": -0.07
   },
   "EEM": {
-   "mentions": 41,
-   "n": 40,
+   "mentions": 42,
+   "n": 41,
    "hits": 17,
    "name": {
-    "he": "קרן סל לשווקים מתעוררים",
+    "he": "קרן סל שווקים מתעוררים",
     "en": "Emerging Markets ETF",
-    "ar": "صندوق المؤشرات المتداولة للأسواق الناشئة",
-    "ru": "ETF на развивающиеся рынки"
+    "ar": "صندوق الأسواق الناشئة",
+    "ru": "ETF развивающихся рынков"
    },
-   "avg_edge": -0.18
+   "avg_edge": -0.2
   },
   "PLTR": {
    "mentions": 9,
@@ -635,14 +635,14 @@
    "avg_edge": -0.19
   },
   "LIT": {
-   "mentions": 9,
+   "mentions": 10,
    "n": 9,
    "hits": 4,
    "name": {
-    "he": "ETF של סוללות ליתיום",
-    "en": "Lithium Battery ETF",
-    "ar": "صندوق استثمار بطاريات الليثيوم",
-    "ru": "ETF на литиевые аккумуляторы"
+    "he": "קרן סל ליתיום ומתכות אנרגיה",
+    "en": "Global X Lithium & Battery Tech ETF",
+    "ar": "صندوق تكنولوجيا البطاريات والليثيوم",
+    "ru": "ETF лития и батарей"
    },
    "avg_edge": 0.04
   },
@@ -744,7 +744,7 @@
   },
   "WEAT": {
    "mentions": 39,
-   "n": 38,
+   "n": 39,
    "hits": 15,
    "name": {
     "he": "וואט - קרן חיטה",
@@ -752,7 +752,7 @@
     "ar": "WEAT - صندوق القمح",
     "ru": "WEAT — ETF на пшеницу"
    },
-   "avg_edge": -0.17
+   "avg_edge": -0.23
   },
   "EWJ": {
    "mentions": 36,
@@ -1008,7 +1008,7 @@
   },
   "ICLN": {
    "mentions": 15,
-   "n": 14,
+   "n": 15,
    "hits": 5,
    "name": {
     "he": "איי-קלין - קרן סל אנרגיה נקייה",
@@ -1016,7 +1016,7 @@
     "ar": "ICLN - صندوق الطاقة النظيفة",
     "ru": "ICLN — ETF чистой энергии"
    },
-   "avg_edge": -0.9
+   "avg_edge": -0.94
   },
   "LVS": {
    "mentions": 1,
@@ -1307,16 +1307,16 @@
    "avg_edge": 0.06
   },
   "ASHR": {
-   "mentions": 6,
-   "n": 5,
+   "mentions": 7,
+   "n": 6,
    "hits": 0,
    "name": {
-    "he": "קרן סל מניות סין",
-    "en": "China A-Shares ETF",
-    "ar": "صندوق المؤشرات المتداولة للأسهم الصينية",
-    "ru": "ETF на китайские акции"
+    "he": "קרן סל מניות סין A",
+    "en": "Xtrackers Harvest CSI 300 China A-Shares ETF",
+    "ar": "صندوق الأسهم الصينية A",
+    "ru": "ETF акций Китая A-shares"
    },
-   "avg_edge": -1.02
+   "avg_edge": -1.14
   },
   "AMZN": {
    "mentions": 4,
@@ -2028,7 +2028,7 @@
   },
   "NFLX": {
    "mentions": 1,
-   "n": 0,
+   "n": 1,
    "hits": 0,
    "name": {
     "he": "נטפליקס - שירות סטרימינג עולמי",
@@ -2036,11 +2036,11 @@
     "ar": "Netflix - عملاق البث العالمي",
     "ru": "Netflix — глобальный стриминговый гигант"
    },
-   "avg_edge": null
+   "avg_edge": -3.21
   },
   "OSK": {
    "mentions": 1,
-   "n": 0,
+   "n": 1,
    "hits": 0,
    "name": {
     "he": "אושקוש - יצרנית רכבים צבאיים",
@@ -2048,11 +2048,11 @@
     "ar": "أوشكوش - مصنع مركبات عسكرية",
     "ru": "Oshkosh - производитель военной техники"
    },
-   "avg_edge": null
+   "avg_edge": -1.74
   },
   "BP": {
    "mentions": 1,
-   "n": 0,
+   "n": 1,
    "hits": 0,
    "name": {
     "he": "BP – חברת אנרגיה ענקית",
@@ -2060,11 +2060,11 @@
     "ar": "BP - شركة طاقة كبرى",
     "ru": "BP - крупная энергетическая компания"
    },
-   "avg_edge": null
+   "avg_edge": -1.99
   },
   "BKR": {
    "mentions": 1,
-   "n": 0,
+   "n": 1,
    "hits": 0,
    "name": {
     "he": "בייקר יוז",
@@ -2072,7 +2072,7 @@
     "ar": "بيكر هيوز",
     "ru": "Baker Hughes"
    },
-   "avg_edge": null
+   "avg_edge": -3.52
   },
   "IBM": {
    "mentions": 1,

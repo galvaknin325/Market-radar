@@ -1,120 +1,5 @@
 [
  {
-  "ts": 1796707350,
-  "time": "2026-12-08T05:22Z",
-  "title": "עסקת אנבידיה בסין מעלה שאלות על פיקוח ייצוא שבבים",
-  "summary": "עסקת טכנולוגיה של אנבידיה הקשורה לסין מעוררת דיון חד לגבי האפקטיביות של תקנות בקרת היצוא האמריקאיות על שבבים.",
-  "kid": "חברת אנבידיה עשתה עסקה שקשורה לסין, ויש אנשים שבודקים אם זה עובר על הכללים הקשוחים של ארה\"ב על מכירת שבבים.",
-  "i18n": {
-   "title": {
-    "he": "עסקת אנבידיה בסין מעלה שאלות על פיקוח ייצוא שבבים",
-    "en": "Nvidia’s China tech deal raises questions over US chip export controls",
-    "ar": "صفقة تكنولوجيا نيفيديا في الصين تثير تساؤلات حول ضوابط تصدير الرقائق الأمريكية",
-    "ru": "Технологическая сделка Nvidia в Китае вызывает вопросы об экспортном контроле США"
-   },
-   "summary": {
-    "he": "עסקת טכנולוגיה של אנבידיה הקשורה לסין מעוררת דיון חד לגבי האפקטיביות של תקנות בקרת היצוא האמריקאיות על שבבים.",
-    "en": "An Nvidia technology deal involving China is sparking renewed scrutiny over the enforcement and loopholes of US chip export controls.",
-    "ar": "تثير صفقة تكنولوجيا لشركة نيفيديا تشمل الصين تدقيقًا متجددًا حول إنفاذ ضوابط تصدير الرقائق الأمريكية.",
-    "ru": "Технологическая сделка Nvidia, затрагивающая Китай, вызывает возобновление споров об экспортном контроле США над чипами."
-   },
-   "kid": {
-    "he": "חברת אנבידיה עשתה עסקה שקשורה לסין, ויש אנשים שבודקים אם זה עובר על הכללים הקשוחים של ארה\"ב על מכירת שבבים.",
-    "en": "Nvidia made a deal related to China, and regulators are checking if it breaks strict US rules on selling computer chips.",
-    "ar": "أبرمت نيفيديا صفقة تتعلق بالصين، ويتحقق المنظمون مما إذا كانت تنتهك قواعد الولايات المتحدة الصارمة بشأن بيع رقائق الكمبيوتر.",
-    "ru": "Nvidia заключила сделку, связанную с Китаем, и регуляторы проверяют, не нарушает ли она строгие правила США."
-   }
-  },
-  "category": "trade",
-  "severity": 5,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMzlhQzBWRmEwUG9LekM4bDNQR2VLTmZjSURkR3VjNWlzUkNWRzA1NVJ6Qk50VkhoUHBIT0YtWjlKMGo1amNRRTV0VTdEakFIMFFlaW5vRjh0dDVCX0R6Um56bVVYV2xpTnVrOXExUkJlOVNqbXg2b09xdkJyM1l2bTNvb28ybGNTMHpLd1JWZ3ZKa0I4NVgzODBmb2pCTFZl?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "NVDA",
-    "direction": "down",
-    "t0": 1796707350,
-    "reason": "בדיקה רגולטורית מוגברת עלולה להגביל את פעילות החברה בשווקים זרים.",
-    "reason_i18n": {
-     "he": "בדיקה רגולטורית מוגברת עלולה להגביל את פעילות החברה בשווקים זרים.",
-     "en": "Increased regulatory scrutiny could limit foreign market operations.",
-     "ar": "قد تؤدي زيادة التدقيق التنظيمي إلى تقييد عمليات السوق الأجنبية.",
-     "ru": "Усиление регуляторного контроля может ограничить деятельность на зарубежных рынках."
-    },
-    "name_i18n": {
-     "he": "אנבידיה – יצרנית שבבים",
-     "en": "Nvidia – chipmaker",
-     "ar": "نيفيديا - صانعة الرقائق",
-     "ru": "Nvidia – производитель чипов"
-    },
-    "price_at_alert": 130.87,
-    "entry_price": 131.2853,
-    "entry_time": "2026-12-08T14:30+00:00",
-    "exit_price": 132.96,
-    "exit_date": "2026-12-09",
-    "change_pct": 1.28,
-    "bench": "SPY",
-    "bench_change_pct": 0.25,
-    "excess_pct": 1.02,
-    "edge_pct": -1.02,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "SMH",
-    "direction": "down",
-    "t0": 1796707350,
-    "reason": "חשש מהחמרת פיקוח רוחבי על מגזר השבבים בארה\"ב.",
-    "reason_i18n": {
-     "he": "חשש מהחמרת פיקוח רוחבי על מגזר השבבים בארה\"ב.",
-     "en": "Concerns over broader regulatory tightening for the US chip sector.",
-     "ar": "مخاوف بشأن تشديد التنظيم الأوسع لقطاع الرقائق الأمريكي.",
-     "ru": "Опасения по поводу более широкогожесточения регулирования сектора."
-    },
-    "name_i18n": {
-     "he": "תעודת סל סמיקונדקטורס",
-     "en": "Semiconductors ETF",
-     "ar": "صندوق أشباه الموصلات",
-     "ru": "ETF полупроводников"
-    },
-    "price_at_alert": 423.32,
-    "entry_price": 427.0,
-    "entry_time": "2026-12-08T14:30+00:00",
-    "exit_price": 435.75,
-    "exit_date": "2026-12-09",
-    "change_pct": 2.05,
-    "bench": "SPY",
-    "bench_change_pct": 0.25,
-    "excess_pct": 1.79,
-    "edge_pct": -1.79,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "d07d721e81ae",
-  "updates": [
-   {
-    "ts": 1796749553,
-    "time": "2026-12-08T17:05Z",
-    "severity": 4,
-    "summary": "רשויות האכיפה בארה\"ב הגישו כתב אישום פלילי ראשון מסוגו נגד מנכ\"ל חברה סינית, באשמת קנוניה להברחת והעברת מעבדים ושרתי בינה מלאכותית של אנבידיה לסין במעקי פיקוח הייצוא.",
-    "i18n": {
-     "he": "רשויות האכיפה בארה\"ב הגישו כתב אישום פלילי ראשון מסוגו נגד מנכ\"ל חברה סינית, באשמת קנוניה להברחת והעברת מעבדים ושרתי בינה מלאכותית של אנבידיה לסין במעקי פיקוח הייצוא.",
-     "en": "U.S. authorities filed criminal charges against a Chinese CEO for conspiring to divert Nvidia GPUs and AI servers to China, marking the first prosecution of its kind related to chip export controls.",
-     "ar": "وجهت السلطات الأمريكية اتهامات جنائية لرئيس تنفيذي صيني بالتآمر لتحويل وحدات معالجة الرسومات وخوادم الذكاء الاصطناعي التابعة لإنفيديا إلى الصين.",
-     "ru": "Власти США предъявили уголовные обвинения китайскому гендиректору за сговор с целью поставок графических процессоров и серверов Nvidia в Китай в обход экспортного контроля."
-    }
-   }
-  ],
-  "last_update": 1796749553,
-  "evaluated": true
- },
- {
   "ts": 1796749553,
   "time": "2026-12-08T17:05Z",
   "title": "ארה\"ב מטילה סנקציות חדשות על רשת הובלת נפט איראנית ומזהירה מתגובה קשה",
@@ -259,231 +144,6 @@
    }
   ],
   "last_update": 1796830491,
-  "evaluated": true
- },
- {
-  "ts": 1796749553,
-  "time": "2026-12-08T17:05Z",
-  "title": "LG Energy Solution מחדשת ייצור לאחר מתקפת סייבר שפגעה בספקיות רכב",
-  "summary": "חברת LG Energy Solution חידשה את הפעילות ברוב מתקניה לאחר מתקפת סייבר שהשביתה את מפעלי סוללות הרכב המספקים בין היתר לג'נרל מוטורס, טסלה ויונדאי.",
-  "kid": "מתקפת מחשב עצרה מפעלים שמייצרים סוללות למכוניות חשמליות של חברות כמו טסלה וג'נרל מוטורס, אך כעת הם מתחילים לחזור לעבוד. זה יכול לגרום לתנודות קלות במניות של יצרניות הרכב האלו.",
-  "i18n": {
-   "title": {
-    "he": "LG Energy Solution מחדשת ייצור לאחר מתקפת סייבר שפגעה בספקיות רכב",
-    "en": "LG Energy Solution Resumes Production After Cyberattack Disrupts Auto Suppliers",
-    "ar": "إل جي للطاقة تستأنف الإنتاج بعد هجوم سيبراني أثر على موردي السيارات",
-    "ru": "LG Energy Solution возобновляет производство после кибератаки, затронувшей поставщиков авто"
-   },
-   "summary": {
-    "he": "חברת LG Energy Solution חידשה את הפעילות ברוב מתקניה לאחר מתקפת סייבר שהשביתה את מפעלי סוללות הרכב המספקים בין היתר לג'נרל מוטורס, טסלה ויונדאי.",
-    "en": "LG Energy Solution resumed operations at 10 of its 15 facilities following a cyberattack that temporarily halted battery production for major automakers like GM and Tesla.",
-    "ar": "استأنفت شركة إل جي للطاقة العمل في معظم منشآتها بعد هجوم سيبراني أوقف مؤقتا إنتاج البطاريات لشركات كبرى مثل جنرال موتورز وتيسلا.",
-    "ru": "LG Energy Solution возобновила работу на большинстве предприятий после кибератаки, остановившей производство батарей для автоконцернов."
-   },
-   "kid": {
-    "he": "מתקפת מחשב עצרה מפעלים שמייצרים סוללות למכוניות חשמליות של חברות כמו טסלה וג'נרל מוטורס, אך כעת הם מתחילים לחזור לעבוד. זה יכול לגרום לתנודות קלות במניות של יצרניות הרכב האלו.",
-    "en": "A cyberattack paused EV battery factories supplying Tesla and GM, but they are now reopening. This can cause brief bumps in those automaker stocks.",
-    "ar": "أوقف هجوم سيبراني مصانع بطاريات السيارات الكهربائية، لكنها تعود للعمل الآن، مما قد يؤثر على أسهم شركات السيارات.",
-    "ru": "Кибератака приостановила работу заводов аккумуляторов для электромобилей, но они вновь открываются, что может повлиять на акции автопроизводителей."
-   }
-  },
-  "category": "cyber",
-  "severity": 4,
-  "confidence": "high",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "GM",
-    "direction": "down",
-    "t0": 1796749553,
-    "reason": "שיבושים בשרשרת אספקת הסוללות עלולים לעכב את ייצור הרכבים החשמליים.",
-    "reason_i18n": {
-     "he": "שיבושים בשרשרת אספקת הסוללות עלולים לעכב את ייצור הרכבים החשמליים.",
-     "en": "Battery supply chain disruptions could delay electric vehicle production schedules.",
-     "ar": "اضطرابات سلسلة توريد البطاريات قد تأخر إنتاج السيارات الكهربائية.",
-     "ru": "Сбои в цепочке поставок аккумуляторов могут задержать производство электромобилей."
-    },
-    "name_i18n": {
-     "he": "ג'נרל מוטורס - יצרנית רכב",
-     "en": "General Motors - Automaker",
-     "ar": "جنرال موتورز - صانعة سيارات",
-     "ru": "General Motors - автопроизводитель"
-    },
-    "price_at_alert": 83.6,
-    "entry_price": 83.51,
-    "entry_time": "2026-12-08T17:30+00:00",
-    "exit_price": 83.08,
-    "exit_date": "2026-12-09",
-    "change_pct": -0.51,
-    "bench": "SPY",
-    "bench_change_pct": 0.37,
-    "excess_pct": -0.89,
-    "edge_pct": 0.89,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "ec8243766210",
-  "evaluated": true
- },
- {
-  "ts": 1796749553,
-  "time": "2026-12-08T17:05Z",
-  "title": "ארה\"ב מאשרת עסקת מכירת טילי סיידווינדר לקטר בשווי 432 מיליון דולר",
-  "summary": "ממשלת ארה\"ב אישרה עסקת נשק רשמית הכוללת מכירת 400 טילי סיידווינדר לקטר בהיקף כספי של 432 מיליון דולר.",
-  "kid": "קטר תקנה טילי הגנה מארה\"ב בהרבה כסף. עסקאות כאלה עוזרות לחברות הביטחון הגדולות בארה\"ב לייצר רווחים ויכולות להעלות את המניות שלהן.",
-  "i18n": {
-   "title": {
-    "he": "ארה\"ב מאשרת עסקת מכירת טילי סיידווינדר לקטר בשווי 432 מיליון דולר",
-    "en": "U.S. Approves $432 Million Sidewinder Missile Sale to Qatar",
-    "ar": "الولايات المتحدة توافق على صفقة بيع صواريخ سايدوايندر لقتر بقيمة 432 مليون دولار",
-    "ru": "США одобряют продажу ракет Sidewinder Катара на сумму $432 миллиона"
-   },
-   "summary": {
-    "he": "ממשלת ארה\"ב אישרה עסקת נשק רשמית הכוללת מכירת 400 טילי סיידווינדר לקטר בהיקף כספי של 432 מיליון דולר.",
-    "en": "The U.S. government granted approval for a foreign military sale of 400 Sidewinder missiles to Qatar valued at $432 million.",
-    "ar": "وافقت الحكومة الأمريكية على صفقة بيع عسكرية تشمل 400 صاروخ سايدوايندر لدولة قطر بقيمة 432 مليون دولار.",
-    "ru": "Правительство США одобрило продажу 400 ракет Sidewinder Катару на сумму 432 миллиона долларов."
-   },
-   "kid": {
-    "he": "קטר תקנה טילי הגנה מארה\"ב בהרבה כסף. עסקאות כאלה עוזרות לחברות הביטחון הגדולות בארה\"ב לייצר רווחים ויכולות להעלות את המניות שלהן.",
-    "en": "Qatar is buying missiles from the U.S. in a massive deal. This kind of order helps large U.S. defense contractors grow their revenues.",
-    "ar": "قطر تشتري صواريخ من أمريكا بصفقة كبيرة، مما يساعد شركات الدفاع الكبرى على زيادة أرباحها.",
-    "ru": "Катар покупает ракеты у США по крупной сделке. Такие контракты помогают крупным оборонным подрядчикам США увеличивать доходы."
-   }
-  },
-  "category": "contracts",
-  "severity": 3,
-  "confidence": "high",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "RTX",
-    "direction": "up",
-    "t0": 1796749553,
-    "reason": "אישור עסקת טילי סיידווינדר תומך בצבר ההזמנות של החברה.",
-    "reason_i18n": {
-     "he": "אישור עסקת טילי סיידווינדר תומך בצבר ההזמנות של החברה.",
-     "en": "Approval of the missile sale adds to the company's defense backlog.",
-     "ar": "الموافقة على صفقة الصواريخ تعزز دفتر طلبات الشركة.",
-     "ru": "Одобрение продажи ракет увеличивает портфель заказов компании."
-    },
-    "name_i18n": {
-     "he": "ריית'און - יצרנית טילי סיידווינדר",
-     "en": "RTX Corporation - Defense contractor",
-     "ar": "آر تي إكس - مقاول دفاعي",
-     "ru": "RTX - оборонный подрядчик"
-    },
-    "price_at_alert": 203.47,
-    "entry_price": 202.7,
-    "entry_time": "2026-12-08T17:30+00:00",
-    "exit_price": 205.63,
-    "exit_date": "2026-12-09",
-    "change_pct": 1.45,
-    "bench": "SPY",
-    "bench_change_pct": 0.37,
-    "excess_pct": 1.07,
-    "edge_pct": 1.07,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "ITA",
-    "direction": "up",
-    "t0": 1796749553,
-    "reason": "הזמנות ביטחוניות זרות גדולות מחזקות את סקטור הביטחון.",
-    "reason_i18n": {
-     "he": "הזמנות ביטחוניות זרות גדולות מחזקות את סקטור הביטחון.",
-     "en": "Large foreign defense orders provide broad support for aerospace and defense ETFs.",
-     "ar": "طلبات الدفاع الأجنبية الكبيرة تدعم صناديق قطاع الدفاع.",
-     "ru": "Крупные зарубежные оборонные заказы поддерживают оборонные ETF."
-    },
-    "name_i18n": {
-     "he": "קרן סל תעופה וביטחון",
-     "en": "iShares Aerospace & Defense ETF",
-     "ar": "صندوق الطيران والدفاع",
-     "ru": "ETF аэрокосмической и оборонной промышленности"
-    },
-    "price_at_alert": 71.95,
-    "entry_price": 71.87,
-    "entry_time": "2026-12-08T17:30+00:00",
-    "exit_price": 74.0,
-    "exit_date": "2026-12-09",
-    "change_pct": 2.96,
-    "bench": "SPY",
-    "bench_change_pct": 0.37,
-    "excess_pct": 2.59,
-    "edge_pct": 2.59,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "b4db66c39d8f",
-  "evaluated": true
- },
- {
-  "ts": 1796749553,
-  "time": "2026-12-08T17:05Z",
-  "title": "חברת סאב השוודית זכתה בחוזה של עד 291.7 מיליון דולר מהצי האמריקאי",
-  "summary": "הצי האמריקאי העניק לחברת הביטחון השוודית סאב חוזה בהיקף של עד 291.7 מיליון דולר עבור ציוד ושירותים ביטחוניים.",
-  "kid": "חברת הביטחון סאב קיבלה חוזה גדול מהצי האמריקאי. זה מראה על פעילות חזקה בסקטור הביטחוני שיכולה להשפיע גם על מניות התחום.",
-  "i18n": {
-   "title": {
-    "he": "חברת סאב השוודית זכתה בחוזה של עד 291.7 מיליון דולר מהצי האמריקאי",
-    "en": "Saab Wins U.S. Navy Contract Worth Up to $291.7 Million",
-    "ar": "شركة ساب تفوز بعقد للبحرية الأمريكية بقيمة تصل إلى 291.7 مليون دولار",
-    "ru": "Saab получает контракт ВМС США на сумму до $291,7 миллиона"
-   },
-   "summary": {
-    "he": "הצי האמריקאי העניק לחברת הביטחון השוודית סאב חוזה בהיקף של עד 291.7 מיליון דולר עבור ציוד ושירותים ביטחוניים.",
-    "en": "The U.S. Navy awarded Saab a procurement contract valued at up to $291.7 million.",
-    "ar": "منحت البحرية الأمريكية شركة ساب عقداً لتوريد معدات دفاعية بقيمة تصل إلى 291.7 مليون دولار.",
-    "ru": "ВМС США присудили компании Saab контракт стоимостью до 291,7 миллиона долларов."
-   },
-   "kid": {
-    "he": "חברת הביטחון סאב קיבלה חוזה גדול מהצי האמריקאי. זה מראה על פעילות חזקה בסקטור הביטחוני שיכולה להשפיע גם על מניות התחום.",
-    "en": "Defense firm Saab secured a major contract from the U.S. Navy, reflecting active spending in the defense sector.",
-    "ar": "حصلت شركة ساب على عقد كبير من البحرية الأمريكية، مما يعكس نشاط الإنفاق في قطاع الدفاع.",
-    "ru": "Оборонная компания Saab получила крупный контракт от ВМС США, отражающий активность в секторе."
-   }
-  },
-  "category": "contracts",
-  "severity": 3,
-  "confidence": "high",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "ITA",
-    "direction": "up",
-    "t0": 1796749553,
-    "reason": "חוזים חדשים של הצי האמריקאי תומכים בסקטור הביטחוני.",
-    "reason_i18n": {
-     "he": "חוזים חדשים של הצי האמריקאי תומכים בסקטור הביטחוני.",
-     "en": "New U.S. Navy contract awards provide a positive sentiment boost for defense equities.",
-     "ar": "عقود البحرية الأمريكية الجديدة تدعم معنويات قطاع الدفاع.",
-     "ru": "Новые контракты ВМС США поддерживают настроения в оборонном секторе."
-    },
-    "name_i18n": {
-     "he": "קרן סל תעופה וביטחון",
-     "en": "iShares Aerospace & Defense ETF",
-     "ar": "صندوق الطيران والدفاع",
-     "ru": "ETF аэрокосмической и оборонной промышленности"
-    },
-    "price_at_alert": 71.95,
-    "entry_price": 71.87,
-    "entry_time": "2026-12-08T17:30+00:00",
-    "exit_price": 74.0,
-    "exit_date": "2026-12-09",
-    "change_pct": 2.96,
-    "bench": "SPY",
-    "bench_change_pct": 0.37,
-    "excess_pct": 2.59,
-    "edge_pct": 2.59,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "c3651158093a",
   "evaluated": true
  },
  {
@@ -3009,7 +2669,18 @@
      "ar": "USO - صندوق النفط الخام",
      "ru": "USO — ETF на сырую нефть"
     },
-    "price_at_alert": 128.87
+    "price_at_alert": 128.87,
+    "entry_price": 130.03,
+    "entry_time": "2026-12-14T14:30+00:00",
+    "exit_price": 127.39,
+    "exit_date": "2026-12-15",
+    "change_pct": -2.03,
+    "bench": "SPY",
+    "bench_change_pct": -2.69,
+    "excess_pct": 0.66,
+    "edge_pct": -0.66,
+    "hit": false,
+    "hit_raw": true
    },
    {
     "ticker": "WEAT",
@@ -3028,10 +2699,22 @@
      "ar": "WEAT - صندوق القمح",
      "ru": "WEAT — ETF на пшеницу"
     },
-    "price_at_alert": 20.41
+    "price_at_alert": 20.41,
+    "entry_price": 20.4,
+    "entry_time": "2026-12-14T14:30+00:00",
+    "exit_price": 20.35,
+    "exit_date": "2026-12-15",
+    "change_pct": -0.25,
+    "bench": "SPY",
+    "bench_change_pct": -2.69,
+    "excess_pct": 2.44,
+    "edge_pct": -2.44,
+    "hit": false,
+    "hit_raw": true
    }
   ],
-  "id": "24f0caa54d6e"
+  "id": "24f0caa54d6e",
+  "evaluated": true
  },
  {
   "ts": 1797049967,
@@ -3086,10 +2769,22 @@
      "ar": "SPY - صندوق مؤشر S&P 500",
      "ru": "SPY — ETF на индекс S&P 500"
     },
-    "price_at_alert": 705.29
+    "price_at_alert": 705.29,
+    "entry_price": 707.55,
+    "entry_time": "2026-12-14T14:30+00:00",
+    "exit_price": 688.53,
+    "exit_date": "2026-12-15",
+    "change_pct": -2.69,
+    "bench": null,
+    "bench_change_pct": 0.0,
+    "excess_pct": -2.69,
+    "edge_pct": -2.69,
+    "hit": false,
+    "hit_raw": false
    }
   ],
-  "id": "80537e828178"
+  "id": "80537e828178",
+  "evaluated": true
  },
  {
   "ts": 1797049967,
@@ -3144,10 +2839,22 @@
      "ar": "ICLN - صندوق الطاقة النظيفة",
      "ru": "ICLN — ETF чистой энергии"
     },
-    "price_at_alert": 14.4
+    "price_at_alert": 14.4,
+    "entry_price": 14.505,
+    "entry_time": "2026-12-14T14:30+00:00",
+    "exit_price": 14.32,
+    "exit_date": "2026-12-15",
+    "change_pct": -1.28,
+    "bench": "SPY",
+    "bench_change_pct": -2.69,
+    "excess_pct": 1.41,
+    "edge_pct": -1.41,
+    "hit": false,
+    "hit_raw": true
    }
   ],
-  "id": "2c64b8e1b246"
+  "id": "2c64b8e1b246",
+  "evaluated": true
  },
  {
   "ts": 1797049967,
@@ -3202,10 +2909,22 @@
      "ar": "Netflix - عملاق البث العالمي",
      "ru": "Netflix — глобальный стриминговый гигант"
     },
-    "price_at_alert": 61.89
+    "price_at_alert": 61.89,
+    "entry_price": 62.22,
+    "entry_time": "2026-12-14T14:30+00:00",
+    "exit_price": 58.55,
+    "exit_date": "2026-12-15",
+    "change_pct": -5.9,
+    "bench": "SPY",
+    "bench_change_pct": -2.69,
+    "excess_pct": -3.21,
+    "edge_pct": -3.21,
+    "hit": false,
+    "hit_raw": false
    }
   ],
-  "id": "122be7b64740"
+  "id": "122be7b64740",
+  "evaluated": true
  },
  {
   "ts": 1797105643,
@@ -3279,7 +2998,18 @@
      "en": "ETF на фондовый рынок Индии",
      "ar": "صندوق استثمار في الأسهم الهندية"
     },
-    "price_at_alert": 53.31
+    "price_at_alert": 53.31,
+    "entry_price": 53.405,
+    "entry_time": "2026-12-14T14:30+00:00",
+    "exit_price": 53.22,
+    "exit_date": "2026-12-15",
+    "change_pct": -0.35,
+    "bench": "SPY",
+    "bench_change_pct": -2.69,
+    "excess_pct": 2.34,
+    "edge_pct": 2.34,
+    "hit": true,
+    "hit_raw": false
    },
    {
     "ticker": "EWC",
@@ -3297,7 +3027,18 @@
      "en": "Канада - ETF на канадский фондовый рынок",
      "ar": "كندا - صندوق استثمار للسوق الكندي"
     },
-    "price_at_alert": 57.0
+    "price_at_alert": 57.0,
+    "entry_price": 56.86,
+    "entry_time": "2026-12-14T14:30+00:00",
+    "exit_price": 55.63,
+    "exit_date": "2026-12-15",
+    "change_pct": -2.16,
+    "bench": "SPY",
+    "bench_change_pct": -2.69,
+    "excess_pct": 0.52,
+    "edge_pct": 0.52,
+    "hit": true,
+    "hit_raw": false
    }
   ],
   "id": "875652471dad",
@@ -3315,7 +3056,8 @@
     }
    }
   ],
-  "last_update": 1797150513
+  "last_update": 1797150513,
+  "evaluated": true
  },
  {
   "ts": 1797105643,
@@ -3378,10 +3120,22 @@
      "ar": "صندوق استثمار في قطاع الدفاع والفضاء",
      "ru": "ETF на аэрокосмический и оборонный сектор"
     },
-    "price_at_alert": 73.34
+    "price_at_alert": 73.34,
+    "entry_price": 73.16,
+    "entry_time": "2026-12-14T14:30+00:00",
+    "exit_price": 71.175,
+    "exit_date": "2026-12-15",
+    "change_pct": -2.71,
+    "bench": "SPY",
+    "bench_change_pct": -2.69,
+    "excess_pct": -0.03,
+    "edge_pct": -0.03,
+    "hit": false,
+    "hit_raw": false
    }
   ],
-  "id": "7c80da40351a"
+  "id": "7c80da40351a",
+  "evaluated": true
  },
  {
   "ts": 1797150513,
@@ -3456,7 +3210,18 @@
      "ar": "صندوق استثمار لشركات الدفاع الأمريكية",
      "ru": "ETF аэрокосмической и оборонной промышленности США"
     },
-    "price_at_alert": 73.34
+    "price_at_alert": 73.34,
+    "entry_price": 73.16,
+    "entry_time": "2026-12-14T14:30+00:00",
+    "exit_price": 71.175,
+    "exit_date": "2026-12-15",
+    "change_pct": -2.71,
+    "bench": "SPY",
+    "bench_change_pct": -2.69,
+    "excess_pct": -0.03,
+    "edge_pct": -0.03,
+    "hit": false,
+    "hit_raw": false
    },
    {
     "ticker": "LMT",
@@ -3475,7 +3240,18 @@
      "ar": "Lockheed Martin - شركة رائدة في مجال الدفاع والفضاء",
      "ru": "Lockheed Martin - ведущая оборонная и аэрокосмическая компания"
     },
-    "price_at_alert": 610.34
+    "price_at_alert": 610.34,
+    "entry_price": 610.0,
+    "entry_time": "2026-12-14T14:30+00:00",
+    "exit_price": 588.04,
+    "exit_date": "2026-12-15",
+    "change_pct": -3.6,
+    "bench": "SPY",
+    "bench_change_pct": -2.69,
+    "excess_pct": -0.91,
+    "edge_pct": -0.91,
+    "hit": false,
+    "hit_raw": false
    }
   ],
   "id": "665841281d74",
@@ -3493,7 +3269,8 @@
     }
    }
   ],
-  "last_update": 1797206577
+  "last_update": 1797206577,
+  "evaluated": true
  },
  {
   "ts": 1797150513,
@@ -3548,10 +3325,22 @@
      "ar": "أوشكوش - مصنع مركبات عسكرية",
      "ru": "Oshkosh - производитель военной техники"
     },
-    "price_at_alert": 132.53
+    "price_at_alert": 132.53,
+    "entry_price": 134.84,
+    "entry_time": "2026-12-14T14:30+00:00",
+    "exit_price": 128.87,
+    "exit_date": "2026-12-15",
+    "change_pct": -4.43,
+    "bench": "SPY",
+    "bench_change_pct": -2.69,
+    "excess_pct": -1.74,
+    "edge_pct": -1.74,
+    "hit": false,
+    "hit_raw": false
    }
   ],
-  "id": "14ef7950af3c"
+  "id": "14ef7950af3c",
+  "evaluated": true
  },
  {
   "ts": 1797206577,
@@ -3626,7 +3415,18 @@
      "ar": "SPY - صندوق مؤشر الأسهم الأمريكية الرئيسي",
      "ru": "SPY - основной ETF фондового рынка США"
     },
-    "price_at_alert": 705.29
+    "price_at_alert": 705.29,
+    "entry_price": 707.55,
+    "entry_time": "2026-12-14T14:30+00:00",
+    "exit_price": 688.53,
+    "exit_date": "2026-12-15",
+    "change_pct": -2.69,
+    "bench": null,
+    "bench_change_pct": 0.0,
+    "excess_pct": -2.69,
+    "edge_pct": -2.69,
+    "hit": false,
+    "hit_raw": false
    },
    {
     "ticker": "EEM",
@@ -3645,7 +3445,18 @@
      "ar": "صندوق المؤشرات المتداولة للأسواق الناشئة",
      "ru": "ETF на развивающиеся рынки"
     },
-    "price_at_alert": 57.3
+    "price_at_alert": 57.3,
+    "entry_price": 57.12,
+    "entry_time": "2026-12-14T14:30+00:00",
+    "exit_price": 54.8,
+    "exit_date": "2026-12-15",
+    "change_pct": -4.06,
+    "bench": "SPY",
+    "bench_change_pct": -2.69,
+    "excess_pct": -1.37,
+    "edge_pct": -1.37,
+    "hit": false,
+    "hit_raw": false
    }
   ],
   "id": "05229a86947f",
@@ -3663,7 +3474,8 @@
     }
    }
   ],
-  "last_update": 1797256356
+  "last_update": 1797256356,
+  "evaluated": true
  },
  {
   "ts": 1797206577,
@@ -3722,10 +3534,22 @@
      "ar": "BP - شركة طاقة كبرى",
      "ru": "BP - крупная энергетическая компания"
     },
-    "price_at_alert": 41.78
+    "price_at_alert": 41.78,
+    "entry_price": 42.34,
+    "entry_time": "2026-12-14T14:30+00:00",
+    "exit_price": 40.36,
+    "exit_date": "2026-12-15",
+    "change_pct": -4.68,
+    "bench": "SPY",
+    "bench_change_pct": -2.69,
+    "excess_pct": -1.99,
+    "edge_pct": -1.99,
+    "hit": false,
+    "hit_raw": false
    }
   ],
-  "id": "ec6e0bcfeb07"
+  "id": "ec6e0bcfeb07",
+  "evaluated": true
  },
  {
   "ts": 1797256356,
@@ -3788,10 +3612,22 @@
      "ar": "فريبورت-ماكموران",
      "ru": "Freeport-McMoRan"
     },
-    "price_at_alert": 51.04
+    "price_at_alert": 51.04,
+    "entry_price": 49.675,
+    "entry_time": "2026-12-14T14:30+00:00",
+    "exit_price": 47.78,
+    "exit_date": "2026-12-15",
+    "change_pct": -3.81,
+    "bench": "SPY",
+    "bench_change_pct": -2.69,
+    "excess_pct": -1.13,
+    "edge_pct": -1.13,
+    "hit": false,
+    "hit_raw": false
    }
   ],
-  "id": "e2997d1bb165"
+  "id": "e2997d1bb165",
+  "evaluated": true
  },
  {
   "ts": 1797256356,
@@ -3878,10 +3714,22 @@
      "ar": "صندوق المؤشرات المتداولة لكندا",
      "ru": "ETF на Канаду"
     },
-    "price_at_alert": 57.0
+    "price_at_alert": 57.0,
+    "entry_price": 56.86,
+    "entry_time": "2026-12-14T14:30+00:00",
+    "exit_price": 55.63,
+    "exit_date": "2026-12-15",
+    "change_pct": -2.16,
+    "bench": "SPY",
+    "bench_change_pct": -2.69,
+    "excess_pct": 0.52,
+    "edge_pct": 0.52,
+    "hit": true,
+    "hit_raw": false
    }
   ],
-  "id": "81e084008c45"
+  "id": "81e084008c45",
+  "evaluated": true
  },
  {
   "ts": 1797256356,
@@ -3940,10 +3788,22 @@
      "ar": "بيكر هيوز",
      "ru": "Baker Hughes"
     },
-    "price_at_alert": 46.39
+    "price_at_alert": 46.39,
+    "entry_price": 46.495,
+    "entry_time": "2026-12-14T14:30+00:00",
+    "exit_price": 43.61,
+    "exit_date": "2026-12-15",
+    "change_pct": -6.2,
+    "bench": "SPY",
+    "bench_change_pct": -2.69,
+    "excess_pct": -3.52,
+    "edge_pct": -3.52,
+    "hit": false,
+    "hit_raw": false
    }
   ],
-  "id": "5c22ea5d34d4"
+  "id": "5c22ea5d34d4",
+  "evaluated": true
  },
  {
   "ts": 1797256356,
@@ -4018,10 +3878,22 @@
      "ar": "صندوق المؤشرات المتداولة للأسهم الصينية",
      "ru": "ETF на китайские акции"
     },
-    "price_at_alert": 30.1
+    "price_at_alert": 30.1,
+    "entry_price": 29.98,
+    "entry_time": "2026-12-14T14:30+00:00",
+    "exit_price": 29.69,
+    "exit_date": "2026-12-15",
+    "change_pct": -0.97,
+    "bench": "SPY",
+    "bench_change_pct": -2.69,
+    "excess_pct": 1.72,
+    "edge_pct": -1.72,
+    "hit": false,
+    "hit_raw": true
    }
   ],
-  "id": "f5c677041167"
+  "id": "f5c677041167",
+  "evaluated": true
  },
  {
   "ts": 1797256356,
@@ -4092,10 +3964,22 @@
      "ar": "كراود سترايك",
      "ru": "CrowdStrike"
     },
-    "price_at_alert": 231.4
+    "price_at_alert": 231.4,
+    "entry_price": 226.3,
+    "entry_time": "2026-12-14T14:30+00:00",
+    "exit_price": 231.75,
+    "exit_date": "2026-12-15",
+    "change_pct": 2.41,
+    "bench": "SPY",
+    "bench_change_pct": -2.69,
+    "excess_pct": 5.1,
+    "edge_pct": 5.1,
+    "hit": true,
+    "hit_raw": true
    }
   ],
-  "id": "8116cdc5f3c9"
+  "id": "8116cdc5f3c9",
+  "evaluated": true
  },
  {
   "ts": 1797333571,
@@ -4127,26 +4011,6 @@
   "severity": 6,
   "confidence": "high",
   "sources": [
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWEZTM3o2ZVpzLXNMOTVLZHJLZDl0RGk1UGVBUmlEWFR2Q2E3N3NUWGpnR2RncEgyc1dhYXcwX2JsZjlhQTFyWGlnNE1rSy02RGJmQzJ1X2ljbTRBeXdPdFFZNDM5UGlNWXNWN2hRX2E1V2NDamZwel91REdCZFVCa21hTHc1Z21nSm81TUJYMWp6WEJBZG1qbjRVUWgtVzdfRDB1dG5ROW5xNUlCMHBZQ3cwNUd5QdIBuwFBVV95cUxOa2pkdEZqQ0JUdHVyWEgyUWJ1QWFGdE51Y2tKUTRseHFORVM4N2FrZG1xN2E5Y2JUZzk5dEtaUi1MeE9oMjZrMW5GU2VtQWhlZ2Z6SWNZWXp5Y2NBeUFyS3E3WU1fV3VTaTlmOUhTYkt1SVhlTlVoQ1B5VEJrZlVQcUF5RWpVLXdUOGQ0QzhWM3c1VzMzdmhnZEtnOHlDZEFiTlJCUWRqa0ZQNlhDYkNrVW9aMllEcnJaTkxz?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdHNld0x0Z1lYMVpkSElsbVVrVWdTdlYtMzN2NUQyekQzcWNBRm05THhzY2hIZmhyOGZTaFpNT1RLQUVXa0pwMVpUNXJHOUY5S3VRWWt1WUFRZTg2c0MzUDhFdkoyUGlNTDlGVTZ2U2Vtc205TndRdExETTlOaktIV2d4LXhaZ0FqVFVDMURJSTdpa1RkU0RuM0pMMDBWZ0NwWERjZENmOElpS2hlNUNlSk02OVFtSnhUWHVuV2gwTW5JVXBUWDhMelBrdmlnT3BJT3kyY3dPOFRmb2RlUWV3VmpSOXp1WFZoRmVlelVJR0xLNFNT0gH6AUFVX3lxTFBZMVRRY2RQRlBoOVJBR01hQTA1NHV2Y3R4X1I5cUpablo1T21pNkloOGxndzJsV3hIbGlxd1hFUU81RmxVcm9WeXN1bE9NNi1pWHB0T09uRlRpeDRGYVJsUlhodjdQU05lbjg3NUl6aHRQRXJBQ0xmdE11NmRwUEZCQ3FKR0V6MHZFcExPVVJjVWZTcVJldkxwelBIejY4VFJpdnZxUmNfNllUc2dJQjRGOFF6aXZFS1E2SVM1aXB5MTRtSkFtUjhvbWtuejlMVktyS3JvNzRsWldwUlVLTlh5VTBsN2hqdDFMQzVyTDVYZUNZdDNtRnUyTHc?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZWJYak9HNGpPbXFJQWRKRTVfdkM3VnJhLUhZbWN2eHpId2I0V1RHWWI5QjVNaWxJMTF4cEF6YkNUWEZwN2ZUVDY3RVRvNUZkSlZDN0IteVNFMVhKYVVHc1JYN0h2NFpNSnpGek8wU0dYVHhfbHBmc05DejBLMS1yZ18ybkhxcHVrZTdzM1FqR1VWOEduVV9xVkRMMjlScHpwc0E?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbV95NTRuSDBUakV1SE5BbmxCTXh1QlJRbXRqNnpEdlRESG9MLVRNV2NWbHlram9OYURRWW81UTJmRnhCNmtkX1B0VWtYcng4ajlKcTZpSXZiZzhkMFljZ2FVd1NEZjZsc1F2ZlNRcHpBcmFYc2dpOEZNVWYxS3NSYW1ZaS1wbWN3TWVxX2ctOWhVMTRMekE2b1ZVY2J5dU0ydG1oeUpZckZZZnN0eGFmbVNxa2wycEliZnpQUlpIWVVtejZ5VXEwOXBmZXRSdUU2OGFIZm1PVFLSAeYBQVVfeXFMT0pGWm8zUUlGZWVwdDdwc2NMWnVRZEg3RlduWEpiYllWbUxfT1pLWk5GeFhJVHMxTC15X2MyZE1iOHdKbGZpUmdyNUFxTkZIdDVSQXc2UktrbDYxMkEza2ZtNldOODBubHBXRFBDamZSTU10SXlXTVhoSGVXRUx6dEF1QWswWWFuaWZJVXZ1NWlWZ194V2VDUHRiYkU5QjhMaHppbWpVeDVib2hDYlpfcEU3dnFEMEtycHB3enhNbGtQMnAzTmhORTd2Q21iOVFiT3dmVTFSc1hYWVFxSlVyS2ExbWMxMUE?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vYWxxUnVJZE5GMWlNSUNnQVYxSFpGNDVReWVFSTlfRkR5d0xnYTMxT1NiMVM0UmNBMGdKX0tENHQxSy1zRmplYmZnZFp1VV9VSm02Ukp6RWxUQkFHUTNhN1dkNWY3NExFWWR6SEx0d1VfV3FTUkVFY2dRdldTdw?oc=5"
-   },
    {
     "name": "Google News: trade & policy",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaUtoS2toU09ta2ZpbDNGRENYQ1RlRVBoUmFxLS1SMWFMaXdHNHM1OHZVQ0c5bDByM0VZZ2xNZTBkMC0tTXNFdFlFd0c3TmJJWkRoN0ZldmRKTkJMNUY0UzdaVEg5ZVlRN1ozTVdDeWl4eHBxM2t2LTVZOWt1RDJaTm1OWU44bjBxcTNHcktKSVJ2ODFkQnFiV3Z6cTVnaWYwdjk0djhnakY5Q1V3YldlTzdlUmlDTHFRTVMtbjhpMTFTam5lUkZybTc1SDNadWtVMUg1YlZEWdIB3AFBVV95cUxQWUtHMURhY3hLUnFDM2lQSHE2LXVPRDMtZkNlZlR4YThiN1kzal9xMy1fbjFhSEJLbnU1dndJaGdrVWM2SmFMbnFoT2g2NXdNNVFmSy1UaGN5QW8xVGRBTm1BN1RyQXVwTVc4T29tMjlKekgyZkpkQ25qRXVZak9Ga1RlblpfaWVzZzFDbkZTbUFBTW9aVkRKc21MbktkMDRZMmg5Qkdhel9ndnhXNVhsblZma3NsTzR2MWlqWlJvaE5Ua1ItcjA5Q0FKVjlvVVd6cGNxQlNYV2RyVEJW?oc=5"
@@ -4191,9 +4055,43 @@
      "ru": "ETF на индийские акции"
     },
     "price_at_alert": 53.3
+   },
+   {
+    "ticker": "EEM",
+    "direction": "up",
+    "t0": 1797397567,
+    "reason": "השפעה חיובית מהסרת מכסים במסגרת עסקת הסחר.",
+    "reason_i18n": {
+     "he": "השפעה חיובית מהסרת מכסים במסגרת עסקת הסחר.",
+     "en": "Positive impact from tariff reductions under the trade deal.",
+     "ar": "تأثير إيجابي من تخفيض الرسوم الجمركية.",
+     "ru": "Позитивное влияние от снижения пошлин в рамках сделки."
+    },
+    "name_i18n": {
+     "he": "קרן סל שווקים מתעוררים",
+     "en": "Emerging Markets ETF",
+     "ar": "صندوق الأسواق الناشئة",
+     "ru": "ETF развивающихся рынков"
+    },
+    "price_at_alert": 54.79
    }
   ],
-  "id": "a786d287554c"
+  "id": "a786d287554c",
+  "updates": [
+   {
+    "ts": 1797397567,
+    "time": "2026-12-16T05:06Z",
+    "severity": 4,
+    "summary": "בעוד עסקת הביניים מספקת הקלות במכסים ותומכת בשרשראות האספקה, היא מעוררת ביקורת פוליטית פנימית בהודו סביב היקף ההתחייבויות ויעדי הייבוא.",
+    "i18n": {
+     "he": "בעוד עסקת הביניים מספקת הקלות במכסים ותומכת בשרשראות האספקה, היא מעוררת ביקורת פוליטית פנימית בהודו סביב היקף ההתחייבויות ויעדי הייבוא.",
+     "en": "While the interim trade deal provides tariff relief and supports supply chains, it faces domestic political criticism in India regarding import commitments and targets.",
+     "ar": "بينما توفر اتفاقية التجارة المؤقتة إعفاءات جمركية وتدعم سلاسل الإمداد، فإنها تواجه انتقادات سياسية داخلية في الهند بشأن التزامات الواردات.",
+     "ru": "Хотя промежуточная торговая сделка обеспечивает снижение тарифов и поддерживает цепочки поставок, она сталкивается с внутриполитической критикой в Индии в отношении импортных обязательств."
+    }
+   }
+  ],
+  "last_update": 1797397567
  },
  {
   "ts": 1797333571,
@@ -4457,5 +4355,524 @@
    }
   ],
   "id": "c57c7bd1151d"
+ },
+ {
+  "ts": 1797397567,
+  "time": "2026-12-16T05:06Z",
+  "title": "גל מתקפות סייבר גלובליות והתראות אבטחה",
+  "summary": "חברות ענק ועסקים מסחריים ברחבי העולם, כולל באוסטרליה, מתמודדים עם מתקפות סייבר המשבשות פעילות קמעונאית ושירותים, בעוד מיקרוסופט וממשלות מזהירים מפני איומי בינה מלאכותית.",
+  "kid": "פריצות מחשב והתקפות סייבר פוגעות בחנויות ובעסקים, ומומחים מזהירים מפני סיכונים נוספים למערכות קריטיות. זה עשוי לעזור לחברות שמייצרות הגנת סייבר.",
+  "i18n": {
+   "title": {
+    "he": "גל מתקפות סייבר גלובליות והתראות אבטחה",
+    "en": "Global Wave of Cyberattacks and Security Warnings",
+    "ar": "موجة عالمية من الهجمات السيبرانية وتحذيرات الأمان",
+    "ru": "Мировая волна кибератак и предупреждений безопасности"
+   },
+   "summary": {
+    "he": "חברות ענק ועסקים מסחריים ברחבי העולם, כולל באוסטרליה, מתמודדים עם מתקפות סייבר המשבשות פעילות קמעונאית ושירותים, בעוד מיקרוסופט וממשלות מזהירים מפני איומי בינה מלאכותית.",
+    "en": "Major firms and commercial businesses worldwide, including in Australia, face cyberattacks disrupting retail and services, while Microsoft and governments warn of AI threats.",
+    "ar": "تتواجه الشركات الكبرى والأعمال التجارية حول العالم، بما في ذلك في أستراليا، هجمات سيبرانية تعطيلية، بينما تحذر مايكروسوفت والحكومات من تهديدات الذكاء الاصطناعي.",
+    "ru": "Крупные компании и предприятия по всему миру, в том числе в Австралии, сталкиваются с кибератаками, нарушающими работу ритейла, а Microsoft и правительства предупреждают об угрозах ИИ."
+   },
+   "kid": {
+    "he": "פריצות מחשב והתקפות סייבר פוגעות בחנויות ובעסקים, ומומחים מזהירים מפני סיכונים נוספים למערכות קריטיות. זה עשוי לעזור לחברות שמייצרות הגנת סייבר.",
+    "en": "Cyberattacks are disrupting businesses, leading experts to warn about critical infrastructure risks. This can highlight cybersecurity stocks.",
+    "ar": "تؤدي الهجمات السيبرانية إلى تعطيل الشركات، مما يحذر الخبراء بشأنه. قد يسلط هذا الضوء على أسهم الأمن السيبراني.",
+    "ru": "Кибератаки нарушают работу бизнеса, из-за чего эксперты предупреждают о рисках. Это может привлечь внимание к акциям кибербезопасности."
+   }
+  },
+  "category": "cyber",
+  "severity": 6,
+  "confidence": "high",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "CRWD",
+    "direction": "up",
+    "t0": 1797397567,
+    "reason": "עלייה במודעות ובביקוש לפתרונות אבטחת סייבר בעקבות גל המתקפות.",
+    "reason_i18n": {
+     "he": "עלייה במודעות ובביקוש לפתרונות אבטחת סייבר בעקבות גל המתקפות.",
+     "en": "Increased awareness and demand for cybersecurity solutions following the wave of attacks.",
+     "ar": "زيادة الوعي والطلب على حلول الأمن السيبراني إثر موجة الهجمات.",
+     "ru": "Рост осведомленности и спроса на кибербезопасность после атак."
+    },
+    "name_i18n": {
+     "he": "קראודסטרייק – חברת אבטחת סייבר",
+     "en": "CrowdStrike – Cybersecurity firm",
+     "ar": "كراودسترايك – شركة الأمن السيبراني",
+     "ru": "CrowdStrike – компания кибербезопасности"
+    },
+    "price_at_alert": 231.75
+   }
+  ],
+  "id": "9b03bd7c9388"
+ },
+ {
+  "ts": 1797397567,
+  "time": "2026-12-16T05:06Z",
+  "title": "הסלים מתמשכים באוקראינה: תקיפת מפעל ברוסיה והרוגים בקייב",
+  "summary": "תקיפה אוקראינית פגעה במפעל אבק שרפה ברוסיה וגרמה לשריפה, בעוד מתקפת טילים רוסית בקייב גבתה את חיינם של שבעה בני אדם.",
+  "kid": "המלחמה בין רוסיה לאוקראינה נמשכת עם תקיפות הדדיות קשות. אירועים אלו משפיעים על מחירי האנרגיה והביטחון באירופה.",
+  "i18n": {
+   "title": {
+    "he": "הסלים מתמשכים באוקראינה: תקיפת מפעל ברוסיה והרוגים בקייב",
+    "en": "Ongoing Hostilities in Ukraine: Russian Plant Struck and Casualties in Kyiv",
+    "ar": "استمرار الأعمال العدائية في أوكرانيا: ضرب مصنع في روسيا وسقوط قتلى في كييف",
+    "ru": "Продолжение боевых действий в Украине: удар по заводу в РФ и погибшие в Киеве"
+   },
+   "summary": {
+    "he": "תקיפה אוקראינית פגעה במפעל אבק שרפה ברוסיה וגרמה לשריפה, בעוד מתקפת טילים רוסית בקייב גבתה את חיינם של שבעה בני אדם.",
+    "en": "A Ukrainian strike hit a Russian gunpowder plant causing a large fire, while a Russian missile attack in Kyiv killed seven people.",
+    "ar": "أصابت ضربة أوكرانية مصنع بارود في روسيا مما تسبب في حريق كبير، بينما أدى هجوم صاروخي روسي في كييف إلى مقتل سبعة أشخاص.",
+    "ru": "Украинский удар поразил пороховой завод в России, вызвав пожар, в то время как ракетный удар РФ по Киеву унес жизни семи человек."
+   },
+   "kid": {
+    "he": "המלחמה בין רוסיה לאוקראינה נמשכת עם תקיפות הדדיות קשות. אירועים אלו משפיעים על מחירי האנרגיה והביטחון באירופה.",
+    "en": "The Russia-Ukraine war continues with heavy mutual strikes, impacting energy and European security.",
+    "ar": "تستمر الحرب بين روسيا وأوكرانيا بضربات متبادلة ثقيلة، مما يؤثر على الطاقة والأمن الأوروبي.",
+    "ru": "Война между Россией и Украиной продолжается с тяжелыми взаимными ударами, влияющими на энергетику и безопасность в Европе."
+   }
+  },
+  "category": "geopolitics",
+  "severity": 5,
+  "confidence": "high",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1797397567,
+    "reason": "המשך הלחימה מחזק את הביקוש למערכות הגנה וציוד צבאי.",
+    "reason_i18n": {
+     "he": "המשך הלחימה מחזק את הביקוש למערכות הגנה וציוד צבאי.",
+     "en": "Ongoing conflict sustains demand for defense systems and military hardware.",
+     "ar": "استمرار النزاع يدعم الطلب على أنظمة الدفاع والمعدات العسكرية.",
+     "ru": "Продолжающийся конфликт поддерживает спрос на оборонные системы."
+    },
+    "name_i18n": {
+     "he": "קרן סל ביטחונית אמריקאית",
+     "en": "US Aerospace & Defense ETF",
+     "ar": "صندوق الدفاع الأمريكي",
+     "ru": "ETF аэрокосмической и оборонной промышленности США"
+    },
+    "price_at_alert": 71.21
+   },
+   {
+    "ticker": "VGK",
+    "direction": "down",
+    "t0": 1797397567,
+    "reason": "הסלמה צבאית ביטחונית באירופה פוגעת בסנטימנט המשקיעים.",
+    "reason_i18n": {
+     "he": "הסלמה צבאית ביטחונית באירופה פוגעת בסנטימנט המשקיעים.",
+     "en": "Military escalation in Europe weighs on investor sentiment.",
+     "ar": "التصعيد العسكري الأمني في أوروبا يضغط على معنويات المستثمرين.",
+     "ru": "Военная эскалация в Европе негативно влияет на настроения инвесторов."
+    },
+    "name_i18n": {
+     "he": "קרן סל מניות אירופה",
+     "en": "Vanguard FTSE Europe ETF",
+     "ar": "صندوق الأسهم الأوروبية",
+     "ru": "ETF европейских акций"
+    },
+    "price_at_alert": 82.53
+   }
+  ],
+  "id": "58cfbb1f4e65"
+ },
+ {
+  "ts": 1797397567,
+  "time": "2026-12-16T05:06Z",
+  "title": "ציפיות הריבית של הפד משתנות והלחץ מצד הממשל",
+  "summary": "גולדמן זקס העבירה את תחזית העלאת הריבית של הפד לינואר בעקבות דברי וויליאמס, בזמן שדונלד טראמפ קורא לפד להוריד ריבית.",
+  "kid": "כלכלנים מעריכים שהבנק המרכזי בארה\"ב עשוי לשנות את הריבית בקרוב, ובינתיים הפוליטיקאים לוחצים עליו לפעול. זה משפיע על שוקי המניות והאג\"ח.",
+  "i18n": {
+   "title": {
+    "he": "ציפיות הריבית של הפד משתנות והלחץ מצד הממשל",
+    "en": "Fed Rate Expectations Shift Amid White House Pressure",
+    "ar": "تغير توقعات أسعار الفائدة للفيدرالي وسط ضغوط البيت الأبيض",
+    "ru": "Ожидания по ставке ФРС меняются на фоне давления Белого дома"
+   },
+   "summary": {
+    "he": "גולדמן זקס העבירה את תחזית העלאת הריבית של הפד לינואר בעקבות דברי וויליאמס, בזמן שדונלד טראמפ קורא לפד להוריד ריבית.",
+    "en": "Goldman Sachs shifted its Fed rate hike forecast to January following Williams' remarks, while Donald Trump urged the Fed to cut rates.",
+    "ar": "حولت غولدمان ساكس توقعاتها لرفع الفائدة إلى يناير إثر تصريحات ويليامز، بينما حث ترامب الفيدرالي على خفض الفائدة.",
+    "ru": "Goldman Sachs перенес прогноз повышения ставки ФРС на январь после заявлений Уильямса, в то время как Трамп призывал снизить ставку."
+   },
+   "kid": {
+    "he": "כלכלנים מעריכים שהבנק המרכזי בארה\"ב עשוי לשנות את הריבית בקרוב, ובינתיים הפוליטיקאים לוחצים עליו לפעול. זה משפיע על שוקי המניות והאג\"ח.",
+    "en": "Economists think the US central bank might adjust interest rates soon while politicians pressure it to cut. This affects stocks and bonds.",
+    "ar": "يعتقد الاقتصاد يون أن البنك المركزي الأمريكي قد يغير أسعار الفائدة قريباً بينما يضغط السياسيون لخفضها. يؤثر هذا على الأسهم والسندات.",
+    "ru": "Экономисты считают, что центробанк США вскоре может изменить ставки, а политики давят на него. Это влияет на рынки акций и облигаций."
+   }
+  },
+  "category": "macro",
+  "severity": 5,
+  "confidence": "high",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "SPY",
+    "direction": "down",
+    "t0": 1797397567,
+    "reason": "חששות מפני מהלכי ריבית הדוקים יותר מצד הפד.",
+    "reason_i18n": {
+     "he": "חששות מפני מהלכי ריבית הדוקים יותר מצד הפד.",
+     "en": "Concerns over tighter-than-expected Fed monetary policy.",
+     "ar": "مخاوف من سياسة نقدية أكثر تشددًا من الفيدرالي.",
+     "ru": "Опасения по поводу более жесткой монетарной политики ФРС."
+    },
+    "name_i18n": {
+     "he": "קרן סל S&P 500",
+     "en": "S&P 500 ETF",
+     "ar": "صندوق مؤشر S&P 500",
+     "ru": "ETF индекса S&P 500"
+    },
+    "price_at_alert": 688.57
+   },
+   {
+    "ticker": "TLT",
+    "direction": "down",
+    "t0": 1797397567,
+    "reason": "תחזיות להעלאת ריבית או שמירתה ברמה גבוהה פוגעות באג\"ח.",
+    "reason_i18n": {
+     "he": "תחזיות להעלאת ריבית או שמירתה ברמה גבוהה פוגעות באג\"ח.",
+     "en": "Expectations of rate hikes or higher-for-longer rates hurt bonds.",
+     "ar": "توقعات رفع الفائدة تضر بأسعار السندات.",
+     "ru": "Ожидания повышения ставок давят на облигации."
+    },
+    "name_i18n": {
+     "he": "קרן סל אג\"ח ממשלתי ארוך",
+     "en": "Long-Term Treasury ETF",
+     "ar": "صندوق السندات الحكومية طويلة الأجل",
+     "ru": "ETF длинных гособлигаций США"
+    },
+    "price_at_alert": 82.33
+   }
+  ],
+  "id": "05b158d80e9f"
+ },
+ {
+  "ts": 1797397567,
+  "time": "2026-12-16T05:06Z",
+  "title": "תנודות במחירי הנחושת על רקע חששות מביקושים ומלאים",
+  "summary": "מחירי הנחושת רושמים תנודות חדות בעקבות חששות מסין, חוזק הדולר האמריקאי, גידול במלאים בארה\"ב והתאוששות בסנטימנט בשווקים.",
+  "kid": "המחיר של מתכת הנחושת זז לעיתים קרובות לאחרונה בגלל שאלות על כמה סין תקנה וכמה מלאי יש בארה\"ב. זה משפיע על מניות כרייה ותעשייה.",
+  "i18n": {
+   "title": {
+    "he": "תנודות במחירי הנחושת על רקע חששות מביקושים ומלאים",
+    "en": "Copper Prices Volatile Amid Demand Concerns and Inventory Shifts",
+    "ar": "تقلبات أسعار النحاس وسط مخاوف الطلب وتغيرات المخزون",
+    "ru": "Волатильность цен на медь на фоне опасений по поводу спроса и запасов"
+   },
+   "summary": {
+    "he": "מחירי הנחושת רושמים תנודות חדות בעקבות חששות מסין, חוזק הדולר האמריקאי, גידול במלאים בארה\"ב והתאוששות בסנטימנט בשווקים.",
+    "en": "Copper prices experience sharp fluctuations due to concerns over China, a strong US dollar, rising US inventories, and rebounding market sentiment.",
+    "ar": "تشهد أسعار النحاس تقلبات حادة بسبب المخاوف بشأن الصين، قوة الدولار، ارتفاع المخزونات الأمريكية، وانتعاش معنويات السوق.",
+    "ru": "Цены на медь испытывают резкие колебания из-за опасений по поводу Китая, сильного доллара США, роста запасов и восстановления рыночных настроений."
+   },
+   "kid": {
+    "he": "המחיר של מתכת הנחושת זז לעיתים קרובות לאחרונה בגלל שאלות על כמה סין תקנה וכמה מלאי יש בארה\"ב. זה משפיע על מניות כרייה ותעשייה.",
+    "en": "The price of copper has been moving due to questions about Chinese demand and US inventory levels, affecting mining and industrial stocks.",
+    "ar": "تحرك سعر النحاس بسبب تساؤلات حول الطلب الصيني ومستويات المخزون الأمريكي، مما يؤثر على أسهم التعدين.",
+    "ru": "Цена меди колеблется из-за вопросов о спросе в Китае и запасах в США, влияя на акции горнодобывающих компаний."
+   }
+  },
+  "category": "commodities",
+  "severity": 4,
+  "confidence": "high",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "FCX",
+    "direction": "up",
+    "t0": 1797397567,
+    "reason": "התאוששות במחירי הנחושת תומכת בהכנסות חברות הכרייה.",
+    "reason_i18n": {
+     "he": "התאוששות במחירי הנחושת תומכת בהכנסות חברות הכרייה.",
+     "en": "Rebound in copper prices supports mining company revenues.",
+     "ar": "تعافي أسعار النحاس يدعم إيرادات شركات التعدين.",
+     "ru": "Отскок цен на медь поддерживает доходы горнодобытчиков."
+    },
+    "name_i18n": {
+     "he": "פריפורט מקמורן – חברת כרייה",
+     "en": "Freeport-McMoRan – Mining company",
+     "ar": "فريبورت מקמורן – شركة تعدين",
+     "ru": "Freeport-McMoRan – горнодобывающая компания"
+    },
+    "price_at_alert": 47.79
+   },
+   {
+    "ticker": "CPER",
+    "direction": "up",
+    "t0": 1797397567,
+    "reason": "מעקב אחר תנועות המחיר של מתכת הנחושת בשווקים.",
+    "reason_i18n": {
+     "he": "מעקב אחר תנועות המחיר של מתכת הנחושת בשווקים.",
+     "en": "Tracking price movements of copper metal in markets.",
+     "ar": "تتبع تحركات أسعار معدن النحاس في الأسواق.",
+     "ru": "Отслеживание ценовых движений металла на рынках."
+    },
+    "name_i18n": {
+     "he": "קרן סל נחושת",
+     "en": "Copper ETF",
+     "ar": "صندوق النحاس",
+     "ru": "ETF меди"
+    },
+    "price_at_alert": 31.52
+   }
+  ],
+  "id": "b8cb19d1d76d"
+ },
+ {
+  "ts": 1797397567,
+  "time": "2026-12-16T05:06Z",
+  "title": "התלבטויות בבנק המרכזי האירופי סביב אינפלציה ועזיבת לגארד",
+  "summary": "הבנק המרכזי האירופי מתמודד עם סיכונים להעלאת ריבית נוספת בשל אינפלציה עיקשת, בעוד פרישתה המוקדמת של נשיאת הבנק כריסטין לגארד יוצרת אי-ודאות.",
+  "kid": "באירופה יש עדיין יוקר מחיה שמדאיג את הבנק המרכזי, וראש הבנק עשויה לסיים את תפקידה מוקדם מהצפוי, מה שמשפיע על ערך האירו והשוק האירופי.",
+  "i18n": {
+   "title": {
+    "he": "התלבטויות בבנק המרכזי האירופי סביב אינפלציה ועזיבת לגארד",
+    "en": "ECB Faces Rate Pressure and Transition Uncertainty",
+    "ar": "البنك المركزي الأوروبي يواجه ضغوط الفائدة وعدم يقين الانتقال",
+    "ru": "ЕЦБ сталкивается с инфляционным давлением и неопределенностью перехода"
+   },
+   "summary": {
+    "he": "הבנק המרכזי האירופי מתמודד עם סיכונים להעלאת ריבית נוספת בשל אינפלציה עיקשת, בעוד פרישתה המוקדמת של נשיאת הבנק כריסטין לגארד יוצרת אי-ודאות.",
+    "en": "The European Central Bank faces risks of another rate hike due to sticky inflation, while the early exit of President Christine Lagarde creates uncertainty.",
+    "ar": "يواجه البنك المركزي الأوروبي مخاطر رفع إضافي للفائدة بسبب التضخم العنيد، بينما يخلق خروج رئيسة البنك كريستين لاغارد حالة من عدم اليقين.",
+    "ru": "Европейский центральный банк сталкивается с риском очередного повышения ставки из-за инфляции, а досрочный уход главы Кристин Лагард создает неопределенность."
+   },
+   "kid": {
+    "he": "באירופה יש עדיין יוקר מחיה שמדאיג את הבנק המרכזי, וראש הבנק עשויה לסיים את תפקידה מוקדם מהצפוי, מה שמשפיע על ערך האירו והשוק האירופי.",
+    "en": "Europe's central bank is worried about inflation and leadership changes, which can affect the euro and European stock markets.",
+    "ar": "يقلق البنك المركزي الأوروبي بشأن التضخم وتغييرات القيادة، مما يؤثر على اليورو والأسواق الأوروبية.",
+    "ru": "Центробанк Европы обеспокоен инфляцией и сменой руководства, что может повлиять на евро и рынки акций."
+   }
+  },
+  "category": "macro",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "FXE",
+    "direction": "down",
+    "t0": 1797397567,
+    "reason": "אי-ודאות הנהגתית וכלכלית באירופה פוגעת במטבע המקומי.",
+    "reason_i18n": {
+     "he": "אי-ודאות הנהגתית וכלכלית באירופה פוגעת במטבע המקומי.",
+     "en": "Leadership and economic uncertainty in Europe weighs on the currency.",
+     "ar": "عدم اليقين القيادي والاقتصادي في أوروبا يضغط على العملة.",
+     "ru": "Экономическая и политическая неопределенность в Европе давит на валюту."
+    },
+    "name_i18n": {
+     "he": "קרן סל אירו",
+     "en": "Euro Currency Trust",
+     "ar": "صندوق اليورو",
+     "ru": "ETF евро"
+    },
+    "price_at_alert": 99.35
+   },
+   {
+    "ticker": "VGK",
+    "direction": "down",
+    "t0": 1797397567,
+    "reason": "סיכוני ריבית גבוהה ושינויי הנהגה מכבידים על מניות אירופה.",
+    "reason_i18n": {
+     "he": "סיכוני ריבית גבוהה ושינויי הנהגה מכבידים על מניות אירופה.",
+     "en": "High-rate risks and leadership changes weigh on European equities.",
+     "ar": "مخاطر ارتفاع الفائدة وتغييرات القيادة تثقل كاهل الأسهم الأوروبية.",
+     "ru": "Риски высоких ставок и смены руководства давят на акции Европы."
+    },
+    "name_i18n": {
+     "he": "קרן סל מניות אירופה",
+     "en": "Vanguard FTSE Europe ETF",
+     "ar": "صندوق الأسهم الأوروبية",
+     "ru": "ETF европейских акций"
+    },
+    "price_at_alert": 82.53
+   }
+  ],
+  "id": "c77e3bdf2bb1"
+ },
+ {
+  "ts": 1797397567,
+  "time": "2026-12-16T05:06Z",
+  "title": "קונגו מגבילה ייצוא מחברות נחושת וקובלט עקב צריכת דלק",
+  "summary": "ממשלת קונגו הטילה מגבלות ייצוא על 45 חברות נחושת וקובלט בשל אופן צריכת הדלק שלהן, מה שעלול להשפיע על אספקת המתכות בעולם.",
+  "kid": "מדינת קונגו עצרה ייצוא של מתכות חשובות כמו נחושת וקובלט מחברות שונות בגלל בעיות דלק. זה עלול לגרום למתכות אלו להיות יקרות יותר.",
+  "i18n": {
+   "title": {
+    "he": "קונגו מגבילה ייצוא מחברות נחושת וקובלט עקב צריכת דלק",
+    "en": "Congo Restricts Exports from Copper and Cobalt Firms Over Fuel Use",
+    "ar": "الكونغو تقيد صادرات شركات النحاس والكوبالت بسبب استهلاك الوقود",
+    "ru": "Конго ограничивает экспорт меди и кобальта из-за использования топлива"
+   },
+   "summary": {
+    "he": "ממשלת קונגו הטילה מגבלות ייצוא על 45 חברות נחושת וקובלט בשל אופן צריכת הדלק שלהן, מה שעלול להשפיע על אספקת המתכות בעולם.",
+    "en": "The government of Congo imposed export restrictions on 45 copper and cobalt firms over their fuel consumption practices, potentially impacting global metal supplies.",
+    "ar": "فرضت حكومة الكونغو قيوداً على تصدير 45 شركة نحاس وكوبالت بسبب ممارسات استهلاك الوقود، مما قد يؤثر على إمدادات المعادن العالمية.",
+    "ru": "Правительство Конго ввело ограничения на экспорт для 45 компаний по добыче меди и кобальта из-за использования топлива, что может повлиять на поставки."
+   },
+   "kid": {
+    "he": "מדינת קונגו עצרה ייצוא של מתכות חשובות כמו נחושת וקובלט מחברות שונות בגלל בעיות דלק. זה עלול לגרום למתכות אלו להיות יקרות יותר.",
+    "en": "Congo restricted metal exports from several copper and cobalt companies due to fuel issues, which could drive up global metal prices.",
+    "ar": "قيدت الكونغو صادرات المعادن من عدة شركات نحاس وكوبالت بسبب مشاكل الوقود، مما قد يدفع أسعار المعادن للارتفاع.",
+    "ru": "Конго ограничило экспорт металлов с ряда предприятий из-за проблем с топливом, что может поднять цены."
+   }
+  },
+  "category": "commodities",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "FCX",
+    "direction": "up",
+    "t0": 1797397567,
+    "reason": "פגיעה באספקת נחושת עולמית מקונגו עשויה להעלות את מחירי המתכת.",
+    "reason_i18n": {
+     "he": "פגיעה באספקת נחושת עולמית מקונגו עשויה להעלות את מחירי המתכת.",
+     "en": "Disruption to global copper supply from Congo could boost metal prices.",
+     "ar": "تعطل إمدادات النحاس العالمية من الكونغو قد يرفع أسعار المعادن.",
+     "ru": "Нарушение поставок меди из Конго может поднять цены на металлы."
+    },
+    "name_i18n": {
+     "he": "פריפורט מקמורן – חברת כרייה",
+     "en": "Freeport-McMoRan – Mining company",
+     "ar": "فريبورت מקמורן – شركة تعدين",
+     "ru": "Freeport-McMoRan – горнодобывающая компания"
+    },
+    "price_at_alert": 47.79
+   },
+   {
+    "ticker": "LIT",
+    "direction": "up",
+    "t0": 1797397567,
+    "reason": "הגבלות על ייצוא קובלט ומתכות נוספות מאיימות על שרשרת האספקה העולמית.",
+    "reason_i18n": {
+     "he": "הגבלות על ייצוא קובלט ומתכות נוספות מאיימות על שרשרת האספקה העולמית.",
+     "en": "Restrictions on cobalt and other metal exports threaten global supply chains.",
+     "ar": "القيود المفروضة على صادرات الكوبالت تهدد سلاسل الإمداد العالمية.",
+     "ru": "Ограничения на экспорт кобальта угрожают цепочкам поставок."
+    },
+    "name_i18n": {
+     "he": "קרן סל ליתיום ומתכות אנרגיה",
+     "en": "Global X Lithium & Battery Tech ETF",
+     "ar": "صندوق تكنولوجيا البطاريات والليثيوم",
+     "ru": "ETF лития и батарей"
+    },
+    "price_at_alert": 53.89
+   }
+  ],
+  "id": "468b1dec4071"
+ },
+ {
+  "ts": 1797397567,
+  "time": "2026-12-16T05:06Z",
+  "title": "אלסטייט מדווחת על מתקפת סייבר ומניה יורדת",
+  "summary": "חברת הביטוח אלסטייט דיווחה על מתקפת סייבר מבוססת בינה מלאכותית, עצרה זמנית מכירות חדשות, ומניותיה ירדו ב-2%.",
+  "kid": "חברת הביטוח אלסטייט נפגעה ממתקפת מחשב ועצרה זמנית חלק מהמכירות, מה שגרם לירידה קלה במחיר המניה שלה.",
+  "i18n": {
+   "title": {
+    "he": "אלסטייט מדווחת על מתקפת סייבר ומניה יורדת",
+    "en": "Allstate Discloses Cyberattack and Shares Fall",
+    "ar": "ألستيت تعلن عن هجوم سيبراني وتراجع الأسهم",
+    "ru": "Allstate сообщает о кибератаке, акции падают"
+   },
+   "summary": {
+    "he": "חברת הביטוח אלסטייט דיווחה על מתקפת סייבר מבוססת בינה מלאכותית, עצרה זמנית מכירות חדשות, ומניותיה ירדו ב-2%.",
+    "en": "Insurance firm Allstate disclosed an AI-driven cyberattack, temporarily halted new sales, and its shares fell by 2%.",
+    "ar": "أعلنت شركة التأمين ألستيت عن هجوم سيبراني مدعوم بالذكاء الاصطناعي ووقف مؤقت للمبيعات، وتراجعت أسهمها بنسبة 2%.",
+    "ru": "Страховая компания Allstate сообщила о кибератаке с использованием ИИ, временно приостановила продажи, ее акции упали на 2%."
+   },
+   "kid": {
+    "he": "חברת הביטוח אלסטייט נפגעה ממתקפת מחשב ועצרה זמנית חלק מהמכירות, מה שגרם לירידה קלה במחיר המניה שלה.",
+    "en": "Insurance company Allstate suffered a cyberattack and halted some sales, causing its stock price to dip slightly.",
+    "ar": "تعرضت شركة التأمين ألستيت لهجوم سيبراني وأقفت بعض المبيعات، مما أدى إلى انخفاض طفيف في سعر سهمها.",
+    "ru": "Страховая компания Allstate подверглась кибератаке и приостановила продажи, что привело к небольшому падению акций."
+   }
+  },
+  "category": "cyber",
+  "severity": 3,
+  "confidence": "high",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "ALL",
+    "direction": "down",
+    "t0": 1797397567,
+    "reason": "שיבוש תפעולי ומכירתי עקב מתקפת הסייבר.",
+    "reason_i18n": {
+     "he": "שיבוש תפעולי ומכירתי עקב מתקפת הסייבר.",
+     "en": "Operational and sales disruption due to the cyberattack.",
+     "ar": "تعطل التشغيل والمبيعات بسبب الهجوم السيبراني.",
+     "ru": "Операционные сбои и сбои продаж из-за кибератаки."
+    },
+    "name_i18n": {
+     "he": "אלסטייט – חברת ביטוח",
+     "en": "Allstate – Insurance company",
+     "ar": "ألستيت – شركة تأمين",
+     "ru": "Allstate – страховая компания"
+    },
+    "price_at_alert": 246.67
+   }
+  ],
+  "id": "143f5ac009f3"
+ },
+ {
+  "ts": 1797397567,
+  "time": "2026-12-16T05:06Z",
+  "title": "רעידת אדמה קטלנית בסין גורמת לעשרות הרוגים",
+  "summary": "רעידת אדמה חזקה פגעה באזורים כפריים בסין, גרמה לקריסת בתים והביאה למותם של לפחות 62 בני אדם תוך לכודים מתחת להריסות.",
+  "kid": "רעידת אדמה חזקה מאוד התרחשה בסין וגרמה לנזק עצום ולמותם של עשרות תושבים. אירוע טבע טרגי זה עשוי להשפיע מקומית על הכלכלה בסין.",
+  "i18n": {
+   "title": {
+    "he": "רעידת אדמה קטלנית בסין גורמת לעשרות הרוגים",
+    "en": "Deadly Earthquake Strikes China Resulting in Dozens of Deaths",
+    "ar": "زلزال مميت يضرب الصين مخلفاً عشرات القتلى",
+    "ru": "Смертоносное землетрясение в Китае унесло десятки жизней"
+   },
+   "summary": {
+    "he": "רעידת אדמה חזקה פגעה באזורים כפריים בסין, גרמה לקריסת בתים והביאה למותם של לפחות 62 בני אדם תוך לכודים מתחת להריסות.",
+    "en": "A strong earthquake struck rural areas in China, causing homes to collapse and killing at least 62 people with residents trapped under rubble.",
+    "ar": "ضرب زلزال قوي مناطق ريفية في الصين، مما تسبب في انهيار منازل ومقتل ما لا يقل عن 62 شخصاً مع محاصرة آخرين تحت الأنقاض.",
+    "ru": "Сильное землетрясение в сельских районах Китая привело к обрушению домов и гибели по меньшей мере 62 человек, люди заблокированы под завалами."
+   },
+   "kid": {
+    "he": "רעידת אדמה חזקה מאוד התרחשה בסין וגרמה לנזק עצום ולמותם של עשרות תושבים. אירוע טבע טרגי זה עשוי להשפיע מקומית על הכלכלה בסין.",
+    "en": "A severe earthquake in China caused massive damage and dozens of deaths. This tragic natural disaster can impact local Chinese economic sentiment.",
+    "ar": "تسبب زلزال قوي في الصين في أضرار جسيمة وعشرات الوفيات. قد يؤثر هذا الحدث المأساوي على المعنويات الاقتصادية المحلية.",
+    "ru": "Сильное землетрясение в Китае привело к разрушениям и гибели людей. Это трагическое событие может повлиять на экономику региона."
+   }
+  },
+  "category": "climate",
+  "severity": 3,
+  "confidence": "high",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "ASHR",
+    "direction": "down",
+    "t0": 1797397567,
+    "reason": "אסון טבע המוני פוגע בסנטימנט הכלכלי המקומי בסין.",
+    "reason_i18n": {
+     "he": "אסון טבע המוני פוגע בסנטימנט הכלכלי המקומי בסין.",
+     "en": "Mass natural disaster weighs on domestic economic sentiment in China.",
+     "ar": "كارثة طبيعية جماعية تضغط على المعنويات الاقتصادية المحلية في الصين.",
+     "ru": "Масштабное стихийное бедствие негативно влияет на настроения в Китае."
+    },
+    "name_i18n": {
+     "he": "קרן סל מניות סין A",
+     "en": "Xtrackers Harvest CSI 300 China A-Shares ETF",
+     "ar": "صندوق الأسهم الصينية A",
+     "ru": "ETF акций Китая A-shares"
+    },
+    "price_at_alert": 29.68
+   }
+  ],
+  "id": "6e2f31d64264"
  }
 ]
