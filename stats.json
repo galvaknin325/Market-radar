@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-16T16:03Z",
+ "generated": "2026-12-16T23:01Z",
  "first_alert": "2026-11-02T13:37Z",
- "total_alerts": 1908,
+ "total_alerts": 1913,
  "overall": {
-  "n": 1582,
-  "hits": 797,
-  "avg_edge": 0.1
+  "n": 1588,
+  "hits": 798,
+  "avg_edge": 0.09
  },
  "by_category": {
   "big deals": {
@@ -19,14 +19,14 @@
    "avg_edge": -0.1
   },
   "commodities": {
-   "n": 249,
+   "n": 250,
    "hits": 130,
-   "avg_edge": 0.14
+   "avg_edge": 0.13
   },
   "contracts": {
-   "n": 304,
+   "n": 306,
    "hits": 158,
-   "avg_edge": 0.13
+   "avg_edge": 0.11
   },
   "cyber": {
    "n": 111,
@@ -34,7 +34,7 @@
    "avg_edge": 0.12
   },
   "geopolitics": {
-   "n": 258,
+   "n": 259,
    "hits": 131,
    "avg_edge": 0.28
   },
@@ -54,24 +54,24 @@
    "avg_edge": -0.33
   },
   "trade": {
-   "n": 194,
-   "hits": 109,
-   "avg_edge": 0.29
+   "n": 196,
+   "hits": 110,
+   "avg_edge": 0.28
   }
  },
  "by_severity": {
   "1-3": {
-   "n": 220,
+   "n": 221,
    "hits": 110,
    "avg_edge": -0.22
   },
   "4-5": {
-   "n": 770,
-   "hits": 390,
-   "avg_edge": 0.08
+   "n": 774,
+   "hits": 391,
+   "avg_edge": 0.07
   },
   "6-7": {
-   "n": 462,
+   "n": 463,
    "hits": 227,
    "avg_edge": 0.29
   },
@@ -95,11 +95,11 @@
    "avg_edge": -0.16
   },
   "XLE": {
-   "mentions": 174,
+   "mentions": 176,
    "n": 174,
    "hits": 106,
    "name": {
-    "he": "קרן סל למגזר האנרגיה",
+    "he": "תעודת סל סקטור האנרגיה",
     "en": "Energy Sector ETF",
     "ar": "صندوق قطاع الطاقة",
     "ru": "ETF энергетического сектора"
@@ -156,7 +156,7 @@
   },
   "ITA": {
    "mentions": 336,
-   "n": 333,
+   "n": 334,
    "hits": 237,
    "name": {
     "he": "קרן סל על תעופה וביטחון בארה\"ב",
@@ -168,7 +168,7 @@
   },
   "RTX": {
    "mentions": 97,
-   "n": 95,
+   "n": 96,
    "hits": 49,
    "name": {
     "he": "אר.טי.איקס – יצרנית טילי פטריוט ומערכות הגנה",
@@ -176,7 +176,7 @@
     "ar": "آر تي إكس - مصنعة صواريخ باتريوت",
     "ru": "RTX — производитель ракет Patriot"
    },
-   "avg_edge": 0.41
+   "avg_edge": 0.37
   },
   "ESLT.TA": {
    "mentions": 21,
@@ -228,7 +228,7 @@
   },
   "SPY": {
    "mentions": 190,
-   "n": 188,
+   "n": 189,
    "hits": 83,
    "name": {
     "he": "קרן סל S&P 500",
@@ -236,7 +236,7 @@
     "ar": "صندوق مؤشر S&P 500",
     "ru": "ETF индекса S&P 500"
    },
-   "avg_edge": -0.12
+   "avg_edge": -0.13
   },
   "KRE": {
    "mentions": 28,
@@ -251,13 +251,13 @@
    "avg_edge": 0.41
   },
   "CPER": {
-   "mentions": 62,
+   "mentions": 63,
    "n": 61,
    "hits": 19,
    "name": {
-    "he": "קרן סל נחושת",
+    "he": "תעודת סל נחושת",
     "en": "Copper ETF",
-    "ar": "صندوق النحاس",
+    "ar": "صندوق النحاس الاستثماري",
     "ru": "ETF меди"
    },
    "avg_edge": -0.48
@@ -323,13 +323,13 @@
    "avg_edge": 0.15
   },
   "FXE": {
-   "mentions": 34,
+   "mentions": 35,
    "n": 32,
    "hits": 14,
    "name": {
-    "he": "קרן סל על האירו מול הדולר",
-    "en": "CurrencyShares Euro Trust",
-    "ar": "صندوق اليورو",
+    "he": "תעודת סל אירו",
+    "en": "Euro Currency Trust",
+    "ar": "صندوق العملة الأوروبية الموحدة",
     "ru": "ETF евро"
    },
    "avg_edge": -0.57
@@ -384,7 +384,7 @@
   },
   "DBA": {
    "mentions": 25,
-   "n": 24,
+   "n": 25,
    "hits": 10,
    "name": {
     "he": "קרן סל סחורות",
@@ -392,7 +392,7 @@
     "ar": "صندوق استثمار في السلع",
     "ru": "ETF на сырьевые товары"
    },
-   "avg_edge": 0.14
+   "avg_edge": 0.13
   },
   "MRNA": {
    "mentions": 31,
@@ -431,14 +431,14 @@
    "avg_edge": 0.39
   },
   "FCX": {
-   "mentions": 85,
+   "mentions": 86,
    "n": 83,
    "hits": 35,
    "name": {
-    "he": "פריפורט מקמורן – חברת כרייה",
-    "en": "Freeport-McMoRan – Mining company",
-    "ar": "فريبورت מקמורן – شركة تعدين",
-    "ru": "Freeport-McMoRan – горнодобывающая компания"
+    "he": "פריפורט – כריית נחושת",
+    "en": "Freeport-McMoRan – copper miner",
+    "ar": "فريبورت - تعدين النحاس",
+    "ru": "Freeport-McMoRan – добыча меди"
    },
    "avg_edge": -0.4
   },
@@ -516,7 +516,7 @@
   },
   "INDA": {
    "mentions": 56,
-   "n": 55,
+   "n": 56,
    "hits": 32,
    "name": {
     "he": "קרן סל על מניות הודו",
@@ -524,7 +524,7 @@
     "ar": "صندوق استثمار في الأسهم الهندية",
     "ru": "ETF на индийские акции"
    },
-   "avg_edge": 0.41
+   "avg_edge": 0.4
   },
   "EWG": {
    "mentions": 20,
@@ -539,26 +539,26 @@
    "avg_edge": -0.5
   },
   "VGK": {
-   "mentions": 67,
+   "mentions": 69,
    "n": 65,
    "hits": 31,
    "name": {
-    "he": "קרן סל מניות אירופה",
-    "en": "Vanguard FTSE Europe ETF",
+    "he": "תעודת סל מניות אירופה",
+    "en": "European Stock ETF",
     "ar": "صندوق الأسهم الأوروبية",
     "ru": "ETF европейских акций"
    },
    "avg_edge": -0.09
   },
   "UNG": {
-   "mentions": 25,
+   "mentions": 26,
    "n": 25,
    "hits": 15,
    "name": {
-    "he": "קרן סל על גז טבעי",
-    "en": "United States Natural Gas Fund",
-    "ar": "صندوق الغاز الطبيعي الأمريكي",
-    "ru": "ETF на природный газ"
+    "he": "תעודת סל גז טבעי",
+    "en": "Natural Gas Fund",
+    "ar": "صندوق الغاز الطبيعي",
+    "ru": "ETF природного газа"
    },
    "avg_edge": 1.48
   },
@@ -695,14 +695,14 @@
    "avg_edge": -0.85
   },
   "AAPL": {
-   "mentions": 6,
+   "mentions": 7,
    "n": 6,
    "hits": 4,
    "name": {
-    "he": "אפל",
-    "en": "Apple",
-    "ar": "أبل",
-    "ru": "Apple"
+    "he": "אפל – יצרנית האייפון",
+    "en": "Apple – iPhone maker",
+    "ar": "أبل - الشركة المصنعة للأيفون",
+    "ru": "Apple – производитель iPhone"
    },
    "avg_edge": 1.95
   },
@@ -803,14 +803,14 @@
    "avg_edge": -1.4
   },
   "SMH": {
-   "mentions": 78,
+   "mentions": 79,
    "n": 78,
    "hits": 24,
    "name": {
-    "he": "קרן סל למניות חברות השבבים",
-    "en": "Semiconductor Sector ETF",
-    "ar": "صندوق قطاع أشباه الموصلات",
-    "ru": "ETF полупроводникового сектора"
+    "he": "תעודת סל סמיקונדקטורס",
+    "en": "Semiconductors ETF",
+    "ar": "صندوق استثماري لأشباه الموصلات",
+    "ru": "ETF полупроводников"
    },
    "avg_edge": -0.74
   },
@@ -2076,13 +2076,25 @@
   },
   "IBM": {
    "mentions": 1,
-   "n": 0,
-   "hits": 0,
+   "n": 1,
+   "hits": 1,
    "name": {
     "he": "IBM",
     "en": "IBM",
     "ar": "IBM",
     "ru": "IBM"
+   },
+   "avg_edge": 0.49
+  },
+  "MU": {
+   "mentions": 1,
+   "n": 0,
+   "hits": 0,
+   "name": {
+    "he": "מיקרון – יצרנית שבבים",
+    "en": "Micron – chip manufacturer",
+    "ar": "ميكرون - مصنعة للرقاقات",
+    "ru": "Micron – производитель чипов"
    },
    "avg_edge": null
   }

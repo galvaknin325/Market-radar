@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16T16:03Z",
+ "generated": "2026-12-16T23:01Z",
  "trade_size": 1000,
  "important": {
-  "trades": 592,
+  "trades": 593,
   "wins": 294,
   "hits": 297,
-  "pnl": 1826.2,
-  "bench_pnl": -3025.9,
+  "pnl": 1817.3,
+  "bench_pnl": -3033.4,
   "invested_per_trade": 1000,
   "best": {
    "date": "2026-11-05",
@@ -191,9 +191,33 @@
     "date": "2026-12-15",
     "equity": 1826.2,
     "bench": -3025.9
+   },
+   {
+    "date": "2026-12-16",
+    "equity": 1817.3,
+    "bench": -3033.4
    }
   ],
   "recent": [
+   {
+    "date": "2026-12-16",
+    "ticker": "INDA",
+    "dir": "up",
+    "severity": 6,
+    "cat": "trade",
+    "id": "a786d287554c",
+    "title": "הסכם סחר חדש בין ארה\"ב להודו",
+    "title_i18n": {
+     "he": "הסכם סחר חדש בין ארה\"ב להודו",
+     "en": "New US-India Trade Deal",
+     "ar": "اتفاقية تجارية جديدة بين الولايات المتحدة والهند",
+     "ru": "Новое торговое соглашение между США и Индией"
+    },
+    "change_pct": -0.89,
+    "hit": false,
+    "pnl": -8.9,
+    "bench_pnl": -7.5
+   },
    {
     "date": "2026-12-15",
     "ticker": "WEAT",
@@ -744,34 +768,15 @@
     "hit": true,
     "pnl": 28.5,
     "bench_pnl": 2.5
-   },
-   {
-    "date": "2026-12-08",
-    "ticker": "XOM",
-    "dir": "up",
-    "severity": 8,
-    "cat": "commodities",
-    "id": "1bafad72c0fa",
-    "title": "תקיפת מכלית נפט מול חופי איחוד האמירויות",
-    "title_i18n": {
-     "he": "תקיפת מכלית נפט מול חופי איחוד האמירויות",
-     "en": "Oil tanker attacked near UAE coast",
-     "ar": "هجوم على ناقلة نفط قبالة سواحل الإمارات",
-     "ru": "Атака на нефтяной танкер у побережья ОАЭ"
-    },
-    "change_pct": -0.27,
-    "hit": false,
-    "pnl": -2.7,
-    "bench_pnl": -0.6
    }
   ]
  },
  "all": {
-  "trades": 1582,
-  "wins": 790,
-  "hits": 797,
-  "pnl": 1363.0,
-  "bench_pnl": -7764.3,
+  "trades": 1588,
+  "wins": 791,
+  "hits": 798,
+  "pnl": 1265.9,
+  "bench_pnl": -7809.3,
   "invested_per_trade": 1000,
   "best": {
    "date": "2026-11-05",
@@ -956,9 +961,128 @@
     "date": "2026-12-15",
     "equity": 1363.0,
     "bench": -7764.3
+   },
+   {
+    "date": "2026-12-16",
+    "equity": 1265.9,
+    "bench": -7809.3
    }
   ],
   "recent": [
+   {
+    "date": "2026-12-16",
+    "ticker": "SPY",
+    "dir": "up",
+    "severity": 5,
+    "cat": "geopolitics",
+    "id": "4110eee15a46",
+    "title": "הפסקת אש לחג המולד באוקראינה",
+    "title_i18n": {
+     "he": "הפסקת אש לחג המולד באוקראינה",
+     "en": "Christmas Ceasefire in Ukraine",
+     "ar": "وقف إطلاق نار بمناسبة عيد الميلاد في أوكرانيا",
+     "ru": "Рождественское перемирие в Украине"
+    },
+    "change_pct": -0.75,
+    "hit": false,
+    "pnl": -7.5,
+    "bench_pnl": -7.5
+   },
+   {
+    "date": "2026-12-16",
+    "ticker": "RTX",
+    "dir": "up",
+    "severity": 5,
+    "cat": "contracts",
+    "id": "6aefc9c8049b",
+    "title": "הזמנת טילי פטריוט בשווי 2.7 מיליארד אירו",
+    "title_i18n": {
+     "he": "הזמנת טילי פטריוט בשווי 2.7 מיליארד אירו",
+     "en": "€2.7 Billion Patriot Missile Order",
+     "ar": "طلب صواريخ باتريوت بقيمة 2.7 مليار يورو",
+     "ru": "Заказ на ракеты Patriot на сумму 2,7 млрд евро"
+    },
+    "change_pct": -4.58,
+    "hit": false,
+    "pnl": -45.8,
+    "bench_pnl": -7.5
+   },
+   {
+    "date": "2026-12-16",
+    "ticker": "ITA",
+    "dir": "up",
+    "severity": 5,
+    "cat": "contracts",
+    "id": "6aefc9c8049b",
+    "title": "הזמנת טילי פטריוט בשווי 2.7 מיליארד אירו",
+    "title_i18n": {
+     "he": "הזמנת טילי פטריוט בשווי 2.7 מיליארד אירו",
+     "en": "€2.7 Billion Patriot Missile Order",
+     "ar": "طلب صواريخ باتريوت بقيمة 2.7 مليار يورو",
+     "ru": "Заказ на ракеты Patriot на сумму 2,7 млрд евро"
+    },
+    "change_pct": -3.73,
+    "hit": false,
+    "pnl": -37.3,
+    "bench_pnl": -7.5
+   },
+   {
+    "date": "2026-12-16",
+    "ticker": "INDA",
+    "dir": "up",
+    "severity": 6,
+    "cat": "trade",
+    "id": "a786d287554c",
+    "title": "הסכם סחר חדש בין ארה\"ב להודו",
+    "title_i18n": {
+     "he": "הסכם סחר חדש בין ארה\"ב להודו",
+     "en": "New US-India Trade Deal",
+     "ar": "اتفاقية تجارية جديدة بين الولايات المتحدة والهند",
+     "ru": "Новое торговое соглашение между США и Индией"
+    },
+    "change_pct": -0.89,
+    "hit": false,
+    "pnl": -8.9,
+    "bench_pnl": -7.5
+   },
+   {
+    "date": "2026-12-16",
+    "ticker": "IBM",
+    "dir": "down",
+    "severity": 4,
+    "cat": "trade",
+    "id": "3eedc888461c",
+    "title": "IBM תחת מגבלות ייצוא קוונטי חדשות",
+    "title_i18n": {
+     "he": "IBM תחת מגבלות ייצוא קוונטי חדשות",
+     "en": "IBM Caught in New Quantum Export Controls",
+     "ar": "IBM تخضع لضوابط تصدير كمية جديدة",
+     "ru": "IBM под новыми экспортными ограничениями на квантовые технологии"
+    },
+    "change_pct": -1.24,
+    "hit": true,
+    "pnl": 12.4,
+    "bench_pnl": -7.5
+   },
+   {
+    "date": "2026-12-16",
+    "ticker": "DBA",
+    "dir": "up",
+    "severity": 3,
+    "cat": "commodities",
+    "id": "c57c7bd1151d",
+    "title": "פיצוץ במכרה פחם בהודו",
+    "title_i18n": {
+     "he": "פיצוץ במכרה פחם בהודו",
+     "en": "Coal Mine Blast in India",
+     "ar": "انفجار في منجم فحم في الهند",
+     "ru": "Взрыв на угольной шахте в Индии"
+    },
+    "change_pct": -1.0,
+    "hit": false,
+    "pnl": -10.0,
+    "bench_pnl": -7.5
+   },
    {
     "date": "2026-12-15",
     "ticker": "WEAT",
@@ -1413,120 +1537,6 @@
     "change_pct": -0.3,
     "hit": false,
     "pnl": 3.0,
-    "bench_pnl": -7.8
-   },
-   {
-    "date": "2026-12-14",
-    "ticker": "NVDA",
-    "dir": "down",
-    "severity": 6,
-    "cat": "policy",
-    "id": "13b17791b970",
-    "title": "מנכ\"ל אנבידיה מעורר זעם בקונגרס לאחר הודאה בהברחת שבבים",
-    "title_i18n": {
-     "he": "מנכ\"ל אנבידיה מעורר זעם בקונגרס לאחר הודאה בהברחת שבבים",
-     "en": "Nvidia CEO Huang Angers US Lawmakers After Chip Smuggling Admission",
-     "ar": "رئيس نيفيديا يثير غضب المشرعين الأمريكيين بعد الاعتراف بتهريب الرقائق",
-     "ru": "Глава Nvidia вызвал гнев конгрессменов после признания в контрабанде чипов"
-    },
-    "change_pct": -1.73,
-    "hit": true,
-    "pnl": 17.3,
-    "bench_pnl": -7.8
-   },
-   {
-    "date": "2026-12-14",
-    "ticker": "LMT",
-    "dir": "up",
-    "severity": 4,
-    "cat": "contracts",
-    "id": "eb739c21b5a3",
-    "title": "רוקט לאב תספק טכנולוגיית הגנה מפני טילים ללוקהיד מרטין",
-    "title_i18n": {
-     "he": "רוקט לאב תספק טכנולוגיית הגנה מפני טילים ללוקהיד מרטין",
-     "en": "Rocket Lab Wins Lockheed Martin Contract for Missile Defense Tech",
-     "ar": "روكت لاب تفوز بعقد لوكهيد مارتن لتكنولوجيا الدفاع الصاروخي",
-     "ru": "Rocket Lab выиграла контракт Lockheed Martin на технологии противоракетной обороны"
-    },
-    "change_pct": -0.62,
-    "hit": true,
-    "pnl": -6.2,
-    "bench_pnl": -7.8
-   },
-   {
-    "date": "2026-12-14",
-    "ticker": "ITA",
-    "dir": "up",
-    "severity": 6,
-    "cat": "geopolitics",
-    "id": "c9b41cdc34e0",
-    "title": "תקיפות רוסיות קטלניות באוקראינה ופגיעה במפעל שבבים",
-    "title_i18n": {
-     "he": "תקיפות רוסיות קטלניות באוקראינה ופגיעה במפעל שבבים",
-     "en": "Deadly Russian Strikes in Ukraine Target Kyiv and Semiconductor Plant",
-     "ar": "ضربات روسية مميتة في أوكرانيا تستهدف كييف ومصنع أشباه موصلات",
-     "ru": "Смертельные российские удары по Украине нацелены на Киев и завод чипов"
-    },
-    "change_pct": 0.04,
-    "hit": true,
-    "pnl": 0.4,
-    "bench_pnl": -7.8
-   },
-   {
-    "date": "2026-12-14",
-    "ticker": "IBIT",
-    "dir": "down",
-    "severity": 8,
-    "cat": "macro",
-    "id": "90870369a117",
-    "title": "וול סטריט נופלת בחדות בעקבות נתוני אינפלציה חמים וחששות מבועת AI",
-    "title_i18n": {
-     "he": "וול סטריט נופלת בחדות בעקבות נתוני אינפלציה חמים וחששות מבועת AI",
-     "en": "Wall Street Plunge Driven by Hot Inflation and AI Spending Doubts",
-     "ar": "هبوط حاد في وول ستريت بسبب التضخم المخاوف بشأن الإنفاق على الذكاء الاصطناعي",
-     "ru": "Резкое падение Уолл-стрит на фоне высокой инфляции и сомнений в затратах на ИИ"
-    },
-    "change_pct": 0.0,
-    "hit": false,
-    "pnl": -0.0,
-    "bench_pnl": -7.8
-   },
-   {
-    "date": "2026-12-14",
-    "ticker": "FXI",
-    "dir": "down",
-    "severity": 5,
-    "cat": "trade",
-    "id": "5db23936c77f",
-    "title": "בריטניה מתכננת להטיל מכסים גבוהים על רכבים חשמליים מסין",
-    "title_i18n": {
-     "he": "בריטניה מתכננת להטיל מכסים גבוהים על רכבים חשמליים מסין",
-     "en": "UK Prepares Higher Tariffs on Chinese EVs",
-     "ar": "بريطانيا تستعد لفرض رسوم جمركية أعلى على السيارات الكهربائية الصينية",
-     "ru": "Великобритания готовится ввести более высокие пошлины на китайские электромобили"
-    },
-    "change_pct": -1.07,
-    "hit": true,
-    "pnl": 10.7,
-    "bench_pnl": -7.8
-   },
-   {
-    "date": "2026-12-14",
-    "ticker": "EWG",
-    "dir": "up",
-    "severity": 5,
-    "cat": "trade",
-    "id": "5db23936c77f",
-    "title": "בריטניה מתכננת להטיל מכסים גבוהים על רכבים חשמליים מסין",
-    "title_i18n": {
-     "he": "בריטניה מתכננת להטיל מכסים גבוהים על רכבים חשמליים מסין",
-     "en": "UK Prepares Higher Tariffs on Chinese EVs",
-     "ar": "بريطانيا تستعد لفرض رسوم جمركية أعلى على السيارات الكهربائية الصينية",
-     "ru": "Великобритания готовится ввести более высокие пошлины на китайские электромобили"
-    },
-    "change_pct": -0.51,
-    "hit": true,
-    "pnl": -5.1,
     "bench_pnl": -7.8
    }
   ]
