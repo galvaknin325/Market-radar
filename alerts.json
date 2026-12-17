@@ -4633,7 +4633,12 @@
   "category": "contracts",
   "severity": 6,
   "confidence": "high",
-  "sources": [],
+  "sources": [
+   {
+    "name": "Defense News",
+    "url": "https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/"
+   }
+  ],
   "impacts": [
    {
     "ticker": "AVAV",
@@ -4674,7 +4679,22 @@
     "price_at_alert": 31.53
    }
   ],
-  "id": "f2794e37027a"
+  "id": "f2794e37027a",
+  "updates": [
+   {
+    "ts": 1797524785,
+    "time": "2026-12-17T16:26Z",
+    "severity": 5,
+    "summary": "שר ההגנה הגסט הודיע על הרחבת תוכנית 'Drone Dominance' לשמונה קטגוריות חדשות מעבר לרחפני תקיפה קטנים.",
+    "i18n": {
+     "he": "שר ההגנה הגסט הודיע על הרחבת תוכנית 'Drone Dominance' לשמונה קטגוריות חדשות מעבר לרחפני תקיפה קטנים.",
+     "en": "Defense Secretary Hegseth announced the expansion of the 'Drone Dominance' program to eight new categories beyond small attack drones.",
+     "ar": "أعلن وزير الدفاع هيغسيث عن توسيع برنامج 'هيمنة الطائرات بدون طيار' ليشمل ثماني فئات جديدة تتجاوز الطائرات بدون طيار الهجومية الصغيرة.",
+     "ru": "Министр обороны Хегсет объявил о расширении программы 'Доминирование дронов' на восемь новых категорий, помимо малых ударных беспилотников."
+    }
+   }
+  ],
+  "last_update": 1797524785
  },
  {
   "ts": 1797501498,
@@ -4872,5 +4892,160 @@
    }
   ],
   "id": "8d76bb248f64"
+ },
+ {
+  "ts": 1797524785,
+  "time": "2026-12-17T16:26Z",
+  "title": "העלאת ריבית ב-ECB ודנמרק",
+  "summary": "הבנק המרכזי האירופי העלה את הריבית ב-25 נקודות בסיס, והבנק המרכזי של דנמרק הלך בעקבותיו כדי להגן על שער הקרונה.",
+  "kid": "הבנקים באירופה העלו את הריבית כדי להילחם בעליית מחירים. זה יכול להשפיע על שוק המניות האירופי ועל ערך האירו.",
+  "i18n": {
+   "title": {
+    "he": "העלאת ריבית ב-ECB ודנמרק",
+    "en": "ECB and Denmark raise interest rates",
+    "ar": "البنك المركزي الأوروبي والدنمارك يرفعان أسعار الفائدة",
+    "ru": "ЕЦБ и Дания повышают процентные ставки"
+   },
+   "summary": {
+    "he": "הבנק המרכזי האירופי העלה את הריבית ב-25 נקודות בסיס, והבנק המרכזי של דנמרק הלך בעקבותיו כדי להגן על שער הקרונה.",
+    "en": "The European Central Bank raised rates by 25 basis points, with the Danish central bank following suit to defend the Krone peg.",
+    "ar": "رفع البنك المركزي الأوروبي أسعار الفائدة بمقدار 25 نقطة أساس، وتبعه البنك المركزي الدنماركي لحماية ربط العملة.",
+    "ru": "Европейский центральный банк повысил ставки на 25 базисных пунктов, а центральный банк Дании последовал его примеру, чтобы защитить курс кроны."
+   },
+   "kid": {
+    "he": "הבנקים באירופה העלו את הריבית כדי להילחם בעליית מחירים. זה יכול להשפיע על שוק המניות האירופי ועל ערך האירו.",
+    "en": "Banks in Europe raised interest rates to fight rising prices. This can affect European stock markets and the value of the Euro.",
+    "ar": "رفعت البنوك في أوروبا أسعار الفائدة لمحاربة ارتفاع الأسعار. هذا يمكن أن يؤثر على أسواق الأسهم الأوروبية وقيمة اليورو.",
+    "ru": "Банки в Европе повысили процентные ставки, чтобы бороться с ростом цен. Это может повлиять на европейские фондовые рынки и курс евро."
+   }
+  },
+  "category": "macro",
+  "severity": 6,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUW9WU3Z4cjg3b0YyOHFocDNUcFNLWjFEd0taR3JTM2R3aFBZLWp4bW1SekxicEZXdmtYaWtBQ2M0bVc2M0lCM2dIa0liYlVSZms2VDdyWUhCM2hsWFQxYlE0LWpKQkx5RTdQekMtanh0TTd5al9ENmdxY2JoeGpfRFJtVm5ZZEVYQkZ5UkJWUFo3a3BVQkhBbXRZU1JjUWh2WlZwdHFxV21LOWMtVXkyNlJsNjBRRDJmQ1ZnN3pyU2dGYnIx?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdDliV3lQcGN2clJaLU9xWnBBT3pDRmtOdkFhMnZiSXBoVXZFRGRoU1JUNUx3Q1N1eVlqMVhoX1JCMzNIdFg2b1l0WFZSaGNEbVJpMlA2aDNZM0lfclRHWi0wM3J5Vm5ZVk5UMDRRNGNkM2w5Ulhac3dqVmlYTEpkVWhfakVsV2FqNmt4UE1KZ1JxZURHWkFvWGU4U0dwNjJYc1IzVlhieWh0NjM2M3loZ1ZUNGNzQXRvOWZQVGlOaDFuN2s?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbDdiN3lOdkt4SEpNeklEdUhHNW1QOWRpZk16a2tGV016ZjlSaU1tMkdpS0hISmN4NndHSnJyTnMxclRvdVpnTGxBNkJXR1B1clNlTkNYWnQtTXF2S3RyWFBQeUtCNmFFaktjM3ZqVjNDSTUtLVNhOEFRT3FieFZEZENZSjlrYy1FblF1VVQxSW9xWkJtdDJWSkhjRENVREZkVVpDd2hmc0VxVlh3cnJLcldDQ3EzbTJkdkRwbXk0Y1IweXBJY05tYnZn?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWkRCbHBpLVRWdmFRX1AxLUh3RlNvVXp6VEQ0XzNlaEItbjFONDZMbVZlRVdUanNRWjNIOWdBbndBUGNtd2ZEUFl3ZTljcElWTGZxMGNoS0NBRzF0UGFwalZKcThnbWhKQVkyVlRzVFRUcWQzZFVuSXExaXQ4TDVIMkZsSXhHMnNBUEtraGNFTnkyU2lHZnJ3cklrTGhCREFQd05zcXZIckFfMm5pdXpHU3B3?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "VGK",
+    "direction": "down",
+    "t0": 1797524785,
+    "reason": "עליית ריבית עלולה להאט את הצמיחה הכלכלית באירופה.",
+    "reason_i18n": {
+     "he": "עליית ריבית עלולה להאט את הצמיחה הכלכלית באירופה.",
+     "en": "Higher interest rates can slow economic growth in Europe.",
+     "ar": "ارتفاع أسعار الفائدة قد يبطئ النمو الاقتصادي في أوروبا.",
+     "ru": "Более высокие процентные ставки могут замедлить экономический рост в Европе."
+    },
+    "name_i18n": {
+     "he": "קרן סל אירופה",
+     "en": "Europe ETF",
+     "ar": "صندوق استثمار الأسهم الأوروبية",
+     "ru": "ETF на европейские акции"
+    },
+    "price_at_alert": 82.99
+   },
+   {
+    "ticker": "FXE",
+    "direction": "up",
+    "t0": 1797524785,
+    "reason": "ריבית גבוהה יותר מחזקת בדרך כלל את המטבע.",
+    "reason_i18n": {
+     "he": "ריבית גבוהה יותר מחזקת בדרך כלל את המטבע.",
+     "en": "Higher interest rates typically strengthen the currency.",
+     "ar": "ارتفاع أسعار الفائدة عادة ما يعزز العملة.",
+     "ru": "Более высокие процентные ставки обычно укрепляют валюту."
+    },
+    "name_i18n": {
+     "he": "אירו",
+     "en": "Euro",
+     "ar": "اليورو",
+     "ru": "Евро"
+    },
+    "price_at_alert": 98.86
+   }
+  ],
+  "id": "b0a02a3c84dd"
+ },
+ {
+  "ts": 1797524785,
+  "time": "2026-12-17T16:26Z",
+  "title": "איראן עוקפת סנקציות באמצעות זהב",
+  "summary": "דיווחים על כך שאיראן משתמשת במיליארדי דולרים בזהב כדי לעקוף סנקציות אמריקאיות, מה שמעורר אזהרות חדשות למדינות המשתפות פעולה.",
+  "kid": "איראן מנסה להשיג כסף בדרכים עקיפות למרות הסנקציות. זה עלול להוביל לעוד הגבלות סחר מצד ארה\"ב.",
+  "i18n": {
+   "title": {
+    "he": "איראן עוקפת סנקציות באמצעות זהב",
+    "en": "Iran evades sanctions using gold",
+    "ar": "إيران تتهرب من العقوبات باستخدام الذهب",
+    "ru": "Иран обходит санкции с помощью золота"
+   },
+   "summary": {
+    "he": "דיווחים על כך שאיראן משתמשת במיליארדי דולרים בזהב כדי לעקוף סנקציות אמריקאיות, מה שמעורר אזהרות חדשות למדינות המשתפות פעולה.",
+    "en": "Reports indicate Iran is using billions in gold to bypass US sanctions, triggering new warnings to nations involved in the trade.",
+    "ar": "تشير التقارير إلى أن إيران تستخدم مليارات الدولارات من الذهب للالتفاف على العقوبات الأمريكية، مما أثار تحذيرات جديدة للدول المشاركة في التجارة.",
+    "ru": "Сообщается, что Иран использует миллиарды долларов в золоте для обхода санкций США, что вызвало новые предупреждения странам, участвующим в этой торговле."
+   },
+   "kid": {
+    "he": "איראן מנסה להשיג כסף בדרכים עקיפות למרות הסנקציות. זה עלול להוביל לעוד הגבלות סחר מצד ארה\"ב.",
+    "en": "Iran is trying to get money in indirect ways despite sanctions. This could lead to more trade restrictions from the US.",
+    "ar": "تحاول إيران الحصول على المال بطرق غير مباشرة رغم العقوبات. هذا قد يؤدي إلى المزيد من القيود التجارية من الولايات المتحدة.",
+    "ru": "Иран пытается получить деньги окольными путями, несмотря на санкции. Это может привести к новым торговым ограничениям со стороны США."
+   }
+  },
+  "category": "geopolitics",
+  "severity": 5,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT2k4QWs2clJSQnJObjVNQVFucmgxeExzZ3I5NTJnd1U1Z0pBa1loeU9ORnVrX1Z0UjN1blZ6SlJqNUVEM2d5a2F0Qkh4UFlvQ0ZpZ2JqX3h2TGFsMmZBV0FGZms2c0owcHh1ekpCNzgzcnZVeXkwRTVxdnNQNkdLOEd4U0dMXzRlT1k3NnpNU1luVm5lbGVvNw?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONXAwWU1hUVh6b1FUb2RoVmY5Z2pva005a3lDblJyX0pMaEN4YWNfakJ2VkpGY3dIMUFjVFVqaE82aF9ZQ0xJRDRXSkhIbUE5LVlmSmZwbkNZWXRBZHExay1ZWmxJRUROYmc0Sm96SGgxcnRsWTMtTDh3T192R0JmamEzbm9UZGlNaS1mMG95eUZILXAxMTU0adIBngFBVV95cUxQbGx1OEhRclUxNG1tSjVBRC1XMllDY09TbXd3ZHE0dlVWS0d2ak4xeWlVb3J5LTRvU2E0emYwR0J2ZzlVbDEwXzh1WGdaNl8wZk4wd2paSzR6X2FmX3NoMy15NGMwaEZZaUttYlZCdzZ6QTYxbmsxRUpHMzFoRjZGMzFhbE9wU0JYYmtYX0FqSVRIMElRRU1EZUxrd1Radw?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWkhJcFQzU1A3TUxPS0ROdnVjM1lkaHlwX3ZuTmdlc3ZwRFduRXJydVE5bDdabV83dGMzaUctTE05dng4eUxNVFBWcW1ELWl3ZWFnR251YnhucXV0RzY0UkpRaUhSLUpVZjlCclNPejhVazBuaVJnaHY3LVV4bjI4N0lVSDB2Q0th?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "GLD",
+    "direction": "up",
+    "t0": 1797524785,
+    "reason": "ביקוש מוגבר לזהב ככלי לעקיפת סנקציות.",
+    "reason_i18n": {
+     "he": "ביקוש מוגבר לזהב ככלי לעקיפת סנקציות.",
+     "en": "Increased demand for gold as a tool to bypass sanctions.",
+     "ar": "زيادة الطلب على الذهب كأداة للالتفاف على العقوبات.",
+     "ru": "Повышенный спрос на золото как инструмент обхода санкций."
+    },
+    "name_i18n": {
+     "he": "זהב",
+     "en": "Gold",
+     "ar": "الذهب",
+     "ru": "Золото"
+    },
+    "price_at_alert": 336.5263
+   }
+  ],
+  "id": "08f8b6cec774"
  }
 ]
