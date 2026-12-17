@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-17T20:44Z",
+ "generated": "2026-12-17T23:56Z",
  "first_alert": "2026-11-02T13:37Z",
- "total_alerts": 1925,
+ "total_alerts": 1931,
  "overall": {
-  "n": 1588,
-  "hits": 798,
+  "n": 1607,
+  "hits": 805,
   "avg_edge": 0.09
  },
  "by_category": {
@@ -14,29 +14,29 @@
    "avg_edge": -1.45
   },
   "climate": {
-   "n": 59,
-   "hits": 32,
-   "avg_edge": -0.1
+   "n": 60,
+   "hits": 33,
+   "avg_edge": -0.05
   },
   "commodities": {
-   "n": 250,
-   "hits": 130,
+   "n": 253,
+   "hits": 131,
    "avg_edge": 0.13
   },
   "contracts": {
-   "n": 306,
+   "n": 308,
    "hits": 158,
-   "avg_edge": 0.11
+   "avg_edge": 0.08
   },
   "cyber": {
-   "n": 111,
-   "hits": 48,
+   "n": 113,
+   "hits": 49,
    "avg_edge": 0.12
   },
   "geopolitics": {
-   "n": 259,
-   "hits": 131,
-   "avg_edge": 0.28
+   "n": 264,
+   "hits": 132,
+   "avg_edge": 0.26
   },
   "health": {
    "n": 58,
@@ -44,9 +44,9 @@
    "avg_edge": 0.34
   },
   "macro": {
-   "n": 240,
-   "hits": 112,
-   "avg_edge": -0.15
+   "n": 245,
+   "hits": 115,
+   "avg_edge": -0.13
   },
   "policy": {
    "n": 101,
@@ -54,26 +54,26 @@
    "avg_edge": -0.33
   },
   "trade": {
-   "n": 196,
+   "n": 197,
    "hits": 110,
    "avg_edge": 0.28
   }
  },
  "by_severity": {
   "1-3": {
-   "n": 221,
-   "hits": 110,
-   "avg_edge": -0.22
+   "n": 222,
+   "hits": 111,
+   "avg_edge": -0.2
   },
   "4-5": {
-   "n": 774,
-   "hits": 391,
-   "avg_edge": 0.07
+   "n": 787,
+   "hits": 396,
+   "avg_edge": 0.06
   },
   "6-7": {
-   "n": 463,
-   "hits": 227,
-   "avg_edge": 0.29
+   "n": 468,
+   "hits": 228,
+   "avg_edge": 0.28
   },
   "8-10": {
    "n": 130,
@@ -83,14 +83,14 @@
  },
  "by_ticker": {
   "USO": {
-   "mentions": 209,
-   "n": 206,
+   "mentions": 210,
+   "n": 208,
    "hits": 102,
    "name": {
-    "he": "נפט גולמי",
-    "en": "Crude Oil ETF",
-    "ar": "صندوق النفط الخام",
-    "ru": "ETF на сырую нефть"
+    "he": "USO - קרן סל על נפט גולמי",
+    "en": "USO - United States Oil Fund",
+    "ar": "USO - صندوق النفط الخام",
+    "ru": "USO - ETF сырой нефти"
    },
    "avg_edge": -0.16
   },
@@ -120,7 +120,7 @@
   },
   "XOM": {
    "mentions": 90,
-   "n": 89,
+   "n": 90,
    "hits": 36,
    "name": {
     "he": "אקסון מוביל – חברת אנרגיה ענקית",
@@ -128,17 +128,17 @@
     "ar": "إكسون موبيل - شركة طاقة كبرى",
     "ru": "ExxonMobil — крупная энергетическая компания"
    },
-   "avg_edge": -0.33
+   "avg_edge": -0.34
   },
   "ZIM": {
-   "mentions": 79,
+   "mentions": 80,
    "n": 79,
    "hits": 53,
    "name": {
-    "he": "צים – חברת ספנות ישראלית",
-    "en": "ZIM Integrated Shipping",
-    "ar": "צים – شركة الشحن البحري الإسرائيلية",
-    "ru": "ZIM – израильская судоходная компания"
+    "he": "ZIM - חברת הספנות צים",
+    "en": "ZIM - ZIM Integrated Shipping Services",
+    "ar": "ZIM - شركة الشحن زيم",
+    "ru": "ZIM - судоходная компания ZIM"
    },
    "avg_edge": 1.16
   },
@@ -155,28 +155,28 @@
    "avg_edge": -0.16
   },
   "ITA": {
-   "mentions": 338,
-   "n": 334,
+   "mentions": 339,
+   "n": 336,
    "hits": 237,
    "name": {
-    "he": "מדד תעופה וביטחון",
-    "en": "Aerospace & Defense ETF",
-    "ar": "صندوق قطاع الطيران والدفاع",
-    "ru": "ETF аэрокосмического и оборонного сектора"
+    "he": "ITA - קרן סל על תעופה וביטחון בארה\"ב",
+    "en": "ITA - iShares US Aerospace & Defense ETF",
+    "ar": "ITA - صندوق قطاع الفضاء والدفاع الأمريكي",
+    "ru": "ITA - ETF аэрокосмической и оборонной промышленности США"
    },
-   "avg_edge": -0.19
+   "avg_edge": -0.21
   },
   "RTX": {
-   "mentions": 98,
-   "n": 96,
+   "mentions": 99,
+   "n": 97,
    "hits": 49,
    "name": {
-    "he": "RTX (ריית'און)",
-    "en": "RTX Corporation",
-    "ar": "شركة RTX",
-    "ru": "RTX Corporation"
+    "he": "RTX - ריית'און (תעופה וביטחון)",
+    "en": "RTX - RTX Corporation (Aerospace & Defense)",
+    "ar": "RTX - شركة ريثيون (طيران ودفاع)",
+    "ru": "RTX - RTX Corporation (авиация и оборона)"
    },
-   "avg_edge": 0.37
+   "avg_edge": 0.33
   },
   "ESLT.TA": {
    "mentions": 21,
@@ -228,7 +228,7 @@
   },
   "SPY": {
    "mentions": 191,
-   "n": 189,
+   "n": 190,
    "hits": 83,
    "name": {
     "he": "מדד S&P 500",
@@ -236,7 +236,7 @@
     "ar": "مؤشر S&P 500",
     "ru": "Индекс S&P 500"
    },
-   "avg_edge": -0.13
+   "avg_edge": -0.15
   },
   "KRE": {
    "mentions": 28,
@@ -252,7 +252,7 @@
   },
   "CPER": {
    "mentions": 63,
-   "n": 61,
+   "n": 62,
    "hits": 19,
    "name": {
     "he": "תעודת סל נחושת",
@@ -260,19 +260,19 @@
     "ar": "صندوق النحاس الاستثماري",
     "ru": "ETF меди"
    },
-   "avg_edge": -0.48
+   "avg_edge": -0.49
   },
   "CRWD": {
-   "mentions": 130,
-   "n": 128,
+   "mentions": 131,
+   "n": 129,
    "hits": 59,
    "name": {
-    "he": "קראודסטרייק",
-    "en": "CrowdStrike",
-    "ar": "كراود سترايك",
-    "ru": "CrowdStrike"
+    "he": "CRWD - קראודסטרייק (אבטחת סייבר)",
+    "en": "CRWD - CrowdStrike (Cybersecurity)",
+    "ar": "CRWD - كراودسترايك (أمن سيبراني)",
+    "ru": "CRWD - CrowdStrike (кибербезопасность)"
    },
-   "avg_edge": -0.04
+   "avg_edge": -0.06
   },
   "AVAV": {
    "mentions": 25,
@@ -288,51 +288,51 @@
   },
   "TLT": {
    "mentions": 65,
-   "n": 63,
-   "hits": 35,
+   "n": 64,
+   "hits": 36,
    "name": {
     "he": "אג\"ח ממשלתי ארוך",
     "en": "Long-term US Treasury bonds",
     "ar": "سندات الخزانة الأمريكية طويلة الأجل",
     "ru": "Долгосрочные казначейские облигации США"
    },
-   "avg_edge": -0.1
+   "avg_edge": -0.01
   },
   "EWU": {
    "mentions": 34,
-   "n": 33,
-   "hits": 16,
+   "n": 34,
+   "hits": 17,
    "name": {
     "he": "קרן סל על מניות בריטניה",
     "en": "iShares MSCI United Kingdom ETF",
     "ar": "صندوق أسهم بريطانيا",
     "ru": "ETF акций Великобритании"
    },
-   "avg_edge": -0.04
+   "avg_edge": 0.04
   },
   "LMT": {
-   "mentions": 139,
+   "mentions": 140,
    "n": 138,
    "hits": 74,
    "name": {
-    "he": "לוקהיד מרטין",
-    "en": "Lockheed Martin",
-    "ar": "لوكهيد مارتن",
-    "ru": "Lockheed Martin"
+    "he": "LMT - לוקהיד מרטין (תעופה וביטחון)",
+    "en": "LMT - Lockheed Martin (Aerospace & Defense)",
+    "ar": "LMT - لوكهيد مارتن (طيران ودفاع)",
+    "ru": "LMT - Lockheed Martin (авиация и оборона)"
    },
    "avg_edge": 0.15
   },
   "FXE": {
    "mentions": 36,
-   "n": 32,
-   "hits": 14,
+   "n": 34,
+   "hits": 15,
    "name": {
     "he": "אירו",
     "en": "Euro",
     "ar": "اليورو",
     "ru": "Евро"
    },
-   "avg_edge": -0.57
+   "avg_edge": -0.54
   },
   "JETS": {
    "mentions": 27,
@@ -371,14 +371,14 @@
    "avg_edge": -0.35
   },
   "XLV": {
-   "mentions": 43,
+   "mentions": 44,
    "n": 43,
    "hits": 26,
    "name": {
-    "he": "קרן סל בריאות",
-    "en": "Health Care ETF",
-    "ar": "صندوق الرعاية الصحية",
-    "ru": "ETF сектора здравоохранения"
+    "he": "XLV - קרן סל על מגזר הבריאות",
+    "en": "XLV - Health Care Select Sector SPDR Fund",
+    "ar": "XLV - صندوق قطاع الرعاية الصحية",
+    "ru": "XLV - ETF сектора здравоохранения"
    },
    "avg_edge": 0.55
   },
@@ -432,25 +432,25 @@
   },
   "FCX": {
    "mentions": 86,
-   "n": 83,
-   "hits": 35,
+   "n": 85,
+   "hits": 37,
    "name": {
     "he": "פריפורט – כריית נחושת",
     "en": "Freeport-McMoRan – copper miner",
     "ar": "فريبورت - تعدين النحاس",
     "ru": "Freeport-McMoRan – добыча меди"
    },
-   "avg_edge": -0.4
+   "avg_edge": -0.35
   },
   "FDX": {
-   "mentions": 50,
+   "mentions": 51,
    "n": 50,
    "hits": 32,
    "name": {
-    "he": "פדדקס",
-    "en": "FedEx",
-    "ar": "فيديكس",
-    "ru": "FedEx"
+    "he": "FDX - פדקס (לוגיסטיקה ושילוח)",
+    "en": "FDX - FedEx (Logistics and Shipping)",
+    "ar": "FDX - فيديكس (لوجستيات وشحن)",
+    "ru": "FDX - FedEx (логистика и доставка)"
    },
    "avg_edge": 0.39
   },
@@ -468,15 +468,15 @@
   },
   "ALL": {
    "mentions": 31,
-   "n": 29,
-   "hits": 15,
+   "n": 31,
+   "hits": 17,
    "name": {
     "he": "אלסטייט – חברת ביטוח",
     "en": "Allstate – Insurance company",
     "ar": "ألستيت – شركة تأمين",
     "ru": "Allstate – страховая компания"
    },
-   "avg_edge": 0.31
+   "avg_edge": 0.37
   },
   "MRVL": {
    "mentions": 1,
@@ -540,15 +540,15 @@
   },
   "VGK": {
    "mentions": 70,
-   "n": 65,
-   "hits": 31,
+   "n": 67,
+   "hits": 33,
    "name": {
     "he": "קרן סל אירופה",
     "en": "Europe ETF",
     "ar": "صندوق استثمار الأسهم الأوروبية",
     "ru": "ETF на европейские акции"
    },
-   "avg_edge": -0.09
+   "avg_edge": -0.02
   },
   "UNG": {
    "mentions": 26,
@@ -588,7 +588,7 @@
   },
   "EEM": {
    "mentions": 42,
-   "n": 41,
+   "n": 42,
    "hits": 17,
    "name": {
     "he": "קרן סל שווקים מתעוררים",
@@ -596,7 +596,7 @@
     "ar": "صندوق الأسواق الناشئة",
     "ru": "ETF развивающихся рынков"
    },
-   "avg_edge": -0.2
+   "avg_edge": -0.21
   },
   "PLTR": {
    "mentions": 9,
@@ -636,7 +636,7 @@
   },
   "LIT": {
    "mentions": 10,
-   "n": 9,
+   "n": 10,
    "hits": 4,
    "name": {
     "he": "קרן סל ליתיום ומתכות אנרגיה",
@@ -644,7 +644,7 @@
     "ar": "صندوق تكنولوجيا البطاريات والليثيوم",
     "ru": "ETF лития и батарей"
    },
-   "avg_edge": 0.04
+   "avg_edge": -0.12
   },
   "EWA": {
    "mentions": 23,
@@ -755,14 +755,14 @@
    "avg_edge": -0.23
   },
   "EWJ": {
-   "mentions": 36,
+   "mentions": 37,
    "n": 36,
    "hits": 11,
    "name": {
-    "he": "קרן סל על מניות יפן",
-    "en": "Japan ETF",
-    "ar": "صندوق استثماري لأسهم اليابان",
-    "ru": "ETF акций Японии"
+    "he": "EWJ - קרן סל על מניות יפן",
+    "en": "EWJ - Japan ETF",
+    "ar": "EWJ - صندوق أسهم اليابان",
+    "ru": "EWJ - ETF акций Японии"
    },
    "avg_edge": -0.2
   },
@@ -803,14 +803,14 @@
    "avg_edge": -1.4
   },
   "SMH": {
-   "mentions": 79,
+   "mentions": 80,
    "n": 78,
    "hits": 24,
    "name": {
-    "he": "תעודת סל סמיקונדקטורס",
-    "en": "Semiconductors ETF",
-    "ar": "صندوق استثماري لأشباه الموصلات",
-    "ru": "ETF полупроводников"
+    "he": "SMH - קרן סל על מגזר המוליכים למחצה",
+    "en": "SMH - Semiconductor ETF",
+    "ar": "SMH - صندوق مؤشرات أشباه الموصلات",
+    "ru": "SMH - ETF полупроводников"
    },
    "avg_edge": -0.74
   },
@@ -827,13 +827,13 @@
    "avg_edge": 0.36
   },
   "XAR": {
-   "mentions": 26,
+   "mentions": 27,
    "n": 26,
    "hits": 16,
    "name": {
-    "he": "XAR - קרן סל תעופה וביטחון",
-    "en": "XAR - Aerospace & Defense ETF",
-    "ar": "XAR - صندوق قطاع الطيران والدفاع",
+    "he": "XAR - קרן סל על תעופה וביטחון",
+    "en": "XAR - SPDR S&P Aerospace & Defense ETF",
+    "ar": "XAR - صندوق قطاع الفضاء والدفاع",
     "ru": "XAR - ETF аэрокосмической и оборонной промышленности"
    },
    "avg_edge": 1.02
@@ -924,7 +924,7 @@
   },
   "NOC": {
    "mentions": 11,
-   "n": 10,
+   "n": 11,
    "hits": 7,
    "name": {
     "he": "נורת'רופ גראמן – ענקית ביטחונית",
@@ -932,7 +932,7 @@
     "ar": "نورثروب غرومان - مقاول دفاعي",
     "ru": "Northrop Grumman — оборонный подрядчик"
    },
-   "avg_edge": 0.86
+   "avg_edge": 0.44
   },
   "FLR": {
    "mentions": 1,
@@ -1116,7 +1116,7 @@
   },
   "CVX": {
    "mentions": 26,
-   "n": 25,
+   "n": 26,
    "hits": 13,
    "name": {
     "he": "שברון – חברת אנרגיה ענקית",
@@ -1124,7 +1124,7 @@
     "ar": "شيفرون - شركة طاقة كبرى",
     "ru": "Chevron — крупная энергетическая компания"
    },
-   "avg_edge": 0.18
+   "avg_edge": 0.11
   },
   "ASTS": {
    "mentions": 2,
@@ -1163,14 +1163,14 @@
    "avg_edge": 0.0
   },
   "FXY": {
-   "mentions": 19,
+   "mentions": 20,
    "n": 19,
    "hits": 4,
    "name": {
-    "he": "חוזה על הין היפני",
-    "en": "Japanese Yen Currency Trust",
-    "ar": "صندوق الين الياباني",
-    "ru": "Фонд японской иены"
+    "he": "FXY - קרן סל על הין היפני",
+    "en": "FXY - Japanese Yen ETF",
+    "ar": "FXY - صندوق مؤشرات الين الياباني",
+    "ru": "FXY - ETF японской иены"
    },
    "avg_edge": -0.73
   },
@@ -1308,15 +1308,15 @@
   },
   "ASHR": {
    "mentions": 7,
-   "n": 6,
-   "hits": 0,
+   "n": 7,
+   "hits": 1,
    "name": {
     "he": "קרן סל מניות סין A",
     "en": "Xtrackers Harvest CSI 300 China A-Shares ETF",
     "ar": "صندوق الأسهم الصينية A",
     "ru": "ETF акций Китая A-shares"
    },
-   "avg_edge": -1.14
+   "avg_edge": -0.56
   },
   "AMZN": {
    "mentions": 4,

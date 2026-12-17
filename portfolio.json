@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-17T20:44Z",
+ "generated": "2026-12-17T23:56Z",
  "trade_size": 1000,
  "important": {
-  "trades": 593,
-  "wins": 294,
-  "hits": 297,
-  "pnl": 1817.3,
-  "bench_pnl": -3033.4,
+  "trades": 598,
+  "wins": 298,
+  "hits": 298,
+  "pnl": 1903.0,
+  "bench_pnl": -2822.5,
   "invested_per_trade": 1000,
   "best": {
    "date": "2026-11-05",
@@ -196,9 +196,109 @@
     "date": "2026-12-16",
     "equity": 1817.3,
     "bench": -3033.4
+   },
+   {
+    "date": "2026-12-17",
+    "equity": 1903.0,
+    "bench": -2822.5
    }
   ],
   "recent": [
+   {
+    "date": "2026-12-17",
+    "ticker": "XOM",
+    "dir": "up",
+    "severity": 7,
+    "cat": "geopolitics",
+    "id": "8bcdd052744a",
+    "title": "מתיחות במפרץ ובאמצע הים: תקיפת ספינה ואיומי איראן על רקע מצור ימי",
+    "title_i18n": {
+     "he": "מתיחות במפרץ ובאמצע הים: תקיפת ספינה ואיומי איראן על רקע מצור ימי",
+     "en": "Gulf and Sea Tensions: Vessel Attack and Iranian Threats Amid Naval Blockade",
+     "ar": "توترات الخليج والبحار: هجوم على سفينة وتهديدات إيرانية وسط حصار بحري",
+     "ru": "Напряженность в Персидском заливе: нападение на судно и угрозы Ирана на фоне морской блокады"
+    },
+    "change_pct": 2.87,
+    "hit": false,
+    "pnl": 28.7,
+    "bench_pnl": 44.1
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "EEM",
+    "dir": "up",
+    "severity": 6,
+    "cat": "trade",
+    "id": "a786d287554c",
+    "title": "הסכם סחר חדש בין ארה\"ב להודו",
+    "title_i18n": {
+     "he": "הסכם סחר חדש בין ארה\"ב להודו",
+     "en": "New US-India Trade Deal",
+     "ar": "اتفاقية تجارية جديدة بين الولايات المتحدة والهند",
+     "ru": "Новое торговое соглашение между США и Индией"
+    },
+    "change_pct": 3.67,
+    "hit": false,
+    "pnl": 36.7,
+    "bench_pnl": 39.3
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "CVX",
+    "dir": "up",
+    "severity": 7,
+    "cat": "geopolitics",
+    "id": "8bcdd052744a",
+    "title": "מתיחות במפרץ ובאמצע הים: תקיפת ספינה ואיומי איראן על רקע מצור ימי",
+    "title_i18n": {
+     "he": "מתיחות במפרץ ובאמצע הים: תקיפת ספינה ואיומי איראן על רקע מצור ימי",
+     "en": "Gulf and Sea Tensions: Vessel Attack and Iranian Threats Amid Naval Blockade",
+     "ar": "توترات الخليج والبحار: هجوم على سفينة وتهديدات إيرانية وسط حصار بحري",
+     "ru": "Напряженность в Персидском заливе: нападение на судно и угрозы Ирана на фоне морской блокады"
+    },
+    "change_pct": 2.86,
+    "hit": false,
+    "pnl": 28.6,
+    "bench_pnl": 44.1
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "CRWD",
+    "dir": "up",
+    "severity": 6,
+    "cat": "cyber",
+    "id": "9b03bd7c9388",
+    "title": "גל מתקפות סייבר גלובליות והתראות אבטחה",
+    "title_i18n": {
+     "he": "גל מתקפות סייבר גלובליות והתראות אבטחה",
+     "en": "Global Wave of Cyberattacks and Security Warnings",
+     "ar": "موجة عالمية من الهجمات السيبرانية وتحذيرات الأمان",
+     "ru": "Мировая волна кибератак и предупреждений безопасности"
+    },
+    "change_pct": 1.77,
+    "hit": false,
+    "pnl": 17.7,
+    "bench_pnl": 39.3
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "ALL",
+    "dir": "down",
+    "severity": 6,
+    "cat": "cyber",
+    "id": "9b03bd7c9388",
+    "title": "גל מתקפות סייבר גלובליות והתראות אבטחה",
+    "title_i18n": {
+     "he": "גל מתקפות סייבר גלובליות והתראות אבטחה",
+     "en": "Global Wave of Cyberattacks and Security Warnings",
+     "ar": "موجة عالمية من الهجمات السيبرانية وتحذيرات الأمان",
+     "ru": "Мировая волна кибератак и предупреждений безопасности"
+    },
+    "change_pct": 2.6,
+    "hit": true,
+    "pnl": -26.0,
+    "bench_pnl": 44.1
+   },
    {
     "date": "2026-12-16",
     "ticker": "INDA",
@@ -673,110 +773,15 @@
     "hit": false,
     "pnl": -41.3,
     "bench_pnl": -28.8
-   },
-   {
-    "date": "2026-12-10",
-    "ticker": "NVDA",
-    "dir": "up",
-    "severity": 6,
-    "cat": "contracts",
-    "id": "54e5c1fd5299",
-    "title": "סמסונג רוכשת חברה מראסין ב-14 מיליארד דולר",
-    "title_i18n": {
-     "he": "סמסונג רוכשת חברה מראסין ב-14 מיליארד דולר",
-     "en": "Samsung acquires Racine company for over $14 billion",
-     "ar": "سامسونج تستحوذ على شركة في راسين بأكثر من 14 مليار دولار",
-     "ru": "Samsung приобретает компанию в Расине за более чем 14 миллиардов долларов"
-    },
-    "change_pct": -5.68,
-    "hit": false,
-    "pnl": -56.8,
-    "bench_pnl": -28.8
-   },
-   {
-    "date": "2026-12-10",
-    "ticker": "ITA",
-    "dir": "up",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "ed264f041650",
-    "title": "מתקפת טילים של החות'ים על מגדל בערב הסעודית",
-    "title_i18n": {
-     "he": "מתקפת טילים של החות'ים על מגדל בערב הסעודית",
-     "en": "Houthi missile attack hits Riyadh's Kingdom Tower",
-     "ar": "هجوم صاروخي حوثي يصيب برج المملكة في الرياض",
-     "ru": "Ракетный удар хуситов по башне Kingdom Tower в Эр-Рияде"
-    },
-    "change_pct": -1.54,
-    "hit": true,
-    "pnl": -15.4,
-    "bench_pnl": -28.8
-   },
-   {
-    "date": "2026-12-09",
-    "ticker": "XLE",
-    "dir": "up",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "bb9440582ceb",
-    "title": "ארה\"ב מטילה סנקציות חדשות על רשת הובלת נפט איראנית ומזהירה מתגובה קשה",
-    "title_i18n": {
-     "he": "ארה\"ב מטילה סנקציות חדשות על רשת הובלת נפט איראנית ומזהירה מתגובה קשה",
-     "en": "U.S. Imposes New Sanctions on Iran Oil Transport Network and Warns of Response",
-     "ar": "الولايات المتحدة تفرض عقوبات جديدة على شبكة نقل النفط الإيراني وتحذر من رد قاسي",
-     "ru": "США вводят новые санкции против сети транспортировки иранской нефти и предупреждают об ответе"
-    },
-    "change_pct": 0.27,
-    "hit": false,
-    "pnl": 2.7,
-    "bench_pnl": 3.7
-   },
-   {
-    "date": "2026-12-09",
-    "ticker": "USO",
-    "dir": "up",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "bb9440582ceb",
-    "title": "ארה\"ב מטילה סנקציות חדשות על רשת הובלת נפט איראנית ומזהירה מתגובה קשה",
-    "title_i18n": {
-     "he": "ארה\"ב מטילה סנקציות חדשות על רשת הובלת נפט איראנית ומזהירה מתגובה קשה",
-     "en": "U.S. Imposes New Sanctions on Iran Oil Transport Network and Warns of Response",
-     "ar": "الولايات المتحدة تفرض عقوبات جديدة على شبكة نقل النفط الإيراني وتحذر من رد قاسي",
-     "ru": "США вводят новые санкции против сети транспортировки иранской нефти и предупреждают об ответе"
-    },
-    "change_pct": 0.8,
-    "hit": true,
-    "pnl": 8.0,
-    "bench_pnl": 3.7
-   },
-   {
-    "date": "2026-12-09",
-    "ticker": "ITA",
-    "dir": "up",
-    "severity": 7,
-    "cat": "commodities",
-    "id": "a462bb045e0b",
-    "title": "תקיפת מכליות ומטוס קרב אמריקאי במפרץ הפרסי",
-    "title_i18n": {
-     "he": "תקיפת מכליות ומטוס קרב אמריקאי במפרץ הפרסי",
-     "en": "Tanker strikes and US F-16 crash in the Persian Gulf",
-     "ar": "ضرب ناقلات ومقاتلة أمريكية في الخليج العربي",
-     "ru": "Удары по танкерам и крушение американского F-16 в Персидском заливе"
-    },
-    "change_pct": 2.85,
-    "hit": true,
-    "pnl": 28.5,
-    "bench_pnl": 2.5
    }
   ]
  },
  "all": {
-  "trades": 1588,
-  "wins": 791,
-  "hits": 798,
-  "pnl": 1265.9,
-  "bench_pnl": -7809.3,
+  "trades": 1607,
+  "wins": 804,
+  "hits": 805,
+  "pnl": 1469.2,
+  "bench_pnl": -7024.2,
   "invested_per_trade": 1000,
   "best": {
    "date": "2026-11-05",
@@ -966,9 +971,375 @@
     "date": "2026-12-16",
     "equity": 1265.9,
     "bench": -7809.3
+   },
+   {
+    "date": "2026-12-17",
+    "equity": 1469.2,
+    "bench": -7024.2
    }
   ],
   "recent": [
+   {
+    "date": "2026-12-17",
+    "ticker": "XOM",
+    "dir": "up",
+    "severity": 7,
+    "cat": "geopolitics",
+    "id": "8bcdd052744a",
+    "title": "מתיחות במפרץ ובאמצע הים: תקיפת ספינה ואיומי איראן על רקע מצור ימי",
+    "title_i18n": {
+     "he": "מתיחות במפרץ ובאמצע הים: תקיפת ספינה ואיומי איראן על רקע מצור ימי",
+     "en": "Gulf and Sea Tensions: Vessel Attack and Iranian Threats Amid Naval Blockade",
+     "ar": "توترات الخليج والبحار: هجوم على سفينة وتهديدات إيرانية وسط حصار بحري",
+     "ru": "Напряженность в Персидском заливе: нападение на судно и угрозы Ирана на фоне морской блокады"
+    },
+    "change_pct": 2.87,
+    "hit": false,
+    "pnl": 28.7,
+    "bench_pnl": 44.1
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "VGK",
+    "dir": "down",
+    "severity": 5,
+    "cat": "geopolitics",
+    "id": "58cfbb1f4e65",
+    "title": "הסלים מתמשכים באוקראינה: תקיפת מפעל ברוסיה והרוגים בקייב",
+    "title_i18n": {
+     "he": "הסלים מתמשכים באוקראינה: תקיפת מפעל ברוסיה והרוגים בקייב",
+     "en": "Ongoing Hostilities in Ukraine: Russian Plant Struck and Casualties in Kyiv",
+     "ar": "استمرار الأعمال العدائية في أوكرانيا: ضرب مصنع في روسيا وسقوط قتلى في كييف",
+     "ru": "Продолжение боевых действий в Украине: удар по заводу в РФ и погибшие в Киеве"
+    },
+    "change_pct": 1.53,
+    "hit": true,
+    "pnl": -15.3,
+    "bench_pnl": 39.3
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "USO",
+    "dir": "up",
+    "severity": 5,
+    "cat": "geopolitics",
+    "id": "58cfbb1f4e65",
+    "title": "הסלים מתמשכים באוקראינה: תקיפת מפעל ברוסיה והרוגים בקייב",
+    "title_i18n": {
+     "he": "הסלים מתמשכים באוקראינה: תקיפת מפעל ברוסיה והרוגים בקייב",
+     "en": "Ongoing Hostilities in Ukraine: Russian Plant Struck and Casualties in Kyiv",
+     "ar": "استمرار الأعمال العدائية في أوكرانيا: ضرب مصنع في روسيا وسقوط قتلى في كييف",
+     "ru": "Продолжение боевых действий в Украине: удар по заводу в РФ и погибшие в Киеве"
+    },
+    "change_pct": 3.96,
+    "hit": false,
+    "pnl": 39.6,
+    "bench_pnl": 44.1
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "TLT",
+    "dir": "down",
+    "severity": 5,
+    "cat": "macro",
+    "id": "05b158d80e9f",
+    "title": "ציפיות הריבית של הפד משתנות והלחץ מצד הממשל",
+    "title_i18n": {
+     "he": "ציפיות הריבית של הפד משתנות והלחץ מצד הממשל",
+     "en": "Fed Rate Expectations Shift Amid White House Pressure",
+     "ar": "تغير توقعات أسعار الفائدة للفيدرالي وسط ضغوط البيت الأبيض",
+     "ru": "Ожидания по ставке ФРС меняются на фоне давления Белого дома"
+    },
+    "change_pct": -1.51,
+    "hit": true,
+    "pnl": 15.1,
+    "bench_pnl": 39.3
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "SPY",
+    "dir": "down",
+    "severity": 5,
+    "cat": "macro",
+    "id": "05b158d80e9f",
+    "title": "ציפיות הריבית של הפד משתנות והלחץ מצד הממשל",
+    "title_i18n": {
+     "he": "ציפיות הריבית של הפד משתנות והלחץ מצד הממשל",
+     "en": "Fed Rate Expectations Shift Amid White House Pressure",
+     "ar": "تغير توقعات أسعار الفائدة للفيدرالي وسط ضغوط البيت الأبيض",
+     "ru": "Ожидания по ставке ФРС меняются на фоне давления Белого дома"
+    },
+    "change_pct": 3.93,
+    "hit": false,
+    "pnl": -39.3,
+    "bench_pnl": 39.3
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "RTX",
+    "dir": "up",
+    "severity": 4,
+    "cat": "contracts",
+    "id": "6798f7d3e1ff",
+    "title": "נורת'רופ גראמן מדווחת על הסמכת צבא ארה\"ב לסוללת פטריוט הראשונה עם מערכת IBCS",
+    "title_i18n": {
+     "he": "נורת'רופ גראמן מדווחת על הסמכת צבא ארה\"ב לסוללת פטריוט הראשונה עם מערכת IBCS",
+     "en": "Northrop Grumman Announces US Army Certification of First IBCS Patriot Battery",
+     "ar": "نورثروب غرومان تعلن اعتماد الجيش الأمريكي لأول بطارية باتريوت بنظام IBCS",
+     "ru": "Northrop Grumman сообщает о сертификации армией США первой батареи Patriot с системой IBCS"
+    },
+    "change_pct": 1.08,
+    "hit": false,
+    "pnl": 10.8,
+    "bench_pnl": 44.1
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "NOC",
+    "dir": "up",
+    "severity": 4,
+    "cat": "contracts",
+    "id": "6798f7d3e1ff",
+    "title": "נורת'רופ גראמן מדווחת על הסמכת צבא ארה\"ב לסוללת פטריוט הראשונה עם מערכת IBCS",
+    "title_i18n": {
+     "he": "נורת'רופ גראמן מדווחת על הסמכת צבא ארה\"ב לסוללת פטריוט הראשונה עם מערכת IBCS",
+     "en": "Northrop Grumman Announces US Army Certification of First IBCS Patriot Battery",
+     "ar": "نورثروب غرومان تعلن اعتماد الجيش الأمريكي لأول بطارية باتريوت بنظام IBCS",
+     "ru": "Northrop Grumman сообщает о сертификации армией США первой батареи Patriot с системой IBCS"
+    },
+    "change_pct": 0.63,
+    "hit": false,
+    "pnl": 6.3,
+    "bench_pnl": 44.1
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "LIT",
+    "dir": "up",
+    "severity": 4,
+    "cat": "commodities",
+    "id": "468b1dec4071",
+    "title": "קונגו מגבילה ייצוא מחברות נחושת וקובלט עקב צריכת דלק",
+    "title_i18n": {
+     "he": "קונגו מגבילה ייצוא מחברות נחושת וקובלט עקב צריכת דלק",
+     "en": "Congo Restricts Exports from Copper and Cobalt Firms Over Fuel Use",
+     "ar": "الكونغو تقيد صادرات شركات النحاس والكوبالت بسبب استهلاك الوقود",
+     "ru": "Конго ограничивает экспорт меди и кобальта из-за использования топлива"
+    },
+    "change_pct": 2.3,
+    "hit": false,
+    "pnl": 23.0,
+    "bench_pnl": 39.3
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "ITA",
+    "dir": "up",
+    "severity": 5,
+    "cat": "geopolitics",
+    "id": "58cfbb1f4e65",
+    "title": "הסלים מתמשכים באוקראינה: תקיפת מפעל ברוסיה והרוגים בקייב",
+    "title_i18n": {
+     "he": "הסלים מתמשכים באוקראינה: תקיפת מפעל ברוסיה והרוגים בקייב",
+     "en": "Ongoing Hostilities in Ukraine: Russian Plant Struck and Casualties in Kyiv",
+     "ar": "استمرار الأعمال العدائية في أوكرانيا: ضرب مصنع في روسيا وسقوط قتلى في كييف",
+     "ru": "Продолжение боевых действий в Украине: удар по заводу в РФ и погибшие в Киеве"
+    },
+    "change_pct": 1.25,
+    "hit": false,
+    "pnl": 12.5,
+    "bench_pnl": 39.3
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "FXE",
+    "dir": "up",
+    "severity": 4,
+    "cat": "macro",
+    "id": "b37c766ee6b4",
+    "title": "האינפלציה בבריטניה מתייצבת על 3.6% לקראת החלטת הבנק המרכזי",
+    "title_i18n": {
+     "he": "האינפלציה בבריטניה מתייצבת על 3.6% לקראת החלטת הבנק המרכזי",
+     "en": "UK Inflation Holds at 3.6% Ahead of Bank of England Decision",
+     "ar": "التضخم في بريطانيا يستقر عند 3.6% قبيل قرار المركزي",
+     "ru": "Инфляция в Великобритании держится на уровне 3.6% в преддверии решения Банка Англии"
+    },
+    "change_pct": 0.49,
+    "hit": false,
+    "pnl": 4.9,
+    "bench_pnl": 44.1
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "FXE",
+    "dir": "down",
+    "severity": 4,
+    "cat": "macro",
+    "id": "c77e3bdf2bb1",
+    "title": "התלבטויות בבנק המרכזי האירופי סביב אינפלציה ועזיבת לגארד",
+    "title_i18n": {
+     "he": "התלבטויות בבנק המרכזי האירופי סביב אינפלציה ועזיבת לגארד",
+     "en": "ECB Faces Rate Pressure and Transition Uncertainty",
+     "ar": "البنك المركزي الأوروبي يواجه ضغوط الفائدة وعدم يقين الانتقال",
+     "ru": "ЕЦБ сталкивается с инфляционным давлением и неопределенностью перехода"
+    },
+    "change_pct": 0.17,
+    "hit": true,
+    "pnl": -1.7,
+    "bench_pnl": 39.3
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "FCX",
+    "dir": "up",
+    "severity": 4,
+    "cat": "commodities",
+    "id": "b8cb19d1d76d",
+    "title": "תנודות במחירי הנחושת על רקע חששות מביקושים ומלאים",
+    "title_i18n": {
+     "he": "תנודות במחירי הנחושת על רקע חששות מביקושים ומלאים",
+     "en": "Copper Prices Volatile Amid Demand Concerns and Inventory Shifts",
+     "ar": "تقلبات أسعار النحاس وسط مخاوف الطلب وتغيرات المخزون",
+     "ru": "Волатильность цен на медь на фоне опасений по поводу спроса и запасов"
+    },
+    "change_pct": 5.88,
+    "hit": true,
+    "pnl": 58.8,
+    "bench_pnl": 39.3
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "EWU",
+    "dir": "down",
+    "severity": 4,
+    "cat": "macro",
+    "id": "b37c766ee6b4",
+    "title": "האינפלציה בבריטניה מתייצבת על 3.6% לקראת החלטת הבנק המרכזי",
+    "title_i18n": {
+     "he": "האינפלציה בבריטניה מתייצבת על 3.6% לקראת החלטת הבנק המרכזי",
+     "en": "UK Inflation Holds at 3.6% Ahead of Bank of England Decision",
+     "ar": "التضخم في بريطانيا يستقر عند 3.6% قبيل قرار المركزي",
+     "ru": "Инфляция в Великобритании держится на уровне 3.6% в преддверии решения Банка Англии"
+    },
+    "change_pct": 1.54,
+    "hit": true,
+    "pnl": -15.4,
+    "bench_pnl": 44.1
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "EEM",
+    "dir": "up",
+    "severity": 6,
+    "cat": "trade",
+    "id": "a786d287554c",
+    "title": "הסכם סחר חדש בין ארה\"ב להודו",
+    "title_i18n": {
+     "he": "הסכם סחר חדש בין ארה\"ב להודו",
+     "en": "New US-India Trade Deal",
+     "ar": "اتفاقية تجارية جديدة بين الولايات المتحدة والهند",
+     "ru": "Новое торговое соглашение между США и Индией"
+    },
+    "change_pct": 3.67,
+    "hit": false,
+    "pnl": 36.7,
+    "bench_pnl": 39.3
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "CVX",
+    "dir": "up",
+    "severity": 7,
+    "cat": "geopolitics",
+    "id": "8bcdd052744a",
+    "title": "מתיחות במפרץ ובאמצע הים: תקיפת ספינה ואיומי איראן על רקע מצור ימי",
+    "title_i18n": {
+     "he": "מתיחות במפרץ ובאמצע הים: תקיפת ספינה ואיומי איראן על רקע מצור ימי",
+     "en": "Gulf and Sea Tensions: Vessel Attack and Iranian Threats Amid Naval Blockade",
+     "ar": "توترات الخليج والبحار: هجوم على سفينة وتهديدات إيرانية وسط حصار بحري",
+     "ru": "Напряженность в Персидском заливе: нападение на судно и угрозы Ирана на фоне морской блокады"
+    },
+    "change_pct": 2.86,
+    "hit": false,
+    "pnl": 28.6,
+    "bench_pnl": 44.1
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "CRWD",
+    "dir": "up",
+    "severity": 6,
+    "cat": "cyber",
+    "id": "9b03bd7c9388",
+    "title": "גל מתקפות סייבר גלובליות והתראות אבטחה",
+    "title_i18n": {
+     "he": "גל מתקפות סייבר גלובליות והתראות אבטחה",
+     "en": "Global Wave of Cyberattacks and Security Warnings",
+     "ar": "موجة عالمية من الهجمات السيبرانية وتحذيرات الأمان",
+     "ru": "Мировая волна кибератак и предупреждений безопасности"
+    },
+    "change_pct": 1.77,
+    "hit": false,
+    "pnl": 17.7,
+    "bench_pnl": 39.3
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "CPER",
+    "dir": "up",
+    "severity": 4,
+    "cat": "commodities",
+    "id": "b8cb19d1d76d",
+    "title": "תנודות במחירי הנחושת על רקע חששות מביקושים ומלאים",
+    "title_i18n": {
+     "he": "תנודות במחירי הנחושת על רקע חששות מביקושים ומלאים",
+     "en": "Copper Prices Volatile Amid Demand Concerns and Inventory Shifts",
+     "ar": "تقلبات أسعار النحاس وسط مخاوف الطلب وتغيرات المخزون",
+     "ru": "Волатильность цен на медь на фоне опасений по поводу спроса и запасов"
+    },
+    "change_pct": 2.84,
+    "hit": false,
+    "pnl": 28.4,
+    "bench_pnl": 39.3
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "ASHR",
+    "dir": "down",
+    "severity": 3,
+    "cat": "climate",
+    "id": "6e2f31d64264",
+    "title": "רעידת אדמה קטלנית בסין גורמת לעשרות הרוגים",
+    "title_i18n": {
+     "he": "רעידת אדמה קטלנית בסין גורמת לעשרות הרוגים",
+     "en": "Deadly Earthquake Strikes China Resulting in Dozens of Deaths",
+     "ar": "زلزال مميت يضرب الصين مخلفاً عشرات القتلى",
+     "ru": "Смертоносное землетрясение в Китае унесло десятки жизней"
+    },
+    "change_pct": 1.01,
+    "hit": true,
+    "pnl": -10.1,
+    "bench_pnl": 39.3
+   },
+   {
+    "date": "2026-12-17",
+    "ticker": "ALL",
+    "dir": "down",
+    "severity": 6,
+    "cat": "cyber",
+    "id": "9b03bd7c9388",
+    "title": "גל מתקפות סייבר גלובליות והתראות אבטחה",
+    "title_i18n": {
+     "he": "גל מתקפות סייבר גלובליות והתראות אבטחה",
+     "en": "Global Wave of Cyberattacks and Security Warnings",
+     "ar": "موجة عالمية من الهجمات السيبرانية وتحذيرات الأمان",
+     "ru": "Мировая волна кибератак и предупреждений безопасности"
+    },
+    "change_pct": 2.6,
+    "hit": true,
+    "pnl": -26.0,
+    "bench_pnl": 44.1
+   },
    {
     "date": "2026-12-16",
     "ticker": "SPY",
@@ -1177,367 +1548,6 @@
     "hit": false,
     "pnl": -59.0,
     "bench_pnl": -26.9
-   },
-   {
-    "date": "2026-12-15",
-    "ticker": "LMT",
-    "dir": "up",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "665841281d74",
-    "title": "רוסיה הכניסה את טיל הסארמט לשירות מבצעי",
-    "title_i18n": {
-     "he": "רוסיה הכניסה את טיל הסארמט לשירות מבצעי",
-     "en": "Russia puts Sarmat nuclear missile into service",
-     "ar": "روسيا تضع صاروخ سارمات النووي في الخدمة",
-     "ru": "Россия поставила на боевое дежурство ядерную ракету «Сармат»"
-    },
-    "change_pct": -3.6,
-    "hit": false,
-    "pnl": -36.0,
-    "bench_pnl": -26.9
-   },
-   {
-    "date": "2026-12-15",
-    "ticker": "ITA",
-    "dir": "up",
-    "severity": 6,
-    "cat": "geopolitics",
-    "id": "7c80da40351a",
-    "title": "הסלמה גיאופוליטית: תקיפות על מתקני נשק ופיתוחים צבאיים",
-    "title_i18n": {
-     "he": "הסלמה גיאופוליטית: תקיפות על מתקני נשק ופיתוחים צבאיים",
-     "en": "Geopolitical Escalation: Strikes on Weapons Facilities and Military Developments",
-     "ar": "تصعيد جيوسياسي: ضربات على منشآت أسلحة وتطورات عسكرية",
-     "ru": "Геополитическая эскалация: удары по оружейным объектам и военные разработки"
-    },
-    "change_pct": -2.71,
-    "hit": false,
-    "pnl": -27.1,
-    "bench_pnl": -26.9
-   },
-   {
-    "date": "2026-12-15",
-    "ticker": "INDA",
-    "dir": "up",
-    "severity": 6,
-    "cat": "trade",
-    "id": "875652471dad",
-    "title": "התקדמות בשיחות הסחר בין ארה\"ב להודו",
-    "title_i18n": {
-     "he": "התקדמות בשיחות הסחר בין ארה\"ב להודו",
-     "en": "Progress in US-India Trade Deal Talks",
-     "ar": "تقدم في محادثات التجارة بين الولايات المتحدة والهند",
-     "ru": "Прогресс в торговых переговорах между США и Индией"
-    },
-    "change_pct": -0.35,
-    "hit": true,
-    "pnl": -3.5,
-    "bench_pnl": -26.9
-   },
-   {
-    "date": "2026-12-15",
-    "ticker": "ICLN",
-    "dir": "down",
-    "severity": 4,
-    "cat": "trade",
-    "id": "2c64b8e1b246",
-    "title": "ארה\"ב פותחת בחקירה על יבוא סוללות שעלולה להעלות מכסים",
-    "title_i18n": {
-     "he": "ארה\"ב פותחת בחקירה על יבוא סוללות שעלולה להעלות מכסים",
-     "en": "US Opens Probe Into Battery Imports, Raising Prospect of Higher Tariffs",
-     "ar": "الولايات المتحدة تفتح تحقيقا في واردات البطاريات مما يرفع احتمالية زيادة الرسوم الجمركية",
-     "ru": "США начали расследование в отношении импорта батарей, повышая вероятность роста пошлин"
-    },
-    "change_pct": -1.28,
-    "hit": false,
-    "pnl": 12.8,
-    "bench_pnl": -26.9
-   },
-   {
-    "date": "2026-12-15",
-    "ticker": "FCX",
-    "dir": "up",
-    "severity": 5,
-    "cat": "commodities",
-    "id": "e2997d1bb165",
-    "title": "ריו טינטו משקיעה 4 מיליארד דולר בנחושת",
-    "title_i18n": {
-     "he": "ריו טינטו משקיעה 4 מיליארד דולר בנחושת",
-     "en": "Rio Tinto invests $4 billion in copper",
-     "ar": "ريو تينتو تستثمر 4 مليارات دولار في النحاس",
-     "ru": "Rio Tinto инвестирует 4 млрд долларов в медь"
-    },
-    "change_pct": -3.81,
-    "hit": false,
-    "pnl": -38.1,
-    "bench_pnl": -26.9
-   },
-   {
-    "date": "2026-12-15",
-    "ticker": "EWC",
-    "dir": "up",
-    "severity": 6,
-    "cat": "trade",
-    "id": "875652471dad",
-    "title": "התקדמות בשיחות הסחר בין ארה\"ב להודו",
-    "title_i18n": {
-     "he": "התקדמות בשיחות הסחר בין ארה\"ב להודו",
-     "en": "Progress in US-India Trade Deal Talks",
-     "ar": "تقدم في محادثات التجارة بين الولايات المتحدة والهند",
-     "ru": "Прогресс в торговых переговорах между США и Индией"
-    },
-    "change_pct": -2.16,
-    "hit": true,
-    "pnl": -21.6,
-    "bench_pnl": -26.9
-   },
-   {
-    "date": "2026-12-15",
-    "ticker": "EEM",
-    "dir": "up",
-    "severity": 5,
-    "cat": "trade",
-    "id": "05229a86947f",
-    "title": "וייטנאם צפויה לבטל מכסים על סחורות אמריקאיות במסגרת הסכם סחר",
-    "title_i18n": {
-     "he": "וייטנאם צפויה לבטל מכסים על סחורות אמריקאיות במסגרת הסכם סחר",
-     "en": "Vietnam to Scrap Tariffs on US Goods Under Trade Deal",
-     "ar": "فيتنام ستلغي الرسوم الجمركية على السلع الأمريكية بموجب اتفاق تجاري",
-     "ru": "Вьетнам отменит пошлины на американские товары в рамках торгового соглашения"
-    },
-    "change_pct": -4.06,
-    "hit": false,
-    "pnl": -40.6,
-    "bench_pnl": -26.9
-   },
-   {
-    "date": "2026-12-15",
-    "ticker": "CRWD",
-    "dir": "up",
-    "severity": 3,
-    "cat": "cyber",
-    "id": "8116cdc5f3c9",
-    "title": "מתקפת סייבר על חברת ההשקעות AJ Bell",
-    "title_i18n": {
-     "he": "מתקפת סייבר על חברת ההשקעות AJ Bell",
-     "en": "Cyberattack on investment firm AJ Bell",
-     "ar": "هجوم سيبراني على شركة الاستثمار AJ Bell",
-     "ru": "Кибератака на инвестиционную компанию AJ Bell"
-    },
-    "change_pct": 2.41,
-    "hit": true,
-    "pnl": 24.1,
-    "bench_pnl": -26.9
-   },
-   {
-    "date": "2026-12-15",
-    "ticker": "BP",
-    "dir": "up",
-    "severity": 3,
-    "cat": "commodities",
-    "id": "ec6e0bcfeb07",
-    "title": "BP תמכור את עסקיה בים הצפוני ל-Serica Energy תמורת עד 3.6 מיליארד דולר",
-    "title_i18n": {
-     "he": "BP תמכור את עסקיה בים הצפוני ל-Serica Energy תמורת עד 3.6 מיליארד דולר",
-     "en": "BP to Sell North Sea Business to Serica Energy for Up to $3.6B",
-     "ar": "بي بي تبيع أعمالها في بحر الشمال لشركة Serica Energy مقابل ما يصل إلى 3.6 مليار دولار",
-     "ru": "BP продает свой бизнес в Северном море компании Serica Energy за сумму до 3,6 млрд долларов"
-    },
-    "change_pct": -4.68,
-    "hit": false,
-    "pnl": -46.8,
-    "bench_pnl": -26.9
-   },
-   {
-    "date": "2026-12-15",
-    "ticker": "BKR",
-    "dir": "up",
-    "severity": 4,
-    "cat": "contracts",
-    "id": "5c22ea5d34d4",
-    "title": "בייקר יוז תמכור את חטיבת הים העמוק שלה ב-3.5 מיליארד דולר",
-    "title_i18n": {
-     "he": "בייקר יוז תמכור את חטיבת הים העמוק שלה ב-3.5 מיליארד דולר",
-     "en": "Baker Hughes to sell subsea business for $3.5 billion",
-     "ar": "بيكر هيوز تبيع أعمالها في أعماق البحار مقابل 3.5 مليار دولار",
-     "ru": "Baker Hughes продает бизнес по глубоководным работам за 3,5 млрд долларов"
-    },
-    "change_pct": -6.2,
-    "hit": false,
-    "pnl": -62.0,
-    "bench_pnl": -26.9
-   },
-   {
-    "date": "2026-12-15",
-    "ticker": "ASHR",
-    "dir": "down",
-    "severity": 3,
-    "cat": "climate",
-    "id": "f5c677041167",
-    "title": "רעידת אדמה קטלנית בסין",
-    "title_i18n": {
-     "he": "רעידת אדמה קטלנית בסין",
-     "en": "Deadly earthquake in China",
-     "ar": "زلزال مميت في الصين",
-     "ru": "Смертоносное землетрясение в Китае"
-    },
-    "change_pct": -0.97,
-    "hit": false,
-    "pnl": 9.7,
-    "bench_pnl": -26.9
-   },
-   {
-    "date": "2026-12-14",
-    "ticker": "ZIM",
-    "dir": "up",
-    "severity": 5,
-    "cat": "geopolitics",
-    "id": "56fa35b329a0",
-    "title": "איראן מטילה איסור ממושך על כניסת סניות לבקר בנמלי ישראל",
-    "title_i18n": {
-     "he": "איראן מטילה איסור ממושך על כניסת סניות לבקר בנמלי ישראל",
-     "en": "Iran Imposes Extended Ban on Ships Visiting Israeli Ports",
-     "ar": "إيران تفرض حظراً طويل الأجل على السفن التي تزور الموانئ الإسرائيلية",
-     "ru": "Иран вводит длительный запрет на посещение израильских портов судами"
-    },
-    "change_pct": -0.09,
-    "hit": true,
-    "pnl": -0.9,
-    "bench_pnl": -7.8
-   },
-   {
-    "date": "2026-12-14",
-    "ticker": "XLK",
-    "dir": "down",
-    "severity": 5,
-    "cat": "cyber",
-    "id": "30c10785ef3e",
-    "title": "גל מתקפות סייבר פוגע במערכות אבטלה ותאגידים",
-    "title_i18n": {
-     "he": "גל מתקפות סייבר פוגע במערכות אבטלה ותאגידים",
-     "en": "Cyberattack Wave Hits State Unemployment Systems and Corporations",
-     "ar": "موجة هجمات سلكترونية تضرب أنظمة البطالة والشركات",
-     "ru": "Волна кибератак поражает системы безработицы и корпорации"
-    },
-    "change_pct": -0.68,
-    "hit": false,
-    "pnl": 6.8,
-    "bench_pnl": -7.8
-   },
-   {
-    "date": "2026-12-14",
-    "ticker": "XLE",
-    "dir": "up",
-    "severity": 6,
-    "cat": "commodities",
-    "id": "d1d55f8c5eed",
-    "title": "הסוכנות הבינלאומית לאנרגיה מורידה את תחזית אספקת הנפט העולמית",
-    "title_i18n": {
-     "he": "הסוכנות הבינלאומית לאנרגיה מורידה את תחזית אספקת הנפט העולמית",
-     "en": "IEA Cuts Global Oil Supply Forecast",
-     "ar": "وكالة الطاقة الدولية تخفض توقعات إمدادات النفط العالمية",
-     "ru": "МЭА снижает прогноз мировых поставок нефти"
-    },
-    "change_pct": -2.26,
-    "hit": false,
-    "pnl": -22.6,
-    "bench_pnl": -7.8
-   },
-   {
-    "date": "2026-12-14",
-    "ticker": "USO",
-    "dir": "up",
-    "severity": 6,
-    "cat": "commodities",
-    "id": "d1d55f8c5eed",
-    "title": "הסוכנות הבינלאומית לאנרגיה מורידה את תחזית אספקת הנפט העולמית",
-    "title_i18n": {
-     "he": "הסוכנות הבינלאומית לאנרגיה מורידה את תחזית אספקת הנפט העולמית",
-     "en": "IEA Cuts Global Oil Supply Forecast",
-     "ar": "وكالة الطاقة الدولية تخفض توقعات إمدادات النفط العالمية",
-     "ru": "МЭА снижает прогноз мировых поставок нефти"
-    },
-    "change_pct": 0.15,
-    "hit": true,
-    "pnl": 1.5,
-    "bench_pnl": -7.8
-   },
-   {
-    "date": "2026-12-14",
-    "ticker": "SPY",
-    "dir": "down",
-    "severity": 8,
-    "cat": "macro",
-    "id": "90870369a117",
-    "title": "וול סטריט נופלת בחדות בעקבות נתוני אינפלציה חמים וחששות מבועת AI",
-    "title_i18n": {
-     "he": "וול סטריט נופלת בחדות בעקבות נתוני אינפלציה חמים וחששות מבועת AI",
-     "en": "Wall Street Plunge Driven by Hot Inflation and AI Spending Doubts",
-     "ar": "هبوط حاد في وول ستريت بسبب التضخم المخاوف بشأن الإنفاق على الذكاء الاصطناعي",
-     "ru": "Резкое падение Уолл-стрит на фоне высокой инфляции и сомнений в затратах на ИИ"
-    },
-    "change_pct": -0.78,
-    "hit": true,
-    "pnl": 7.8,
-    "bench_pnl": -7.8
-   },
-   {
-    "date": "2026-12-14",
-    "ticker": "SMH",
-    "dir": "down",
-    "severity": 6,
-    "cat": "policy",
-    "id": "13b17791b970",
-    "title": "מנכ\"ל אנבידיה מעורר זעם בקונגרס לאחר הודאה בהברחת שבבים",
-    "title_i18n": {
-     "he": "מנכ\"ל אנבידיה מעורר זעם בקונגרס לאחר הודאה בהברחת שבבים",
-     "en": "Nvidia CEO Huang Angers US Lawmakers After Chip Smuggling Admission",
-     "ar": "رئيس نيفيديا يثير غضب المشرعين الأمريكيين بعد الاعتراف بتهريب الرقائق",
-     "ru": "Глава Nvidia вызвал гнев конгрессменов после признания в контрабанде чипов"
-    },
-    "change_pct": -0.57,
-    "hit": false,
-    "pnl": 5.7,
-    "bench_pnl": -7.8
-   },
-   {
-    "date": "2026-12-14",
-    "ticker": "RTX",
-    "dir": "up",
-    "severity": 4,
-    "cat": "contracts",
-    "id": "c38b440d8b68",
-    "title": "צרפת חותמת על חוזה טילי שיוט עם MBDA",
-    "title_i18n": {
-     "he": "צרפת חותמת על חוזה טילי שיוט עם MBDA",
-     "en": "France Signs Cruise Missile Contract with MBDA",
-     "ar": "فرنسا توقيع عقد صواريخ كروز مع MBDA",
-     "ru": "Франция подписывает контракт на крылатые ракеты с MBDA"
-    },
-    "change_pct": -0.43,
-    "hit": true,
-    "pnl": -4.3,
-    "bench_pnl": -7.8
-   },
-   {
-    "date": "2026-12-14",
-    "ticker": "QQQ",
-    "dir": "down",
-    "severity": 8,
-    "cat": "macro",
-    "id": "90870369a117",
-    "title": "וול סטריט נופלת בחדות בעקבות נתוני אינפלציה חמים וחששות מבועת AI",
-    "title_i18n": {
-     "he": "וול סטריט נופלת בחדות בעקבות נתוני אינפלציה חמים וחששות מבועת AI",
-     "en": "Wall Street Plunge Driven by Hot Inflation and AI Spending Doubts",
-     "ar": "هبوط حاد في وول ستريت بسبب التضخم المخاوف بشأن الإنفاق على الذكاء الاصطناعي",
-     "ru": "Резкое падение Уолл-стрит на фоне высокой инфляции и сомнений в затратах на ИИ"
-    },
-    "change_pct": -0.3,
-    "hit": false,
-    "pnl": 3.0,
-    "bench_pnl": -7.8
    }
   ]
  }
