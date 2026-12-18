@@ -18692,6 +18692,14 @@
    {
     "name": "Google News: health & cyber",
     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qc3drbXlxR2pvSUVXNDJDMzF1OVBXMzR0a3lzQXlFeWJQNTBpLTJ6dHhTa2pOZlhuV25R?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV1pEbFpYSzhQU21qRFo5SGE1eGxtLUV2Y0Jkal9Gcml0OVVUS3JLdVlMX1d0NzVvMFJodFIzWTU2Q0Q2WWc3RWxSSk9FUWk0SzhYUEdVZGhoTjFkQlNfWFMyaGNGMHZGSTM2Z05ISTJHYWRQV1RmSUNKVjVOZjcwT3JHcnRWSTA4UjdEY0hMNFNUQQ?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xVDVnNXczOEF4WE4xTldxd29yTjhYNmxoTTVRVmFwb0Z0bU9pd1Q4a1F5OXNIVDA2dTdRNE9VR09NazNOdUFJNTZVRGxwQXRWVWlFdU4waXQwdjhfRXFzbGY2QVo5TWNudDdnM21sZEV4MTZOc1hXNkdwR0U2dVk?oc=5"
    }
   ],
   "impacts": [
@@ -18713,9 +18721,43 @@
      "ru": "CrowdStrike"
     },
     "price_at_alert": 242.01
+   },
+   {
+    "ticker": "XLE",
+    "direction": "down",
+    "t0": 1797612533,
+    "reason": "חשש ממתקפות סייבר נוספות על תשתיות אנרגיה עולמיות",
+    "reason_i18n": {
+     "he": "חשש ממתקפות סייבר נוספות על תשתיות אנרגיה עולמיות",
+     "en": "Heightened concerns over cyber threats targeting critical energy infrastructure",
+     "ar": "تصاعد المخاوف بشأن التهديدات السيبرانية التي تستهدف البنية التحتية للطاقة",
+     "ru": "Рост опасений по поводу киберугроз для критической энергетической инфраструктуры"
+    },
+    "name_i18n": {
+     "he": "XLE - קרן סל אנרגיה",
+     "en": "XLE - Energy Select Sector SPDR Fund",
+     "ar": "XLE - صندوق قطاع الطاقة",
+     "ru": "XLE - ETF энергетического сектора"
+    },
+    "price_at_alert": 60.11
    }
   ],
-  "id": "5e91a3a31091"
+  "id": "5e91a3a31091",
+  "updates": [
+   {
+    "ts": 1797612533,
+    "time": "2026-12-18T16:48Z",
+    "severity": 4,
+    "summary": "חברת האנרגיה הפולנית אורלן משחזרת את המערכות המרכזיות שלה לאחר מתקפת סייבר שעל פי החשד קשורה לרוסיה.",
+    "i18n": {
+     "he": "חברת האנרגיה הפולנית אורלן משחזרת את המערכות המרכזיות שלה לאחר מתקפת סייבר שעל פי החשד קשורה לרוסיה.",
+     "en": "Polish energy company Orlen is restoring its key systems following a cyberattack, with suspicions pointing towards Russia.",
+     "ar": "تعمل شركة الطاقة البولندية أورلن على استعادة أنظمتها الرئيسية إثر هجوم سيبراني، مع وجود شكوك تشير إلى روسيا.",
+     "ru": "Польская энергетическая компания Orlen восстанавливает ключевые системы после кибератаки, подозрения падают на Россию."
+    }
+   }
+  ],
+  "last_update": 1797612533
  },
  {
   "ts": 1797551772,
@@ -19895,5 +19937,234 @@
    }
   ],
   "id": "8ab61e101e6a"
+ },
+ {
+  "ts": 1797612533,
+  "time": "2026-12-18T16:48Z",
+  "title": "ריית'און (RTX) בוחרת בג'נרל מוטורס לייצור רכיבי טילי טומהוק",
+  "summary": "חברת הביטחון RTX העניקה subcontract לג'נרל מוטורס (GM Defense) לייצור רכיבים עבור טילי הטומהוק.",
+  "kid": "חברת RTX נותנת לחברת הרכב ג'נרל מוטורס עבודה לבנות חלקים לטילים. זה יכול לעזור למניות של שתי החברות להרוויח יותר כסף מטילים.",
+  "i18n": {
+   "title": {
+    "he": "ריית'און (RTX) בוחרת בג'נרל מוטורס לייצור רכיבי טילי טומהוק",
+    "en": "RTX awards subcontract to GM for Tomahawk missile components",
+    "ar": "RTX تمنح عقداً من الباطن لشركة جنرال موتورز لتصنيع مكونات صواريخ توماهوك",
+    "ru": "RTX заключает субподряд с GM на производство компонентов для ракет Томагавк"
+   },
+   "summary": {
+    "he": "חברת הביטחון RTX העניקה subcontract לג'נרל מוטורס (GM Defense) לייצור רכיבים עבור טילי הטומהוק.",
+    "en": "Defense contractor RTX has awarded a subcontract to General Motors (GM Defense) to manufacture components for Tomahawk missiles.",
+    "ar": "منحت شركة الدفاع RTX عقداً فرعياً لشركة جنرال موتورز (GM Defense) لتصنيع مكونات لصواريخ توماهوك.",
+    "ru": "Оборонный подрядчик RTX выдал субподряд компании General Motors (GM Defense) на производство компонентов для ракет Томагавк."
+   },
+   "kid": {
+    "he": "חברת RTX נותנת לחברת הרכב ג'נרל מוטורס עבודה לבנות חלקים לטילים. זה יכול לעזור למניות של שתי החברות להרוויח יותר כסף מטילים.",
+    "en": "RTX is paying General Motors to help build parts for missiles. This team-up could help both companies make more money from defense projects.",
+    "ar": "تقوم شركة RTX بتوظيف جنرال موتورز للمساعدة في بناء أجزاء للصواريخ، مما قد يساعد الشركتين على كسب المزيد من الأموال.",
+    "ru": "RTX нанимает General Motors для помощи в создании деталей для ракет. Это сотрудничество может помочь обеим компаниям заработать больше."
+   }
+  },
+  "category": "contracts",
+  "severity": 4,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMWE2aHhmS1ZPdTRBV1VhT3g1N3FyZUVPZVZEd1BfdThQbFhWTGhoVUx4U3JQR2M5OVY2cEhhdnhRXzMwY2FwRUJ0ZmxPOHZqOF9SWUc5THBZZE1rUTVNSC1Ca2hZLVJNN2ZUR1VJVDByRHA2Nk4xRlNQWHZFQ25VQkU5aDdwRlJaeEN5M05hWGpFR1M5U284bHVidl82Z3ZwREMxOGdwMA?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVEI5a2JBZERqYnNNSkhFMXBPU1hLcnNwUmdDZzdhbElwTVgta3VXV0NMRDNJc2FkTVgwaTN6TWkxVkd5X3FwVEd3Ti1OOHN2ZExYNDEtNXd3U1MxcE9rSW82dDV0Q3czYnIzeHNPQWl6eFA0NHQzVjhzcHdPWE9pakYxd2g3RWpIaGFRbkZxbkJKV21LQTNlNzRWUzd4MzRVdzNvMTVPUW5ESFRjNk93TUtCOXBLRGNZSl84ZGZhTGxKUQ?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEVqWVhDV2tadUZma1l4TFhPc1Rpd0cyTnhSRXl4OHloTGlWWGhfczd6RjlpallsdC1vUmYwVWk3VDJ0VFhWalRkTWtTOGdsNXdGdkduc1JJNVppNnlkdEt5aHJqNWlzd0V0cGhOdG1tU1BqdUZWWUdIUjRjbUhraWtETGExZkg2SWUweFRLa2p4b3IzcUlfd3FRN2ZzM1VCZ00zVElKckd6aXNONTYwOV91SlBLVC1wRk1n?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "RTX",
+    "direction": "up",
+    "t0": 1797612533,
+    "reason": "קיבלה חוזה ומפתחת את ייצור טילי הטומהוק",
+    "reason_i18n": {
+     "he": "קיבלה חוזה ומפתחת את ייצור טילי הטומהוק",
+     "en": "Secured components partnership for Tomahawk missile production",
+     "ar": "حصلت على شراكة لتصنيع مكونات صواريخ توماهوك",
+     "ru": "Получила партнерство по производству компонентов для ракет Томагавк"
+    },
+    "name_i18n": {
+     "he": "RTX - ענקית הגנה",
+     "en": "RTX - major defense contractor",
+     "ar": "RTX - مقاول دفاعي كبير",
+     "ru": "RTX - крупный оборонный подрядчик"
+    },
+    "price_at_alert": 202.4
+   },
+   {
+    "ticker": "GM",
+    "direction": "up",
+    "t0": 1797612533,
+    "reason": "נכנסת לייצור רכיבים צבאיים וטילי טומהוק",
+    "reason_i18n": {
+     "he": "נכנסת לייצור רכיבים צבאיים וטילי טומהוק",
+     "en": "Expands into defense manufacturing contracts via RTX",
+     "ar": "تتوسع في عقود التصنيع الدفاعي عبر RTX",
+     "ru": "Расширяет деятельность в сфере оборонных контрактов через RTX"
+    },
+    "name_i18n": {
+     "he": "GM - יצרנית רכב",
+     "en": "GM - major automaker",
+     "ar": "GM - شركة تصنيع سيارات كبرى",
+     "ru": "GM - крупный автопроизводитель"
+    },
+    "price_at_alert": 85.68
+   }
+  ],
+  "id": "2faace4223b1"
+ },
+ {
+  "ts": 1797612533,
+  "time": "2026-12-18T16:48Z",
+  "title": "רעידת אדמה בעוצמה 7.1-7.2 פקדה את מחוז הוקאידו ביפן",
+  "summary": "רעידת אדמה חזקה בעוצמה של 7.1 עד 7.2 דרגות פקדה את אזור הוקאידו ביפן. אזהרות צונאמי שהוצאו תחילה בוטלו בהמשך.",
+  "kid": "רעידת אדמה חזקה מאוד הכתה ליד יפן, והיו חששות מצונאמי שבינתיים בוטלו. זה עשוי להשפיע על המדדים ביפן ובמניות באזור.",
+  "i18n": {
+   "title": {
+    "he": "רעידת אדמה בעוצמה 7.1-7.2 פקדה את מחוז הוקאידו ביפן",
+    "en": "7.1-7.2 magnitude earthquake jolts Hokkaido, Japan",
+    "ar": "زلزال بقوة 7.1-7.2 درجة يضرب هوكايدو في اليابان",
+    "ru": "Землетрясение магнитудой 7.1-7.2 произошло у берегов Хоккайдо, Япония"
+   },
+   "summary": {
+    "he": "רעידת אדמה חזקה בעוצמה של 7.1 עד 7.2 דרגות פקדה את אזור הוקאידו ביפן. אזהרות צונאמי שהוצאו תחילה בוטלו בהמשך.",
+    "en": "A strong earthquake of magnitude 7.1 to 7.2 struck near Hokkaido, Japan. Initial tsunami warnings and advisories were later lifted.",
+    "ar": "ضرب زلزال قوي بلغت قوته 7.1 إلى 7.2 درجة منطقة هوكايدو في اليابان، وتم رفع تحذيرات تسونامي لاحقاً.",
+    "ru": "Сильное землетрясение магнитудой от 7.1 до 7.2 произошло в районе Хоккайдо в Японии. Первоначальные предупреждения о цунами были отменены."
+   },
+   "kid": {
+    "he": "רעידת אדמה חזקה מאוד הכתה ליד יפן, והיו חששות מצונאמי שבינתיים בוטלו. זה עשוי להשפיע על המדדים ביפן ובמניות באזור.",
+    "en": "A massive earthquake hit near Japan, and tsunami alerts were cancelled. This can temporarily cause worry for Japanese stocks.",
+    "ar": "ضرب زلزال ضخم بالقرب من اليابان، وتم إلغاء تحذيرات تسونامي. قد يؤثر ذلك مؤقتاً على الأسهم في اليابان.",
+    "ru": "Мощное землетрясение произошло у берегов Японии, угроза цунами была отменена. Это может повлиять на японский рынок акций EWJ."
+   }
+  },
+  "category": "climate",
+  "severity": 4,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM0FYQUttaFF0cHpZbkMwS0pTWkJqOThjb2l1OUZaMm4wc2RIaVJFUk9SLTRGeUtkenc5OGNKeE9qT2JUdWMwUTZLMDBoei1iaTFxb3FSTnRMR3pqeHZSWHMwcjlNYy1ZTFRvNWhkaGhjSXU5dWZfRXhUYkVBRFN2NWJBakFrUkRyZGViQ1V5c2g3elN0Z3RtVkZfbnFoRlJUYUEyODdLY1JXdENnd0w0cXpxQ0s2bWd6d19PdldBNHE?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUnhaSGIxbFRzNGZYS1BLNkh6RXU2Wk5TcEVxWllZWkFDWGd3eVFTaTRfQjRoV3A5Z3dFNTZybjFpRGZveEdMcVlBN3Nsazg2WV9CZVNxRG12SG5WZXlsNjR0cnRpeUFYZi1rRUdJSDlTdG9ZVEdTN1M2UF9adjdVY3JqTjJaSVY5NXhucFpRY1hjUUJMTjRYN2s2UmR6bE9na2lKdl84VDJFRHdWRGFyUjg1Z0NBdGh5MVRR?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZ0hCVnJEVXdNRkR5WHlOVzJGVE1oMWZwbUF3U3p0ZUNaZUdBMHpzQThvY2hVdUlSXzl6T0FZdE4xb1JaeU9EeFlyb2xUT3I2bEpZN3g1MDAwRThWVmR5dGJxSTZMY1BKaFpyZjhVN0kxSEZIUWRuYnBSV19jUjVidnoxRVNwRkZIaEZXX25PRER2SU5WRkJ2NGRVV1cwbUk1d3FsRGdaN243dEl5dFRHOHBJcGVtNkU2TzFRTUJibnVOVnhxWGYxczBFaHFBRkNkUi12RUNic216aDRqUlE?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX2hhVTR2VDlnLUttenVLZ0dqSWgyZ0FkS1hZWmd6MVJMUy14cUYxLVpYeHZQQm50dV9RbXdNZWpBNTMtQlc0NFU1M1dZRlBBTWgxMGQxWllQOFZPcjljOEt6QVZ4QXRhV0MwNVlSc0NwQ1FMeVZRWUdXdDI1OExvc1lxR0Y5TkpZ?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43YnNMRzN4eEhQWUQ0eERvUzJ1czIwWWxyLTYxVzZEZ0ExM2tlOXV0aVJzOHJVVEhXaHNPbjJwTnZTSG9RSXBzVllRVjlzTTV4LVNmMkVIMXpqVEVMaGc?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9teFk4UGc1LTNSM1ZoVnVqaDFrTnFSZThheDA0NmhvT1dReWtESXZpY0p2V2VQOWlMbm1YQTQyWWZVdkszNjFLV2NXV0s3TE0?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45Rm5ITGpDTEFGc0xlcFlmWUFxUm9SZm1OeHN4SVRtd1BZN3JIR29YdmZjSE5NNDZ4RzJfdHRPQmhjRzRmcXdiMXlwa05QcEpMdmt2UA?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQODN3MjJaMkNHZkJudjRWZWNvQlhFWGdWZW8xZWk2UXR6NEE3cVZBdTQ5MlJmbmM2ZjR6T3N4eWZhMktxZjI2UGxGOTlOazQ0VE5qWGowRFduY2xZY2FyZ0tRS0FFdUtoeElhTHFqU28zVWtQYUlJOTIybGhsdk96WkhwakdXWTE0bk5uN1JSVE5sZHF4elF0U2tucWZLYmlJUFZpTjcycUVMODhab0HSAbsBQVVfeXFMTmNoRWJJcERtRDRhbGI1T1ZhT0N5dENDRFdESU93cXlRQURsNGpzQV84OGdQZzZMcTJudG5rVjEtV2IxbFlPTy1jbHZwT0tWMHh0ZlN1SW9qUHlWOXptcDdfdG9jUW5DV2g2eVVfT1hlVE03aTdycWN3RFdFeV9wNWpwRExlXzdtTnNTSDNFQ1hfWlQ4Z0Q2ZmN5NS15c3pMVnpGMHZqNkVscnlsbnhpT2xMdFl4VDhYalpGcw?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "EWJ",
+    "direction": "down",
+    "t0": 1797612533,
+    "reason": "חשש מהשפעות כלכליות של רעידת אדמה חזקה בהוקאידו",
+    "reason_i18n": {
+     "he": "חשש מהשפעות כלכליות של רעידת אדמה חזקה בהוקאידו",
+     "en": "Uncertainty and potential disruptions from major earthquake in Hokkaido",
+     "ar": "حالة عدم اليقين والاضطرابات المحتملة جراء الزلزال الكبير في هوكايدو",
+     "ru": "Неопределенность и возможные сбои из-за крупного землетрясения на Хоккайдо"
+    },
+    "name_i18n": {
+     "he": "EWJ - קרן סל על מניות יפן",
+     "en": "EWJ - MSCI Japan ETF",
+     "ar": "EWJ - صندوق المؤشرات المتداولة لأسهم اليابان",
+     "ru": "EWJ - ETF японских акций"
+    },
+    "price_at_alert": 88.9
+   }
+  ],
+  "id": "b2cf9c20acb8"
+ },
+ {
+  "ts": 1797612533,
+  "time": "2026-12-18T16:48Z",
+  "title": "וולוו שוקלת לייצר רכבי ג'ילי באירופה כדי לעקוף מכסי סחר",
+  "summary": "חברת וולוו שוקלת לייצר רכבים של חברת האם ג'ילי בתוך אירופה כדי להימנע ממכסים שמטיל האיחוד האירופי.",
+  "kid": "חברת הרכב וולוו רוצה לבנות מכוניות של חברת ג'ילי באירופה כדי לא לשלם מסים גבוהים (מכסים). זה עוזר להם לחסוך כסף.",
+  "i18n": {
+   "title": {
+    "he": "וולוו שוקלת לייצר רכבי ג'ילי באירופה כדי לעקוף מכסי סחר",
+    "en": "Volvo could build Geely cars in Europe to avoid EU tariffs",
+    "ar": "فولفو قد تصنع سيارات جيلي في أوروبا لتجنب الرسوم الجمركية للاتحاد الأوروبي",
+    "ru": "Volvo может начать производство автомобилей Geely в Европе во избежание пошлин ЕС"
+   },
+   "summary": {
+    "he": "חברת וולוו שוקלת לייצר רכבים של חברת האם ג'ילי בתוך אירופה כדי להימנע ממכסים שמטיל האיחוד האירופי.",
+    "en": "Volvo is considering manufacturing Geely cars within Europe to bypass incoming European Union tariffs on imported vehicles.",
+    "ar": "تدرس شركة فولفو تصنيع سيارات جيلي داخل أوروبا لتجنب الرسوم الجمركية التي يفرضها الاتحاد الأوروبي.",
+    "ru": "Volvo рассматривает возможность производства автомобилей Geely в Европе, чтобы обойти пошлины ЕС."
+   },
+   "kid": {
+    "he": "חברת הרכב וולוו רוצה לבנות מכוניות של חברת ג'ילי באירופה כדי לא לשלם מסים גבוהים (מכסים). זה עוזר להם לחסוך כסף.",
+    "en": "Volvo might build Geely cars inside Europe so they don't have to pay extra taxes on imports, helping protect their sales.",
+    "ar": "قد تقوم فولفو ببناء سيارات جيلي داخل أوروبا لتجنب دفع ضرائب استيراد إضافية، مما يساعد في حماية مبيعاتها.",
+    "ru": "Volvo может производить машины Geely в Европе, чтобы не платить дополнительные налоги на импорт, защищая прибыль."
+   }
+  },
+  "category": "trade",
+  "severity": 3,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM2M3V0cxRFFBNGh6ZGJUdHNzbDdWWVE1U3ZKRWw3YlMxcHVWVFAyU0t5Z2s2SnJmWHJuTHNndlFmOXhUa1NnUTc1bWdVeTV2UVJ4S0dCU1lvRmpYMThLWmlWY3FZYUVwdkZBSDlZOWVEYTU1X3lmTmlIVG5mUURkbWRwMFFRQk5G?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "XLY",
+    "direction": "up",
+    "t0": 1797612533,
+    "reason": "הסתגלות יצרניות הרכב למכסים אירופיים עשויה לשפר מרג'ינים",
+    "reason_i18n": {
+     "he": "הסתגלות יצרניות הרכב למכסים אירופיים עשויה לשפר מרג'ינים",
+     "en": "Automakers adapting to tariffs to protect margins",
+     "ar": "تكيف صانعي السيارات مع الرسوم الجمركية لحماية هوامش الربح",
+     "ru": "Адаптация автопроизводителей к пошлинам для защиты маржи"
+    },
+    "name_i18n": {
+     "he": "XLY - קרן סל צרכנות מחזורית",
+     "en": "XLY - Consumer Discretionary ETF",
+     "ar": "XLY - صندوق قطاع السلع الاستهلاكية التحويلية",
+     "ru": "XLY - ETF циклических потребительских товаров"
+    },
+    "price_at_alert": 118.325
+   }
+  ],
+  "id": "af3992a66792"
  }
 ]
