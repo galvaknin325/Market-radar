@@ -17838,7 +17838,12 @@
   "category": "trade",
   "severity": 6,
   "confidence": "high",
-  "sources": [],
+  "sources": [
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkem5aMF9jaHo4ZjZZaXJMMnpjclJlbE51SWYxUTh2Y3lHWHlYbnVvLUF1VzJORGZMSGFKaGhmT0RVODFtekZZRVhNY1FGWFAxSXVUTDduWkhlVnJySEtBMXVqVXM5RHVpM19FRXFNZzE1cWc?oc=5"
+   }
+  ],
   "impacts": [
    {
     "ticker": "QQQ",
@@ -17877,9 +17882,43 @@
      "ru": "ETF на крупные китайские компании"
     },
     "price_at_alert": 30.23
+   },
+   {
+    "ticker": "SPY",
+    "direction": "up",
+    "t0": 1797570006,
+    "reason": "יציבות במסחר העולמי תומכת בסנטימנט החיובי בשווקים הרחבים",
+    "reason_i18n": {
+     "he": "יציבות במסחר העולמי תומכת בסנטימנט החיובי בשווקים הרחבים",
+     "en": "Global trade stability supports positive sentiment across broader markets",
+     "ar": "استقرار التجارة العالمية يدعم المعنويات الإيجابية في الأسواق الواسعة",
+     "ru": "Стабильность мировой торговли поддерживает позитивные настроения на широком рынке"
+    },
+    "name_i18n": {
+     "he": "ספיי – קרן סל מדד אס־אנד־פי 500",
+     "en": "SPY – S&P 500 ETF",
+     "ar": "SPY – صندوق مؤشر S&P 500",
+     "ru": "SPY – ETF индекса S&P 500"
+    },
+    "price_at_alert": 719.14
    }
   ],
-  "id": "e5f288a6cc98"
+  "id": "e5f288a6cc98",
+  "updates": [
+   {
+    "ts": 1797570006,
+    "time": "2026-12-18T05:00Z",
+    "severity": 5,
+    "summary": "משרד המסחר של סין הודיע כי ארה\"ב וסין פועלות יחד כדי להאריך את הפסקת האש במלחמת הסחר ביניהן.",
+    "i18n": {
+     "he": "משרד המסחר של סין הודיע כי ארה\"ב וסין פועלות יחד כדי להאריך את הפסקת האש במלחמת הסחר ביניהן.",
+     "en": "China's Commerce Ministry announced that the US and China are working toward extending their trade truce.",
+     "ar": "أعلنت وزارة التجارة الصينية أن الصين والولايات المتحدة تعملان على تمديد هدنة الحرب التجارية بينهما.",
+     "ru": "Министерство коммерции Китая объявило, что США и Китай работают над продлением торгового перемирия."
+    }
+   }
+  ],
+  "last_update": 1797570006
  },
  {
   "ts": 1797501498,
@@ -19110,5 +19149,485 @@
    }
   ],
   "id": "92085e0dd5f1"
+ },
+ {
+  "ts": 1797570006,
+  "time": "2026-12-18T05:00Z",
+  "title": "בנק ישראל מעלה את הריבית ל-1.5%, הרמה הגבוהה ביותר מזה 31 שנה",
+  "summary": "הבנק המרכזי של יפן העלה את ריבית המדיניות ל-1.5% - הרמה הגבוהה ביותר מאז 1995 - במטרה לבלום את האינפלציה המתגברת, ואותת על אפשרות להעלאות נוספות.",
+  "kid": "יפן העלתה את הריבית כדי לעצור עליית מחירים. זה יכול להשפיע על ערך המטבע שלה ועל שוקי המניות ביפן ובעולם.",
+  "i18n": {
+   "title": {
+    "he": "בנק ישראל מעלה את הריבית ל-1.5%, הרמה הגבוהה ביותר מזה 31 שנה",
+    "en": "Bank of Japan raises interest rate to 1.5%, highest in 31 years",
+    "ar": "בןק اليابان يرفع سعر الفائدة إلى 1.5%، وهو أعلى مستوى في 31 عاما",
+    "ru": "Банк Японии поднял ставку до 1.5%, максимума за 31 год"
+   },
+   "summary": {
+    "he": "הבנק המרכזי של יפן העלה את ריבית המדיניות ל-1.5% - הרמה הגבוהה ביותר מאז 1995 - במטרה לבלום את האינפלציה המתגברת, ואותת על אפשרות להעלאות נוספות.",
+    "en": "The Bank of Japan raised its policy rate to 1.5%, the highest level since 1995, aiming to anchor inflation, and signaled scope for further hikes.",
+    "ar": "رفع بنק اليابان سعر الفائدة إلى 1.5%، وهو أعلى مستوى منذ عام 1995، لكبح التضخم، وألمح إلى إمكانية رفعها أكثر.",
+    "ru": "Банк Японии повысил ключевую ставку до 1.5%, максимального уровня с 1995 года, для борьбы с инфляцией и намекнул на дальнейшее повышение."
+   },
+   "kid": {
+    "he": "יפן העלתה את הריבית כדי לעצור עליית מחירים. זה יכול להשפיע על ערך המטבע שלה ועל שוקי המניות ביפן ובעולם.",
+    "en": "Japan raised interest rates to slow down rising prices. This can change the value of its currency and affect stock markets worldwide.",
+    "ar": "رفع اليابان أسعار الفائدة لوقف ارتفاع الأسعار. هذا قد يؤثر على قيمة العملة وأسواق الأسهم.",
+    "ru": "Япония подняла процентную ставку, чтобы остановить рост цен. Это может повлиять на курс иенны и мировые рынки акций."
+   }
+  },
+  "category": "macro",
+  "severity": 7,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOSmhkTEdjMlFqM01XczAxRkhMdUV0bndpdDhENS1JM1VGZFlVd2VjRzBRVld1cG1WZ2lENE9vcmh1Mnk0MnlfQmJjTWI5OFotRXdYNTJEUFhXZFpnem5YbF9aMF8yU1hDNVdaMmZoUHVFZDlObk1vbUZNcmlDR0pkUVZwQXJUWjZDMmE4RGJvQlh2RldyV2RjNXdCYVNzZXpNdkxrWXJpTFFnNTM3czlxdmZpb2dVOE1DMGF4d1NaVVdSN2xSeVVnTDNZbXNCb0s2TnJ5RlQ3NWIybmM5TUwtZFV3ZVpPbC0tN0U4NVktZTI2X1lRMUNEeVpkdDhOZE1vV3pnNUNMTUlWdk92TDVn0gGIAkFVX3lxTE9QMVhEWGY5Z3BkYVo5dTVDWGVwaTI3ZTBQVmxKTFp1Q2VPdm9zYzlvVzJXb09tTkNWUlBZMjRvbDlvM2pUOTdxc01iNGVKQ0s1S3A1Z0hwZkdiRFFIZXg2U2R0LTg3N1hpZ05WZTI5VFpiZlBlRUdyOGY0cDM1ZE1aZ3Z5SXd1Mzgyb0dRRFF2WldqWFFfem9hWVdya0dTb1VXU0RnQl9raTh1TXVMTWUzSThsdWZaQzd6aWZ6dTM5cUtsdVQ4RWxmRGFWeXE0Z3NJMFVUSFN5M3VMdF91RC1oblpXYTBaRlFqcFkzdVFkWGtvTE5SZXN6YTFvNkhySHJoa1dZbEZVQg?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNS1vQy0wd3drSENwSVRjVDI1QU5ZZGZUaHhuNk5UQkhBckxNcHlrU3BpSENpYVo5dmNuNFU2YllTb04wS3VZNkZ4bThZaC1ZbHZpR1hJRXRFWUk2amhHLU00LXYtcXB6cDFQZExrX1ZZeU5lNW9vZTZScjJQa0diemhleW1LRWItM1RFVHZJSTdsQUkxVlhMV21DemVfa25xWXFCS1E4eUlpOFphQjF3akVNTnZpaHZoajVoV0FpTGItc2dXcWZQVDViMXZ2QVZNeFFQeENzdXByNl83M29XeWdUNHgtX1ZPV0Ewelg2MXpqVUNXUGtFZm1WN3hET2VybE1nRkZtZy14ZUw2dlFiUFphcERMZw?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM0tLRE9CRFdqcFljbXhDTnYya1YtRGE3bzc3aG9GNW1CZGtlSm5Hb3BlaFQzU29MZVdzaGIzcW9NSE95SDl1WXBJc0QxS01Ud0ZiRjQwMUFjVVhMOUkyT2twMVRfSHJXQ2hmUEpoUGlpYlZtT3JvU0FLODM3Wmc4cXd4bFhmR3JPMERTeXNFY1pIekxhWXdZN3V5eGFydk5LQVZuVzdMSUJqRDdCdFR1YnNIVVNEcU1BYWR30gHAAUFVX3lxTFBGOEo5WFVfNTFzN3FZN2YxUzd3NlJEMzJyR0xSTG9UUVhyNnVPeWZBUnh2RUJ0UjNsVjBaMlNnVmtBZ1JwQWdmb3ZxakxFUExnc0RXc21HOVN2TWtNYmJodV9nYzlwdmNfTnhtNTFkSmw4Vmk1eTYzM2NDUEJWV09fYkEwRTR2VWVVX2g0clBfM0dwcU5Cb3JDcDZLM3lmX3ZoTGE0M19wbEVmTGRSQllHcEFFUUdkREcxOFZkM3ZBUw?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSDd1MEducnAwdXZYVHRYQ2JQUkkwRE1ES1FOQjlMX0l5SlNwRTk1RThuM0NlQVdtSjJQdU5fR3k1YkdhSzNGNlV0OWpSNnBsQ0MwN1dJMmxvU3VxMFdUcjVVTFpSVklJdlRldERkTXoxUHRYRjB3R05QWWxUOW1kbU8zQ00yN3JJa3JFUGgzNXhPcm15MEhPdGJSdmFHZEl1RTF4RFUwNFJFQ0E?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVWNBUV9NWmFfbWwydHpDSlRFVl9XdzRlNXZGVDlXRXNRVXRxMlJ1NFVtU2JJNlNhLWpwVVd3WkFoam1yelZaUHp4RWdjRU1aeXRWamZwWWRmU1kzSmZhX002ZWpfR01JNEFadHJsOXFOLUVocEtNS2F6RWVIMXJ5R0g3dDdRd0U4NEtWWWdCOHo5dFZzTmNmMW4wd0h2cHRyZjI3aW9yTmVUTkVyOExVN0d0T3dJeE5yVmRiS1F1QnZZRlE?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaVpGRXNtSjRwWnZRcUdfZFhpMXF2YTVnMXlRUE9PWVktMUlYMlB5VWZKSnF4RkpWcUk5MDdEWFFaYzJiTVlReUxxa2JxRXZUOUhocm5qNXlESWhsVDByQk93SjZRcEtjNmw5RkxmbEd3QVh5ZHdpeDFTbm9NSG9jb19LNzlCeG9uRThpMmEzcXBDcFg1UHU1R0NqTjFZUGZkaXA0WGNhZ2VORm5pdHRhc0FEYURjOGFhOG5pQjZjMWpNclFILXJYYjV5Nng?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeVd6Q1VCZzh2d1VPWVdPYlZFb0JaQmxqNlo3eEx5ZHlzWndHMXpHcDhqRDcwVkxUQUk5WHhFT3BWRkRqYTJXeEFIMnhTTEFzVVFUTllIZEVWQTl4SXMzZkhlOEo4RDJYeG9QaWhMbm1SX19EZHFjSWpuV1hQYjFHN2NjYm1BZTZjREtYSGo0UGRsNktBVzBDT19XVmVSVnhlVzk4bS1pdVIzX09hXzRpYUtKVjNsSGdlWlo4NDR6V2ZlWk11VmJXVkp1aTduQnJ6THM3cERXdm5hRmxWMXY0b2Fmb0RXZ9IB6wFBVV95cUxQRjdic2NVY3RhMDFHM2dFLWN6a2ZwaTNINW5MNHQ5R3pCTmJNNGJrcW51aUZCa0hrTEpNTWIxUmZFT3dmYkJQcG94eWJObjNLUzBPZ1ZoY2ZKTFdiakJyT0hUS3lHRWt2OEJCc2FIQkFRSDdoTENMQ21oNGdMbU40cUh6aWVlSjcxbGdPcFl0THVINm9FNkpwZEpOOUZHaHZwbTdtT09adWhldlVqZk0yMFFvN05mUGM4X1l2em9zSWJmQ3RSbmxMaEpvOTNJbmRkY2tpMUNfOXZtREtrTFVvUjJQb3NYZ19COXRr?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KWEwzZDJfc3RlVlZXMXltWnlsTjlxc2JxTUw0SFRyMFRWb2JObG5HeDBscW9qTWFVZVVNTUUxLTlYNUZRS2ZFTmpZSzcyUEdHU2w3MFc1V3A1T3BTNUtHbXBhQVhhUmpLbHp6c2hiVQ?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaGV2N1hHX1VjOGRWaS1hTzVrTjFFcVphUkFXdF9YTlhsbE02UlBUTTRPNHVFcnZUdnhuSExiQ1JWNTAtM2Rqd25nWVRHMXJGMWprYl9nTGhDRWFWc2VJRkZXal9NZUs1aHllWEdUbW90ZmxaZ243WnNzQWZ2LTZtWDJpYy1LeUxjMUk5bnNyVFRrM1YyZTFzaTRJLV94dw?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVnprWFJJbzhNaXVrVzBtbG1tNEVOa1VZX2IwZzRlWWRjcGo5bU9fNEh2Z2U4T09KSnZVN0o2T0dxRUdldDZtbDFXdm41Y3BabWpKdjFwS2U3Ym9LcnoxYng4Y3gwSVR5QUtvcWxPU2dmQVBkSGh2VEFMbFFPNDl0Q2RnR1JOeEZhUkt5dm1IT0hLeERrcGpuc01ZSTVFYVFqWkpMN0laU2ZuZUx4NmNWa9IBtAFBVV95cUxPVkJLWHM5QTc4bUVnamZXLXJYQ2ZBYWU2bkM5RHBrTDFlYmNJV19xNEFHOU93RnY4bVJZRkFKMk5DRkxLY01QYjROT1NTcUw4VXphM05TSERpNHNaeVZ2VVdQWGp1TjRKMEp3bHY3cGlRYi1MQ0Q5b2JuV3VZbDhYVjdpcHgwWm4ydnV6RHk4dVRUdzZRSlFRUk02X0JyZ0EzUW01Y0ZFc1gtbm9WWGJTTzZWSDQ?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQzZwbEVhRTU4UFZiZmVBV1hDWVkyRTI4SlAyZHdzcXZ0d2djY2VtRUhXT1g0cnZ3dzVXRDVCUVcwUDA0QUM2ZlRqMFFWV1FPZkliaGMxdWs0N1hzTk1lRTR5S3E3OXA5VGlJaDRjbjlZeVhPUVlsZHkxUG1wM1RubWhpTGJYTlJMMWUtQ1FQVE5NOHZjcmd6RTJocS1KLTVZaVJEbkdB?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZY29BYjFhSXM2TEpvUjRHWE1hZTI3Ukxrckh3V19FSGpYVGFHQWkxX1RQTy12WlRpWm95LU5hLWtRekliaW12ai1rLUN3eGUz?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "EWJ",
+    "direction": "down",
+    "t0": 1797570006,
+    "reason": "עליית ריבית חדה מכבידה בדרך כלל לטווח הקצר על שוק המניות המקומי",
+    "reason_i18n": {
+     "he": "עליית ריבית חדה מכבידה בדרך כלל לטווח הקצר על שוק המניות המקומי",
+     "en": "Higher interest rates typically pressure local equity markets in the short term",
+     "ar": "ارتفاع أسعار الفائدة يضغط عادة على الأسواق المحلية على المدى القصير",
+     "ru": "Рост ставок обычно оказывает краткосрочное давление на местный рынок акций"
+    },
+    "name_i18n": {
+     "he": "אי־טי־אף מניות יפן – קרן סל השקעות ביפן",
+     "en": "EWJ – Japan ETF",
+     "ar": "EWJ – صندوق استثمار أسهم اليابان",
+     "ru": "EWJ – ETF акций Японии"
+    },
+    "price_at_alert": 88.37
+   },
+   {
+    "ticker": "FXY",
+    "direction": "up",
+    "t0": 1797570006,
+    "reason": "ריבית גבוהה יותר מחזקת לרוב את המטבע המקומי מול הדולר",
+    "reason_i18n": {
+     "he": "ריבית גבוהה יותר מחזקת לרוב את המטבע המקומי מול הדולר",
+     "en": "Higher interest rates generally strengthen the local currency against the dollar",
+     "ar": "ارتفاع الفائدة عادة ما يعزز العملة المحلية مقابل الدولار",
+     "ru": "Более высокая ставка обычно укрепляет национальную валюту против доллара"
+    },
+    "name_i18n": {
+     "he": "אי־טי־אף של הין היפני – קרן סל על מטבע יפן",
+     "en": "FXY – Japanese Yen ETF",
+     "ar": "FXY – صندوق الين الياباني",
+     "ru": "FXY – ETF японской иены"
+    },
+    "price_at_alert": 56.7
+   }
+  ],
+  "id": "706ba5e6f7da"
+ },
+ {
+  "ts": 1797570006,
+  "time": "2026-12-18T05:00Z",
+  "title": "האיחוד האירופי אישר את חבילת הסנקציות ה-22 נגד רוסיה",
+  "summary": "האיחוד האירופי הפעיל רשמית את חבילת הסנקציות ה-22 נגד רוסיה והאריך את ההגבלות הכלכליות עד שנת 2029.",
+  "kid": "אירופה הטילה עוד עונשים כלכליים קשים על רוסיה כדי ללחוץ עליה להפסיק את המלחמה. זה עשוי להשפיע על מחירי סחורות ואנרגיה.",
+  "i18n": {
+   "title": {
+    "he": "האיחוד האירופי אישר את חבילת הסנקציות ה-22 נגד רוסיה",
+    "en": "EU adopts 22nd sanctions package against Russia",
+    "ar": "الاتحاد الأوروبي يعتمد حزمة العقوبات الـ 22 ضد روسيا",
+    "ru": "ЕС утвердил 22-й пакет санкций против России"
+   },
+   "summary": {
+    "he": "האיחוד האירופי הפעיל רשמית את חבילת הסנקציות ה-22 נגד רוסיה והאריך את ההגבלות הכלכליות עד שנת 2029.",
+    "en": "The EU officially activated its 22nd sanctions package against Russia and extended economic restrictions through 2029.",
+    "ar": "فعل الاتحاد الأوروبي رسميا حزمة العقوبات الـ 22 ضد روسيا ومدد القيود الاقتصادية حتى عام 2029.",
+    "ru": "ЕС официально ввел 22-й пакет санкций против России и продлил экономические ограничения до 2029 года."
+   },
+   "kid": {
+    "he": "אירופה הטילה עוד עונשים כלכליים קשים על רוסיה כדי ללחוץ עליה להפסיק את המלחמה. זה עשוי להשפיע על מחירי סחורות ואנרגיה.",
+    "en": "Europe put more heavy economic penalties on Russia to pressure it to stop the war. This can impact commodity and energy prices.",
+    "ar": "فرضت أوروبا عقوبات اقتصادية جديدة على روسيا للضغط عليها لوقف الحرب. قد يؤثر ذلك على أسعار السلع والطاقة.",
+    "ru": "Европа ввела новые экономические ограничения против России, чтобы давить на нее из-за войны. Это может повлиять на цены на сырье и энергию."
+   }
+  },
+  "category": "trade",
+  "severity": 5,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOc1hKM3pONDhSWXlUZThaVUxfekpCVzd3ZE52YjF6c3F4YlVVTGY5UUd0a0tsSHJEUVJjOWpLNEtVQko1WkxwNWpoSzdfQXktbU1WaWtJbDhtLTl3R0tjdExyU3pjLWZhZzloZHlpcGpmZ1ZlQ0hkZUFIN1BnV3BCZl9ac1ZfckFraGQ3SG5ROXFIM0h4a09B?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMDFHdlZrLTJ3ZElhcW43Q2lVd3BabFNFWlh1X1lYb1FGbW5LWjJNT2VTS01LQXdBbldPeFhQX0tsbzQ5XzEzVi1jQkpDckM1N21yckRUdldZTmdoNFExdXN6ZlFhdEgybXNiUUdOalJoUmxpaHFCYzVZbFM5aVRsQkhhMWd5U0dRUjZqODlSWjhWVHZwOXhKVWRuUjVONmk2MG04VU9LcFJCdjVELXlXekNGX3V3aFd4OEFXVVBqX0ZwNEhaNWMxajF6VDByVi0tYk9mT1BkMy1Wdw?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "VGK",
+    "direction": "down",
+    "t0": 1797570006,
+    "reason": "החרפת הסנקציות מעלה את העלויות לחברות באירופה ופוגעת בסנטימנט",
+    "reason_i18n": {
+     "he": "החרפת הסנקציות מעלה את העלויות לחברות באירופה ופוגעת בסנטימנט",
+     "en": "Tighter sanctions increase costs for European companies and hurt sentiment",
+     "ar": "تشديد العقوبات يزيد التكاليف على الشركات الأوروبية ويضر بمعنويات السوق",
+     "ru": "Ужесточение санкций увеличивает издержки европейских компаний и ухудшает настроения"
+    },
+    "name_i18n": {
+     "he": "אי־טי־אף מניות אירופה – קרן סל אירופאית",
+     "en": "VGK – European Stock ETF",
+     "ar": "VGK – صندوق أسهم أوروبا",
+     "ru": "VGK – ETF европейских акций"
+    },
+    "price_at_alert": 83.36
+   }
+  ],
+  "id": "c96469ee37cc"
+ },
+ {
+  "ts": 1797570006,
+  "time": "2026-12-18T05:00Z",
+  "title": "האפלוד-לויד מעלה את תעריפי ההובלה הימית ב-1,000 דולר לקונטיינר",
+  "summary": "חברת הספנות הגדולה האפלוד-לויד הודיעה על העלאת תעריפים של 1,000 דולר לקונטיינר בנתיבי הודו-צפון אמריקה ואירופה החל מינואר 2027.",
+  "kid": "חברת ספנות גדולה מייקרת את מחיר הובלת המכולות שלה. זה יכול להשפיע על מחירי מוצרים ועל מניות חברות שילוח ימי.",
+  "i18n": {
+   "title": {
+    "he": "האפלוד-לויד מעלה את תעריפי ההובלה הימית ב-1,000 דולר לקונטיינר",
+    "en": "Hapag-Lloyd announces US$1,000 per-container freight rate hike",
+    "ar": "هاباج-لويد تعلن عن زيادة في أسعار الشحن بمقدار 1000 دولار لكل حاوية",
+    "ru": "Hapag-Lloyd объявляет о повышении фрахтовых ставок на $1000 за контейнер"
+   },
+   "summary": {
+    "he": "חברת הספנות הגדולה האפלוד-לויד הודיעה על העלאת תעריפים של 1,000 דולר לקונטיינר בנתיבי הודו-צפון אמריקה ואירופה החל מינואר 2027.",
+    "en": "Major shipping line Hapag-Lloyd announced a US$1,000 per-container freight rate hike on India-North America and Europe trade routes starting January 2027.",
+    "ar": "أعلنت شركة الشحن الكبرى هاباج-لويد عن زيادة في أسعار الشحن بمقدار 1000 دولار لكل حاوية على خطوط التجارة بين الهند وأمريكا الشمالية وأوروبا بدءا من يناير 2027.",
+    "ru": "Крупный судоходный оператор Hapag-Lloyd объявил о повышении фрахтовых ставок на $1000 за контейнер на маршрутах из Индии в Северную Америку и Европу с января 2027 года."
+   },
+   "kid": {
+    "he": "חברת ספנות גדולה מייקרת את מחיר הובלת המכולות שלה. זה יכול להשפיע על מחירי מוצרים ועל מניות חברות שילוח ימי.",
+    "en": "A major shipping company is raising the price of moving cargo containers. This can affect product prices and shipping stock shares.",
+    "ar": "شركة شحن كبرى ترفع أسعار نقل الحاويات. قد يؤثر ذلك على أسعار المنتجات وأسهم شركات الشحن.",
+    "ru": "Крупная судоходная компания поднимает цены на перевозку контейнеров. Это может повлиять на цены товаров и акции транспортных компаний."
+   }
+  },
+  "category": "commodities",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNlRWMGNCUk5OcF9aUzZhTXpGaEpoU1lOTXF6bWJwc1NmYi1IRlc0RllGZG1iWE9BbUFiazBORkwwMnRZUy1xZTJYdjNzZWg3NWFJYmRvd3BCdkJLS2R2MTlRYnllUk4yLWVLcGN5S05CV3FiZFU4YlZjN1E2ODd4ZXNhdUVDdm05b1djWnFwSUtxTEJ3T1hicDZKOU9MMU1FZHdFUVNmNVh1YWZLWmVHVGlBYW5MSEVrVkdvMmNJWnJPWnNNemh4eUtzaEdGR29CaG1NTjU5ay1rNFgwR0tJX2pKNEdEbktXUjlYLWpHNlZXWTNLYjEzOG1rakhXcTg?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "ZIM",
+    "direction": "up",
+    "t0": 1797570006,
+    "reason": "העלאות תעריפים רוחביות מצד חברות ענק תומכות בהכנסות הספנות למרות תנודתיות",
+    "reason_i18n": {
+     "he": "העלאות תעריפים רוחביות מצד חברות ענק תומכות בהכנסות הספנות למרות תנודתיות",
+     "en": "Broad rate hikes by industry giants support shipping revenues despite volatility",
+     "ar": "زيادات الأسعار الواسعة من قبل عمالقة الصناعة تدعم إيرادات الشحن",
+     "ru": "Широкое повышение ставок гигантами отрасли поддерживает доходы морских перевозчиков"
+    },
+    "name_i18n": {
+     "he": "צים – חברת ספנות מכולות בינלאומית",
+     "en": "ZIM – ZIM Integrated Shipping Services",
+     "ar": "ZIM – شركة زيم للشحن البحري",
+     "ru": "ZIM – судовладелец и контейнерный оператор"
+    },
+    "price_at_alert": 32.65
+   },
+   {
+    "ticker": "FDX",
+    "direction": "down",
+    "t0": 1797570006,
+    "reason": "עלויות שילוח גבוהות יותר עלולות ללחוץ על מרווחי הרווח של שרשרת האספקה",
+    "reason_i18n": {
+     "he": "עלויות שילוח גבוהות יותר עלולות ללחוץ על מרווחי הרווח של שרשרת האספקה",
+     "en": "Higher shipping costs can squeeze supply chain and logistics profit margins",
+     "ar": "تكاليف الشحن الأعلى قد تضغط على هوامش ربح سلاسل الإمداد",
+     "ru": "Более высокие расходы на доставку могут давить на маржу логистических компаний"
+    },
+    "name_i18n": {
+     "he": "פדקס – ענקית לוגיסטיקה ושילוח",
+     "en": "FDX – FedEx Corporation",
+     "ar": "FDX – شركةفيديكس للخدمات اللوجستية",
+     "ru": "FDX – логистический гигант FedEx"
+    },
+    "price_at_alert": 299.65
+   }
+  ],
+  "id": "5d34c0c48a27"
+ },
+ {
+  "ts": 1797570006,
+  "time": "2026-12-18T05:00Z",
+  "title": "מחירי הנחושת מתנודדים בעקבות מימוש רווחים במסחר הטכנולוגי",
+  "summary": "מחירי הנחושת רושמים תנודתיות בשווקים העולמיים לאחר זינוק קודם, כאשר ספקולנטים סוגרים פוזיציות שורט ומשקיעים מבצעים מימושי רווחים בעקבות מגמות בטכנולוגיה וב-AI.",
+  "kid": "מתכת הנחושת זזה מעלה ומטה כי משקיעים מוכרים כדי לקחת רווחים אחרי עליית מניות הטכנולוגיה. זה משפיע על מניות כרייה.",
+  "i18n": {
+   "title": {
+    "he": "מחירי הנחושת מתנודדים בעקבות מימוש רווחים במסחר הטכנולוגי",
+    "en": "Copper fluctuates as profit-taking hits AI and tech trade",
+    "ar": "أسعار النحاس تتقلب وسط جني أرباح في قطاع التكنولوجيا",
+    "ru": "Цены на медь колеблются на фоне фиксации прибыли в техсекторе"
+   },
+   "summary": {
+    "he": "מחירי הנחושת רושמים תנודתיות בשווקים העולמיים לאחר זינוק קודם, כאשר ספקולנטים סוגרים פוזיציות שורט ומשקיעים מבצעים מימושי רווחים בעקבות מגמות בטכנולוגיה וב-AI.",
+    "en": "Copper prices see volatility after prior rallies as speculators cover shorts and investors take profits following shifts in AI and tech stocks.",
+    "ar": "تشهد أسعار النحاس تقلبات بعد مكاسب سابقة مع قيام المضاربين بتغطية المراكز القصيرة وجني الأرباح.",
+    "ru": "Цены на медь демонстрируют волатильность после предыдущего роста, так как спекулянты закрывают шорты и фиксируют прибыль."
+   },
+   "kid": {
+    "he": "מתכת הנחושת זזה מעלה ומטה כי משקיעים מוכרים כדי לקחת רווחים אחרי עליית מניות הטכנולוגיה. זה משפיע על מניות כרייה.",
+    "en": "Copper metal moves up and down as investors cash in gains after tech stocks rise. This affects mining stock shares.",
+    "ar": "معدن النحاس يتحرك صعودا وهبوطا مع قيام المستثمرين بجني الأرباح بعد ارتفاع أسهم التكنولوجيا.",
+    "ru": "Медь движется вверх и вниз, так как инвесторы фиксируют прибыль после роста акций технокомпаний."
+   }
+  },
+  "category": "commodities",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZWV5a1FrYmZZcGdRRjJJaFBHYUo5UmpESjJvcko3d3VGUDVOLVdUMHNjZkJacDZKdXFINXZmX3oxVEM1MEUxYThTajJKRXZwNUN4WnNkOFhhLTc0cWhZWXZuQ3ppbGlRU05Xdk5vWnBVblo5Sll1ZFRENldieF9raXlqZ2ctV052OE05SkMzNTZBZjBxWDQwcUo1NTBkZndVQWF2cEtJaWJKVEFDZGM2SnRjSi02ZmxWNnFCLXVjaHB1cHVqRHZybXlSWnlHTHVG?oc=5"
+   },
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0pHcDdSTGlPZEJWX0VJNG1pcTFJNGFyVmk1a25EVkcxVkxfalNoVlpJM2ZDa21LUFpWSmRlNk8tRUVma21wMGlTVnJmZUFJWVJlWmNkNGxyaEhMak1vRTJUZTNJWF9JeWRlVFJJMlRDVFBLMHl3cXE4TVpuUnpRMVJWck5vQ3ZEYkJkc0N3NmRobXhHd0tkUm9nU2RyN3NnX18yUGIzX3BGMjjSAbMBQVVfeXFMTWFCUEFIVGtFbDk4Sm9hVVUxcDV4ZUFBeHpTaGpadXVYNko5NVRDYk9taTZlWW1qOXhJbEhLM1FMOXZyc19WNnBIOWdMaVFkd1F0UV9GSnpTWkxJWXZLMUhYaHdYd2VCbEQ1RVZtYV85dFpSU0xkbWZDc2pPODd4bEFLZWY0UVhtelZnYUVMNnB6ZExpWGxWLWNaa3ZhWkZXa0lQYmNaVHllVW1qWS1WbVpCMHM?oc=5"
+   },
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUDZlU3cxRFkyeHduUnZRbjV4Y2lXYkJUWkNzTFF0M1BkVTc4VWJhWkpWd3BXZGJsQkx2UHg5a09XREpTTFFBdGREXzI3WGJQeEcyRkV4M25nODdrcDJXdlhfOXprbkgxblQyaFdFU3JtTVRwQzBaZ3duLW9Mb0FLTEFrWmQ2NXQyTGczTDNNc2RkX081ZjZfMjNBUUY3ZGFtb19LYWJ3Vks1QU0?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "FCX",
+    "direction": "up",
+    "t0": 1797570006,
+    "reason": "מחירי הנחושת שומרים על רמות תמיכה וממשיכים לרכז עניין מסחרי",
+    "reason_i18n": {
+     "he": "מחירי הנחושת שומרים על רמות תמיכה וממשיכים לרכז עניין מסחרי",
+     "en": "Copper prices maintain support levels and continue to attract commercial interest",
+     "ar": "تحافظ أسعار النحاس على مستويات الدعم وتواصل جذب الاهتمام التجاري",
+     "ru": "Цены на медь удерживают уровни поддержки и продолжают привлекать интерес"
+    },
+    "name_i18n": {
+     "he": "פריפורט מקמורן – חברת כריית נחושת ענקית",
+     "en": "FCX – Freeport-McMoRan",
+     "ar": "FCX – فريبورت مكموران لإنتاج النحاس",
+     "ru": "FCX – крупный производитель меди Freeport-McMoRan"
+    },
+    "price_at_alert": 50.49
+   },
+   {
+    "ticker": "CPER",
+    "direction": "up",
+    "t0": 1797570006,
+    "reason": "הביקוש המצרפי לנחושת נותר יציב על רקע פיתוח תשתיות טכנולוגיה",
+    "reason_i18n": {
+     "he": "הביקוש המצרפי לנחושת נותר יציב על רקע פיתוח תשתיות טכנולוגיה",
+     "en": "Overall demand for copper remains stable amid tech infrastructure buildout",
+     "ar": "الطلب الإجمالي على النحاس يظل مستقرا وسط بناء البنية التحتية للتكنولوجيا",
+     "ru": "Совокупный спрос на медь остается стабильным на фоне развития тех-инфраструктуры"
+    },
+    "name_i18n": {
+     "he": "אי־טי־אף נחושת – קרן סל על מתכת נחושת",
+     "en": "CPER – United States Copper Index Fund",
+     "ar": "CPER – صندوق مؤشر النحاس",
+     "ru": "CPER – биржевой фонд на медь"
+    },
+    "price_at_alert": 32.64
+   }
+  ],
+  "id": "4d3f6d436951"
+ },
+ {
+  "ts": 1797570006,
+  "time": "2026-12-18T05:00Z",
+  "title": "מנכ\"ל בנק אמריקאי מזהיר מפני מתקפות סייבר מונעות בינה מלאכותית",
+  "summary": "מנכ\"ל של בנק אמריקאי גדול הזהיר מפני הסלמה חמורה באיומי מתקפות סייבר המונעות על ידי כלי בינה מלאכותית ומכוונות למגזר הפיננסי.",
+  "kid": "ראש בנק בארה\"ב אומר שמערכות מחשב עלולות לעבור התקפות סייבר חכמות במיוחד שמופעלות על ידי בינה מלאכותית. זה יכול לעזור למניות אבטחת מידע.",
+  "i18n": {
+   "title": {
+    "he": "מנכ\"ל בנק אמריקאי מזהיר מפני מתקפות סייבר מונעות בינה מלאכותית",
+    "en": "US banking CEO sounds alarm on AI-fueled cyberattack threat",
+    "ar": "رئيس تنفيذي لمصرف أمريكي يحذر من تهديدات الهجمات السيبرانية المدعومة بالذكاء الاصطناعي",
+    "ru": "Глава американского банка бьет тревогу из-за кибератак с использованием ИИ"
+   },
+   "summary": {
+    "he": "מנכ\"ל של בנק אמריקאי גדול הזהיר מפני הסלמה חמורה באיומי מתקפות סייבר המונעות על ידי כלי בינה מלאכותית ומכוונות למגזר הפיננסי.",
+    "en": "A major US banking CEO issued a stark warning regarding escalating AI-fueled cyberattack threats targeting the financial sector.",
+    "ar": "أطلق الرئيس التنفيذي لبنك أمريكي كبير تحذيرا شديد اللهجة بشأن تصاعد تهديدات الهجمات السيبرانية الموجهة بالذكاء الاصطناعي.",
+    "ru": "Глава крупного американского банка выступил с суровым предупреждением об эскалации киберугроз с ИИ, нацеленных на филсектор."
+   },
+   "kid": {
+    "he": "ראש בנק בארה\"ב אומר שמערכות מחשב עלולות לעבור התקפות סייבר חכמות במיוחד שמופעלות על ידי בינה מלאכותית. זה יכול לעזור למניות אבטחת מידע.",
+    "en": "A US bank chief says computer systems could face smart cyberattacks powered by artificial intelligence. This can help cybersecurity stock shares.",
+    "ar": "رئيس مصرف أمريكي يقول إن الأنظمة قد تواجه هجمات سيبرانية ذكية مدعومة بالذكاء الاصطناعي. قد يساعد ذلك أسهم الأمن السيبراني.",
+    "ru": "Глава банка в США заявил, что системы могут столкнуться с умными кибератаками на базе ИИ. Это может поддержать акции кибербезопасности."
+   }
+  },
+  "category": "cyber",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRTQ2US1lb1ZtcGNFUTloMnVnY1hRMnVxbEpOMXRDYUxCRGZ2YWJEMGZqVkU2MkhJX3B5X0U3QktOYXBLUjZMU0VXeUpMUm9FMVVZZ28ySklKYlU5N2hER3VDWmxrMGJpeXJkLWcydjVGcmQ1NFZ6ZDNaQ0NBYzVRWkZ0NE9CTUJLYWZJbDMyS0w5UGdia0FsUjBENzh0UkRWeFdCUkNqZFpsOUliYnFyWDZ0UGkwcVB6U1llQ2xpMmRTM2s?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "CRWD",
+    "direction": "up",
+    "t0": 1797570006,
+    "reason": "איומי סייבר מתוחכמים המונעים ב-AI מעלים את הביקוש لפתרונות הגנה מתקדמים",
+    "reason_i18n": {
+     "he": "איומי סייבר מתוחכמים המונעים ב-AI מעלים את הביקוש لפתרונות הגנה מתקדמים",
+     "en": "Sophisticated AI-driven cyber threats increase demand for advanced protection solutions",
+     "ar": "التهديدات السيبرانية المدعومة بالذكاء الاصطناعي تزيد الطلب على حلول حماية متقدمة",
+     "ru": "Сложные киберугрозы на базе ИИ повышают спрос на передовые решения защиты"
+    },
+    "name_i18n": {
+     "he": "קראודסטרייק – חברת אבטחת מידע בענן",
+     "en": "CRWD – CrowdStrike Holdings",
+     "ar": "CRWD – كراودسترايك للأمن السيبراني",
+     "ru": "CRWD – компания кибербезопасности CrowdStrike"
+    },
+    "price_at_alert": 241.1
+   },
+   {
+    "ticker": "KRE",
+    "direction": "down",
+    "t0": 1797570006,
+    "reason": "חששות מוגברים מפני מתקפות סייבר עלולים להכביד לטווח קצר על סנטימנט המניות במגזר הפיננסי",
+    "reason_i18n": {
+     "he": "חששות מוגברים מפני מתקפות סייבר עלולים להכביד לטווח קצר על סנטימנט המניות במגזר הפיננסי",
+     "en": "Elevated cyberattack concerns can briefly weigh on sentiment for financial sector stocks",
+     "ar": "المخاوف المتزايدة من الهجمات السيبرانية قد تضغط على معنويات أسهم القطاع المالي",
+     "ru": "Повышенные опасения кибератак могут краткосрочно давить на настроения в филсекторе"
+    },
+    "name_i18n": {
+     "he": "אי־טי־אף בנקים אזוריים בארה\"ב",
+     "en": "KRE – SPDR S&P Regional Banking ETF",
+     "ar": "KRE – صندوق البنوك الإقليمية الأمريكية",
+     "ru": "KRE – ETF региональных банков США"
+    },
+    "price_at_alert": 61.33
+   }
+  ],
+  "id": "5bc096871d39"
+ },
+ {
+  "ts": 1797570006,
+  "time": "2026-12-18T05:00Z",
+  "title": "ארה\"ב מאייימה בסנקציות על ניז'ר, מאלי ובורקינה פאסו בשל עסקאות עם איראן",
+  "summary": "ארצות הברית איימה להטיל סנקציות כלכליות על ניז'ר, מאלי ובורקינה פאסו בעקבות קידום הסכמים ושיתופי פעולה עם איראן.",
+  "kid": "ארה\"ב מזהירה שלוש מדינות באפריקה שתוטל עליהן סנקציות בגלל קשרים עם איראן. זה עלול להשפיע על חברות כרייה ואנרגיה שפועלות באזור.",
+  "i18n": {
+   "title": {
+    "he": "ארה\"ב מאייימה בסנקציות על ניז'ר, מאלי ובורקינה פאסו בשל עסקאות עם איראן",
+    "en": "US threatens Niger, Mali, Burkina Faso with sanctions over Iran deal",
+    "ar": "الولايات المتحدة تهدد النيجر ومالي بوركينا فاسو بعقوبات بسبب صفقة مع إيران",
+    "ru": "США грозят санкциями Нигеру, Мали и Буркина-Фасо из-за сделки с Ираном"
+   },
+   "summary": {
+    "he": "ארצות הברית איימה להטיל סנקציות כלכליות על ניז'ר, מאלי ובורקינה פאסו בעקבות קידום הסכמים ושיתופי פעולה עם איראן.",
+    "en": "The United States threatened Niger, Mali, and Burkina Faso with economic sanctions over advancing deals and cooperation with Iran.",
+    "ar": "هددت الولايات المتحدة فرض عقوبات اقتصادية على النيجر ومالي وبوركينا فاسو بسبب تعزيز الصفقات والتعاون مع إيران.",
+    "ru": "Соединенные Штаты пригрозили экономическими санкциями Нигеру, Мали и Буркина-Фасо из-за развития сделок и сотрудничества с Ираном."
+   },
+   "kid": {
+    "he": "ארה\"ב מזהירה שלוש מדינות באפריקה שתוטל עליהן סנקציות בגלל קשרים עם איראן. זה עלול להשפיע על חברות כרייה ואנרגיה שפועלות באזור.",
+    "en": "The US is warning three African countries of sanctions due to ties with Iran. This can impact mining and energy firms active in the region.",
+    "ar": "تحذر الولايات المتحدة ثلاث دول أفريقية من عقوبات بسبب علاقاتها مع إيران. قد يؤثر ذلك على شركات التعدين والطاقة هناك.",
+    "ru": "США предупреждают три африканские страны о санкциях из-за связей с Ираном. Это может затронуть добывающие и энергетические компании."
+   }
+  },
+  "category": "geopolitics",
+  "severity": 4,
+  "confidence": "low",
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa1BsMWcwc1FVazQxX1VyRWo2MWE2WjRic3dldGsxNF9KdlktbWxXX2dkbEtXLWg4MHcycXNEdE1EQTF3VERVc0hTbmxINW1CODJnSC0zNFE4Z2xhRE1lOU5zc0k1ZlFzUkd6SXRiWm5MeUNRSzZLS3NxY1VKUXl6X05vSEVHNldRcU1XaHNfZVJzbjJKb2RHZA?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "EZA",
+    "direction": "down",
+    "t0": 1797570006,
+    "reason": "מתיחות גיאופוליטית באפריקה סביב סנקציות אמריקאיות מכבידה על סנטימנט המשקיעים האזורי",
+    "reason_i18n": {
+     "he": "מתיחות גיאופוליטית באפריקה סביב סנקציות אמריקאיות מכבידה על סנטימנט המשקיעים האזורי",
+     "en": "Geopolitical tension in Africa over US sanctions weighs on regional investor sentiment",
+     "ar": "التوتر الجيوسياسي في إفريقيا بشأن العقوبات الأمريكية يضغط على معنويات المستثمرين",
+     "ru": "Геополитическая напряженность в Африке из-за санкций США давит на настроения инвесторов"
+    },
+    "name_i18n": {
+     "he": "אי־טי־אף שוק מניות דרום אפריקה – שווקים מתעוררים באפריקה",
+     "en": "EZA – iShares MSCI South Africa ETF",
+     "ar": "EZA – صندوق أسهم جنوب إفريقيا",
+     "ru": "EZA – ETF акций ЮАР"
+    },
+    "price_at_alert": 59.29
+   }
+  ],
+  "id": "d543c44174cb"
  }
 ]
