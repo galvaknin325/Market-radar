@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T20:52Z",
+ "generated": "2026-12-19T00:16Z",
  "trade_size": 1000,
  "important": {
-  "trades": 598,
-  "wins": 298,
-  "hits": 298,
-  "pnl": 1903.0,
-  "bench_pnl": -2822.5,
+  "trades": 609,
+  "wins": 308,
+  "hits": 305,
+  "pnl": 2245.8,
+  "bench_pnl": -2486.5,
   "invested_per_trade": 1000,
   "best": {
    "date": "2026-11-05",
@@ -201,9 +201,223 @@
     "date": "2026-12-17",
     "equity": 1903.0,
     "bench": -2822.5
+   },
+   {
+    "date": "2026-12-18",
+    "equity": 2245.8,
+    "bench": -2486.5
    }
   ],
   "recent": [
+   {
+    "date": "2026-12-18",
+    "ticker": "VGK",
+    "dir": "down",
+    "severity": 6,
+    "cat": "macro",
+    "id": "b0a02a3c84dd",
+    "title": "העלאת ריבית ב-ECB ודנמרק",
+    "title_i18n": {
+     "he": "העלאת ריבית ב-ECB ודנמרק",
+     "en": "ECB and Denmark raise interest rates",
+     "ar": "البنك المركزي الأوروبي والدنمارك يرفعان أسعار الفائدة",
+     "ru": "ЕЦБ и Дания повышают процентные ставки"
+    },
+    "change_pct": -0.42,
+    "hit": true,
+    "pnl": 4.2,
+    "bench_pnl": 18.0
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "VGK",
+    "dir": "up",
+    "severity": 6,
+    "cat": "trade",
+    "id": "a786d287554c",
+    "title": "הסכם סחר חדש בין ארה\"ב להודו",
+    "title_i18n": {
+     "he": "הסכם סחר חדש בין ארה\"ב להודו",
+     "en": "New US-India Trade Deal",
+     "ar": "اتفاقية تجارية جديدة بين الولايات المتحدة والهند",
+     "ru": "Новое торговое соглашение между США и Индией"
+    },
+    "change_pct": 0.2,
+    "hit": false,
+    "pnl": 2.0,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "SMH",
+    "dir": "up",
+    "severity": 6,
+    "cat": "contracts",
+    "id": "6b09e65ac26f",
+    "title": "אפל ומיקרון חותמות על עסקת ענק בשווי 8.5 מיליארד דולר",
+    "title_i18n": {
+     "he": "אפל ומיקרון חותמות על עסקת ענק בשווי 8.5 מיליארד דולר",
+     "en": "Apple and Micron Sign $8.5 Billion Deal for US-Made Chips",
+     "ar": "أبل وميكرون توقعان صفقة بقيمة 8.5 مليار دولار رقاقات",
+     "ru": "Apple и Micron заключили сделку на 8,5 миллиарда долларов"
+    },
+    "change_pct": 4.99,
+    "hit": true,
+    "pnl": 49.9,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "QQQ",
+    "dir": "up",
+    "severity": 6,
+    "cat": "trade",
+    "id": "e5f288a6cc98",
+    "title": "סין מאשרת הארכת הפסקת האש במלחמת הסחר עם ארה\"ב",
+    "title_i18n": {
+     "he": "סין מאשרת הארכת הפסקת האש במלחמת הסחר עם ארה\"ב",
+     "en": "China confirms extension of trade truce with the US",
+     "ar": "الصين تؤكد تمديد هدنة التجارة مع الولايات المتحدة",
+     "ru": "Китай подтвердил продление торгового перемирия с США"
+    },
+    "change_pct": 4.16,
+    "hit": true,
+    "pnl": 41.6,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "MU",
+    "dir": "up",
+    "severity": 6,
+    "cat": "contracts",
+    "id": "6b09e65ac26f",
+    "title": "אפל ומיקרון חותמות על עסקת ענק בשווי 8.5 מיליארד דולר",
+    "title_i18n": {
+     "he": "אפל ומיקרון חותמות על עסקת ענק בשווי 8.5 מיליארד דולר",
+     "en": "Apple and Micron Sign $8.5 Billion Deal for US-Made Chips",
+     "ar": "أبل وميكرون توقعان صفقة بقيمة 8.5 مليار دولار رقاقات",
+     "ru": "Apple и Micron заключили сделку на 8,5 миллиарда долларов"
+    },
+    "change_pct": -1.2,
+    "hit": false,
+    "pnl": -12.0,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "KTOS",
+    "dir": "up",
+    "severity": 6,
+    "cat": "contracts",
+    "id": "f2794e37027a",
+    "title": "הפנטגון הזמין 60,000 רחפנים מתוקפים מיצרנים אמריקאים",
+    "title_i18n": {
+     "he": "הפנטגון הזמין 60,000 רחפנים מתוקפים מיצרנים אמריקאים",
+     "en": "Pentagon orders 60,000 one-way attack drones from US manufacturers",
+     "ar": "البنتاغون يطلب 60 ألف طائرة مسيرة هجومية من مصنعين أمريكيين",
+     "ru": "Пентагон заказал 60 000 ударных дронов у американских производителей"
+    },
+    "change_pct": 5.41,
+    "hit": true,
+    "pnl": 54.1,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "ITA",
+    "dir": "up",
+    "severity": 7,
+    "cat": "contracts",
+    "id": "f90ceeb30629",
+    "title": "גרמניה אישרה מימון של 7.5 מיליארד דולר לרכש טילים מאלביט",
+    "title_i18n": {
+     "he": "גרמניה אישרה מימון של 7.5 מיליארד דולר לרכש טילים מאלביט",
+     "en": "Germany approves $7.5 billion funding for Elbit missile procurement",
+     "ar": "ألمانيا توافق على تمويل بقيمة 7.5 مليار دولار لشراء صواريخ من إلبيت",
+     "ru": "Германия одобрила финансирование закупки ракет у Elbit на сумму 7,5 млрд долларов"
+    },
+    "change_pct": 4.07,
+    "hit": true,
+    "pnl": 40.7,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "FXI",
+    "dir": "up",
+    "severity": 6,
+    "cat": "trade",
+    "id": "e5f288a6cc98",
+    "title": "סין מאשרת הארכת הפסקת האש במלחמת הסחר עם ארה\"ב",
+    "title_i18n": {
+     "he": "סין מאשרת הארכת הפסקת האש במלחמת הסחר עם ארה\"ב",
+     "en": "China confirms extension of trade truce with the US",
+     "ar": "الصين تؤكد تمديد هدنة التجارة مع الولايات المتحدة",
+     "ru": "Китай подтвердил продление торгового перемирия с США"
+    },
+    "change_pct": 0.53,
+    "hit": false,
+    "pnl": 5.3,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "ESLT",
+    "dir": "up",
+    "severity": 7,
+    "cat": "contracts",
+    "id": "f90ceeb30629",
+    "title": "גרמניה אישרה מימון של 7.5 מיליארד דולר לרכש טילים מאלביט",
+    "title_i18n": {
+     "he": "גרמניה אישרה מימון של 7.5 מיליארד דולר לרכש טילים מאלביט",
+     "en": "Germany approves $7.5 billion funding for Elbit missile procurement",
+     "ar": "ألمانيا توافق على تمويل بقيمة 7.5 مليار دولار لشراء صواريخ من إلبيت",
+     "ru": "Германия одобрила финансирование закупки ракет у Elbit на сумму 7,5 млрд долларов"
+    },
+    "change_pct": 1.57,
+    "hit": false,
+    "pnl": 15.7,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "AVAV",
+    "dir": "up",
+    "severity": 6,
+    "cat": "contracts",
+    "id": "f2794e37027a",
+    "title": "הפנטגון הזמין 60,000 רחפנים מתוקפים מיצרנים אמריקאים",
+    "title_i18n": {
+     "he": "הפנטגון הזמין 60,000 רחפנים מתוקפים מיצרנים אמריקאים",
+     "en": "Pentagon orders 60,000 one-way attack drones from US manufacturers",
+     "ar": "البنتاغون يطلب 60 ألف طائرة مسيرة هجومية من مصنعين أمريكيين",
+     "ru": "Пентагон заказал 60 000 ударных дронов у американских производителей"
+    },
+    "change_pct": 10.46,
+    "hit": true,
+    "pnl": 104.6,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "AAPL",
+    "dir": "up",
+    "severity": 6,
+    "cat": "contracts",
+    "id": "6b09e65ac26f",
+    "title": "אפל ומיקרון חותמות על עסקת ענק בשווי 8.5 מיליארד דולר",
+    "title_i18n": {
+     "he": "אפל ומיקרון חותמות על עסקת ענק בשווי 8.5 מיליארד דולר",
+     "en": "Apple and Micron Sign $8.5 Billion Deal for US-Made Chips",
+     "ar": "أبل وميكرون توقعان صفقة بقيمة 8.5 مليار دولار رقاقات",
+     "ru": "Apple и Micron заключили сделку на 8,5 миллиарда долларов"
+    },
+    "change_pct": 3.67,
+    "hit": true,
+    "pnl": 36.7,
+    "bench_pnl": 31.8
+   },
    {
     "date": "2026-12-17",
     "ticker": "XOM",
@@ -564,224 +778,15 @@
     "hit": true,
     "pnl": 0.4,
     "bench_pnl": -7.8
-   },
-   {
-    "date": "2026-12-14",
-    "ticker": "IBIT",
-    "dir": "down",
-    "severity": 8,
-    "cat": "macro",
-    "id": "90870369a117",
-    "title": "וול סטריט נופלת בחדות בעקבות נתוני אינפלציה חמים וחששות מבועת AI",
-    "title_i18n": {
-     "he": "וול סטריט נופלת בחדות בעקבות נתוני אינפלציה חמים וחששות מבועת AI",
-     "en": "Wall Street Plunge Driven by Hot Inflation and AI Spending Doubts",
-     "ar": "هبوط حاد في وول ستريت بسبب التضخم المخاوف بشأن الإنفاق على الذكاء الاصطناعي",
-     "ru": "Резкое падение Уолл-стрит на фоне высокой инфляции и сомнений в затратах на ИИ"
-    },
-    "change_pct": 0.0,
-    "hit": false,
-    "pnl": -0.0,
-    "bench_pnl": -7.8
-   },
-   {
-    "date": "2026-12-11",
-    "ticker": "TSM",
-    "dir": "up",
-    "severity": 6,
-    "cat": "commodities",
-    "id": "dca8177a2f92",
-    "title": "זינוק במכירות נובמבר של TSMC הודות לביקוש חזק לשבבי בינה מלאכותית",
-    "title_i18n": {
-     "he": "זינוק במכירות נובמבר של TSMC הודות לביקוש חזק לשבבי בינה מלאכותית",
-     "en": "TSMC November Sales Jump on Strong AI Chip Demand",
-     "ar": "قفزة في مبيعات TSMC لشهر نوفمبر بفضل الطلب القوي على رقائق الذكاء الاصطناعي",
-     "ru": "Продажи TSMC в ноябре выросли на фоне высокого спроса на чипы ИИ"
-    },
-    "change_pct": -1.1,
-    "hit": true,
-    "pnl": -11.0,
-    "bench_pnl": -20.2
-   },
-   {
-    "date": "2026-12-11",
-    "ticker": "SMH",
-    "dir": "up",
-    "severity": 6,
-    "cat": "commodities",
-    "id": "dca8177a2f92",
-    "title": "זינוק במכירות נובמבר של TSMC הודות לביקוש חזק לשבבי בינה מלאכותית",
-    "title_i18n": {
-     "he": "זינוק במכירות נובמבר של TSMC הודות לביקוש חזק לשבבי בינה מלאכותית",
-     "en": "TSMC November Sales Jump on Strong AI Chip Demand",
-     "ar": "قفزة في مبيعات TSMC لشهر نوفمبر بفضل الطلب القوي على رقائق الذكاء الاصطناعي",
-     "ru": "Продажи TSMC в ноябре выросли на фоне высокого спроса на чипы ИИ"
-    },
-    "change_pct": -0.31,
-    "hit": true,
-    "pnl": -3.1,
-    "bench_pnl": -20.2
-   },
-   {
-    "date": "2026-12-11",
-    "ticker": "NVDA",
-    "dir": "up",
-    "severity": 6,
-    "cat": "commodities",
-    "id": "dca8177a2f92",
-    "title": "זינוק במכירות נובמבר של TSMC הודות לביקוש חזק לשבבי בינה מלאכותית",
-    "title_i18n": {
-     "he": "זינוק במכירות נובמבר של TSMC הודות לביקוש חזק לשבבי בינה מלאכותית",
-     "en": "TSMC November Sales Jump on Strong AI Chip Demand",
-     "ar": "قفزة في مبيعات TSMC لشهر نوفمبر بفضل الطلب القوي على رقائق الذكاء الاصطناعي",
-     "ru": "Продажи TSMC в ноябре выросли на фоне высокого спроса на чипы ИИ"
-    },
-    "change_pct": -2.55,
-    "hit": false,
-    "pnl": -25.5,
-    "bench_pnl": -20.2
-   },
-   {
-    "date": "2026-12-11",
-    "ticker": "KRE",
-    "dir": "down",
-    "severity": 8,
-    "cat": "macro",
-    "id": "9208561603dc",
-    "title": "החלטת הריבית של הפדרל ריזרב",
-    "title_i18n": {
-     "he": "החלטת הריבית של הפדרל ריזרב",
-     "en": "Federal Reserve interest rate decision",
-     "ar": "قرار سعر الفائدة للاحتياطي الفيدرالي",
-     "ru": "Решение ФРС по процентной ставке"
-    },
-    "change_pct": -3.23,
-    "hit": true,
-    "pnl": 32.3,
-    "bench_pnl": -20.2
-   },
-   {
-    "date": "2026-12-10",
-    "ticker": "XLK",
-    "dir": "up",
-    "severity": 6,
-    "cat": "contracts",
-    "id": "54e5c1fd5299",
-    "title": "סמסונג רוכשת חברה מראסין ב-14 מיליארד דולר",
-    "title_i18n": {
-     "he": "סמסונג רוכשת חברה מראסין ב-14 מיליארד דולר",
-     "en": "Samsung acquires Racine company for over $14 billion",
-     "ar": "سامسونج تستحوذ على شركة في راسين بأكثر من 14 مليار دولار",
-     "ru": "Samsung приобретает компанию в Расине за более чем 14 миллиардов долларов"
-    },
-    "change_pct": -2.61,
-    "hit": false,
-    "pnl": -26.1,
-    "bench_pnl": -26.0
-   },
-   {
-    "date": "2026-12-10",
-    "ticker": "XLE",
-    "dir": "up",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "ed264f041650",
-    "title": "מתקפת טילים של החות'ים על מגדל בערב הסעודית",
-    "title_i18n": {
-     "he": "מתקפת טילים של החות'ים על מגדל בערב הסעודית",
-     "en": "Houthi missile attack hits Riyadh's Kingdom Tower",
-     "ar": "هجوم صاروخي حوثي يصيب برج المملكة في الرياض",
-     "ru": "Ракетный удар хуситов по башне Kingdom Tower в Эр-Рияде"
-    },
-    "change_pct": -1.17,
-    "hit": true,
-    "pnl": -11.7,
-    "bench_pnl": -26.0
-   },
-   {
-    "date": "2026-12-10",
-    "ticker": "USO",
-    "dir": "up",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "ed264f041650",
-    "title": "מתקפת טילים של החות'ים על מגדל בערב הסעודית",
-    "title_i18n": {
-     "he": "מתקפת טילים של החות'ים על מגדל בערב הסעודית",
-     "en": "Houthi missile attack hits Riyadh's Kingdom Tower",
-     "ar": "هجوم صاروخي حوثي يصيب برج المملكة في الرياض",
-     "ru": "Ракетный удар хуситов по башне Kingdom Tower в Эр-Рияде"
-    },
-    "change_pct": -1.14,
-    "hit": true,
-    "pnl": -11.4,
-    "bench_pnl": -26.0
-   },
-   {
-    "date": "2026-12-10",
-    "ticker": "TLT",
-    "dir": "down",
-    "severity": 8,
-    "cat": "macro",
-    "id": "9208561603dc",
-    "title": "החלטת הריבית של הפדרל ריזרב",
-    "title_i18n": {
-     "he": "החלטת הריבית של הפדרל ריזרב",
-     "en": "Federal Reserve interest rate decision",
-     "ar": "قرار سعر الفائدة للاحتياطي الفيدرالي",
-     "ru": "Решение ФРС по процентной ставке"
-    },
-    "change_pct": 0.82,
-    "hit": false,
-    "pnl": -8.2,
-    "bench_pnl": -26.0
-   },
-   {
-    "date": "2026-12-10",
-    "ticker": "SPY",
-    "dir": "down",
-    "severity": 8,
-    "cat": "macro",
-    "id": "9208561603dc",
-    "title": "החלטת הריבית של הפדרל ריזרב",
-    "title_i18n": {
-     "he": "החלטת הריבית של הפדרל ריזרב",
-     "en": "Federal Reserve interest rate decision",
-     "ar": "قرار سعر الفائدة للاحتياطي الفيدرالي",
-     "ru": "Решение ФРС по процентной ставке"
-    },
-    "change_pct": -2.6,
-    "hit": true,
-    "pnl": 26.0,
-    "bench_pnl": -26.0
-   },
-   {
-    "date": "2026-12-10",
-    "ticker": "SMH",
-    "dir": "up",
-    "severity": 6,
-    "cat": "contracts",
-    "id": "54e5c1fd5299",
-    "title": "סמסונג רוכשת חברה מראסין ב-14 מיליארד דולר",
-    "title_i18n": {
-     "he": "סמסונג רוכשת חברה מראסין ב-14 מיליארד דולר",
-     "en": "Samsung acquires Racine company for over $14 billion",
-     "ar": "سامسونج تستحوذ على شركة في راسين بأكثر من 14 مليار دولار",
-     "ru": "Samsung приобретает компанию в Расине за более чем 14 миллиардов долларов"
-    },
-    "change_pct": -4.13,
-    "hit": false,
-    "pnl": -41.3,
-    "bench_pnl": -28.8
    }
   ]
  },
  "all": {
-  "trades": 1607,
-  "wins": 804,
-  "hits": 805,
-  "pnl": 1469.2,
-  "bench_pnl": -7024.2,
+  "trades": 1627,
+  "wins": 817,
+  "hits": 814,
+  "pnl": 1768.2,
+  "bench_pnl": -6415.8,
   "invested_per_trade": 1000,
   "best": {
    "date": "2026-11-05",
@@ -976,9 +981,394 @@
     "date": "2026-12-17",
     "equity": 1469.2,
     "bench": -7024.2
+   },
+   {
+    "date": "2026-12-18",
+    "equity": 1768.2,
+    "bench": -6415.8
    }
   ],
   "recent": [
+   {
+    "date": "2026-12-18",
+    "ticker": "XLE",
+    "dir": "down",
+    "severity": 5,
+    "cat": "commodities",
+    "id": "8d76bb248f64",
+    "title": "אופ\"ק מורידה את תחזית הביקוש לנפט לשנת 2026",
+    "title_i18n": {
+     "he": "אופ\"ק מורידה את תחזית הביקוש לנפט לשנת 2026",
+     "en": "OPEC lowers oil demand growth forecast for 2026",
+     "ar": "أوبك تخفض توقعات نمو الطلب على النفط لعام 2026",
+     "ru": "ОПЕК снизила прогноз роста спроса на нефть на 2026 год"
+    },
+    "change_pct": 3.73,
+    "hit": false,
+    "pnl": -37.3,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "XLE",
+    "dir": "up",
+    "severity": 5,
+    "cat": "contracts",
+    "id": "88186bc31bec",
+    "title": "בייקר יוז תמכור את חטיבת הציוד התת-ימי לאקספרו ב-3.5 מיליארד דולר",
+    "title_i18n": {
+     "he": "בייקר יוז תמכור את חטיבת הציוד התת-ימי לאקספרו ב-3.5 מיליארד דולר",
+     "en": "Baker Hughes to Sell Subsea and Flexibles Business to Expro in $3.5 Billion Deal",
+     "ar": "بيكر هيوز تبيع أعمال المياه العميقة والمرنة لإكسبرو بصفقة 3.5 مليار دولار",
+     "ru": "Baker Hughes продает подводный бизнес компании Expro за 3,5 млрд долларов"
+    },
+    "change_pct": 3.73,
+    "hit": true,
+    "pnl": 37.3,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "VGK",
+    "dir": "down",
+    "severity": 6,
+    "cat": "macro",
+    "id": "b0a02a3c84dd",
+    "title": "העלאת ריבית ב-ECB ודנמרק",
+    "title_i18n": {
+     "he": "העלאת ריבית ב-ECB ודנמרק",
+     "en": "ECB and Denmark raise interest rates",
+     "ar": "البنك المركزي الأوروبي والدنمارك يرفعان أسعار الفائدة",
+     "ru": "ЕЦБ и Дания повышают процентные ставки"
+    },
+    "change_pct": -0.42,
+    "hit": true,
+    "pnl": 4.2,
+    "bench_pnl": 18.0
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "VGK",
+    "dir": "up",
+    "severity": 6,
+    "cat": "trade",
+    "id": "a786d287554c",
+    "title": "הסכם סחר חדש בין ארה\"ב להודו",
+    "title_i18n": {
+     "he": "הסכם סחר חדש בין ארה\"ב להודו",
+     "en": "New US-India Trade Deal",
+     "ar": "اتفاقية تجارية جديدة بين الولايات المتحدة والهند",
+     "ru": "Новое торговое соглашение между США и Индией"
+    },
+    "change_pct": 0.2,
+    "hit": false,
+    "pnl": 2.0,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "USO",
+    "dir": "down",
+    "severity": 5,
+    "cat": "commodities",
+    "id": "8d76bb248f64",
+    "title": "אופ\"ק מורידה את תחזית הביקוש לנפט לשנת 2026",
+    "title_i18n": {
+     "he": "אופ\"ק מורידה את תחזית הביקוש לנפט לשנת 2026",
+     "en": "OPEC lowers oil demand growth forecast for 2026",
+     "ar": "أوبك تخفض توقعات نمو الطلب على النفط لعام 2026",
+     "ru": "ОПЕК снизила прогноз роста спроса на нефть на 2026 год"
+    },
+    "change_pct": 0.57,
+    "hit": true,
+    "pnl": -5.7,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "UNG",
+    "dir": "up",
+    "severity": 4,
+    "cat": "commodities",
+    "id": "bd59612d0ec4",
+    "title": "אקווינור דוחה את הפעלת מתקן ויסונד לינואר 2027 ומהדקת את היצע הגז",
+    "title_i18n": {
+     "he": "אקווינור דוחה את הפעלת מתקן ויסונד לינואר 2027 ומהדקת את היצע הגז",
+     "en": "Equinor Delays Visund Restart to January 2027",
+     "ar": "إكوينور تؤجل إعادة تشغيل فيسوند إلى يناير 2027",
+     "ru": "Equinor откладывает запуск Висунда на январь 2027 года"
+    },
+    "change_pct": -1.45,
+    "hit": false,
+    "pnl": -14.5,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "SPY",
+    "dir": "down",
+    "severity": 5,
+    "cat": "policy",
+    "id": "e30171687ef7",
+    "title": "טראמפ הטיל וטו על הצעת חוק לחשיפת מסמכי אפשטיין",
+    "title_i18n": {
+     "he": "טראמפ הטיל וטו על הצעת חוק לחשיפת מסמכי אפשטיין",
+     "en": "Trump vetoes bill to release Epstein files",
+     "ar": "ترامب يستخدم حق النقض ضد مشروع قانون للكشف عن ملفات إبستين",
+     "ru": "Трамп наложил вето на законопроект о раскрытии файлов Эпштейна"
+    },
+    "change_pct": 3.18,
+    "hit": false,
+    "pnl": -31.8,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "SMH",
+    "dir": "up",
+    "severity": 6,
+    "cat": "contracts",
+    "id": "6b09e65ac26f",
+    "title": "אפל ומיקרון חותמות על עסקת ענק בשווי 8.5 מיליארד דולר",
+    "title_i18n": {
+     "he": "אפל ומיקרון חותמות על עסקת ענק בשווי 8.5 מיליארד דולר",
+     "en": "Apple and Micron Sign $8.5 Billion Deal for US-Made Chips",
+     "ar": "أبل وميكرون توقعان صفقة بقيمة 8.5 مليار دولار رقاقات",
+     "ru": "Apple и Micron заключили сделку на 8,5 миллиарда долларов"
+    },
+    "change_pct": 4.99,
+    "hit": true,
+    "pnl": 49.9,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "QQQ",
+    "dir": "up",
+    "severity": 6,
+    "cat": "trade",
+    "id": "e5f288a6cc98",
+    "title": "סין מאשרת הארכת הפסקת האש במלחמת הסחר עם ארה\"ב",
+    "title_i18n": {
+     "he": "סין מאשרת הארכת הפסקת האש במלחמת הסחר עם ארה\"ב",
+     "en": "China confirms extension of trade truce with the US",
+     "ar": "الصين تؤكد تمديد هدنة التجارة مع الولايات المتحدة",
+     "ru": "Китай подтвердил продление торгового перемирия с США"
+    },
+    "change_pct": 4.16,
+    "hit": true,
+    "pnl": 41.6,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "MU",
+    "dir": "up",
+    "severity": 6,
+    "cat": "contracts",
+    "id": "6b09e65ac26f",
+    "title": "אפל ומיקרון חותמות על עסקת ענק בשווי 8.5 מיליארד דולר",
+    "title_i18n": {
+     "he": "אפל ומיקרון חותמות על עסקת ענק בשווי 8.5 מיליארד דולר",
+     "en": "Apple and Micron Sign $8.5 Billion Deal for US-Made Chips",
+     "ar": "أبل وميكرون توقعان صفقة بقيمة 8.5 مليار دولار رقاقات",
+     "ru": "Apple и Micron заключили сделку на 8,5 миллиарда долларов"
+    },
+    "change_pct": -1.2,
+    "hit": false,
+    "pnl": -12.0,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "KTOS",
+    "dir": "up",
+    "severity": 6,
+    "cat": "contracts",
+    "id": "f2794e37027a",
+    "title": "הפנטגון הזמין 60,000 רחפנים מתוקפים מיצרנים אמריקאים",
+    "title_i18n": {
+     "he": "הפנטגון הזמין 60,000 רחפנים מתוקפים מיצרנים אמריקאים",
+     "en": "Pentagon orders 60,000 one-way attack drones from US manufacturers",
+     "ar": "البنتاغون يطلب 60 ألف طائرة مسيرة هجومية من مصنعين أمريكيين",
+     "ru": "Пентагон заказал 60 000 ударных дронов у американских производителей"
+    },
+    "change_pct": 5.41,
+    "hit": true,
+    "pnl": 54.1,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "ITA",
+    "dir": "up",
+    "severity": 7,
+    "cat": "contracts",
+    "id": "f90ceeb30629",
+    "title": "גרמניה אישרה מימון של 7.5 מיליארד דולר לרכש טילים מאלביט",
+    "title_i18n": {
+     "he": "גרמניה אישרה מימון של 7.5 מיליארד דולר לרכש טילים מאלביט",
+     "en": "Germany approves $7.5 billion funding for Elbit missile procurement",
+     "ar": "ألمانيا توافق على تمويل بقيمة 7.5 مليار دولار لشراء صواريخ من إلبيت",
+     "ru": "Германия одобрила финансирование закупки ракет у Elbit на сумму 7,5 млрд долларов"
+    },
+    "change_pct": 4.07,
+    "hit": true,
+    "pnl": 40.7,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "GLD",
+    "dir": "up",
+    "severity": 5,
+    "cat": "geopolitics",
+    "id": "08f8b6cec774",
+    "title": "איראן עוקפת סנקציות באמצעות זהב",
+    "title_i18n": {
+     "he": "איראן עוקפת סנקציות באמצעות זהב",
+     "en": "Iran evades sanctions using gold",
+     "ar": "إيران تتهرب من العقوبات باستخدام الذهب",
+     "ru": "Иран обходит санкции с помощью золота"
+    },
+    "change_pct": -0.75,
+    "hit": false,
+    "pnl": -7.5,
+    "bench_pnl": 18.0
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "FXI",
+    "dir": "up",
+    "severity": 6,
+    "cat": "trade",
+    "id": "e5f288a6cc98",
+    "title": "סין מאשרת הארכת הפסקת האש במלחמת הסחר עם ארה\"ב",
+    "title_i18n": {
+     "he": "סין מאשרת הארכת הפסקת האש במלחמת הסחר עם ארה\"ב",
+     "en": "China confirms extension of trade truce with the US",
+     "ar": "الصين تؤكد تمديد هدنة التجارة مع الولايات المتحدة",
+     "ru": "Китай подтвердил продление торгового перемирия с США"
+    },
+    "change_pct": 0.53,
+    "hit": false,
+    "pnl": 5.3,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "FXE",
+    "dir": "up",
+    "severity": 4,
+    "cat": "macro",
+    "id": "cad4f881f622",
+    "title": "פאבל הרננדס דה קוס אושר כנשיא הבנק המרכזי האירופי הבא",
+    "title_i18n": {
+     "he": "פאבל הרננדס דה קוס אושר כנשיא הבנק המרכזי האירופי הבא",
+     "en": "Pablo Hernández de Cos Approved as ECB President",
+     "ar": "الموافقة على بابلو هرنانديز دي كوس رئيساً للبنك المركزي الأوروبي",
+     "ru": "Пабло Эрнандес де Кос утвержден главой ЕЦБ"
+    },
+    "change_pct": -0.27,
+    "hit": false,
+    "pnl": -2.7,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "FCX",
+    "dir": "up",
+    "severity": 4,
+    "cat": "commodities",
+    "id": "bd7c2fb71f39",
+    "title": "ריו טינטו מרחיבה את השקעות הנחושת בארגנטינה ובאוסטרליה",
+    "title_i18n": {
+     "he": "ריו טינטו מרחיבה את השקעות הנחושת בארגנטינה ובאוסטרליה",
+     "en": "Rio Tinto Maps Out Copper and Expansion Plans",
+     "ar": "ريو تينتو ترسم خطط توسيع النحاس",
+     "ru": "Rio Tinto планирует расширение добычи меди"
+    },
+    "change_pct": 1.25,
+    "hit": false,
+    "pnl": 12.5,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "ESLT",
+    "dir": "up",
+    "severity": 7,
+    "cat": "contracts",
+    "id": "f90ceeb30629",
+    "title": "גרמניה אישרה מימון של 7.5 מיליארד דולר לרכש טילים מאלביט",
+    "title_i18n": {
+     "he": "גרמניה אישרה מימון של 7.5 מיליארד דולר לרכש טילים מאלביט",
+     "en": "Germany approves $7.5 billion funding for Elbit missile procurement",
+     "ar": "ألمانيا توافق على تمويل بقيمة 7.5 مليار دولار لشراء صواريخ من إلبيت",
+     "ru": "Германия одобрила финансирование закупки ракет у Elbit на сумму 7,5 млрд долларов"
+    },
+    "change_pct": 1.57,
+    "hit": false,
+    "pnl": 15.7,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "CPER",
+    "dir": "up",
+    "severity": 4,
+    "cat": "commodities",
+    "id": "bd7c2fb71f39",
+    "title": "ריו טינטו מרחיבה את השקעות הנחושת בארגנטינה ובאוסטרליה",
+    "title_i18n": {
+     "he": "ריו טינטו מרחיבה את השקעות הנחושת בארגנטינה ובאוסטרליה",
+     "en": "Rio Tinto Maps Out Copper and Expansion Plans",
+     "ar": "ريو تينتو ترسم خطط توسيع النحاس",
+     "ru": "Rio Tinto планирует расширение добычи меди"
+    },
+    "change_pct": 0.59,
+    "hit": false,
+    "pnl": 5.9,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "AVAV",
+    "dir": "up",
+    "severity": 6,
+    "cat": "contracts",
+    "id": "f2794e37027a",
+    "title": "הפנטגון הזמין 60,000 רחפנים מתוקפים מיצרנים אמריקאים",
+    "title_i18n": {
+     "he": "הפנטגון הזמין 60,000 רחפנים מתוקפים מיצרנים אמריקאים",
+     "en": "Pentagon orders 60,000 one-way attack drones from US manufacturers",
+     "ar": "البنتاغون يطلب 60 ألف طائرة مسيرة هجومية من مصنعين أمريكيين",
+     "ru": "Пентагон заказал 60 000 ударных дронов у американских производителей"
+    },
+    "change_pct": 10.46,
+    "hit": true,
+    "pnl": 104.6,
+    "bench_pnl": 31.8
+   },
+   {
+    "date": "2026-12-18",
+    "ticker": "AAPL",
+    "dir": "up",
+    "severity": 6,
+    "cat": "contracts",
+    "id": "6b09e65ac26f",
+    "title": "אפל ומיקרון חותמות על עסקת ענק בשווי 8.5 מיליארד דולר",
+    "title_i18n": {
+     "he": "אפל ומיקרון חותמות על עסקת ענק בשווי 8.5 מיליארד דולר",
+     "en": "Apple and Micron Sign $8.5 Billion Deal for US-Made Chips",
+     "ar": "أبل وميكرون توقعان صفقة بقيمة 8.5 مليار دولار رقاقات",
+     "ru": "Apple и Micron заключили сделку на 8,5 миллиарда долларов"
+    },
+    "change_pct": 3.67,
+    "hit": true,
+    "pnl": 36.7,
+    "bench_pnl": 31.8
+   },
    {
     "date": "2026-12-17",
     "ticker": "XOM",
@@ -1168,386 +1558,6 @@
     "hit": false,
     "pnl": 4.9,
     "bench_pnl": 44.1
-   },
-   {
-    "date": "2026-12-17",
-    "ticker": "FXE",
-    "dir": "down",
-    "severity": 4,
-    "cat": "macro",
-    "id": "c77e3bdf2bb1",
-    "title": "התלבטויות בבנק המרכזי האירופי סביב אינפלציה ועזיבת לגארד",
-    "title_i18n": {
-     "he": "התלבטויות בבנק המרכזי האירופי סביב אינפלציה ועזיבת לגארד",
-     "en": "ECB Faces Rate Pressure and Transition Uncertainty",
-     "ar": "البنك المركزي الأوروبي يواجه ضغوط الفائدة وعدم يقين الانتقال",
-     "ru": "ЕЦБ сталкивается с инфляционным давлением и неопределенностью перехода"
-    },
-    "change_pct": 0.17,
-    "hit": true,
-    "pnl": -1.7,
-    "bench_pnl": 39.3
-   },
-   {
-    "date": "2026-12-17",
-    "ticker": "FCX",
-    "dir": "up",
-    "severity": 4,
-    "cat": "commodities",
-    "id": "b8cb19d1d76d",
-    "title": "תנודות במחירי הנחושת על רקע חששות מביקושים ומלאים",
-    "title_i18n": {
-     "he": "תנודות במחירי הנחושת על רקע חששות מביקושים ומלאים",
-     "en": "Copper Prices Volatile Amid Demand Concerns and Inventory Shifts",
-     "ar": "تقلبات أسعار النحاس وسط مخاوف الطلب وتغيرات المخزون",
-     "ru": "Волатильность цен на медь на фоне опасений по поводу спроса и запасов"
-    },
-    "change_pct": 5.88,
-    "hit": true,
-    "pnl": 58.8,
-    "bench_pnl": 39.3
-   },
-   {
-    "date": "2026-12-17",
-    "ticker": "EWU",
-    "dir": "down",
-    "severity": 4,
-    "cat": "macro",
-    "id": "b37c766ee6b4",
-    "title": "האינפלציה בבריטניה מתייצבת על 3.6% לקראת החלטת הבנק המרכזי",
-    "title_i18n": {
-     "he": "האינפלציה בבריטניה מתייצבת על 3.6% לקראת החלטת הבנק המרכזי",
-     "en": "UK Inflation Holds at 3.6% Ahead of Bank of England Decision",
-     "ar": "التضخم في بريطانيا يستقر عند 3.6% قبيل قرار المركزي",
-     "ru": "Инфляция в Великобритании держится на уровне 3.6% в преддверии решения Банка Англии"
-    },
-    "change_pct": 1.54,
-    "hit": true,
-    "pnl": -15.4,
-    "bench_pnl": 44.1
-   },
-   {
-    "date": "2026-12-17",
-    "ticker": "EEM",
-    "dir": "up",
-    "severity": 6,
-    "cat": "trade",
-    "id": "a786d287554c",
-    "title": "הסכם סחר חדש בין ארה\"ב להודו",
-    "title_i18n": {
-     "he": "הסכם סחר חדש בין ארה\"ב להודו",
-     "en": "New US-India Trade Deal",
-     "ar": "اتفاقية تجارية جديدة بين الولايات المتحدة والهند",
-     "ru": "Новое торговое соглашение между США и Индией"
-    },
-    "change_pct": 3.67,
-    "hit": false,
-    "pnl": 36.7,
-    "bench_pnl": 39.3
-   },
-   {
-    "date": "2026-12-17",
-    "ticker": "CVX",
-    "dir": "up",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "8bcdd052744a",
-    "title": "מתיחות במפרץ ובאמצע הים: תקיפת ספינה ואיומי איראן על רקע מצור ימי",
-    "title_i18n": {
-     "he": "מתיחות במפרץ ובאמצע הים: תקיפת ספינה ואיומי איראן על רקע מצור ימי",
-     "en": "Gulf and Sea Tensions: Vessel Attack and Iranian Threats Amid Naval Blockade",
-     "ar": "توترات الخليج والبحار: هجوم على سفينة وتهديدات إيرانية وسط حصار بحري",
-     "ru": "Напряженность в Персидском заливе: нападение на судно и угрозы Ирана на фоне морской блокады"
-    },
-    "change_pct": 2.86,
-    "hit": false,
-    "pnl": 28.6,
-    "bench_pnl": 44.1
-   },
-   {
-    "date": "2026-12-17",
-    "ticker": "CRWD",
-    "dir": "up",
-    "severity": 6,
-    "cat": "cyber",
-    "id": "9b03bd7c9388",
-    "title": "גל מתקפות סייבר גלובליות והתראות אבטחה",
-    "title_i18n": {
-     "he": "גל מתקפות סייבר גלובליות והתראות אבטחה",
-     "en": "Global Wave of Cyberattacks and Security Warnings",
-     "ar": "موجة عالمية من الهجمات السيبرانية وتحذيرات الأمان",
-     "ru": "Мировая волна кибератак и предупреждений безопасности"
-    },
-    "change_pct": 1.77,
-    "hit": false,
-    "pnl": 17.7,
-    "bench_pnl": 39.3
-   },
-   {
-    "date": "2026-12-17",
-    "ticker": "CPER",
-    "dir": "up",
-    "severity": 4,
-    "cat": "commodities",
-    "id": "b8cb19d1d76d",
-    "title": "תנודות במחירי הנחושת על רקע חששות מביקושים ומלאים",
-    "title_i18n": {
-     "he": "תנודות במחירי הנחושת על רקע חששות מביקושים ומלאים",
-     "en": "Copper Prices Volatile Amid Demand Concerns and Inventory Shifts",
-     "ar": "تقلبات أسعار النحاس وسط مخاوف الطلب وتغيرات المخزون",
-     "ru": "Волатильность цен на медь на фоне опасений по поводу спроса и запасов"
-    },
-    "change_pct": 2.84,
-    "hit": false,
-    "pnl": 28.4,
-    "bench_pnl": 39.3
-   },
-   {
-    "date": "2026-12-17",
-    "ticker": "ASHR",
-    "dir": "down",
-    "severity": 3,
-    "cat": "climate",
-    "id": "6e2f31d64264",
-    "title": "רעידת אדמה קטלנית בסין גורמת לעשרות הרוגים",
-    "title_i18n": {
-     "he": "רעידת אדמה קטלנית בסין גורמת לעשרות הרוגים",
-     "en": "Deadly Earthquake Strikes China Resulting in Dozens of Deaths",
-     "ar": "زلزال مميت يضرب الصين مخلفاً عشرات القتلى",
-     "ru": "Смертоносное землетрясение в Китае унесло десятки жизней"
-    },
-    "change_pct": 1.01,
-    "hit": true,
-    "pnl": -10.1,
-    "bench_pnl": 39.3
-   },
-   {
-    "date": "2026-12-17",
-    "ticker": "ALL",
-    "dir": "down",
-    "severity": 6,
-    "cat": "cyber",
-    "id": "9b03bd7c9388",
-    "title": "גל מתקפות סייבר גלובליות והתראות אבטחה",
-    "title_i18n": {
-     "he": "גל מתקפות סייבר גלובליות והתראות אבטחה",
-     "en": "Global Wave of Cyberattacks and Security Warnings",
-     "ar": "موجة عالمية من الهجمات السيبرانية وتحذيرات الأمان",
-     "ru": "Мировая волна кибератак и предупреждений безопасности"
-    },
-    "change_pct": 2.6,
-    "hit": true,
-    "pnl": -26.0,
-    "bench_pnl": 44.1
-   },
-   {
-    "date": "2026-12-16",
-    "ticker": "SPY",
-    "dir": "up",
-    "severity": 5,
-    "cat": "geopolitics",
-    "id": "4110eee15a46",
-    "title": "הפסקת אש לחג המולד באוקראינה",
-    "title_i18n": {
-     "he": "הפסקת אש לחג המולד באוקראינה",
-     "en": "Christmas Ceasefire in Ukraine",
-     "ar": "وقف إطلاق نار بمناسبة عيد الميلاد في أوكرانيا",
-     "ru": "Рождественское перемирие в Украине"
-    },
-    "change_pct": -0.75,
-    "hit": false,
-    "pnl": -7.5,
-    "bench_pnl": -7.5
-   },
-   {
-    "date": "2026-12-16",
-    "ticker": "RTX",
-    "dir": "up",
-    "severity": 5,
-    "cat": "contracts",
-    "id": "6aefc9c8049b",
-    "title": "הזמנת טילי פטריוט בשווי 2.7 מיליארד אירו",
-    "title_i18n": {
-     "he": "הזמנת טילי פטריוט בשווי 2.7 מיליארד אירו",
-     "en": "€2.7 Billion Patriot Missile Order",
-     "ar": "طلب صواريخ باتريوت بقيمة 2.7 مليار يورو",
-     "ru": "Заказ на ракеты Patriot на сумму 2,7 млрд евро"
-    },
-    "change_pct": -4.58,
-    "hit": false,
-    "pnl": -45.8,
-    "bench_pnl": -7.5
-   },
-   {
-    "date": "2026-12-16",
-    "ticker": "ITA",
-    "dir": "up",
-    "severity": 5,
-    "cat": "contracts",
-    "id": "6aefc9c8049b",
-    "title": "הזמנת טילי פטריוט בשווי 2.7 מיליארד אירו",
-    "title_i18n": {
-     "he": "הזמנת טילי פטריוט בשווי 2.7 מיליארד אירו",
-     "en": "€2.7 Billion Patriot Missile Order",
-     "ar": "طلب صواريخ باتريوت بقيمة 2.7 مليار يورو",
-     "ru": "Заказ на ракеты Patriot на сумму 2,7 млрд евро"
-    },
-    "change_pct": -3.73,
-    "hit": false,
-    "pnl": -37.3,
-    "bench_pnl": -7.5
-   },
-   {
-    "date": "2026-12-16",
-    "ticker": "INDA",
-    "dir": "up",
-    "severity": 6,
-    "cat": "trade",
-    "id": "a786d287554c",
-    "title": "הסכם סחר חדש בין ארה\"ב להודו",
-    "title_i18n": {
-     "he": "הסכם סחר חדש בין ארה\"ב להודו",
-     "en": "New US-India Trade Deal",
-     "ar": "اتفاقية تجارية جديدة بين الولايات المتحدة والهند",
-     "ru": "Новое торговое соглашение между США и Индией"
-    },
-    "change_pct": -0.89,
-    "hit": false,
-    "pnl": -8.9,
-    "bench_pnl": -7.5
-   },
-   {
-    "date": "2026-12-16",
-    "ticker": "IBM",
-    "dir": "down",
-    "severity": 4,
-    "cat": "trade",
-    "id": "3eedc888461c",
-    "title": "IBM תחת מגבלות ייצוא קוונטי חדשות",
-    "title_i18n": {
-     "he": "IBM תחת מגבלות ייצוא קוונטי חדשות",
-     "en": "IBM Caught in New Quantum Export Controls",
-     "ar": "IBM تخضع لضوابط تصدير كمية جديدة",
-     "ru": "IBM под новыми экспортными ограничениями на квантовые технологии"
-    },
-    "change_pct": -1.24,
-    "hit": true,
-    "pnl": 12.4,
-    "bench_pnl": -7.5
-   },
-   {
-    "date": "2026-12-16",
-    "ticker": "DBA",
-    "dir": "up",
-    "severity": 3,
-    "cat": "commodities",
-    "id": "c57c7bd1151d",
-    "title": "פיצוץ במכרה פחם בהודו",
-    "title_i18n": {
-     "he": "פיצוץ במכרה פחם בהודו",
-     "en": "Coal Mine Blast in India",
-     "ar": "انفجار في منجم فحم في الهند",
-     "ru": "Взрыв на угольной шахте в Индии"
-    },
-    "change_pct": -1.0,
-    "hit": false,
-    "pnl": -10.0,
-    "bench_pnl": -7.5
-   },
-   {
-    "date": "2026-12-15",
-    "ticker": "WEAT",
-    "dir": "down",
-    "severity": 6,
-    "cat": "geopolitics",
-    "id": "24f0caa54d6e",
-    "title": "רוסיה ואוקראינה הסכימו להפסקת אש בחגים בתיווך טראמפ",
-    "title_i18n": {
-     "he": "רוסיה ואוקראינה הסכימו להפסקת אש בחגים בתיווך טראמפ",
-     "en": "Russia and Ukraine Agree to Holiday Ceasefire Mediated by Trump",
-     "ar": "روسيا وأوكرانيا توافقان على وقف إطلاق نار في العطلات بوساطة ترامب",
-     "ru": "Россия и Украина согласились на праздничное перемирие при посредничестве Трампа"
-    },
-    "change_pct": -0.25,
-    "hit": false,
-    "pnl": 2.5,
-    "bench_pnl": -26.9
-   },
-   {
-    "date": "2026-12-15",
-    "ticker": "USO",
-    "dir": "down",
-    "severity": 6,
-    "cat": "geopolitics",
-    "id": "24f0caa54d6e",
-    "title": "רוסיה ואוקראינה הסכימו להפסקת אש בחגים בתיווך טראמפ",
-    "title_i18n": {
-     "he": "רוסיה ואוקראינה הסכימו להפסקת אש בחגים בתיווך טראמפ",
-     "en": "Russia and Ukraine Agree to Holiday Ceasefire Mediated by Trump",
-     "ar": "روسيا وأوكرانيا توافقان على وقف إطلاق نار في العطلات بوساطة ترامب",
-     "ru": "Россия и Украина согласились на праздничное перемирие при посредничестве Трампа"
-    },
-    "change_pct": -2.03,
-    "hit": false,
-    "pnl": 20.3,
-    "bench_pnl": -26.9
-   },
-   {
-    "date": "2026-12-15",
-    "ticker": "SPY",
-    "dir": "up",
-    "severity": 4,
-    "cat": "policy",
-    "id": "80537e828178",
-    "title": "הסנאט אישר את הצעת החוק למניעת השבתת הממשל בארה\"ב",
-    "title_i18n": {
-     "he": "הסנאט אישר את הצעת החוק למניעת השבתת הממשל בארה\"ב",
-     "en": "Senate Passes Funding Bill to Avert US Government Shutdown",
-     "ar": "الشيوخ يقر مشروع قانون التمويل لتجنب إغلاق الحكومة الأمريكية",
-     "ru": "Сенат принял законопроект о финансировании во избежание шатдауна правительства США"
-    },
-    "change_pct": -2.69,
-    "hit": false,
-    "pnl": -26.9,
-    "bench_pnl": -26.9
-   },
-   {
-    "date": "2026-12-15",
-    "ticker": "OSK",
-    "dir": "up",
-    "severity": 3,
-    "cat": "contracts",
-    "id": "14ef7950af3c",
-    "title": "אושקוש דיפנס זכתה בחוזה של 152 מיליון דולר",
-    "title_i18n": {
-     "he": "אושקוש דיפנס זכתה בחוזה של 152 מיליון דולר",
-     "en": "Oshkosh Defense wins $152M contract",
-     "ar": "أوشكوش ديفنس تفوز بعقد بقيمة 152 مليون دولار",
-     "ru": "Oshkosh Defense получила контракт на 152 млн долларов"
-    },
-    "change_pct": -4.43,
-    "hit": false,
-    "pnl": -44.3,
-    "bench_pnl": -26.9
-   },
-   {
-    "date": "2026-12-15",
-    "ticker": "NFLX",
-    "dir": "up",
-    "severity": 4,
-    "cat": "contracts",
-    "id": "122be7b64740",
-    "title": "נטפליקס זכתה בזכויות השידור של מונדיאל 2024 בעסקה של 3.5 מיליארד דולר",
-    "title_i18n": {
-     "he": "נטפליקס זכתה בזכויות השידור של מונדיאל 2024 בעסקה של 3.5 מיליארד דולר",
-     "en": "Netflix Wins US Broadcast Rights for Men's FIFA World Cup in $3.5B Deal",
-     "ar": "نتفليكس تفوز بحقوق البث الأمريكية لكأس العالم لكرة القدم في صفقة بـ 3.5 مليار دولار",
-     "ru": "Netflix получила права на трансляцию мужского чемпионата мира по футболу в США на сумму $3,5 млрд"
-    },
-    "change_pct": -5.9,
-    "hit": false,
-    "pnl": -59.0,
-    "bench_pnl": -26.9
    }
   ]
  }
