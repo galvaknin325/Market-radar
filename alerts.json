@@ -7350,12 +7350,28 @@
    }
   },
   "category": "contracts",
-  "severity": 4,
+  "severity": 6,
   "confidence": "medium",
   "sources": [
    {
     "name": "Google News: defense contracts",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNFJwQUhRT3Joamg4NVFGTzhmakluOTlCcDR5eDVPcVhiRHNhQm0yOHRuNE50Z2tUNnlWM0FZZnI0LWxkN1BDMHF5R25UTG5sUzc2T2dIRHdOSGhLZUpSU0I2YWV6V1d4QnNkWVVyRmJ1d194SGJ3Ui05cWxobFlDUDJJX1lHRzZja284S1hDQjg3My1Zalpwa1hRWnZ1M0RUMl9B?oc=5"
+   },
+   {
+    "name": "Google News: defense contracts",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQlJZWWwxSGZnNmNEWHBNRm5NMVlEd0lMMU5FcW5nYlp6Y0VFRW1IUTdCa1d5WGdzcGstYzhXTVNSVFIycFRfdFBnbmJzU0cyMTNaazUxa2NxTk85YThzWXk4Vzdqc2hkRkptbUVtSnEyZFh4VnRNazlNOHRMZEl5TUttQ1lPRHdvaXc?oc=5"
+   },
+   {
+    "name": "Google News: defense contracts",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd1ZHaTM2M0NEbnE4WVFRY1dHSDdyZjgwaVQ2UHljRWNlOS1EUjVkU3JCSmZXT3NlRXg0NzRmYTZpRkk0Z1k5NkxrX3hNdVZIQ1BnYUFGbGFIeWJnRFNZYmNFZ2tJcEpoRHdUZTctektMV3gybG85al9tWWI0eHhNejdvUXJoeHlYZUltRkpXNkhDYTh5VFNrem9SbGpjNDVuemNJQ1Y0M0c4ZnpaR2xWMjUxZlJWM05DNHpiZ0o0VQ?oc=5"
+   },
+   {
+    "name": "Google News: defense contracts",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZjBQdVBaYkptVUtMaVcxa1EtTUlFcmxvUXFhcHFfTFEwQ01faEx3VnRJWGVMVk1qNjFQbmUwVVZhNi1YX1N3dDdTN3JwVVh2YXNPdXdiMW1RM19OVkJGOTFGWUhqcmY3SV80cWNDNW1DY1l1N1ZQNy0yXy00bUtjMmQ2Zm53WEJXRkVkV0tPcVBjaUVGa0JfYXlDNVRjeUwydDdoQl93bU1zdkJ5QThqd1BuU1JKVF9hZWlTclYxZVA0Z2hNVWw3cXptcHhsNjFM?oc=5"
+   },
+   {
+    "name": "Google News: defense contracts",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9paFZRbHBQMWlQb0dFcmpOaDloV0dEekQ0NWtyU0dKSktZeW5Ea25HOUphOVBIMG5WNTh0aGI1QXBRQkR6cnNsOENHQm9LNURvQ0hESVR3LTc2QkE3a0JMTlJaNlZWRVdnMm8yQ2RuZWZ5d1htaXfSAXZBVV95cUxPaWhWUWxwUDFpUG9HRXJqTmg5aFdHRHpENDVrclNHSkpLWXluRGtuRzlKYTlQSDBuVjU4dGhiNUFwUUJEenJzbDhDR0JvSzVEb0NIRElUdy03NkJBN2tCTE5SWjZWVkVXZzJvMkNkbmVmeXdYbWl3?oc=5"
    }
   ],
   "impacts": [
@@ -7377,9 +7393,62 @@
      "ru": "ITA — биржевой фонд аэрокосмической и оборонной промышленности США"
     },
     "price_at_alert": 73.25
+   },
+   {
+    "ticker": "LMT",
+    "direction": "up",
+    "t0": 1797695264,
+    "reason": "עסקת ענק צבאית תומכת בהזמנות עתידיות לחברה",
+    "reason_i18n": {
+     "he": "עסקת ענק צבאית תומכת בהזמנות עתידיות לחברה",
+     "en": "Major military contract supports future orders for the company",
+     "ar": "عقد عسكري ضخم يدعم الطلبات المستقبلية للشركة",
+     "ru": "Крупный военный контракт поддерживает будущие заказы компании"
+    },
+    "name_i18n": {
+     "he": "לוקהיד מרטין - יצרנית ביטחונית מובילה",
+     "en": "Lockheed Martin – Defense Manufacturer",
+     "ar": "لوكيد مارتن - شركة تصنيع دفاعي",
+     "ru": "Lockheed Martin — оборонный подрядчик"
+    },
+    "price_at_alert": 601.16
+   },
+   {
+    "ticker": "RTX",
+    "direction": "up",
+    "t0": 1797695264,
+    "reason": "החברה צפויה להשתתף באספקת מערכות ונשק במסגרת העסקה",
+    "reason_i18n": {
+     "he": "החברה צפויה להשתתף באספקת מערכות ונשק במסגרת העסקה",
+     "en": "The company is expected to supply systems and weapons under the deal",
+     "ar": "من المتوقع أن تقوم الشركة بتوريد أنظمة وأسلحة في إطار الصفقة",
+     "ru": "Ожидается, что компания поставит системы и оружие в рамках сделки"
+    },
+    "name_i18n": {
+     "he": "ריית'און - קבלנית ביטחונית אמריקאית",
+     "en": "RTX – US Defense Contractor",
+     "ar": "RTX - مقاول دفاعي أمريكي",
+     "ru": "RTX — американский оборонный подрядчик"
+    },
+    "price_at_alert": 201.7
    }
   ],
-  "id": "c685e52e3281"
+  "id": "c685e52e3281",
+  "updates": [
+   {
+    "ts": 1797695264,
+    "time": "2026-12-19T15:47Z",
+    "severity": 6,
+    "summary": "ממשל טראמפ אישר עסקת נשק בסך 6 מיליארד דולר לישראל, הכוללת תחמושת כבדה, תוך עקיפת הקונגרס ולמרות התנגדות הדמוקרטים.",
+    "i18n": {
+     "he": "ממשל טראמפ אישר עסקת נשק בסך 6 מיליארד דולר לישראל, הכוללת תחמושת כבדה, תוך עקיפת הקונגרס ולמרות התנגדות הדמוקרטים.",
+     "en": "Trump officials have approved a $6 billion arms sale to Israel, bypassing Congress and drawing strong objections from Democrats.",
+     "ar": "وافق مسؤولي ترامب على صفقة أسلحة بقيمة 6 مليارات دولار لإسرائيل، متجاوزين الكونغرس ورغم اعتراضات الديمقراطيين.",
+     "ru": "Чиновники администрации Трампа одобрили продажу оружия Израилю на 6 миллиардов долларов в обход Конгресса и несмотря на возражения демократов."
+    }
+   }
+  ],
+  "last_update": 1797695264
  },
  {
   "ts": 1797677879,
@@ -7573,5 +7642,537 @@
    }
   ],
   "id": "250799a06ab7"
+ },
+ {
+  "ts": 1797695264,
+  "time": "2026-12-19T15:47Z",
+  "title": "איראן משביתה את השיט במצר הורמוז עקב מזג אוויר סוער ותקיפות",
+  "summary": "תנועת הספינות במצר הורמוז הושבתה זמנית בעקבות אזהרות סערה חמורות ותקיפות רחפנים וטילים באזור.",
+  "kid": "מעבר הספינות החשוב במצר הורמוז נעצר בגלל סערה ותקיפות. זה עלול לעכב את הובלת הנפט והסחורות בעולם ולהקפיץ את מחירי האנרגיה.",
+  "i18n": {
+   "title": {
+    "he": "איראן משביתה את השיט במצר הורמוז עקב מזג אוויר סוער ותקיפות",
+    "en": "Iran halts Strait of Hormuz shipping over storm warnings and attacks",
+    "ar": "إيران توقف الشحن في مضيق هرمز بسبب تحذيرات العواصف والهجمات",
+    "ru": "Иран приостанавливает судоходство в Ормузском проливе из-за шторма и атак"
+   },
+   "summary": {
+    "he": "תנועת הספינות במצר הורמוז הושבתה זמנית בעקבות אזהרות סערה חמורות ותקיפות רחפנים וטילים באזור.",
+    "en": "Shipping in the Strait of Hormuz was temporarily halted due to severe storm warnings and recent drone and missile attacks on vessels.",
+    "ar": "تم توقف حركة الشحن في مضيق هرمز مؤقتاً بسبب تحذيرات العواصف الشديدة والهجمات بالطائرات بدون طيار والصواريخ.",
+    "ru": "Судоходство в Ормузском проливе было временно приостановлено из-за штормовых предупреждений и атак беспилотников и ракет на суда."
+   },
+   "kid": {
+    "he": "מעבר הספינות החשוב במצר הורמוז נעצר בגלל סערה ותקיפות. זה עלול לעכב את הובלת הנפט והסחורות בעולם ולהקפיץ את מחירי האנרגיה.",
+    "en": "An important shipping route for oil, the Strait of Hormuz, has stopped moving ships due to a storm and attacks. This could delay global shipments and push energy prices up.",
+    "ar": "توقف مرور السفن المهم في مضيق هرمز بسبب العاصفة والهجمات. قد يؤدي هذا إلى تأخير شحنات النفط والسلع العالمية ورفع أسعار الطاقة.",
+    "ru": "Важный судоходный маршрут для нефти, Ормузский пролив, приостановил движение судов из-за шторма и атак. Это может задержать мировые поставки и поднять цены на энергоносители."
+   }
+  },
+  "category": "commodities",
+  "severity": 6,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSXR5TjZfRVdQX0VPS1hFRkxTa1l6RTNyZ3JoYlI2bHJfb3IzSnRFbERQaHJGZmxTUF9mSUNoTEM1R2w4VHBVMVNtQ0tRcV95djdGY2R0dU9qaktJSXkxR29KUW42TER6ams3RUtKWEZ2d1BVZl8zQWhxWkJ0TEF6aENBWXVtSkVDbkZlWlZnWEJ2TXBPUUk3amlwUlpyc3RyUUxUNlFYdFpVcUJXQmVTdWdNUlN1bTUxek9qTDB3dlJYTm9Dc1FwaTdEMWVJazRBdnh1SnhqaF9EUzM4TmRLTnRn?oc=5"
+   },
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWGJjcWRqbGFxVkl1OVdZN29FWWRjZHNLM19SVUNhbUpnc3FvMXZDdE0zMjhfWV8tcW5OVzVLalBQYnJxNTY0SklFMGF6WTVSNWMwV2VWelpXZUVQSGtMMWZ2dzZUY2hJOVI4dXZzMXJfVnZGQ1U5eDFiV29ORDJubHFQLU15RGJKQVF3N1NCamx6SW13R1E4RQ?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "USO",
+    "direction": "up",
+    "t0": 1797695264,
+    "reason": "חסימת מצר הורמוז מאטה את הובלת הנפט העולמית ומקפיצה מחירים",
+    "reason_i18n": {
+     "he": "חסימת מצר הורמוז מאטה את הובלת הנפט העולמית ומקפיצה מחירים",
+     "en": "Blocking the Strait of Hormuz slows global oil transport and spikes prices",
+     "ar": "إغلاق مضيق هرمز يبطئ نقل النفط العالمي ويرفع الأسعار",
+     "ru": "Блокировка Ормузского пролива замедляет мировые перевозки нефти и поднимает цены"
+    },
+    "name_i18n": {
+     "he": "USO - קרן סל על מחירי הנפט",
+     "en": "USO – Oil Fund",
+     "ar": "USO - صندوق النفط",
+     "ru": "USO — нефтяной фонд"
+    },
+    "price_at_alert": 136.62
+   },
+   {
+    "ticker": "ZIM",
+    "direction": "up",
+    "t0": 1797695264,
+    "reason": "שיבושי שיט מאלצים לעקוף נתיבים ומעלים את תעריפי ההובלה",
+    "reason_i18n": {
+     "he": "שיבושי שיט מאלצים לעקוף נתיבים ומעלים את תעריפי ההובלה",
+     "en": "Shipping disruptions force detours and increase freight rates",
+     "ar": "اضطرابات الشحن تجبر على تغيير المسارات وترفع أسعار الشحن",
+     "ru": "Сбои в судоходстве заставляют менять маршруты и повышают ставки фрахта"
+    },
+    "name_i18n": {
+     "he": "צים - חברת ספנות בינלאומית",
+     "en": "ZIM – International Shipping Line",
+     "ar": "צים - خط شحن دولي",
+     "ru": "ZIM — международная судоходная компания"
+    },
+    "price_at_alert": 32.84
+   }
+  ],
+  "id": "d14982b59d4b"
+ },
+ {
+  "ts": 1797695264,
+  "time": "2026-12-19T15:47Z",
+  "title": "טראמפ רומז על רצונו לפטר את מושלת הפדרל רציו",
+  "summary": "הנשיא הנבחר טראמפ הביע רצון לפטר את מושלת הבנק הפדרלי ליסה קוק, מה שעשוי לעורר חששות סביב עצמאות הבנק המרכזי.",
+  "kid": "דונלד טראמפ אמר שהוא רוצה להדיח בכירה בבנק המרכזי של ארה\"ב. משקיעים לא אוהבים התערבות פוליטית בבנק, ולכן חדשות כאלה עלולות לגרום לתנודות בשוק המניות.",
+  "i18n": {
+   "title": {
+    "he": "טראמפ רומז על רצונו לפטר את מושלת הפדרל רציו",
+    "en": "Trump says he would like to fire Federal Reserve governor Lisa Cook",
+    "ar": "ترامب يقول إنه يرغب في إقالة عضوة مجلس محافظي الاحتياطي الفيدرالي ليزا كوك",
+    "ru": "Трамп заявляет, что хотел бы уволить члена Совета управляющих ФРС Лизу Кук"
+   },
+   "summary": {
+    "he": "הנשיא הנבחר טראמפ הביע רצון לפטר את מושלת הבנק הפדרלי ליסה קוק, מה שעשוי לעורר חששות סביב עצמאות הבנק המרכזי.",
+    "en": "President-elect Trump stated he would like to fire Federal Reserve Governor Lisa Cook, raising concerns over central bank independence.",
+    "ar": "صرح الرئيس المنتخب ترامب بأنه يود إقالة عضوة الاحتياطي الفيدرالي ليزا كوك، مما أثار مخاوف بشأن استقلالية البنك المركزي.",
+    "ru": "Избранный президент Трамп заявил, что хотел бы уволить члена Совета управляющих ФРС Лизу Кук, что вызывает опасения по поводу независимости центрального банка."
+   },
+   "kid": {
+    "he": "דונלד טראמפ אמר שהוא רוצה להדיח בכירה בבנק המרכזי של ארה\"ב. משקיעים לא אוהבים התערבות פוליטית בבנק, ולכן חדשות כאלה עלולות לגרום לתנודות בשוק המניות.",
+    "en": "Donald Trump said he wants to remove a top official at the US central bank. Investors worry about political interference in the bank, which can make stock markets unstable.",
+    "ar": "قال دونالد ترامب إنه يريد إقالة مسؤولة رفيعة في البنك المركزي الأمريكي. يقلق المستثمرون من التدخل السياسي في البنك، مما قد يزعزع استقرار الأسواق.",
+    "ru": "Дональд Трамп заявил, что хочет сместить высокопоставленного чиновника центрального банка США. Инвесторы беспокоятся о политическом вмешательстве, что может вызвать нестабильность на рынках."
+   }
+  },
+  "category": "macro",
+  "severity": 5,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ1ZfRVdqdmhwNTMwS3BsdWNYMGtyT0laN2MwX1p5b1RaWUlHQjJHSGlkeXZCeTFPVTVxWnJmV05CZURlSllNc3JrQjgzS3daTkc2cUE5cUU0Z3ZsOFpPeUJJYjQ4RFgzemYzRGpoeWo2UzNzNTRUZ2xjazgtYjJubWgtc2ROa2lscmFGM1Y2Nlo4RnM3NE1INTYyLXJJWlN2YnRmXzdkcHdFLXNyZFVQM3dTaGdtSG8?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "SPY",
+    "direction": "down",
+    "t0": 1797695264,
+    "reason": "חשש לפגיעה בעצמאות הבנק המרכזי יוצר אי-ודאות בוול סטריט",
+    "reason_i18n": {
+     "he": "חשש לפגיעה בעצמאות הבנק המרכזי יוצר אי-ודאות בוול סטריט",
+     "en": "Concerns over central bank independence create uncertainty on Wall Street",
+     "ar": "المخاوف بشأن استقلالية البنك المركزي تخلق حالة من عدم اليقين في وول ستريت",
+     "ru": "Опасения по поводу независимости центрального банка создают неопределенность на Уолл-стрит"
+    },
+    "name_i18n": {
+     "he": "SPY - מדד מניות S&P 500",
+     "en": "SPY – S&P 500 ETF",
+     "ar": "SPY - صندوق مؤشر الأسهم S&P 500",
+     "ru": "SPY — ETF индекса S&P 500"
+    },
+    "price_at_alert": 727.39
+   },
+   {
+    "ticker": "TLT",
+    "direction": "down",
+    "t0": 1797695264,
+    "reason": "חששות אינפלציוניים ופוליטיים פוגעים באג\"ח הממשלתיות",
+    "reason_i18n": {
+     "he": "חששות אינפלציוניים ופוליטיים פוגעים באג\"ח הממשלתיות",
+     "en": "Inflationary and political fears pressure government bonds",
+     "ar": "المخاوف التضخمية والسياسية تضغط على السندات الحكومية",
+     "ru": "Инфляционные и политические страхи оказывают давление на гособлигации"
+    },
+    "name_i18n": {
+     "he": "TLT - קרן סל אג\"ח ממשלתי ארוך",
+     "en": "TLT – Long-Term Treasury Bond ETF",
+     "ar": "TLT - صندوق سندات الخزانة طويلة الأجل",
+     "ru": "TLT — ETF длинных гособлигаций США"
+    },
+    "price_at_alert": 80.34
+   }
+  ],
+  "id": "857d0265c97c"
+ },
+ {
+  "ts": 1797695264,
+  "time": "2026-12-19T15:47Z",
+  "title": "רומניה מאשימה את רוסיה בתקיפת שלוש אוניות משאת במימיה",
+  "summary": "רומניה טוענת שרוסיה ביצעה מתקפה היברידית ופגעה בשלוש אוניות משא באזור המים הכלכליים שלה, מה שמגביר את המתיחות מול נאט\"و.",
+  "kid": "רומניה אומרת שרוסיה תקפה אוניות משא במים שלה. זה מעלה את החשש מהסלמה של המלחמה באזור ומאיים על הביטחון של מדינות אירופה.",
+  "i18n": {
+   "title": {
+    "he": "רומניה מאשימה את רוסיה בתקיפת שלוש אוניות משאת במימיה",
+    "en": "Romania accuses Russia of attacking three cargo ships in its waters",
+    "ar": "رومانيا تتهم روسيا بمهاجمة ثلاث سفن شحن في مياهها الإقليمية",
+    "ru": "Румыния обвиняет Россию в атаке на три грузовых судна в своих водах"
+   },
+   "summary": {
+    "he": "רומניה טוענת שרוסיה ביצעה מתקפה היברידית ופגעה בשלוש אוניות משא באזור המים הכלכליים שלה, מה שמגביר את המתיחות מול נאט\"و.",
+    "en": "Romania has accused Russia of launching attacks against three cargo ships within its waters, heightening regional security concerns.",
+    "ar": "اتهمت رومانيا روسيا بشن هجمات ضد ثلاث سفن شحن في مياهها، مما يزيد من المخاوف الأمنية الإقليمية.",
+    "ru": "Румыния обвинила Россию в нападении на три грузовых судна в своих водах, что усиливает региональную напряженность."
+   },
+   "kid": {
+    "he": "רומניה אומרת שרוסיה תקפה אוניות משא במים שלה. זה מעלה את החשש מהסלמה של המלחמה באזור ומאיים על הביטחון של מדינות אירופה.",
+    "en": "Romania says Russia attacked cargo ships in its waters. This raises fears of war escalation in Europe and threatens regional shipping safety.",
+    "ar": "تقول رومانيا إن روسيا هاجمت سفن شحن في مياهها. هذا يثير مخاوف تصعيد الحرب في أوروبا ويهدد سلامة الشحن الإقليمي.",
+    "ru": "Румыния заявляет, что Россия атаковала грузовые суда в ее водах. Это усиливает опасения эскалации войны в Европе и угрожает безопасности судоходства."
+   }
+  },
+  "category": "geopolitics",
+  "severity": 5,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "VGK",
+    "direction": "down",
+    "t0": 1797695264,
+    "reason": "החמרת העימות בין רוסיה לנאט\"ו פוגעת בסנטימנט המשקיעים באירופה",
+    "reason_i18n": {
+     "he": "החמרת העימות בין רוסיה לנאט\"ו פוגעת בסנטימנט המשקיעים באירופה",
+     "en": "Heightened Russia-NATO friction hurts investor sentiment in Europe",
+     "ar": "توتر العلاقة بين روسيا والناتو يضر بمعنويات المستثمرين في أوروبا",
+     "ru": "Усиление трений между Россией и НАТО ухудшает настроения инвесторов в Европе"
+    },
+    "name_i18n": {
+     "he": "VGK - קרן סל על מניות אירופה",
+     "en": "VGK – European Stock ETF",
+     "ar": "VGK - صندوق أسهم أوروبا",
+     "ru": "VGK — ETF европейских акций"
+    },
+    "price_at_alert": 82.62
+   },
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1797695264,
+    "reason": "עליית מדרגה ביטחונית באירופה מחזקת את הביקוש למניות ביטחון",
+    "reason_i18n": {
+     "he": "עליית מדרגה ביטחונית באירופה מחזקת את הביקוש למניות ביטחון",
+     "en": "Escalating security risks in Europe boost demand for defense stocks",
+     "ar": "تصاعد المخاطر الأمنية في أوروبا يعزز الطلب على أسهم قطاع الدفاع",
+     "ru": "Эскалация рисков безопасности в Европе повышает спрос на акции оборонного сектора"
+    },
+    "name_i18n": {
+     "he": "ITA - קרן סל תעשייה ביטחונית",
+     "en": "ITA – Aerospace & Defense ETF",
+     "ar": "ITA - صندوق قطاع الطيران والدفاع",
+     "ru": "ITA — ETF аэрокосмической и оборонной промышленности"
+    },
+    "price_at_alert": 73.25
+   }
+  ],
+  "id": "c40e6e1daa8f"
+ },
+ {
+  "ts": 1797695264,
+  "time": "2026-12-19T15:47Z",
+  "title": "ארה\"ב מסירה סנקציות מחברות ומכליות נפט הקשורות לאיראן",
+  "summary": "משרד האוצר האמריקאי הסיר סנקציות מעשרות חברות ומכליות נפט שהיו קשורות בעבר לסחר בנפט איראני.",
+  "kid": "ארה\"ב החליטה להפסיק את העונשים על כמה ספינות וחברות שעזרו למכור נפט מאיראן. זה עשוי לאפשר ליותר נפט איראני להגיע לשוק ולשנות את מחירי האנרגיה.",
+  "i18n": {
+   "title": {
+    "he": "ארה\"ב מסירה סנקציות מחברות ומכליות נפט הקשורות לאיראן",
+    "en": "US lifts sanctions on companies and oil tankers linked to Iran",
+    "ar": "الولايات المتحدة ترفع العقوبات عن الشركات وناقلات النفط المرتبطة بإيران",
+    "ru": "США снимают санкции с компаний и нефтяных танкеров, связанных с Ираном"
+   },
+   "summary": {
+    "he": "משרד האוצר האמריקאי הסיר סנקציות מעשרות חברות ומכליות נפט שהיו קשורות בעבר לסחר בנפט איראני.",
+    "en": "The US Treasury Department has lifted sanctions on six companies and nine oil tankers linked to Iranian oil trade.",
+    "ar": "قامت وزارة الخزانة الأمريكية برفع العقوبات عن ست شركات وتسع ناقلات نفط مرتبطة بالتجارة الإيرانية.",
+    "ru": "Министерство финансов США сняло санкции с шести компаний и девяти нефтяных танкеров, связанных с иранской нефтью."
+   },
+   "kid": {
+    "he": "ארה\"ב החליטה להפסיק את העונשים על כמה ספינות וחברות שעזרו למכור נפט מאיראן. זה עשוי לאפשר ליותר נפט איראני להגיע לשוק ולשנות את מחירי האנרגיה.",
+    "en": "The US stopped punishing some ships and companies that helped sell oil from Iran. This could let more Iranian oil enter the market, which may affect energy prices for big oil companies.",
+    "ar": "توقفت الولايات المتحدة عن معاقبة بعض السفن والشركات التي ساعدت في بيع النفط من إيران. قد يسمح هذا بدخول المزيد من النفط الإيراني إلى الأسواق ويؤثر على أسعار الطاقة.",
+    "ru": "США прекратили наказывать некоторые суда и компании, помогавшие продавать нефть из Ирана. Это может позволить большему количеству иранской нефти поступить на рынок и повлиять на цены на энергоносители."
+   }
+  },
+  "category": "trade",
+  "severity": 4,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RNmhLT1ROX2puRUJxRHdYaE5sdkJ1TVVFSFVjN3VqWjFyV0p2Z2QwX2RnZEpBb1Y4ckh2MFZ1akp2SEg3dmluRi1HcHZReFQwdXRv?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNamFGSkxLNUJqakhkbjFvbHRmTHh0aEtmRnJVNmp2a25qN3h6UXNFZ1dsU1QtaGF5elQta3M2RF9hUDJyMkl0cVF6LURtSGVLZjB3VG91NHRuMjc0cmJYQkFJeko4ZjBEUVpibXB6U29GRTM4ZkM2SHFSUHVNTFdESHNkTXo4V0FtdWVSMXdRTEs0OEFzcEFIV2F3?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "USO",
+    "direction": "down",
+    "t0": 1797695264,
+    "reason": "הסרת סנקציות עלולה להגדיל את היצע הנפט ולהוריד מחירים",
+    "reason_i18n": {
+     "he": "הסרת סנקציות עלולה להגדיל את היצע הנפט ולהוריד מחירים",
+     "en": "Lifting sanctions could increase oil supply and push prices down",
+     "ar": "رفع العقوبات قد يزيد من إمدادات النفط ويخفض الأسعار",
+     "ru": "Снятие санкций может увеличить предложение нефти и снизить цены"
+    },
+    "name_i18n": {
+     "he": "USO - קרן סל על מחירי הנפט",
+     "en": "USO – Oil Fund",
+     "ar": "USO - صندوق النفط",
+     "ru": "USO — нефтяной фонд"
+    },
+    "price_at_alert": 136.62
+   },
+   {
+    "ticker": "XLE",
+    "direction": "down",
+    "t0": 1797695264,
+    "reason": "גידול בהיצע הנפט עשוי לפגוע ברווחי חברות האנרגיה",
+    "reason_i18n": {
+     "he": "גידול בהיצע הנפט עשוי לפגוע ברווחי חברות האנרגיה",
+     "en": "Higher oil supply may pressure energy company profits",
+     "ar": "زيادة إمدادات النفط قد تضغط على أرباح شركات الطاقة",
+     "ru": "Увеличение предложения нефти может оказать давление на прибыль энергокомпаний"
+    },
+    "name_i18n": {
+     "he": "XLE - קרן סל מגזר האנרגיה",
+     "en": "XLE – Energy Sector ETF",
+     "ar": "XLE - صندوق قطاع الطاقة",
+     "ru": "XLE — ETF энергетического сектора"
+    },
+    "price_at_alert": 60.05
+   }
+  ],
+  "id": "7a1109111112"
+ },
+ {
+  "ts": 1797695264,
+  "time": "2026-12-19T15:47Z",
+  "title": "עיראק פונה לאקסון וצֶברון לשיתופי פעולה בנפט",
+  "summary": "עיראק מציעה לענקיות האנרגיה האמריקאיות אקסון מובייל ושברון הזדמנויות השקעה חדשות בשדות הנפט שלה, על רקע מתיחות במערכת היחסים עם ארגון אופ\"ק.",
+  "kid": "עיראק רוצה שחברות הענק אקסון ושברון יפיקו אצלה יותר נפט. זה יכול לעזור לחברות הללו להגדיל את הרווחים והפעילות שלהן בעולם.",
+  "i18n": {
+   "title": {
+    "he": "עיראק פונה לאקסון וצֶברון לשיתופי פעולה בנפט",
+    "en": "Iraq lures Exxon and Chevron with oil riches as OPEC relations sour",
+    "ar": "العراق يجذب إكسون وشيفرون بثرواته النفطية مع تدهور علاقات أوبك",
+    "ru": "Ирак привлекает Exxon и Chevron нефтяными богатствами на фоне ухудшения отношений с ОПЕК"
+   },
+   "summary": {
+    "he": "עיראק מציעה לענקיות האנרגיה האמריקאיות אקסון מובייל ושברון הזדמנויות השקעה חדשות בשדות הנפט שלה, על רקע מתיחות במערכת היחסים עם ארגון אופ\"ק.",
+    "en": "Iraq is offering American energy giants ExxonMobil and Chevron new oil investment opportunities as its relations with OPEC strain.",
+    "ar": "تعرض العراق على عملاقي الطاقة الأمريكيين إكسون موبيل وشيفرون فرص استثمار نفطية جديدة مع توتر علاقاته مع أوبك.",
+    "ru": "Ирак предлагает американским энергетическим гигантам ExxonMobil и Chevron новые возможности для инвестиций в нефть на фоне напряженности в отношениях с ОПЕК."
+   },
+   "kid": {
+    "he": "עיראק רוצה שחברות הענק אקסון ושברון יפיקו אצלה יותר נפט. זה יכול לעזור לחברות הללו להגדיל את הרווחים והפעילות שלהן בעולם.",
+    "en": "Iraq wants big American oil companies Exxon and Chevron to pump more oil there. This could help these companies grow and make more money.",
+    "ar": "العراق يريد من شركتي النفط الأمريكيتين الكبريين إكسون وشيفرون استخراج المزيد من النفط هناك. قد يساعد هذا الشركات على النمو وتحقيق أرباح أكبر.",
+    "ru": "Ирак хочет, чтобы крупные американские нефтяные компании Exxon и Chevron добывали там больше нефти. Это может помочь компаниям вырасти и заработать больше денег."
+   }
+  },
+  "category": "commodities",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "XOM",
+    "direction": "up",
+    "t0": 1797695264,
+    "reason": "הזדמנויות פיתוח חדשות בעיראק עשויות להגדיל את תפוקת הנפט של החברה",
+    "reason_i18n": {
+     "he": "הזדמנויות פיתוח חדשות בעיראק עשויות להגדיל את תפוקת הנפט של החברה",
+     "en": "New development opportunities in Iraq could boost the company's oil production",
+     "ar": "فرص التطوير الجديدة في العراق قد تعزز إنتاج الشركة من النفط",
+     "ru": "Новые возможности для развития в Ираке могут увеличить добычу нефти компании"
+    },
+    "name_i18n": {
+     "he": "אקסון מובייל - חברת אנרגיה ענקית",
+     "en": "ExxonMobil – Major Oil Company",
+     "ar": "إكسون موبيل - شركة طاقة كبرى",
+     "ru": "ExxonMobil — крупная нефтяная компания"
+    },
+    "price_at_alert": 154.31
+   },
+   {
+    "ticker": "CVX",
+    "direction": "up",
+    "t0": 1797695264,
+    "reason": "הרחבת פעילות למדינות חדשות מחזקת את פורטפוליו ההשקעות של החברה",
+    "reason_i18n": {
+     "he": "הרחבת פעילות למדינות חדשות מחזקת את פורטפוליו ההשקעות של החברה",
+     "en": "Expanding operations to new regions strengthens the company's investment portfolio",
+     "ar": "توسيع العمليات إلى مناطق جديدة يعزز محفظة استثمارات الشركة",
+     "ru": "Расширение деятельности в новые регионы укрепляет инвестиционный портфель компании"
+    },
+    "name_i18n": {
+     "he": "שברון - חברת אנרגיה ענקית",
+     "en": "Chevron – Major Oil Company",
+     "ar": "شيفرون - شركة طاقة كبرى",
+     "ru": "Chevron — крупная нефтяная компания"
+    },
+    "price_at_alert": 200.57
+   }
+  ],
+  "id": "45cf6dfbfd2f"
+ },
+ {
+  "ts": 1797695264,
+  "time": "2026-12-19T15:47Z",
+  "title": "משרד המסחר האמריקאי מעדכן את בקרות הייצוא לתחום החלל",
+  "summary": "משרד המסחר של ארה\"ב ביצע רפורמה מקיפה בכללי בקרת הייצוא לתעשיית החלל, כולל חריגים חדשים לפעילויות חלל מסחריות.",
+  "kid": "ארה\"ב שינתה את הכללים הממשלתיים על טכנולוגיות חלל, כדי להקל על חברות מסחריות לסחור ולפתח פרויקטים בחלל. זה יכול לעזור לחברות טכנולוגיה ותעופה.",
+  "i18n": {
+   "title": {
+    "he": "משרד המסחר האמריקאי מעדכן את בקרות הייצוא לתחום החלל",
+    "en": "U.S. Commerce Department overhauls space export controls",
+    "ar": "وزارة التجارة الأمريكية تعيد هيكلة ضوابط تصدير التكنولوجيا الفضائية",
+    "ru": "Министерство торговли США пересматривает экспортный контроль в космической сфере"
+   },
+   "summary": {
+    "he": "משרד המסחר של ארה\"ב ביצע רפורמה מקיפה בכללי בקרת הייצוא לתעשיית החלל, כולל חריגים חדשים לפעילויות חלל מסחריות.",
+    "en": "The U.S. Commerce Department has overhauled space export controls with a new commercial space activities exception.",
+    "ar": "أجرت وزارة التجارة الأمريكية إصلاحاً شاملاً لقواعد رقابة التصدير لصناعة الفضاء، بما في ذلك استثناءات جديدة لأنشطة الفضاء التجارية.",
+    "ru": "Министерство торговли США провело масштабную реформу правил экспортного контроля в космической отрасли, добавив исключения для коммерческой космической деятельности."
+   },
+   "kid": {
+    "he": "ארה\"ב שינתה את הכללים הממשלתיים על טכנולוגיות חלל, כדי להקל על חברות מסחריות לסחור ולפתח פרויקטים בחלל. זה יכול לעזור לחברות טכנולוגיה ותעופה.",
+    "en": "The US changed government rules on space technologies to make it easier for commercial companies to trade and develop space projects. This can help aerospace and tech firms.",
+    "ar": "غيرت الولايات المتحدة القواعد الحكومية بشأن تقنيات الفضاء لتسهيل التجارة وتطوير المشاريع الفضائية للشركات التجارية. هذا يمكن أن يساعد شركات التكنولوجيا والطيران.",
+    "ru": "США изменили государственные правила в отношении космических технологий, чтобы облегчить коммерческим компаниям торговлю и развитие космических проектов."
+   }
+  },
+  "category": "trade",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUVQ3RDFCdW5IZjRRclFzTHBJZE1WeW5qYXlmaG5YU2wyNktKZjA5NTBHbWtRTXZWVkhhVnI5QUM0ZC1iTjVPZlJWTnJkdGVtYUYxZkxXN0YxNElSYThiMFYzNms1ZDBXSkFsa3ZETEc4aUxXM2hpdS1XblZnSTVFRVpYUVlqaW9mdEFjV2J0S05wNUZxM0dIUzNpc0NqcGNwWHNNaXd6ODVtbTNiVkFJTFJhQTd3OHJsZDMxaGlZZw?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1797695264,
+    "reason": "הקלת רגולציית הייצוא תומכת בפעילות המסחרית של חברות החלל והתעופה",
+    "reason_i18n": {
+     "he": "הקלת רגולציית הייצוא תומכת בפעילות המסחרית של חברות החלל והתעופה",
+     "en": "Easing export regulations supports commercial activities of space and aerospace firms",
+     "ar": "تخفيف لوائح التصدير يدعم الأنشطة التجارية لشركات الفضاء والطيران",
+     "ru": "Смягчение правил экспортного контроля поддерживает коммерческую деятельность космических и аэрокосмических компаний"
+    },
+    "name_i18n": {
+     "he": "ITA - קרן סל תעופה וביטחון",
+     "en": "ITA – Aerospace & Defense ETF",
+     "ar": "ITA - صندوق قطاع الطيران والدفاع",
+     "ru": "ITA — ETF аэрокосмической и оборонной промышленности"
+    },
+    "price_at_alert": 73.25
+   }
+  ],
+  "id": "b11b1cf40683"
+ },
+ {
+  "ts": 1797695264,
+  "time": "2026-12-19T15:47Z",
+  "title": "מתקפות סייבר משבשות שירותי ממשלה ומערכות בריאות בארה\"ב",
+  "summary": "מתקפות סייבר פגעו בספק טכנולוגי וגרמו לחשיפת נתוני לקוחות בשתי בורסות בריאות מדינתיות, לצד השבתת מערכת האבטלה בג'ורג'יה.",
+  "kid": "האקרים פרצו למערכות מחשב של ממשלות ומערכות בריאות בארה\"ב, גנבו מידע וגרמו להשבתת אתרים. זה מדגיש את הצורך בהשקעה גדולה באבטחת מידע.",
+  "i18n": {
+   "title": {
+    "he": "מתקפות סייבר משבשות שירותי ממשלה ומערכות בריאות בארה\"ב",
+    "en": "Cyberattacks disrupt US state health exchanges and unemployment systems",
+    "ar": "هجمات سيبرانية تعطل منصات الرعاية الصحية وأنظمة البطالة الأمريكية",
+    "ru": "Кибератаки нарушают работу систем здравоохранения и занятости в США"
+   },
+   "summary": {
+    "he": "מתקפות סייבר פגעו בספק טכנולוגי וגרמו לחשיפת נתוני לקוחות בשתי בורסות בריאות מדינתיות, לצד השבתת מערכת האבטלה בג'ורג'יה.",
+    "en": "Cyberattacks hit a tech vendor exposing customer data in two state health exchanges, while knocking the Georgia unemployment system offline.",
+    "ar": "ضربت هجمات سيبرانية مزوداً تكنولوجياً مما أدى إلى كشف بيانات العملاء في منصتي صحة حكوميتين، وتعطيل نظام البطالة في جورجيا.",
+    "ru": "Кибератаки поразили технологического поставщика, обнажив данные клиентов в двух государственных медицинских биржах, а также выведя из строя систему выплаты пособий по безработице в Джорджии."
+   },
+   "kid": {
+    "he": "האקרים פרצו למערכות מחשב של ממשלות ומערכות בריאות בארה\"ב, גנבו מידע וגרמו להשבתת אתרים. זה מדגיש את הצורך בהשקעה גדולה באבטחת מידע.",
+    "en": "Hackers broke into government and health computer systems in the US, stealing data and shutting down websites. This highlights the urgent need for cybersecurity tools.",
+    "ar": "اخترق قراصنة أنظمة كمبيوتر حكومية وصحية في الولايات المتحدة، وسرقوا بيانات وأوقفوا مواقع إلكترونية. هذا يبرز الحاجة الملحة لأمن المعلومات.",
+    "ru": "Хакеры взломали правительственные и медицинские компьютерные системы в США, похитив данные и отключив сайты. Это подчеркивает острую необходимость в кибербезопасности."
+   }
+  },
+  "category": "cyber",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNckJwX2pDQTNZNThRZVlTdVZwRUs2VGpUaGJtY25tQTlKNlQtSU1ZRnROVDAwbHFRNDExWGlrVDFyWXF6WDZMWGJDOVRyQUFMWlVrclJXT1lxUmJHU3JmWGVRcGx2bXpKaUJTeE40bGx2d1p2V2c3LTZqaXVRQnk5ckJOZU1ac3JIZFpzMi00R3RyOU04OF81c05aRG5vLUZhMVA3Um9TUnlBWmVsUkZKNnhn?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYTQzUk1Kb1V3Z0FzUGRiSE1uSXI1aE01RFBiNzVadzVrYXlCbmhQQWtGVWVOdkt4N0RIT3ptS3RremotWEZfaVUxYmRtY3F1cTZHZ1BJYTE4TjJCWTVUZG1DSFNJRVNqdUtSTlVQZ0k1cllKOUpzaXdEaUxDakU4REswT01PSjFYck9GX3ZLWDBUQVUxaHA5YUxGcllYUQ?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "CRWD",
+    "direction": "up",
+    "t0": 1797695264,
+    "reason": "ריבוי מתקפות סייבר מגביר את הביקוש לפתרונות אבטחה מתקדמים",
+    "reason_i18n": {
+     "he": "ריבוי מתקפות סייבר מגביר את הביקוש לפתרונות אבטחה מתקדמים",
+     "en": "Spike in cyberattacks increases demand for advanced security solutions",
+     "ar": "ارتفاع الهجمات السيبرانية يزيذ الطلب على حلول الأمان المتقدمة",
+     "ru": "Всплеск кибератак увеличивает спрос на передовые решения безопасности"
+    },
+    "name_i18n": {
+     "he": "קראודסטרייק - חברת אבטחת סייבר",
+     "en": "CrowdStrike – Cybersecurity Firm",
+     "ar": "كراودسترايك - شركة أمن سيبراني",
+     "ru": "CrowdStrike — компания кибербезопасности"
+    },
+    "price_at_alert": 255.14
+   },
+   {
+    "ticker": "XLK",
+    "direction": "up",
+    "t0": 1797695264,
+    "reason": "התמקדות גוברת באבטחת סייבר ממשלתית מיטיבה עם חברות הטכנולוגיה",
+    "reason_i18n": {
+     "he": "התמקדות גוברת באבטחת סייבר ממשלתית מיטיבה עם חברות הטכנולוגיה",
+     "en": "Growing focus on government cybersecurity benefits tech companies",
+     "ar": "التركيز المتزايد على الأمن السيبراني الحكومي يفيد شركات التكنولوجيا",
+     "ru": "Растущее внимание к государственной кибербезопасности идет на пользу технологическим компаниям"
+    },
+    "name_i18n": {
+     "he": "XLK - קרן סל מגזר הטכנולוגיה",
+     "en": "XLK – Technology Sector ETF",
+     "ar": "XLK - صندوق قطاع التكنولوجيا",
+     "ru": "XLK — ETF технологического сектора"
+    },
+    "price_at_alert": 168.27
+   }
+  ],
+  "id": "5d7edb6532af"
  }
 ]
