@@ -7799,12 +7799,20 @@
    }
   },
   "category": "geopolitics",
-  "severity": 5,
+  "severity": 6,
   "confidence": "medium",
   "sources": [
    {
     "name": "BBC World",
     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV0lDZjIySXU5cm1XNU0wcHhOd2t5MktrcVVHVVhxallEYWVTR29kVjcxdTdWaFdzTG82ek95ei1tQThtckt3VXh6MWk1YmQzRmhBb2NEdmxnUHFZSlR1YVFzOG1kRHRnNk8weVlqeExzUTJwWTNHR19RVkd5V2ZTYmR5MjNObFR5bElfdVNTbm4zQi1yUmtJU0NHTFV1eG84aU5lVDk0WDRzZTZyVzVoYzNuV2E?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdW5WLUg3NHkxTWxQUHJmcHJvc0Q4dmZ3XzlCY3VITG1kWDhELUluMnBnM2hEOFlwWklyQWhBVkRiR0hsN1ZIQTJKdFZoT0VOcUV4MzVidDYzdEFQTVoySWtMUTU2R2ZkUTY5bHV0eG1YS0VnTTFHc09USzdhd2RuenVQTUVvOXJnZU1vamln?oc=5"
    }
   ],
   "impacts": [
@@ -7845,9 +7853,43 @@
      "ru": "ITA — ETF аэрокосмической и оборонной промышленности"
     },
     "price_at_alert": 73.25
+   },
+   {
+    "ticker": "LMT",
+    "direction": "up",
+    "t0": 1797729672,
+    "reason": "עלייה במתיחות הגיאופוליטית ובדרישה לציוד צבאי ולמטוסי F-16",
+    "reason_i18n": {
+     "he": "עלייה במתיחות הגיאופוליטית ובדרישה לציוד צבאי ולמטוסי F-16",
+     "en": "Increased geopolitical tension and demand for military hardware and F-16 support",
+     "ar": "زيادة التوترات الجيوسياسية والطلب على المعدات العسكرية",
+     "ru": "Рост геополитической напряженности и спроса на военную технику"
+    },
+    "name_i18n": {
+     "he": "לוקהיד מרטין - יצרנית מטוסים וציוד ביטחוני",
+     "en": "Lockheed Martin - a defense and aerospace manufacturer",
+     "ar": "لوكيد مارتن - شركة تصنيع دفاعية",
+     "ru": "Lockheed Martin - производитель оружия и самолетов"
+    },
+    "price_at_alert": 601.16
    }
   ],
-  "id": "c40e6e1daa8f"
+  "id": "c40e6e1daa8f",
+  "updates": [
+   {
+    "ts": 1797729672,
+    "time": "2026-12-20T01:21Z",
+    "severity": 6,
+    "summary": "מטוס F-16 רומני הפיל מטוס ללא טייס (רחפן) רוסי מעל מימי הים השחור.",
+    "i18n": {
+     "he": "מטוס F-16 רומני הפיל מטוס ללא טייס (רחפן) רוסי מעל מימי הים השחור.",
+     "en": "A Romanian F-16 fighter jet shot down a Russian drone over the Black Sea.",
+     "ar": "أسقطت مقاتلة F-16 رومانية طائرة مسيرة روسية فوق مياه البحر الأسود.",
+     "ru": "Румынский истребитель F-16 сбил российский беспилотник над водами Черного моря."
+    }
+   }
+  ],
+  "last_update": 1797729672
  },
  {
   "ts": 1797695264,
@@ -8706,9 +8748,14 @@
    }
   },
   "category": "trade",
-  "severity": 4,
+  "severity": 6,
   "confidence": "medium",
-  "sources": [],
+  "sources": [
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCR1c4Q0dROXRibk5McFBFOG4xTDVEQkRyN3FWY0RLNGM4OGprZUVoYWdoTVExYXFXMHJYT3I2akl4YjR4aFNzQ3d4cTJsTzdSSlBHQnhaWGpvOUU?oc=5"
+   }
+  ],
   "impacts": [
    {
     "ticker": "EWJ",
@@ -8747,9 +8794,62 @@
      "ru": "Nvidia — ведущий разработчик чипов ИИ"
     },
     "price_at_alert": 141.22
+   },
+   {
+    "ticker": "TSM",
+    "direction": "down",
+    "t0": 1797729672,
+    "reason": "החמרת הפיקוח האמריקאי על העברות שבבים באזור טאיוואן",
+    "reason_i18n": {
+     "he": "החמרת הפיקוח האמריקאי על העברות שבבים באזור טאיוואן",
+     "en": "Tightening US oversight on chip transfers in the Taiwan region",
+     "ar": "تشديد الرقابة الأمريكية على نقل الرقائق في تايوان",
+     "ru": "Ужесточение американского контроля за поставками чипов на Тайване"
+    },
+    "name_i18n": {
+     "he": "טאיוואן סמיקונדקטור - יצרנית השבבים הגדולה בעולם",
+     "en": "Taiwan Semiconductor - the world's largest chipmaker",
+     "ar": "تايوان سيميكوندكتور - أكبر شركة تصنيع رقائق في العالم",
+     "ru": "TSM - крупнейший производитель чипов в мире"
+    },
+    "price_at_alert": 355.06
+   },
+   {
+    "ticker": "SMH",
+    "direction": "down",
+    "t0": 1797729672,
+    "reason": "חשש מהפרעות בשרשרת האספקה הגלובלית של חומרה וטכנולוגיה",
+    "reason_i18n": {
+     "he": "חשש מהפרעות בשרשרת האספקה הגלובלית של חומרה וטכנולוגיה",
+     "en": "Fears of disruption in the global hardware and tech supply chain",
+     "ar": "مخاوف من اضطرابات في سلاسل توريد التكنولوجيا العالمية",
+     "ru": "Опасения сбоев в глобальной цепочке поставок технологий"
+    },
+    "name_i18n": {
+     "he": "קרן סל לענף השבבים",
+     "en": "Semiconductor ETF",
+     "ar": "صندوق قطاع أشباه الموصلات",
+     "ru": "ETF полупроводниковой отрасли"
+    },
+    "price_at_alert": 470.61
    }
   ],
-  "id": "21a9c3fc0358"
+  "id": "21a9c3fc0358",
+  "updates": [
+   {
+    "ts": 1797729672,
+    "time": "2026-12-20T01:21Z",
+    "severity": 6,
+    "summary": "ממשלת ארה\"ב הוסיפה 12 חברות מטאיוואן לרשימת ההגבלות (Entity List) עקב העברות שבבים.",
+    "i18n": {
+     "he": "ממשלת ארה\"ב הוסיפה 12 חברות מטאיוואן לרשימת ההגבלות (Entity List) עקב העברות שבבים.",
+     "en": "The U.S. added 12 Taiwan entities to its Entity List over chip transfer concerns.",
+     "ar": "أضافت حكومة الولايات المتحدة 12 كياناً من تايوان إلى قائمة القيود بسبب عمليات نقل الرقائق.",
+     "ru": "Правительство США добавило 12 тайваньских компаний в список экспортного контроля из-за поставок чипов."
+    }
+   }
+  ],
+  "last_update": 1797729672
  },
  {
   "ts": 1797719360,
@@ -8981,5 +9081,298 @@
    }
   ],
   "id": "e431e3486d98"
+ },
+ {
+  "ts": 1797729672,
+  "time": "2026-12-20T01:21Z",
+  "title": "הבנק המרכזי של יפן מעלה את הריבית ל-1.5%",
+  "summary": "הבנק המרכזי של יפן העלה את שער הריבית ל-1.5%, ההעלאה השלישית השנה.",
+  "kid": "יפן העלתה את הריבית במשק. זה יכול להשפיע על שערי המטבעות ושווקים פיננסיים בעולם.",
+  "i18n": {
+   "title": {
+    "he": "הבנק המרכזי של יפן מעלה את הריבית ל-1.5%",
+    "en": "Bank of Japan Raises Interest Rate to 1.5%",
+    "ar": "بنك اليابان المركزي يرفع سعر الفائدة إلى 1.5%",
+    "ru": "Банк Японии поднял процентную ставку до 1,5%"
+   },
+   "summary": {
+    "he": "הבנק המרכזי של יפן העלה את שער הריבית ל-1.5%, ההעלאה השלישית השנה.",
+    "en": "The Bank of Japan has raised its policy interest rate to 1.5% in its third hike of the year.",
+    "ar": "رفع البنك المركزي الياباني سعر الفائدة الرئيسي إلى 1.5% في ثالث رفع له هذا العام.",
+    "ru": "Банк Японии поднял ключевую процентную ставку до 1,5% в третий раз за год."
+   },
+   "kid": {
+    "he": "יפן העלתה את הריבית במשק. זה יכול להשפיע על שערי המטבעות ושווקים פיננסיים בעולם.",
+    "en": "Japan has raised its interest rate. This can affect currency exchange rates and global financial markets.",
+    "ar": "رفعت اليابان أسعار الفائدة. يمكن أن يؤثر ذلك على أسعار العملات والأسواق المالية العالمية.",
+    "ru": "Япония повысила процентную ставку. Это может повлиять на обменные курсы валют и мировые рынки."
+   }
+  },
+  "category": "macro",
+  "severity": 6,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rWmdLZlNhdFdraXgtNUFvLS1UX2U3eDE3dG1NbFhtb0U4dFZfa2VwWFAtbkExZlN4RVJVLUljZUEwdUR3WlktejIyaEhMeUpfTm9kcmJqUFBJTXZuS0FNbGNxWERaNTlMSFI0Zm8tQXdTd2EtWnFDMWVBV19pQQ?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQUNHeDFLN3VnMWgyaVV1aUY1Q3ZiNHdSMnBxNnMyanJlYlpLeG04d19odFJHS2FCblJmN3ZDTGhnSllzTl9NQUM0MnV0eEhFdGN0TzF1b2dLVm11WVJqeEt4V19OVld0WFFNb2VxRUhHYzdiZzlfb05xQXQ1ODlMRDl3S0k0Q29mcGhwb3RBUW5hN0R0MWxJd1JSZnRGeU53dkhScDVhQ0dOOFk?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "FXY",
+    "direction": "up",
+    "t0": 1797729672,
+    "reason": "העלאת ריבית מחזקת את המטבע המקומי",
+    "reason_i18n": {
+     "he": "העלאת ריבית מחזקת את המטבע המקומי",
+     "en": "Higher interest rates typically strengthen the domestic currency",
+     "ar": "رفع أسعار الفائدة يميل لتعزيز العملة المحلية",
+     "ru": "Повышение процентных ставок обычно укрепляет национальную валюту"
+    },
+    "name_i18n": {
+     "he": "קרן סל על שער הין היפני",
+     "en": "Japanese Yen Currency ETF",
+     "ar": "صندوق عملة الين الياباني",
+     "ru": "ETF японской иены"
+    },
+    "price_at_alert": 56.6
+   },
+   {
+    "ticker": "EWJ",
+    "direction": "down",
+    "t0": 1797729672,
+    "reason": "עלויות מימון גבוהות יותר לעסקים ביפן בעקבות העלאת הריבית",
+    "reason_i18n": {
+     "he": "עלויות מימון גבוהות יותר לעסקים ביפן בעקבות העלאת הריבית",
+     "en": "Higher borrowing costs for Japanese businesses following the rate hike",
+     "ar": "ارتفاع تكاليف الاقتراض للشركات اليابانية بسبب رفع الفائدة",
+     "ru": "Рост стоимости заимствований для японских компаний из-за повышения ставки"
+    },
+    "name_i18n": {
+     "he": "קרן סל למניות יפן",
+     "en": "Japan Stock Market ETF",
+     "ar": "صندوق الأسهم اليابانية",
+     "ru": "ETF японского рынка акций"
+    },
+    "price_at_alert": 88.63
+   }
+  ],
+  "id": "43c0f48725ce"
+ },
+ {
+  "ts": 1797729672,
+  "time": "2026-12-20T01:21Z",
+  "title": "גרמניה חותמת על עסקאות טילים עם ישראל",
+  "summary": "גרמניה חתמה על עסקאות בשווי 4.9 מיליארד דולר לרכישת טילי ארטילריה מסוג EXTRA מישראל.",
+  "kid": "גרמניה קונה טילים מישראל בסכום ענק. זה יכול לעזור למניות הביטחון לעלות.",
+  "i18n": {
+   "title": {
+    "he": "גרמניה חותמת על עסקאות טילים עם ישראל",
+    "en": "Germany Signs Missile Deals with Israel",
+    "ar": "ألمانيا توقع صفقات صواريخ مع إسرائيل",
+    "ru": "Германия подписывает ракетные сделки с Израилем"
+   },
+   "summary": {
+    "he": "גרמניה חתמה על עסקאות בשווי 4.9 מיליארד דולר לרכישת טילי ארטילריה מסוג EXTRA מישראל.",
+    "en": "Germany has signed $4.9 billion in deals to acquire EXTRA rocket artillery missiles from Israel.",
+    "ar": "وقعت ألمانيا صفقات بقيمة 4.9 مليارات دولار للحصول على صواريخ مدفعية إسرائيلية.",
+    "ru": "Германия подписала сделки на сумму 4,9 млрд долларов на приобретение израильских ракет EXTRA."
+   },
+   "kid": {
+    "he": "גרמניה קונה טילים מישראל בסכום ענק. זה יכול לעזור למניות הביטחון לעלות.",
+    "en": "Germany is buying missiles from Israel for a huge amount of money. This can help defense stocks go up.",
+    "ar": "تشتري ألمانيا صواريخ من إسرائيل بمبلغ ضخم. هذا يمكن أن يساعد أسهم الدفاع في الارتفاع.",
+    "ru": "Германия покупает ракеты у Израиля на огромную сумму. Это может помочь оборонным акциям расти."
+   }
+  },
+  "category": "contracts",
+  "severity": 5,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: Israeli defense",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGM3amxUMnI5eVI2TzJZdkJMVksxTEt0dTlDM0RRSkNQTjhwRHhlNUplaUVZb0diRmFFWTRyY09yLW0yR1owaENNVVBLRVNLUHVCMXp1ZW5iZlBEaXA5NW16M090cFhFTjNyRHkwbEp3WFJXN25oSDNxMEhGLVJ0QWtlY3JURlJ3TmVQT09wRmlqekhlcy1QVUJwQTVWaHBqZzR0VS12c1g2MHA3RlpGeVhMUE0?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "ESLT",
+    "direction": "up",
+    "t0": 1797729672,
+    "reason": "רווח פוטנציאלי מעסקאות ענק של ישראל בתחום הטילים עם גרמניה",
+    "reason_i18n": {
+     "he": "רווח פוטנציאלי מעסקאות ענק של ישראל בתחום הטילים עם גרמניה",
+     "en": "Potential benefit from major Israeli missile deals with Germany",
+     "ar": "استفادة محتملة من الصفقات الإسرائيلية الكبيرة مع ألمانيا",
+     "ru": "Потенциальная выгода от крупных израильских ракетных сделок с Германией"
+    },
+    "name_i18n": {
+     "he": "אלביט מערכות - חברת ביטחונית",
+     "en": "Elbit Systems - a defense company",
+     "ar": "إلبيط سيستمز - شركة دفاعية",
+     "ru": "Elbit Systems - оборонная компания"
+    },
+    "price_at_alert": 847.52
+   },
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1797729672,
+    "reason": "סנטימנט חיובי כללי לעסקאות נשק ביטחוניות",
+    "reason_i18n": {
+     "he": "סנטימנט חיובי כללי לעסקאות נשק ביטחוניות",
+     "en": "General positive sentiment for major defense arms deals",
+     "ar": "معنويات إيجابية عامة لصفقات الأسلحة الدفاعية",
+     "ru": "Общий позитивный настрой в отношении оборонных сделок"
+    },
+    "name_i18n": {
+     "he": "קרן סל לתחום התעופה והביטחון",
+     "en": "Aerospace & Defense ETF",
+     "ar": "صندوق استثماري لقطاع الدفاع",
+     "ru": "ETF аэрокосмической и оборонной промышленности"
+    },
+    "price_at_alert": 73.25
+   }
+  ],
+  "id": "c14b871be995"
+ },
+ {
+  "ts": 1797729672,
+  "time": "2026-12-20T01:21Z",
+  "title": "ארגון הבריאות העולמי מאשר מקרי הידבקות בנגיף ניפה בהודו",
+  "summary": "ארגון הבריאות העולמי אישר 7 מקרי הידבקות ו-5 מקרי מוות מנגיף ניפה בהודו, אך ציין כי הסיכון הגלובלי נמוך.",
+  "kid": "התפרצות קטנה של מחלת ניפה הקטלנית הודו. העולם עוקב אבל כרגע הסיכון מוגדר כנמוך.",
+  "i18n": {
+   "title": {
+    "he": "ארגון הבריאות העולמי מאשר מקרי הידבקות בנגיף ניפה בהודו",
+    "en": "WHO Confirms Nipah Virus Cases in India",
+    "ar": "منظمة الصحة العالمية تؤكد حالات إصابة بفيروس نيباه في الهند",
+    "ru": "ВОЗ подтвердила случаи заражения вирусом Нипах в Индии"
+   },
+   "summary": {
+    "he": "ארגון הבריאות העולמי אישר 7 מקרי הידבקות ו-5 מקרי מוות מנגיף ניפה בהודו, אך ציין כי הסיכון הגלובלי נמוך.",
+    "en": "The WHO confirmed 7 Nipah cases and 5 deaths in India, while stating the global risk is low.",
+    "ar": "أكدت منظمة الصحة العالمية تسجيل 7 إصابات و5 وفيات بفيروس نيباه في الهند، مشيرة إلى أن الخطر العالمي منخفض.",
+    "ru": "ВОЗ подтвердила 7 случаев заражения вирусом Нипах и 5 смертей в Индии, отметив низкий глобальный риск."
+   },
+   "kid": {
+    "he": "התפרצות קטנה של מחלת ניפה הקטלנית הודו. העולם עוקב אבל כרגע הסיכון מוגדר כנמוך.",
+    "en": "A small outbreak of the deadly Nipah virus in India. The world is watching, but the risk is currently deemed low.",
+    "ar": "تفشٍ صغير لفيروس نيباه المميت في الهند. العالم يتابع ولكن الخطر يعتبر منخفضاً حالياً.",
+    "ru": "Небольшая вспышка смертоносного вируса Нипах в Индии. Мир следит за ситуацией, но риск пока оценивается как низкий."
+   }
+  },
+  "category": "health",
+  "severity": 3,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNanpGSjI3NW1CRjlwVkxudml2dG9tUC0zUE1OWjFQUTl3dHpublVnZ1JRZHlEdWd3MjlDcTlUanR5Ukdqcm14TlBfaC1pUjFvaDNoUmxUd0ZxLWtlemc0NVhsdlBNSUdQQ2ZxTDJET0tTWVBSbTdLUlZNWmdaQ01aWkVIZUx0NzdrdnZ4emYxYXlJbklQS1F0UjFWdHBCNVVMMTVja09FTDBUbVlYM1BSVW5xUDlvUdIBuwFBVV95cUxOZ3gwWVhJRHprY3M3NF9fZUVNYnNhZUxHVXZtWnZ2Tk1xdzRTVzVVVWVac1liMkxGSUJCMGJPbDE5RGpyWGRibmltRDNXUUp4THVpclVFQXU2bUlOeGREdFRUZXVlZXBVY244RF9zdVVYMWE4Zi14alNzN05XTUVCVWhHdXBQSTNYMlFaeEd1Zi0yOGVYeHktRzRldjFiQjdRTHFrNTR6QVVJdHhqaXVzN0hTZUtHN0tBTHhN?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "INDA",
+    "direction": "down",
+    "t0": 1797729672,
+    "reason": "חשש מקומי מהשפעת התפרצות המחלה על הכלכלה והפעילות בהודו",
+    "reason_i18n": {
+     "he": "חשש מקומי מהשפעת התפרצות המחלה על הכלכלה והפעילות בהודו",
+     "en": "Local concerns over the impact of the disease outbreak on economic activity in India",
+     "ar": "مخاوف محلية بشأن تأثير تفشي المرض على النشاط الاقتصادي في الهند",
+     "ru": "Местные опасения по поводу влияния вспышки болезни на экономику Индии"
+    },
+    "name_i18n": {
+     "he": "קרן סל למניות הודו",
+     "en": "India Market ETF",
+     "ar": "صندوق الأسهم الهندية",
+     "ru": "ETF индийского рынка акций"
+    },
+    "price_at_alert": 52.92
+   },
+   {
+    "ticker": "MRNA",
+    "direction": "up",
+    "t0": 1797729672,
+    "reason": "עלייה ברגישות המשקיעים למחלות ונגיפים מתפרצים",
+    "reason_i18n": {
+     "he": "עלייה ברגישות המשקיעים למחלות ונגיפים מתפרצים",
+     "en": "Increased investor sensitivity to emerging viral outbreaks",
+     "ar": "زيادة حساسية المستثمرين لتفشي الفيروسات الناشئة",
+     "ru": "Повышенная чувствительность инвесторов к новым вирусным вспышкам"
+    },
+    "name_i18n": {
+     "he": "מודרנה - חברת ביוטכנולוגיה וחיסונים",
+     "en": "Moderna - a biotechnology and vaccine company",
+     "ar": "موديرنا - شركة التقنيات الحيوية واللقاحات",
+     "ru": "Moderna - биотехнологическая компания"
+    },
+    "price_at_alert": 240.76
+   }
+  ],
+  "id": "84998bdf18d9"
+ },
+ {
+  "ts": 1797729672,
+  "time": "2026-12-20T01:21Z",
+  "title": "פלטפורמת תביעות האבטלה בקונטיקט מושקת מחדש לאחר מתקפת סייבר",
+  "summary": "מחלקת העבודה של קונטיקט משיקה מחדש את פלטפורמת התביעות המקוונת ReEmployCT לאחר שנפגעה במתקפת סייבר.",
+  "kid": "מתקפת סייבר השביתה מערכת ממשלתית במדינת קונטיקט, וכעת היא חוזרת לפעול. זה מזכיר כמה חשוב להגן על מחשבים.",
+  "i18n": {
+   "title": {
+    "he": "פלטפורמת תביעות האבטלה בקונטיקט מושקת מחדש לאחר מתקפת סייבר",
+    "en": "Connecticut ReemployCT Platform Relaunches After Cyberattack",
+    "ar": "إعادة إطلاق منصة مطالبات البطالة في كونيتيكت بعد هجوم سيبراني",
+    "ru": "Платформа заявок на пособие по безработице в Коннектикуте возобновляет работу после кибератаки"
+   },
+   "summary": {
+    "he": "מחלקת העבודה של קונטיקט משיקה מחדש את פלטפורמת התביעות המקוונת ReEmployCT לאחר שנפגעה במתקפת סייבר.",
+    "en": "The Connecticut Department of Labor is relaunching its online claims platform ReEmployCT following a cyberattack.",
+    "ar": "تعيد وزارة العمل في كونيتيكت إطلاق منصة المطالبات عبر الإنترنت ReEmployCT في أعقاب هجوم سيبراني.",
+    "ru": "Департамент труда Коннектикута перезапускает онлайн-платформу после кибератаки."
+   },
+   "kid": {
+    "he": "מתקפת סייבר השביתה מערכת ממשלתית במדינת קונטיקט, וכעת היא חוזרת לפעול. זה מזכיר כמה חשוב להגן על מחשבים.",
+    "en": "A cyberattack shut down a government system in Connecticut, and it is now coming back online. This highlights the importance of computer security.",
+    "ar": "أدى هجوم سيبراني إلى تعطيل نظام حكومي في كونيتيكت، وهو يعود للعمل الآن. يسلط هذا الضوء على أهمية الأمن السيبراني.",
+    "ru": "Кибератака вывела из строя госсистему в Коннектикуте, сейчас она возобновляет работу. Это подчеркивает важность кибербезопасности."
+   }
+  },
+  "category": "cyber",
+  "severity": 2,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZm1lb1FnU0JrbTJYZUxkTFRtUFRKdjIzOWZRQ2FnaEVncHdORmpnbS00RExCbElrc1F6WDlEUFNidGFUajJfd2xGQ3lvRjJMVlVKSUpSUloxRllyOHBPeS0tTlVZaWp6UWFGRDlwUjkwOXBWMzY0V2FXcTFldFdvcFJjOVEwby1jOWJ1dHhhOHV3NWRJcURBY1UyQ19QT3B2SGJLRGc2THpJN2lnV2dxMHM2SG51bDVZY0hZdHBzcmFuWVJUV1dYckllWGdORFphdHZsMk1NQ0RBSnZ3N19zdlZRLVFxbGZ4UWFVS1U1ZXJ3Zw?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "CRWD",
+    "direction": "up",
+    "t0": 1797729672,
+    "reason": "דרישה גוברת لפתרונות אבטחת סייבר בעקבות פריצות למערכות ממשלתיות",
+    "reason_i18n": {
+     "he": "דרישה גוברת لפתרונות אבטחת סייבר בעקבות פריצות למערכות ממשלתיות",
+     "en": "Growing demand for cybersecurity solutions following government system breaches",
+     "ar": "تزايد الطلب على حلول الأمن السيبراني عقب اختراق الأنظمة الحكومية",
+     "ru": "Растущий спрос на кибербезопасность после взлома правительственных систем"
+    },
+    "name_i18n": {
+     "he": "קראודסטרייק - חברת אבטחת סייבר",
+     "en": "CrowdStrike - a cybersecurity firm",
+     "ar": "كراودسترايك - شركة للأمن السيبراني",
+     "ru": "CrowdStrike - компания по кибербезопасности"
+    },
+    "price_at_alert": 255.14
+   }
+  ],
+  "id": "7e93201069fd"
  }
 ]
