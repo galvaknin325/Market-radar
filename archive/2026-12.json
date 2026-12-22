@@ -26223,10 +26223,6 @@
   "confidence": "high",
   "sources": [
    {
-    "name": "CNBC World",
-    "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
-   },
-   {
     "name": "Google News: trade & policy",
     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUGZyYkMxOHU1M0dwekZkYkVsb0xUY2JSYkZtMFNmRVZRWVNBUk1zQkpDUk91YUJoaFFfREI1blVPazlRODhoNXE3MlppNUhCS3c3UjVEOWRaZGp6NWZMUk1LcXRvVkdEcUVDU0NUQ1VDanJTZjFrSGwyUmRBdUVWV3RiaGVLUThHZVRKdFBFNXpuczlVc25Cb1NEb1VzcjBnTk5LdGZremZVT2E5YnJQN2RzVVR1WFF3bFVaTmRxUzNfVUMzcUpTOUJyeXRyQnY3dWc3QWpVbG5kUTdPLVVranlJRmtLN0txaXRmVWN5b1dpVnV0cFRRdTZaaG5sREpyTTlmcw?oc=5"
    },
@@ -26237,6 +26233,18 @@
    {
     "name": "BBC World",
     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSWFZcVg2NUJTbGpQVXotaHFPcEhZcGFtVXVzOXZOUlVqQWxMRHNrZzZqUzFHWDY0QW91QzBSSm5FWmpYcm8tLTA3TmdfUTFZMUtuV1gwNU5CbEhVUmlGNUl5eDlVeVlraWhOSk1XcVpQaC1HVWRsMXlTWU9xQnFvR3ZYMHp2blBkTkxxUXZ5a3ZFSmNwcDZjNURiUm9vYUNQdy1YZUhKTXM3M2pn?oc=5"
+   },
+   {
+    "name": "CNBC World",
+    "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQmVNd0dGWnhibDhhdmdERmZOQXRiZWV1eWwwUFFYeVl1TWhDei0zSjFOWmdlRkd3OEpkaDlSa0EtWF8taWhGazhyMjdiY0R0Sm41Wl9rMXE3QzNzdkV2ZHNGME96c29ncmtrNXBCckNVLUNNWWY0dEZQRkRwTUkwVnFuYW96bHQyYzBXQ0JlWWRKX0VLZWp5MGcxalpuWjhKVWFjN3J5ZnhxQQ?oc=5"
    }
   ],
   "impacts": [
@@ -26277,6 +26285,25 @@
      "ru": "ETF полупроводникового сектора"
     },
     "price_at_alert": 465.93
+   },
+   {
+    "ticker": "ASML",
+    "direction": "down",
+    "t0": 1797933605,
+    "reason": "הגבלות על שירות בסין",
+    "reason_i18n": {
+     "he": "הגבלות על שירות בסין",
+     "en": "Restrictions on servicing in China",
+     "ar": "قيود على الصيانة في الصين",
+     "ru": "Ограничения на обслуживание в Китае"
+    },
+    "name_i18n": {
+     "he": "יצרנית ציוד שבבים",
+     "en": "Chip equipment maker",
+     "ar": "صانع معدات الرقائق",
+     "ru": "Производитель оборудования для чипов"
+    },
+    "price_at_alert": 1408.5601
    }
   ],
   "id": "2c9dbbc4dbf5",
@@ -26292,9 +26319,21 @@
      "ar": "أقر الكونغرس الأمريكي قوانين لتقييد تصدير تكنولوجيا رقائق الذكاء الاصطناعي للحفاظ على التفوق التكنولوجي على الصين.",
      "ru": "Конгресс США принял законы, ограничивающие экспорт технологий чипов ИИ для сохранения технологического преимущества над Китаем."
     }
+   },
+   {
+    "ts": 1797933605,
+    "time": "2026-12-22T10:00Z",
+    "severity": 7,
+    "summary": "הקונגרס העביר חוק המגביל ייצוא של טכנולוגיות בינה מלאכותית ושבבים, מה שמעורר חששות בקרב חברות כמו ASML לגבי שירות בסין.",
+    "i18n": {
+     "he": "הקונגרס העביר חוק המגביל ייצוא של טכנולוגיות בינה מלאכותית ושבבים, מה שמעורר חששות בקרב חברות כמו ASML לגבי שירות בסין.",
+     "en": "Congress passed a bill restricting AI and chip technology exports, raising concerns for companies like ASML regarding servicing in China.",
+     "ar": "أقر الكونغرس قانوناً يقيد تصدير تقنيات الذكاء الاصطناعي والرقائق، مما يثير مخاوف شركات مثل ASML بشأن الصيانة في الصين.",
+     "ru": "Конгресс принял закон, ограничивающий экспорт технологий ИИ и чипов, что вызывает опасения у таких компаний, как ASML, относительно обслуживания в Китае."
+    }
    }
   ],
-  "last_update": 1797908099
+  "last_update": 1797933605
  },
  {
   "ts": 1797889362,
@@ -26494,11 +26533,27 @@
   "sources": [
    {
     "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss"
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss"
    },
    {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss"
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZjhaMGNRQy1lM0Jhc1pkU3lsYXJWZENGT3otMW90bUhzX2Jfd19OYmVVc0lpSGxEamczWjJjbXFtX1BSamdLNzRnSFkwSTlVblQwOHM2bFNSTzdSWkl0ZnpGd19nQnlOLWY5S1FIMkJybTdJeTR2N003MmZVNnUyU2JVcm9ZdW1Oc3Q5WVlsZEhIS2FQ?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTUsxUHRfMS1PV1lfTXhFNHpTMi1laUFFcUpma0FMeTNwenNiX3EtUFVGU29IWHA5UURUNnAxWjJ0T09LQWgxcUl4X3dhUEJUTVVmT0h4WlAxREl5ZkMxSkZMcXc3X0VWSS1WWGVZSnpOUnE4YnBnSFVlZ1gyZmlZYjRndVdIY2J3SF8xbDdTejRVcVA1V3ItdmhyLWRMcVBjRWczd0hob05nRUIzNHlieHctX3VkYk1YR3JVRzFPNA?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4T016bWowTDRadVNoYTdhbzBnMF9KZ1dPc3BXVkEwVWM4MDJiZFBRZVpGdTNrVHZXWnMtMk15Wl9ZSXVmRXFFSUhPVUJBQnhWRGw2cTNYUzE5aTZ4XzRELUFKcENvei15?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0lsckVSQUEtUU9tSjlxdHNxWkNLWTRMRkhqRk5wdEVub2dKeFFuVUNNcDF5NWNCaDJuRFlKbEhXb2M1bVVkQmQ5T0JDaEFGa2daUHdTWjlyRjIwRi1haHU5bWFiZm9jX0xDcXo3c2xjUENHa3k1UHZCamZxU3NMdVFpaFJHUlZ5M2dFWVdQWEl5Zw?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FSldpRVpManZZSGpMakZrSk5UMk9Gcmk0Ty1PLV9CaWlHNm90NThOd0pkTHVuY194aWhrdXh0OTFJNmJ3SXhZRE1VdElRSnJw?oc=5"
    }
   ],
   "impacts": [
@@ -26539,8 +26594,235 @@
      "ru": "Сектор энергетики"
     },
     "price_at_alert": 60.55
+   },
+   {
+    "ticker": "RTX",
+    "direction": "up",
+    "t0": 1797933605,
+    "reason": "עלייה בביקוש למערכות הגנה",
+    "reason_i18n": {
+     "he": "עלייה בביקוש למערכות הגנה",
+     "en": "Increased demand for defense systems",
+     "ar": "زيادة الطلب على أنظمة الدفاع",
+     "ru": "Рост спроса на оборонные системы"
+    },
+    "name_i18n": {
+     "he": "יצרנית מערכות פטריוט",
+     "en": "Patriot system manufacturer",
+     "ar": "الشركة المصنعة لنظام باتريوت",
+     "ru": "Производитель системы Patriot"
+    },
+    "price_at_alert": 205.41
    }
   ],
-  "id": "475a07780128"
+  "id": "475a07780128",
+  "updates": [
+   {
+    "ts": 1797933605,
+    "time": "2026-12-22T10:00Z",
+    "severity": 8,
+    "summary": "איראן טוענת כי תקפה מערכת הגנה אמריקאית (פטריוט) בכווית; כווית אישרה כי יירטה טילים וכטב\"מים.",
+    "i18n": {
+     "he": "איראן טוענת כי תקפה מערכת הגנה אמריקאית (פטריוט) בכווית; כווית אישרה כי יירטה טילים וכטב\"מים.",
+     "en": "Iran claims to have struck a US Patriot defense system in Kuwait; Kuwait confirmed it intercepted incoming missiles and drones.",
+     "ar": "تزعم إيران أنها ضربت نظام دفاع أمريكي (باتريوت) في الكويت؛ وأكدت الكويت أنها اعترضت صواريخ وطائرات مسيرة.",
+     "ru": "Иран утверждает, что нанес удар по американской системе ПВО (Patriot) в Кувейте; Кувейт подтвердил перехват ракет и беспилотников."
+    }
+   }
+  ],
+  "last_update": 1797933605
+ },
+ {
+  "ts": 1797933605,
+  "time": "2026-12-22T10:00Z",
+  "title": "ארה\"ב אישרה מכירת מערכת התרעה לערב הסעודית",
+  "summary": "ארה\"ב אישרה מכירת מערכת התרעה מפני טילים לערב הסעודית בשווי 12 מיליארד דולר.",
+  "kid": "ארה\"ב תמכור מערכת הגנה יקרה לסעודיה. זה עוזר לחברות ביטחון אמריקאיות.",
+  "i18n": {
+   "title": {
+    "he": "ארה\"ב אישרה מכירת מערכת התרעה לערב הסעודית",
+    "en": "US clears $12B Saudi missile warning system sale",
+    "ar": "الولايات المتحدة توافق على بيع نظام إنذار صاروخي للسعودية بقيمة 12 مليار دولار",
+    "ru": "США одобрили продажу Саудовской Аравии системы предупреждения о ракетном нападении за 12 млрд долларов"
+   },
+   "summary": {
+    "he": "ארה\"ב אישרה מכירת מערכת התרעה מפני טילים לערב הסעודית בשווי 12 מיליארד דולר.",
+    "en": "The US has cleared a $12 billion sale of a missile warning system to Saudi Arabia.",
+    "ar": "وافقت الولايات المتحدة على بيع نظام إنذار صاروخي للسعودية بقيمة 12 مليار دولار.",
+    "ru": "США одобрили продажу Саудовской Аравии системы предупреждения о ракетном нападении на сумму 12 миллиардов долларов."
+   },
+   "kid": {
+    "he": "ארה\"ב תמכור מערכת הגנה יקרה לסעודיה. זה עוזר לחברות ביטחון אמריקאיות.",
+    "en": "The US will sell an expensive defense system to Saudi Arabia. This helps American defense companies.",
+    "ar": "ستبيع الولايات المتحدة نظام دفاع باهظ الثمن للسعودية. هذا يساعد شركات الدفاع الأمريكية.",
+    "ru": "США продадут дорогую систему обороны Саудовской Аравии. Это помогает американским оборонным компаниям."
+   }
+  },
+  "category": "contracts",
+  "severity": 6,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdU10R092WEJHdGkzb1BpV3FxRk0wZnFod21OZXhwY0s2TEI3WUxRcUVVQWRuclhfWkdYeEVEV1owdDVNQms0cklzZ0hvel92bll2ZnRGbXJPQXl5c0Rod3JxSnF5LTNjdGJ3eU02UDFkSDl0MGN5cU1uZmlIUHU0Tw?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "LMT",
+    "direction": "up",
+    "t0": 1797933605,
+    "reason": "חוזה ביטחוני משמעותי",
+    "reason_i18n": {
+     "he": "חוזה ביטחוני משמעותי",
+     "en": "Significant defense contract",
+     "ar": "عقد دفاعي كبير",
+     "ru": "Крупный оборонный контракт"
+    },
+    "name_i18n": {
+     "he": "לוקהיד מרטין",
+     "en": "Lockheed Martin",
+     "ar": "لوكهيد مارتن",
+     "ru": "Lockheed Martin"
+    },
+    "price_at_alert": 609.81
+   },
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1797933605,
+    "reason": "עלייה בביקוש לציוד ביטחוני",
+    "reason_i18n": {
+     "he": "עלייה בביקוש לציוד ביטחוני",
+     "en": "Increased demand for defense equipment",
+     "ar": "زيادة الطلب على المعدات الدفاعية",
+     "ru": "Рост спроса на оборонное оборудование"
+    },
+    "name_i18n": {
+     "he": "קרן סל ביטחון",
+     "en": "Defense ETF",
+     "ar": "صندوق الدفاع",
+     "ru": "Оборонный ETF"
+    },
+    "price_at_alert": 74.67
+   }
+  ],
+  "id": "00f60bad20fc"
+ },
+ {
+  "ts": 1797933605,
+  "time": "2026-12-22T10:00Z",
+  "title": "חוזה ענק של 12 מיליארד אירו ל-EDF",
+  "summary": "חברת EDF זכתה בחוזה לבניית שישה כורי כוח גרעיניים מסוג EPR2.",
+  "kid": "חברת אנרגיה גדולה קיבלה חוזה לבניית כורים גרעיניים. זה טוב לחברה ולספקיות שלה.",
+  "i18n": {
+   "title": {
+    "he": "חוזה ענק של 12 מיליארד אירו ל-EDF",
+    "en": "EDF wins €12 billion nuclear contract",
+    "ar": "EDF تفوز بعقد نووي بقيمة 12 مليار يورو",
+    "ru": "EDF получает ядерный контракт на 12 миллиардов евро"
+   },
+   "summary": {
+    "he": "חברת EDF זכתה בחוזה לבניית שישה כורי כוח גרעיניים מסוג EPR2.",
+    "en": "EDF has been awarded a contract for the construction of six EPR2 nuclear power plants.",
+    "ar": "فازت شركة EDF بعقد لبناء ست محطات طاقة نووية من طراز EPR2.",
+    "ru": "Компания EDF получила контракт на строительство шести атомных электростанций типа EPR2."
+   },
+   "kid": {
+    "he": "חברת אנרגיה גדולה קיבלה חוזה לבניית כורים גרעיניים. זה טוב לחברה ולספקיות שלה.",
+    "en": "A big energy company got a contract to build nuclear power plants. This is good for the company and its suppliers.",
+    "ar": "حصلت شركة طاقة كبيرة على عقد لبناء محطات طاقة نووية. هذا جيد للشركة ومورديها.",
+    "ru": "Крупная энергетическая компания получила контракт на строительство атомных электростанций. Это хорошо для компании и ее поставщиков."
+   }
+  },
+  "category": "contracts",
+  "severity": 5,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: big deals",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdS1qbzAwVmpNbEVHcmVZSGcwX3VmZHhPUVphMnJFN1FqWW1NajBtYWs2Nmd0MEtBMzQ2N29TLXhqY2R5T3ZWZzNqLUFrV1ktc0VSR296ckt0NlhhT2ZlSXNHWm5hWnRHakFERlJJY2QxTHpZS2p1RTZrSUZxbVJ0QVBRZnNsdmxZbTBxT2xSRlZIbTM5MVJ1RXU4YXlTTV9ySEFkb2EtbDNERHpueG03bkhmU215UmpETjdpS0Fn?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "XLU",
+    "direction": "up",
+    "t0": 1797933605,
+    "reason": "השקעות בתשתית אנרגיה",
+    "reason_i18n": {
+     "he": "השקעות בתשתית אנרגיה",
+     "en": "Investment in energy infrastructure",
+     "ar": "الاستثمار في البنية التحتية للطاقة",
+     "ru": "Инвестиции в энергетическую инфраструктуру"
+    },
+    "name_i18n": {
+     "he": "סקטור השירותים הציבוריים",
+     "en": "Utilities sector",
+     "ar": "قطاع المرافق",
+     "ru": "Сектор коммунальных услуг"
+    },
+    "price_at_alert": 42.84
+   }
+  ],
+  "id": "30a4bd97d01f"
+ },
+ {
+  "ts": 1797933605,
+  "time": "2026-12-22T10:00Z",
+  "title": "סופת שלגים משבשת טיסות בארה\"ב",
+  "summary": "סופת שלגים כבדה בצפון-מערב ארה\"ב הובילה לביטול מאות טיסות ולשיבושים בתנועה לקראת חג המולד.",
+  "kid": "סופה גדולה גורמת לביטול טיסות. זה רע לחברות התעופה.",
+  "i18n": {
+   "title": {
+    "he": "סופת שלגים משבשת טיסות בארה\"ב",
+    "en": "Winter storm disrupts US travel",
+    "ar": "عاصفة شتوية تعطل السفر في الولايات المتحدة",
+    "ru": "Зимний шторм нарушает авиасообщение в США"
+   },
+   "summary": {
+    "he": "סופת שלגים כבדה בצפון-מערב ארה\"ב הובילה לביטול מאות טיסות ולשיבושים בתנועה לקראת חג המולד.",
+    "en": "A heavy winter storm in the Pacific Northwest has led to hundreds of flight cancellations and travel disruptions ahead of Christmas.",
+    "ar": "أدت عاصفة ثلجية قوية في شمال غرب الولايات المتحدة إلى إلغاء مئات الرحلات الجوية وتعطيل حركة السفر قبل عيد الميلاد.",
+    "ru": "Сильный зимний шторм на северо-западе США привел к отмене сотен рейсов и нарушению транспортного сообщения перед Рождеством."
+   },
+   "kid": {
+    "he": "סופה גדולה גורמת לביטול טיסות. זה רע לחברות התעופה.",
+    "en": "A big storm is causing flight cancellations. This is bad for airlines.",
+    "ar": "عاصفة كبيرة تسبب إلغاء رحلات جوية. هذا سيء لشركات الطيران.",
+    "ru": "Большой шторм приводит к отмене рейсов. Это плохо для авиакомпаний."
+   }
+  },
+  "category": "climate",
+  "severity": 4,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "JETS",
+    "direction": "down",
+    "t0": 1797933605,
+    "reason": "ביטול טיסות ועלויות תפעול",
+    "reason_i18n": {
+     "he": "ביטול טיסות ועלויות תפעול",
+     "en": "Flight cancellations and operational costs",
+     "ar": "إلغاء الرحلات وتكاليف التشغيل",
+     "ru": "Отмена рейсов и операционные расходы"
+    },
+    "name_i18n": {
+     "he": "קרן סל תעופה",
+     "en": "Airlines ETF",
+     "ar": "صندوق شركات الطيران",
+     "ru": "ETF авиакомпаний"
+    },
+    "price_at_alert": 28.0
+   }
+  ],
+  "id": "159bed7d1d96"
  }
 ]
