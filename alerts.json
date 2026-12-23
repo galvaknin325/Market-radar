@@ -562,516 +562,6 @@
   "evaluated": true
  },
  {
-  "ts": 1797397567,
-  "time": "2026-12-16T05:06Z",
-  "title": "ציפיות הריבית של הפד משתנות והלחץ מצד הממשל",
-  "summary": "גולדמן זקס העבירה את תחזית העלאת הריבית של הפד לינואר בעקבות דברי וויליאמס, בזמן שדונלד טראמפ קורא לפד להוריד ריבית.",
-  "kid": "כלכלנים מעריכים שהבנק המרכזי בארה\"ב עשוי לשנות את הריבית בקרוב, ובינתיים הפוליטיקאים לוחצים עליו לפעול. זה משפיע על שוקי המניות והאג\"ח.",
-  "i18n": {
-   "title": {
-    "he": "ציפיות הריבית של הפד משתנות והלחץ מצד הממשל",
-    "en": "Fed Rate Expectations Shift Amid White House Pressure",
-    "ar": "تغير توقعات أسعار الفائدة للفيدرالي وسط ضغوط البيت الأبيض",
-    "ru": "Ожидания по ставке ФРС меняются на фоне давления Белого дома"
-   },
-   "summary": {
-    "he": "גולדמן זקס העבירה את תחזית העלאת הריבית של הפד לינואר בעקבות דברי וויליאמס, בזמן שדונלד טראמפ קורא לפד להוריד ריבית.",
-    "en": "Goldman Sachs shifted its Fed rate hike forecast to January following Williams' remarks, while Donald Trump urged the Fed to cut rates.",
-    "ar": "حولت غولدمان ساكس توقعاتها لرفع الفائدة إلى يناير إثر تصريحات ويليامز، بينما حث ترامب الفيدرالي على خفض الفائدة.",
-    "ru": "Goldman Sachs перенес прогноз повышения ставки ФРС на январь после заявлений Уильямса, в то время как Трамп призывал снизить ставку."
-   },
-   "kid": {
-    "he": "כלכלנים מעריכים שהבנק המרכזי בארה\"ב עשוי לשנות את הריבית בקרוב, ובינתיים הפוליטיקאים לוחצים עליו לפעול. זה משפיע על שוקי המניות והאג\"ח.",
-    "en": "Economists think the US central bank might adjust interest rates soon while politicians pressure it to cut. This affects stocks and bonds.",
-    "ar": "يعتقد الاقتصاد يون أن البنك المركزي الأمريكي قد يغير أسعار الفائدة قريباً بينما يضغط السياسيون لخفضها. يؤثر هذا على الأسهم والسندات.",
-    "ru": "Экономисты считают, что центробанк США вскоре может изменить ставки, а политики давят на него. Это влияет на рынки акций и облигаций."
-   }
-  },
-  "category": "macro",
-  "severity": 5,
-  "confidence": "high",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "SPY",
-    "direction": "down",
-    "t0": 1797397567,
-    "reason": "חששות מפני מהלכי ריבית הדוקים יותר מצד הפד.",
-    "reason_i18n": {
-     "he": "חששות מפני מהלכי ריבית הדוקים יותר מצד הפד.",
-     "en": "Concerns over tighter-than-expected Fed monetary policy.",
-     "ar": "مخاوف من سياسة نقدية أكثر تشددًا من الفيدرالي.",
-     "ru": "Опасения по поводу более жесткой монетарной политики ФРС."
-    },
-    "name_i18n": {
-     "he": "קרן סל S&P 500",
-     "en": "S&P 500 ETF",
-     "ar": "صندوق مؤشر S&P 500",
-     "ru": "ETF индекса S&P 500"
-    },
-    "price_at_alert": 688.57,
-    "entry_price": 691.9,
-    "entry_time": "2026-12-16T14:30+00:00",
-    "exit_price": 719.09,
-    "exit_date": "2026-12-17",
-    "change_pct": 3.93,
-    "bench": null,
-    "bench_change_pct": 0.0,
-    "excess_pct": 3.93,
-    "edge_pct": -3.93,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "TLT",
-    "direction": "down",
-    "t0": 1797397567,
-    "reason": "תחזיות להעלאת ריבית או שמירתה ברמה גבוהה פוגעות באג\"ח.",
-    "reason_i18n": {
-     "he": "תחזיות להעלאת ריבית או שמירתה ברמה גבוהה פוגעות באג\"ח.",
-     "en": "Expectations of rate hikes or higher-for-longer rates hurt bonds.",
-     "ar": "توقعات رفع الفائدة تضر بأسعار السندات.",
-     "ru": "Ожидания повышения ставок давят на облигации."
-    },
-    "name_i18n": {
-     "he": "קרן סל אג\"ח ממשלתי ארוך",
-     "en": "Long-Term Treasury ETF",
-     "ar": "صندوق السندات الحكومية طويلة الأجل",
-     "ru": "ETF длинных гособлигаций США"
-    },
-    "price_at_alert": 82.33,
-    "entry_price": 81.8,
-    "entry_time": "2026-12-16T14:30+00:00",
-    "exit_price": 80.565,
-    "exit_date": "2026-12-17",
-    "change_pct": -1.51,
-    "bench": "SPY",
-    "bench_change_pct": 3.93,
-    "excess_pct": -5.44,
-    "edge_pct": 5.44,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "05b158d80e9f",
-  "evaluated": true
- },
- {
-  "ts": 1797397567,
-  "time": "2026-12-16T05:06Z",
-  "title": "תנודות במחירי הנחושת על רקע חששות מביקושים ומלאים",
-  "summary": "מחירי הנחושת רושמים תנודות חדות בעקבות חששות מסין, חוזק הדולר האמריקאי, גידול במלאים בארה\"ב והתאוששות בסנטימנט בשווקים.",
-  "kid": "המחיר של מתכת הנחושת זז לעיתים קרובות לאחרונה בגלל שאלות על כמה סין תקנה וכמה מלאי יש בארה\"ב. זה משפיע על מניות כרייה ותעשייה.",
-  "i18n": {
-   "title": {
-    "he": "תנודות במחירי הנחושת על רקע חששות מביקושים ומלאים",
-    "en": "Copper Prices Volatile Amid Demand Concerns and Inventory Shifts",
-    "ar": "تقلبات أسعار النحاس وسط مخاوف الطلب وتغيرات المخزون",
-    "ru": "Волатильность цен на медь на фоне опасений по поводу спроса и запасов"
-   },
-   "summary": {
-    "he": "מחירי הנחושת רושמים תנודות חדות בעקבות חששות מסין, חוזק הדולר האמריקאי, גידול במלאים בארה\"ב והתאוששות בסנטימנט בשווקים.",
-    "en": "Copper prices experience sharp fluctuations due to concerns over China, a strong US dollar, rising US inventories, and rebounding market sentiment.",
-    "ar": "تشهد أسعار النحاس تقلبات حادة بسبب المخاوف بشأن الصين، قوة الدولار، ارتفاع المخزونات الأمريكية، وانتعاش معنويات السوق.",
-    "ru": "Цены на медь испытывают резкие колебания из-за опасений по поводу Китая, сильного доллара США, роста запасов и восстановления рыночных настроений."
-   },
-   "kid": {
-    "he": "המחיר של מתכת הנחושת זז לעיתים קרובות לאחרונה בגלל שאלות על כמה סין תקנה וכמה מלאי יש בארה\"ב. זה משפיע על מניות כרייה ותעשייה.",
-    "en": "The price of copper has been moving due to questions about Chinese demand and US inventory levels, affecting mining and industrial stocks.",
-    "ar": "تحرك سعر النحاس بسبب تساؤلات حول الطلب الصيني ومستويات المخزون الأمريكي، مما يؤثر على أسهم التعدين.",
-    "ru": "Цена меди колеблется из-за вопросов о спросе в Китае и запасах в США, влияя на акции горнодобывающих компаний."
-   }
-  },
-  "category": "commodities",
-  "severity": 4,
-  "confidence": "high",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "FCX",
-    "direction": "up",
-    "t0": 1797397567,
-    "reason": "התאוששות במחירי הנחושת תומכת בהכנסות חברות הכרייה.",
-    "reason_i18n": {
-     "he": "התאוששות במחירי הנחושת תומכת בהכנסות חברות הכרייה.",
-     "en": "Rebound in copper prices supports mining company revenues.",
-     "ar": "تعافي أسعار النحاس يدعم إيرادات شركات التعدين.",
-     "ru": "Отскок цен на медь поддерживает доходы горнодобытчиков."
-    },
-    "name_i18n": {
-     "he": "פריפורט מקמורן – חברת כרייה",
-     "en": "Freeport-McMoRan – Mining company",
-     "ar": "فريبورت מקמורן – شركة تعدين",
-     "ru": "Freeport-McMoRan – горнодобывающая компания"
-    },
-    "price_at_alert": 47.79,
-    "entry_price": 47.695,
-    "entry_time": "2026-12-16T14:30+00:00",
-    "exit_price": 50.5,
-    "exit_date": "2026-12-17",
-    "change_pct": 5.88,
-    "bench": "SPY",
-    "bench_change_pct": 3.93,
-    "excess_pct": 1.95,
-    "edge_pct": 1.95,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "CPER",
-    "direction": "up",
-    "t0": 1797397567,
-    "reason": "מעקב אחר תנועות המחיר של מתכת הנחושת בשווקים.",
-    "reason_i18n": {
-     "he": "מעקב אחר תנועות המחיר של מתכת הנחושת בשווקים.",
-     "en": "Tracking price movements of copper metal in markets.",
-     "ar": "تتبع تحركات أسعار معدن النحاس في الأسواق.",
-     "ru": "Отслеживание ценовых движений металла на рынках."
-    },
-    "name_i18n": {
-     "he": "קרן סל נחושת",
-     "en": "Copper ETF",
-     "ar": "صندوق النحاس",
-     "ru": "ETF меди"
-    },
-    "price_at_alert": 31.52,
-    "entry_price": 31.74,
-    "entry_time": "2026-12-16T14:30+00:00",
-    "exit_price": 32.64,
-    "exit_date": "2026-12-17",
-    "change_pct": 2.84,
-    "bench": "SPY",
-    "bench_change_pct": 3.93,
-    "excess_pct": -1.09,
-    "edge_pct": -1.09,
-    "hit": false,
-    "hit_raw": true
-   }
-  ],
-  "id": "b8cb19d1d76d",
-  "evaluated": true
- },
- {
-  "ts": 1797397567,
-  "time": "2026-12-16T05:06Z",
-  "title": "התלבטויות בבנק המרכזי האירופי סביב אינפלציה ועזיבת לגארד",
-  "summary": "הבנק המרכזי האירופי מתמודד עם סיכונים להעלאת ריבית נוספת בשל אינפלציה עיקשת, בעוד פרישתה המוקדמת של נשיאת הבנק כריסטין לגארד יוצרת אי-ודאות.",
-  "kid": "באירופה יש עדיין יוקר מחיה שמדאיג את הבנק המרכזי, וראש הבנק עשויה לסיים את תפקידה מוקדם מהצפוי, מה שמשפיע על ערך האירו והשוק האירופי.",
-  "i18n": {
-   "title": {
-    "he": "התלבטויות בבנק המרכזי האירופי סביב אינפלציה ועזיבת לגארד",
-    "en": "ECB Faces Rate Pressure and Transition Uncertainty",
-    "ar": "البنك المركزي الأوروبي يواجه ضغوط الفائدة وعدم يقين الانتقال",
-    "ru": "ЕЦБ сталкивается с инфляционным давлением и неопределенностью перехода"
-   },
-   "summary": {
-    "he": "הבנק המרכזי האירופי מתמודד עם סיכונים להעלאת ריבית נוספת בשל אינפלציה עיקשת, בעוד פרישתה המוקדמת של נשיאת הבנק כריסטין לגארד יוצרת אי-ודאות.",
-    "en": "The European Central Bank faces risks of another rate hike due to sticky inflation, while the early exit of President Christine Lagarde creates uncertainty.",
-    "ar": "يواجه البنك المركزي الأوروبي مخاطر رفع إضافي للفائدة بسبب التضخم العنيد، بينما يخلق خروج رئيسة البنك كريستين لاغارد حالة من عدم اليقين.",
-    "ru": "Европейский центральный банк сталкивается с риском очередного повышения ставки из-за инфляции, а досрочный уход главы Кристин Лагард создает неопределенность."
-   },
-   "kid": {
-    "he": "באירופה יש עדיין יוקר מחיה שמדאיג את הבנק המרכזי, וראש הבנק עשויה לסיים את תפקידה מוקדם מהצפוי, מה שמשפיע על ערך האירו והשוק האירופי.",
-    "en": "Europe's central bank is worried about inflation and leadership changes, which can affect the euro and European stock markets.",
-    "ar": "يقلق البنك المركزي الأوروبي بشأن التضخم وتغييرات القيادة، مما يؤثر على اليورو والأسواق الأوروبية.",
-    "ru": "Центробанк Европы обеспокоен инфляцией и сменой руководства, что может повлиять на евро и рынки акций."
-   }
-  },
-  "category": "macro",
-  "severity": 4,
-  "confidence": "medium",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "FXE",
-    "direction": "down",
-    "t0": 1797397567,
-    "reason": "אי-ודאות הנהגתית וכלכלית באירופה פוגעת במטבע המקומי.",
-    "reason_i18n": {
-     "he": "אי-ודאות הנהגתית וכלכלית באירופה פוגעת במטבע המקומי.",
-     "en": "Leadership and economic uncertainty in Europe weighs on the currency.",
-     "ar": "عدم اليقين القيادي والاقتصادي في أوروبا يضغط على العملة.",
-     "ru": "Экономическая и политическая неопределенность в Европе давит на валюту."
-    },
-    "name_i18n": {
-     "he": "קרן סל אירו",
-     "en": "Euro Currency Trust",
-     "ar": "صندوق اليورو",
-     "ru": "ETF евро"
-    },
-    "price_at_alert": 99.35,
-    "entry_price": 98.83,
-    "entry_time": "2026-12-16T14:30+00:00",
-    "exit_price": 99.0,
-    "exit_date": "2026-12-17",
-    "change_pct": 0.17,
-    "bench": "SPY",
-    "bench_change_pct": 3.93,
-    "excess_pct": -3.76,
-    "edge_pct": 3.76,
-    "hit": true,
-    "hit_raw": false
-   },
-   {
-    "ticker": "VGK",
-    "direction": "down",
-    "t0": 1797397567,
-    "reason": "סיכוני ריבית גבוהה ושינויי הנהגה מכבידים על מניות אירופה.",
-    "reason_i18n": {
-     "he": "סיכוני ריבית גבוהה ושינויי הנהגה מכבידים על מניות אירופה.",
-     "en": "High-rate risks and leadership changes weigh on European equities.",
-     "ar": "مخاطر ارتفاع الفائدة وتغييرات القيادة تثقل كاهل الأسهم الأوروبية.",
-     "ru": "Риски высоких ставок и смены руководства давят на акции Европы."
-    },
-    "name_i18n": {
-     "he": "קרן סל מניות אירופה",
-     "en": "Vanguard FTSE Europe ETF",
-     "ar": "صندوق الأسهم الأوروبية",
-     "ru": "ETF европейских акций"
-    },
-    "price_at_alert": 82.53,
-    "entry_price": 82.135,
-    "entry_time": "2026-12-16T14:30+00:00",
-    "exit_price": 83.39,
-    "exit_date": "2026-12-17",
-    "change_pct": 1.53,
-    "bench": "SPY",
-    "bench_change_pct": 3.93,
-    "excess_pct": -2.4,
-    "edge_pct": 2.4,
-    "hit": true,
-    "hit_raw": false
-   }
-  ],
-  "id": "c77e3bdf2bb1",
-  "evaluated": true
- },
- {
-  "ts": 1797397567,
-  "time": "2026-12-16T05:06Z",
-  "title": "קונגו מגבילה ייצוא מחברות נחושת וקובלט עקב צריכת דלק",
-  "summary": "ממשלת קונגו הטילה מגבלות ייצוא על 45 חברות נחושת וקובלט בשל אופן צריכת הדלק שלהן, מה שעלול להשפיע על אספקת המתכות בעולם.",
-  "kid": "מדינת קונגו עצרה ייצוא של מתכות חשובות כמו נחושת וקובלט מחברות שונות בגלל בעיות דלק. זה עלול לגרום למתכות אלו להיות יקרות יותר.",
-  "i18n": {
-   "title": {
-    "he": "קונגו מגבילה ייצוא מחברות נחושת וקובלט עקב צריכת דלק",
-    "en": "Congo Restricts Exports from Copper and Cobalt Firms Over Fuel Use",
-    "ar": "الكونغو تقيد صادرات شركات النحاس والكوبالت بسبب استهلاك الوقود",
-    "ru": "Конго ограничивает экспорт меди и кобальта из-за использования топлива"
-   },
-   "summary": {
-    "he": "ממשלת קונגו הטילה מגבלות ייצוא על 45 חברות נחושת וקובלט בשל אופן צריכת הדלק שלהן, מה שעלול להשפיע על אספקת המתכות בעולם.",
-    "en": "The government of Congo imposed export restrictions on 45 copper and cobalt firms over their fuel consumption practices, potentially impacting global metal supplies.",
-    "ar": "فرضت حكومة الكونغو قيوداً على تصدير 45 شركة نحاس وكوبالت بسبب ممارسات استهلاك الوقود، مما قد يؤثر على إمدادات المعادن العالمية.",
-    "ru": "Правительство Конго ввело ограничения на экспорт для 45 компаний по добыче меди и кобальта из-за использования топлива, что может повлиять на поставки."
-   },
-   "kid": {
-    "he": "מדינת קונגו עצרה ייצוא של מתכות חשובות כמו נחושת וקובלט מחברות שונות בגלל בעיות דלק. זה עלול לגרום למתכות אלו להיות יקרות יותר.",
-    "en": "Congo restricted metal exports from several copper and cobalt companies due to fuel issues, which could drive up global metal prices.",
-    "ar": "قيدت الكونغو صادرات المعادن من عدة شركات نحاس وكوبالت بسبب مشاكل الوقود، مما قد يدفع أسعار المعادن للارتفاع.",
-    "ru": "Конго ограничило экспорт металлов с ряда предприятий из-за проблем с топливом, что может поднять цены."
-   }
-  },
-  "category": "commodities",
-  "severity": 4,
-  "confidence": "medium",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "FCX",
-    "direction": "up",
-    "t0": 1797397567,
-    "reason": "פגיעה באספקת נחושת עולמית מקונגו עשויה להעלות את מחירי המתכת.",
-    "reason_i18n": {
-     "he": "פגיעה באספקת נחושת עולמית מקונגו עשויה להעלות את מחירי המתכת.",
-     "en": "Disruption to global copper supply from Congo could boost metal prices.",
-     "ar": "تعطل إمدادات النحاس العالمية من الكونغو قد يرفع أسعار المعادن.",
-     "ru": "Нарушение поставок меди из Конго может поднять цены на металлы."
-    },
-    "name_i18n": {
-     "he": "פריפורט מקמורן – חברת כרייה",
-     "en": "Freeport-McMoRan – Mining company",
-     "ar": "فريبورت מקמורן – شركة تعدين",
-     "ru": "Freeport-McMoRan – горнодобывающая компания"
-    },
-    "price_at_alert": 47.79,
-    "entry_price": 47.695,
-    "entry_time": "2026-12-16T14:30+00:00",
-    "exit_price": 50.5,
-    "exit_date": "2026-12-17",
-    "change_pct": 5.88,
-    "bench": "SPY",
-    "bench_change_pct": 3.93,
-    "excess_pct": 1.95,
-    "edge_pct": 1.95,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "LIT",
-    "direction": "up",
-    "t0": 1797397567,
-    "reason": "הגבלות על ייצוא קובלט ומתכות נוספות מאיימות על שרשרת האספקה העולמית.",
-    "reason_i18n": {
-     "he": "הגבלות על ייצוא קובלט ומתכות נוספות מאיימות על שרשרת האספקה העולמית.",
-     "en": "Restrictions on cobalt and other metal exports threaten global supply chains.",
-     "ar": "القيود المفروضة على صادرات الكوبالت تهدد سلاسل الإمداد العالمية.",
-     "ru": "Ограничения на экспорт кобальта угрожают цепочкам поставок."
-    },
-    "name_i18n": {
-     "he": "קרן סל ליתיום ומתכות אנרגיה",
-     "en": "Global X Lithium & Battery Tech ETF",
-     "ar": "صندوق تكنولوجيا البطاريات والليثيوم",
-     "ru": "ETF лития и батарей"
-    },
-    "price_at_alert": 53.89,
-    "entry_price": 54.76,
-    "entry_time": "2026-12-16T14:30+00:00",
-    "exit_price": 56.02,
-    "exit_date": "2026-12-17",
-    "change_pct": 2.3,
-    "bench": "SPY",
-    "bench_change_pct": 3.93,
-    "excess_pct": -1.63,
-    "edge_pct": -1.63,
-    "hit": false,
-    "hit_raw": true
-   }
-  ],
-  "id": "468b1dec4071",
-  "evaluated": true
- },
- {
-  "ts": 1797397567,
-  "time": "2026-12-16T05:06Z",
-  "title": "אלסטייט מדווחת על מתקפת סייבר ומניה יורדת",
-  "summary": "חברת הביטוח אלסטייט דיווחה על מתקפת סייבר מבוססת בינה מלאכותית, עצרה זמנית מכירות חדשות, ומניותיה ירדו ב-2%.",
-  "kid": "חברת הביטוח אלסטייט נפגעה ממתקפת מחשב ועצרה זמנית חלק מהמכירות, מה שגרם לירידה קלה במחיר המניה שלה.",
-  "i18n": {
-   "title": {
-    "he": "אלסטייט מדווחת על מתקפת סייבר ומניה יורדת",
-    "en": "Allstate Discloses Cyberattack and Shares Fall",
-    "ar": "ألستيت تعلن عن هجوم سيبراني وتراجع الأسهم",
-    "ru": "Allstate сообщает о кибератаке, акции падают"
-   },
-   "summary": {
-    "he": "חברת הביטוח אלסטייט דיווחה על מתקפת סייבר מבוססת בינה מלאכותית, עצרה זמנית מכירות חדשות, ומניותיה ירדו ב-2%.",
-    "en": "Insurance firm Allstate disclosed an AI-driven cyberattack, temporarily halted new sales, and its shares fell by 2%.",
-    "ar": "أعلنت شركة التأمين ألستيت عن هجوم سيبراني مدعوم بالذكاء الاصطناعي ووقف مؤقت للمبيعات، وتراجعت أسهمها بنسبة 2%.",
-    "ru": "Страховая компания Allstate сообщила о кибератаке с использованием ИИ, временно приостановила продажи, ее акции упали на 2%."
-   },
-   "kid": {
-    "he": "חברת הביטוח אלסטייט נפגעה ממתקפת מחשב ועצרה זמנית חלק מהמכירות, מה שגרם לירידה קלה במחיר המניה שלה.",
-    "en": "Insurance company Allstate suffered a cyberattack and halted some sales, causing its stock price to dip slightly.",
-    "ar": "تعرضت شركة التأمين ألستيت لهجوم سيبراني وأقفت بعض المبيعات، مما أدى إلى انخفاض طفيف في سعر سهمها.",
-    "ru": "Страховая компания Allstate подверглась кибератаке и приостановила продажи, что привело к небольшому падению акций."
-   }
-  },
-  "category": "cyber",
-  "severity": 3,
-  "confidence": "high",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "ALL",
-    "direction": "down",
-    "t0": 1797397567,
-    "reason": "שיבוש תפעולי ומכירתי עקב מתקפת הסייבר.",
-    "reason_i18n": {
-     "he": "שיבוש תפעולי ומכירתי עקב מתקפת הסייבר.",
-     "en": "Operational and sales disruption due to the cyberattack.",
-     "ar": "تعطل التشغيل والمبيعات بسبب الهجوم السيبراني.",
-     "ru": "Операционные сбои и сбои продаж из-за кибератаки."
-    },
-    "name_i18n": {
-     "he": "אלסטייט – חברת ביטוח",
-     "en": "Allstate – Insurance company",
-     "ar": "ألستيت – شركة تأمين",
-     "ru": "Allstate – страховая компания"
-    },
-    "price_at_alert": 246.67,
-    "entry_price": 243.89,
-    "entry_time": "2026-12-16T14:30+00:00",
-    "exit_price": 252.06,
-    "exit_date": "2026-12-17",
-    "change_pct": 3.35,
-    "bench": "SPY",
-    "bench_change_pct": 3.93,
-    "excess_pct": -0.58,
-    "edge_pct": 0.58,
-    "hit": true,
-    "hit_raw": false
-   }
-  ],
-  "id": "143f5ac009f3",
-  "evaluated": true
- },
- {
-  "ts": 1797397567,
-  "time": "2026-12-16T05:06Z",
-  "title": "רעידת אדמה קטלנית בסין גורמת לעשרות הרוגים",
-  "summary": "רעידת אדמה חזקה פגעה באזורים כפריים בסין, גרמה לקריסת בתים והביאה למותם של לפחות 62 בני אדם תוך לכודים מתחת להריסות.",
-  "kid": "רעידת אדמה חזקה מאוד התרחשה בסין וגרמה לנזק עצום ולמותם של עשרות תושבים. אירוע טבע טרגי זה עשוי להשפיע מקומית על הכלכלה בסין.",
-  "i18n": {
-   "title": {
-    "he": "רעידת אדמה קטלנית בסין גורמת לעשרות הרוגים",
-    "en": "Deadly Earthquake Strikes China Resulting in Dozens of Deaths",
-    "ar": "زلزال مميت يضرب الصين مخلفاً عشرات القتلى",
-    "ru": "Смертоносное землетрясение в Китае унесло десятки жизней"
-   },
-   "summary": {
-    "he": "רעידת אדמה חזקה פגעה באזורים כפריים בסין, גרמה לקריסת בתים והביאה למותם של לפחות 62 בני אדם תוך לכודים מתחת להריסות.",
-    "en": "A strong earthquake struck rural areas in China, causing homes to collapse and killing at least 62 people with residents trapped under rubble.",
-    "ar": "ضرب زلزال قوي مناطق ريفية في الصين، مما تسبب في انهيار منازل ومقتل ما لا يقل عن 62 شخصاً مع محاصرة آخرين تحت الأنقاض.",
-    "ru": "Сильное землетрясение в сельских районах Китая привело к обрушению домов и гибели по меньшей мере 62 человек, люди заблокированы под завалами."
-   },
-   "kid": {
-    "he": "רעידת אדמה חזקה מאוד התרחשה בסין וגרמה לנזק עצום ולמותם של עשרות תושבים. אירוע טבע טרגי זה עשוי להשפיע מקומית על הכלכלה בסין.",
-    "en": "A severe earthquake in China caused massive damage and dozens of deaths. This tragic natural disaster can impact local Chinese economic sentiment.",
-    "ar": "تسبب زلزال قوي في الصين في أضرار جسيمة وعشرات الوفيات. قد يؤثر هذا الحدث المأساوي على المعنويات الاقتصادية المحلية.",
-    "ru": "Сильное землетрясение в Китае привело к разрушениям и гибели людей. Это трагическое событие может повлиять на экономику региона."
-   }
-  },
-  "category": "climate",
-  "severity": 3,
-  "confidence": "high",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "ASHR",
-    "direction": "down",
-    "t0": 1797397567,
-    "reason": "אסון טבע המוני פוגע בסנטימנט הכלכלי המקומי בסין.",
-    "reason_i18n": {
-     "he": "אסון טבע המוני פוגע בסנטימנט הכלכלי המקומי בסין.",
-     "en": "Mass natural disaster weighs on domestic economic sentiment in China.",
-     "ar": "كارثة طبيعية جماعية تضغط على المعنويات الاقتصادية المحلية في الصين.",
-     "ru": "Масштабное стихийное бедствие негативно влияет на настроения в Китае."
-    },
-    "name_i18n": {
-     "he": "קרן סל מניות סין A",
-     "en": "Xtrackers Harvest CSI 300 China A-Shares ETF",
-     "ar": "صندوق الأسهم الصينية A",
-     "ru": "ETF акций Китая A-shares"
-    },
-    "price_at_alert": 29.68,
-    "entry_price": 29.85,
-    "entry_time": "2026-12-16T14:30+00:00",
-    "exit_price": 30.15,
-    "exit_date": "2026-12-17",
-    "change_pct": 1.01,
-    "bench": "SPY",
-    "bench_change_pct": 3.93,
-    "excess_pct": -2.92,
-    "edge_pct": 2.92,
-    "hit": true,
-    "hit_raw": false
-   }
-  ],
-  "id": "6e2f31d64264",
-  "evaluated": true
- },
- {
   "ts": 1797436926,
   "time": "2026-12-16T16:02Z",
   "title": "מתיחות במפרץ ובאמצע הים: תקיפת ספינה ואיומי איראן על רקע מצור ימי",
@@ -12996,14 +12486,6 @@
   "sources": [
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTVZZZDRTNlBLZVpab3RIV1F4LWxiQzBWdVQyMWZMWFA3UWFjMjQ0d29fYXgwdnBUOFFMa0dOOTkwUVUxbndYODZjMXliTlhJT1NPUFVuR0JsSVlva2JUdHU1eHRlandleml3SVhtUUpPQ243UFhsREFtRUpnSURCMzdIWENnZlNjakpPb050b0FQSW9aaHZabDA5SW1wSUttYnlGLQ?oc=5"
-   },
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNamhiT3VSdEVFWWRaWFFZaVpmR0NXbTZVc0pRS21hTTBCSG9RVGhOc2ZvRjBtOXRuWFpSMlc0ekVoX0luRFZPekdSZC15dlo4RXQzWVdiSmZ0aFBWY0FKWGJuMzcyV2JlNE9POVdCYmt2NzlmSUNpcG1ZbU9kaWNaRDd6ZG9zLW5qUXRFYXhhUGQzWGQtWVA5MENCdmROV25DSkR0Z3JyanlwYXByckpVOS1n?oc=5"
-   },
-   {
-    "name": "Google News: health & cyber",
     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNcm9WS3BvRDV6Q05tQmJlS0JYM3hUX2U2b1FWaXNqa1NsbjJQUjF4SVYtZjh2MHlzY1R6WERjUnFxUzZ4dFVCcC1XZ2tRTGZ0UU0xUHRHUVRPby1EU3lIRW9NR21ZZGRKV2RRRE5JQXBINHNEMFI2cGhsbnAxU0hIc1BKeG9zX3B0N1h5b29HdTdvZDVZbnBIOTRILXZhczRsVE9zWkJHRHNVRnFkclUyTXJsT1Y2Vk1ZQkpFQUV5a0dTYmVwMk5aWi15UDZieGd6MFBPYnZfU2gzaWtmSXVzdXhUc2h3eW9IcnRWdUZYTUlHR2pNbGlVRWl2RWhMdXE2Y0R0U3I5dEYxQdIBjwJBVV95cUxNbkt5RGdyX2JaeHIzT3JYZm16SjBYdktGeGp1ZDllMkVhWHIwcG9ocUMydHdTSUVmMDhrb0RkR0RoVDhLWDJyeE90TnBLZndHY1dSbUE0dHFFRVN6T3hHM3RuVnBPZHV5Q240YzgyREFrZnA0R0xyN3dpUUJEdlBJa2pkQ1c2OUw4cXFkY1ZzYkNCZUZQbjY1VVd1VWFrNEVWZXlyTHBBNUhxZFRIQmpoTXJnSzliSGdJNGlMU21TNEhkeUJ0b0JOSkhYa2FXeFlCejNpb0xrYU9yRWF4SnlwcTVaWXFtSUZENkQzcVp6eThvQjVVbFRXaDdOR3pDc3dsXzJVMXVjRGxfODhGODY0?oc=5"
    },
    {
@@ -13013,6 +12495,18 @@
    {
     "name": "Google News: health & cyber",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMWcxbEFFZnFfUEVxMUZ1cTRjT2FVVjVjUllmU1dyajB4WkJ5bmc0R0VqZjJjWnNDRHIxOWhtUENrQzRKRWxyX3VDQ3hlemlFa2ZmekEtTGpBU1Q1bm5jWkNyMEFrLTNlZi1ScElyV0hJcF9lR0tDYTdjaWhpcl9VNE9xVW9Dbnp0SjJncXp1dHVwN0I5eFJBZkFFcTByd2MwS1g3cXFwTQ?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPODZZU0tMMU5NWi1iUThlNWtsM21LUDIwNkU2SFVpS010cTNFQUtaTllMNUZiUUFDTDU5OE9hdUllcjBrYWFMbUdsZW1kZERkSVR3dktlZUpyTUVtMzZBNHppRW1hQ21rVFVQWXBrTmZLUFFBS01RRll0X2NSZm04Unk0blRPNDg0cDBudEZhdWstTW1PdDhYODdBZEtXQ1FRaWd5a3pB?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM0t5QjJ1am5HazN2NU9rNHBHek5oeGxTLWJCTV9ranNOSHBpRjJqdzRNQy1ieWtvM2ROeDdENXF2R1hxX05PZDJ6RWhaa1A4ZGl3MVM1ckRPcUJVRXdiNjBaNHpEVG5fa1dEcXpVRUNJcFROanlvSFE2SjY3dWE3TDlzQjF2TUtwVlpsdnA4ZmFMTlg3QVZSNzFYcjJycG5teGt1emF3RzR3VEtjQlQ4RE9xRm1JX0U2Q2xpcHFNZ2xLcHFTMnM3d3FMNmoxYnotR0E?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdUt3Zk1nZ2I4cHpFbWIxTUJzZjNHcW1NR2F0YVJzMUxENEY5VXVDZG85TV80TmpleG1Md1BjNHVES3RpdnhPWm45Ui03cGh4WmZ0a18tOG9jcy1jNkdBUUhzN241UmRYTWxIX3NtU3huN1NUTlVNRXN0X0hiQy1HSmtyakJfNnlNNTI2WDhvS1pvSWxBRzl4ZV9hZw?oc=5"
    }
   ],
   "impacts": [
@@ -13036,7 +12530,22 @@
     "price_at_alert": 253.46
    }
   ],
-  "id": "0e36692cc3e5"
+  "id": "0e36692cc3e5",
+  "updates": [
+   {
+    "ts": 1798019238,
+    "time": "2026-12-23T09:47Z",
+    "severity": 3,
+    "summary": "מספר ארגונים, בהם מבטחים ומוסדות ממשלתיים, דיווחו על מתקפות סייבר שחשפו מידע רגיש וקבצי כוח אדם.",
+    "i18n": {
+     "he": "מספר ארגונים, בהם מבטחים ומוסדות ממשלתיים, דיווחו על מתקפות סייבר שחשפו מידע רגיש וקבצי כוח אדם.",
+     "en": "Several entities including rural insurers and foreign ministry call centers suffered cyberattacks resulting in leaked personnel data and files.",
+     "ar": "تعرضت عدة كيانات لهجمات سيبرانية أسفرت عن تسريب بيانات شخصية وملفات موظفين.",
+     "ru": "Несколько организаций столкнулись с кибератаками, приведшими к утечкам персональных данных."
+    }
+   }
+  ],
+  "last_update": 1798019238
  },
  {
   "ts": 1797994194,
@@ -13118,5 +12627,499 @@
    }
   ],
   "id": "404ad6c18e58"
+ },
+ {
+  "ts": 1798019238,
+  "time": "2026-12-23T09:47Z",
+  "title": "השווקים ממתינים לנתוני האינפלציה (PCE) בארה\"ב",
+  "summary": "החוזים העתידיים בארה\"ב נסחרים ביציבות לקראת פרסום מדד האינפלציה המועדף על הפדרל רזה (PCE), כאשר הדולר שומר על רמות גבוהות.",
+  "kid": "משקיעים ממתינים לנתוני אינפלציה חשובים בארה\"ב כדי לנחש מה הבנק המרכזי יעשה עם הריבית. זה יכול להזיז את כל שוק המניות לכאן או לכאן.",
+  "i18n": {
+   "title": {
+    "he": "השווקים ממתינים לנתוני האינפלציה (PCE) בארה\"ב",
+    "en": "Markets Await US PCE Inflation Data",
+    "ar": "الأسواق ترقب بيانات التضخم الأمريكية",
+    "ru": "Рынки ждут данные по инфляции в США"
+   },
+   "summary": {
+    "he": "החוזים העתידיים בארה\"ב נסחרים ביציבות לקראת פרסום מדד האינפלציה המועדף על הפדרל רזה (PCE), כאשר הדולר שומר על רמות גבוהות.",
+    "en": "US stock futures edged slightly higher and the dollar held near multi-month highs as investors awaited the final key PCE inflation report of the year.",
+    "ar": "العقود الآجلة للأسهم الأمريكية تسجل استقراراً بينما يحوم الدولار قرب أعلى مستوياته قبيل صدور بيانات التضخم.",
+    "ru": "Фьючерсы на акции США торгуются стабильно, а доллар держится вблизи максимумов в ожидании ключевых данных по инфляции PCE."
+   },
+   "kid": {
+    "he": "משקיעים ממתינים לנתוני אינפלציה חשובים בארה\"ב כדי לנחש מה הבנק המרכזי יעשה עם הריבית. זה יכול להזיז את כל שוק המניות לכאן או לכאן.",
+    "en": "Investors are waiting for important inflation data to guess if interest rates will change. This can make the entire stock market go up or down quickly.",
+    "ar": "المستثمرون ينتظرون بيانات التضخم لمعرفة قرار الفائدة المقبل، مما قد يتسبب في تحركات كبيرة لأسواق الأسهم.",
+    "ru": "Инвесторы ждут данные по инфляции, чтобы понять решение по ставкам. Это может сильно раскачать весь фондовый рынок."
+   }
+  },
+  "category": "macro",
+  "severity": 7,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSmZ5RVVLamYyelNSQ3VUdjBRdU8xcXBZRktiQzhkSkpZYTZTMy1aQWlFaGlNNXFCejFLOWJKcmV1X0xGZlo3LWp5aXBIcFpucHpxeHFSV0h0SzNZemp6UlA3Z0ZMVW43Sm5ZYk5ZNjdIVjFGblpMNkZ5cngtZXdWa3pmd0o2aUlYbS1lYVU5SU5YbUxsTDB6Ymc1REFfNEUtaUNmaWlDaS1QYzRyRzZkUFdNUnBYZjNtajUwYWdDd0Y2VTJKX3c?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSDk3Uk0yOHMzQy0zSExTa19TajVaa2pLaVlJX05rSzJwdThHbUZVdUgwN05vaEpOa0Q1RVRtWUU4SUFkNDBqbkJTSU9nRFB4dVBFZWhtU0l5dm5aX3Nhd1dScFlRUWNXbTRyVi0tYWwtdkV0dXVCX1ZPNXhMWFRNMDB0U3ZGYXEwNG15SHZEWm5QRGpwTC1xNGk5V2Y3dURESWxWaWdueFI3OHFNa0ZtV3Fn?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JdWhFTHZyaFJQN1gtRlpZYkV4VFUxWG5HZU1KQnlCNHdJVHhBR19mSVBwTXVIX1FJXzNJWXAwTVVyRVJ4TkRkOWl3XzFHVENkTzdXLUM1U1NmWjNzcEJTeg?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUVOZTlBMGwzRHczaTkyTktxMHBaT09nR3pSMi1tUHI0STRRRXFpS3R0UHl6RzJROUtRSUptcDJrb05xSXpHTzFncDZycjFRWEx4NDhqcTJzR1pJWnIySFY0NWJqTk1Rd0htV2Y0a1psZUczVFQ3SERWUHJELVBLVWYxX1o4OUFucUhfREdTVEo2cFBEUG9oX1JQWTBVU1lpbGc?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYjRVTWFKcThQbFN0RGpYYXFhZjZmMmVRZkVjOXBORTJxZzlmQVlJdkxEbVRqNTQ3U1VZdTExQkt1VzZCWmtWZjhuTEVhQ0VRQmZvNVUzSnF4MDJjV2JpQzFIN2xHRDdZa21qSnZvVXhvcnMtakxoX2ZPTEVRRWFld2lEY0w2UWVYUDJvRTh1cDlsTFZoSGFUMWRUSVpENEhQWVlqdXRudnZxMkFmbHc?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSG5KdVAwQVlxdWVkSlY5SERXN2xMdTBKc1VnTVROaWgtUU5TTmpqaVo0Q1hjSDlZdGp4NFYtZlM5Z3pkNjEwTnAtUHhkQm10ZXZ5LU1ZWG8wYnFOaDkzTVJHNENkTFJCcmR6dHBLWTFsNmxUNHRhUHIxLU9vSGs2SloyeHNVUkdvYVc1c29ZTQ?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONnVZU0d1eEJtTWJESlkxTHRjNmZLMm1ucmRQbFRoUWdyV1ZheHpXalBvaExSVWdiblFFZlc1dE93UWJPSkhRUjFkWVRlM0ZTemNfd3RKNHNoV1I0bUJ5ZWc2djNJNjR4azZmLXZ3RjZpd292el9QbmhXM1N4ZVRlcGhmT1BOdzZqMXFlNkxzb1VzaFd4WGhfQkM1ZVFleE1XajAyRnlnWV9mQQ?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNjNUeTd1ZXZ5N0ZBcXk0QnUzTzFfUHdvM181VWJNUHU0NmV0WXI3XzdIZlhHYm9iaTJURThOS19MaUZ2cXFwOXFOS3ZMLUttZ29CWUZUODc4SFNIdVFEblFWWjhNMGlvMEduYU96SklSZ2d2X25uQmV1azFxN1Jnb1Yzb0xiY3dtTWtMZUhCTmlYMTJGQ0NhR21BczVGUmptcXFTRmZ4MlhyYWpXLUNiVi03RGlHR2ZtZmhFV2RB?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOX2RjdHBXQ1IwX21Lanhodm92cV81a0dnUFpfVDh0VXZId0xsdkJRV19UWjVDcS1QVTRJT3Fxa1M4NGM5Ym9zSTRqUWgyME9OenhwT2xWRk5QM3dWS3NSNkJZZXkyZHJyVThZMkNrTTFHOFRzZ0FXNmxwZWI2dk1IUnBMYnVwWnlYRTVVRFpuRjZPY1p6UnZPZmVQNkJUeUdjcHVMZml6SHFHbW81TU0wOVVKQ2dXWmtpQWU2NHBrai1mOXpSbWVRMktTa0U1WldTYjluX0xFR29sRHNSMmJIY0ZmVQ?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3N4MDRnTU5Jd2VQQ1ZlOWhWTDdjMHNEV0lkeHJlekowWXZrZ3lQOFJMbWdXWHBuLVdqN0x0Z0NqNjFFYUFZTjBZX0dZMzFxUGJWMlFWSDhHVzdUMTg0RkFNT3ROUDJ5S0RUMXEyT0xmazhLVWg2RE1ZdFFJRm1GeHZWaE9sVUJDZ1kyWTZwcGVqQ0dZeUsyV2p4emszdkVDYW44Y05qTWFRbFJWRkFpSFQ3SQ?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPendpRUpJaUV4ZEpRNnB1YlBUc0VkVDBVSnNOc3YwX3pDV19hSm9zQ0I1VGFOSk9HVjRqOW1XRzhnQnhlTE40dG1BNkFYUUFydHd3aWs2cmcxcmZEWlk1cm5jY0U0eFVoYklGUFAxc20xRGE5eHJaQkVxMmY3YW5NOVJiUG55SFdzd3RVTGZLSVNRdm13U0Zr?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "SPY",
+    "direction": "up",
+    "t0": 1798019238,
+    "reason": "נתוני אינפלציה טובים יחזקו את שוק המניות הכללי",
+    "reason_i18n": {
+     "he": "נתוני אינפלציה טובים יחזקו את שוק המניות הכללי",
+     "en": "Favorable inflation readings could boost broader equities",
+     "ar": "قراءات التضخم الملائمة قد تدعم الأسهم الأوسع نطاقاً",
+     "ru": "Благоприятные данные по инфляции могут поддержать акции"
+    },
+    "name_i18n": {
+     "he": "SPY - קרן סל מדד S&P 500",
+     "en": "SPY - S&P 500 ETF",
+     "ar": "صندوق مؤشر إس آند بي 500",
+     "ru": "ETF на индекс S&P 500"
+    },
+    "price_at_alert": 728.7
+   },
+   {
+    "ticker": "TLT",
+    "direction": "down",
+    "t0": 1798019238,
+    "reason": "חששות מאינפלציה דביקה עלולים ללחוץ מטה את מחירי האג\"ח",
+    "reason_i18n": {
+     "he": "חששות מאינפלציה דביקה עלולים ללחוץ מטה את מחירי האג\"ח",
+     "en": "Sticky inflation fears can pressure bond prices downward",
+     "ar": "مخاوف التضخم قد تضغط على أسعار السندات للتراجع",
+     "ru": "Опасения по поводу инфляции давят на цены облигаций"
+    },
+    "name_i18n": {
+     "he": "TLT - קרן סל אג\"ח ממשלתי ארוך",
+     "en": "TLT - Long-Term US Treasury ETF",
+     "ar": "صندوق سندات الخزانة الأمريكية طويلة الأجل",
+     "ru": "ETF долгосрочных гособлигаций США"
+    },
+    "price_at_alert": 79.88
+   }
+  ],
+  "id": "fe61a6b7d364"
+ },
+ {
+  "ts": 1798019238,
+  "time": "2026-12-23T09:47Z",
+  "title": "תקיפות נרחבות של רוסיה באוקראינה לקראת הפסקת האש",
+  "summary": "רוסיה ביצעה מתקפות טילים נרחבות ברחבי אוקראינה שגרמו להרוגים ולנזק תשתיות משמעותי, שעות ספורות לפני כניסת הפסקת האש של חג המולד לתוקף.",
+  "kid": "רוסיה תקפה את אוקראינה בחזקה ממש לפני הפסקת אש של חג המולד. זה יכול להשפיע על מחירי האנרגיה או הסחורות בעולם עקב חשש מהחמרת המצב.",
+  "i18n": {
+   "title": {
+    "he": "תקיפות נרחבות של רוסיה באוקראינה לקראת הפסקת האש",
+    "en": "Massive Russian Strikes on Ukraine Ahead of Ceasefire",
+    "ar": "ضربات روسية واسعة النطاق على أوكرانيا عشية وقف إطلاق النار",
+    "ru": "Массированные удары России по Украине накануне прекращения огня"
+   },
+   "summary": {
+    "he": "רוסיה ביצעה מתקפות טילים נרחבות ברחבי אוקראינה שגרמו להרוגים ולנזק תשתיות משמעותי, שעות ספורות לפני כניסת הפסקת האש של חג המולד לתוקף.",
+    "en": "Russia launched heavy missile and airstrikes across Ukrainian cities, killing civilians and damaging infrastructure just hours before a proposed Christmas ceasefire.",
+    "ar": "شنّت روسيا هجمات صاروخية كثيفة عبر المدن الأوكرانية، مما أسفر عن مقتل مدنيين وأضرار في البنية التحتية قبل ساعات من وقف إطلاق النار.",
+    "ru": "Россия нанесла массированные ракетные и воздушные удары по украинским городам, что привело к жертвам среди гражданских лиц за несколько часов до перемирия."
+   },
+   "kid": {
+    "he": "רוסיה תקפה את אוקראינה בחזקה ממש לפני הפסקת אש של חג המולד. זה יכול להשפיע על מחירי האנרגיה או הסחורות בעולם עקב חשש מהחמרת המצב.",
+    "en": "Russia launched heavy attacks on Ukraine right before a holiday ceasefire, causing damage and casualties. This can make oil or grain prices go up and affect global stock markets due to rising tensions.",
+    "ar": "هاجمت روسيا أوكرانيا بقوة قبيل وقف إطلاق النار في العطلة. قد يؤدي ذلك إلى ارتفاع أسعار الطاقة أو السلع بسبب توتر الأسواق.",
+    "ru": "Россия атаковала Украину перед рождественским перемирием. Это может поднять цены на нефть или зерно и повлиять на рынки из-за роста напряженности."
+   }
+  },
+  "category": "geopolitics",
+  "severity": 6,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT01TRDBTRkk2ZlhUX0o1djdyOEhUcksxdnhaZ1ZvaXlvdW5NQVZGVlczd3Jzd3ZRUTdFZldxMk5WSGprTmp2VjNUcnhlNUdqWkNrS016ZlZOMmRRaEwyZmx3bWh1OVVRTkhVYmRlZWZfeDVkLUo3cENfekhLNXdMNWdSUWEyR01yX1hGS0xCT05lYXNEdWtxVHI4cUJ2QVJs?oc=5"
+   },
+   {
+    "name": "CNBC World",
+    "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85dkdPU2VQYXA0RDFFQTBqTFdQU3E4UEpZb3Z6NmRGUnBocUFVSURzQWZkcFBtbmNNZUNJbkFwM3J3LVZiWndIVGZ3VUlxRXVfTGd0MndVc3lHYWZNbktfb1R30gFnQVVfeXFMUDBDS3QtYVgzZFFJdkNNZzRoRjJrTExpVXF5OXBYeC10Qnp6QnFnWjNVTEpaMVVWeENzZVhLNmN1Y3FmQXp6Q1AyR1NCQlRGV3ZKR3oyVzI4bklnczE2b1EtRFJFUDQxZw?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91VHM3M2M2WXJjUEhESk4yUkxFZ1BDNnVFZnJuckEwQmU0UG1mX0Z1MkVPbVBMcVo3ZGttMk1WWEcxUDJUQmFsaTdsQkhacm4zQkRTOVcyTDlMYU42eFlMNWNvaUx6QdIBXEFVX3lxTE5HSkgxc2pFQ3RlY2lTUzBaTE5YaE5KYjllekZwd196UDNZbXJlZENZeEJFdjY5Q0NRT2ZQTTVURW4ycVFCZjN3ODBRVUFkWmthMDdMUEpyUC1fMjBZ?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYUd3elF0bnNXZk8xSXdIMDhVRVh2M2JwTjQ2N1NpVHhxeXFaS0dXUXVENTE1UndkMVFGSnE1Z003cktvMzNhUERsUUtSSWhUS3ZBTWg2OU42VEo1ZzhpenNXQlpiRkE0dExGSXQ0MmY5cjFTRnBQWHItc3htQV9vd2tuR3lGNW5VV01KejJLcFRqazU2cjBwQ2ZhSHVIU1JJM3hRdWJwWXNHTEJVTThjeGdjdVFlQ2lh?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUFd1cE1Vdnc5cmZlbmF2LVVrRm9HcEI2SnVQdEN5bk9DVjlqeTFkMVdFQmRPT3RzNGcyY1RTN29VcnBNd2x6OHhRQ3k0aFJBeGg2MDJ6amlxN2t5bkF5a2FWM0c5eGlaVUR5S2JaTGFXYUFWRlVsemZGSjJQOGZwQWVXRHVic0tDZ2U0Yl8yUnNXVVNsQjM2aHlqa1NlYy1pWXBFT1RPYi03WWVBN2lCcXJCZw?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPREdObGk5WUNDWmxHb3hVTFhpMFFnQk9DVTBTeWFBdFB2SmtuOFlaQ3Z4dTlsVFhMOXJrekxzQ2dUQk1lWTBocGp1eEpBcjFoc2xNY3lTLUYwdzc3bnVfay1aX0pVWjhmM0pNOHhIUTNmODZrc21WTTFhazViSVFPTmdNOVNjX2dqSjhfUFMzMFNJSXVNQVg4RkxaRklIZFR1YUg5RkRtYXZER3dJdGFiVmxVTjFRTExpRHViTlR1Q3gtNDYxRXV0dzFpeGUxUVc1VzQ4NnMxenVCRENXaERoWDV5SUhqV0VLV0lUZHdfUVFpMENWSGRuRDVNV0s3VlBCVjlz0gGIAkFVX3lxTFBZY2ladVZBMDhoQlp5U01MaHBmSW9KanpHaGppRFNRa2N1V2phMHpfSWxFMVlFMXBGMm9yNlU3WElDUXFlNkpCSEJ5WG5KMFV3RGYzSWVVYnZONktLUHdqcVZfOFNSTHg5c1hDSlIzVVQ3RzJDUHJIeW1UMlFYUzk2R0NKUXJ6X1RwN2ZRTDRXUGJnd1VwazZSOEhObTNHcjQza1NOcHZjbVZJWkxBdUZTWWxWVGg5OHdqaVg5ZUZWRG5qYl9wZk1aeFNmLUN6T05BeEdvY0lKMTRvcDFFSlpIUlRRRUFEMEZYamtDLWljVVBBbHJzelVGc254ekdNVTFRN1o5cVh5Vg?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QY2RvUmZyc0R4QVN5aHZnMkVrLVNyZy01OTJMeWVmN2JjWk9veHZNMjkxNXNYLTNqVzRHU2FBYVJjRmtISkQxVGh4N2Z1aC11akZOTENVWWQzYmd4N3NMUFN5WGY3V3dGdnZES3pVSHZPWTVLZWE5Y1BqZEpodw?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVzljcHhFYjRvd2NDa2dEN3JYODRDaVd4QlBiU3VBWEI2cXBNVDZvaEU4RFFTZ2NsbmxOY3FqOUJKc2tELVg1ZExmWks3T1BsU01Jai1WSWpfXzJ2NXRIMHJNS0syaEprcDRYR2xvdk04WnY5ZGR5cWxGRmRFc0tWcXZsM3NvY0tOUzh4bF95bU5WMjE1aXp4UG5jdnVQa0FoRlczbWFBbHNJVG9XWGRHbTl0TEF4eF9wYnhVajVQSTl3MDJTQndqUWZBQVc?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMUZySHdCQ0pJN2xVMmFtcUdvWWd5LWFvVU1nM3pQWDFuQVdqbGlZWmNkVmVYdi1HVGluVThDUlJleVhDWmE4Y3Uwa0xwZVZid19DVUxxcDNnOURPZUFjcnFXUlFsOTNYRVJ3RTRzM1l5eENGa0VkSVVqN3VaTHJ1V3o2VFV0RHhPNVN4dzNsajFLNl8xUG5kUFpVUDdFOUVkZGNYWEJBRGxjakJu?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQc2tzZ2tzWTNrWEpzZmk2SEVWbzZnUDlUUkQydUpvbFVBMi1LSzlmc3llcTNhNGNpS01tU3JXbm4tZGE1c0tQcXlVeWhnNkhLTVAtVW9PaG1LV2t0cEhLOC1RQ3Z3QkFhMy1MUjNNYnU0OEdyUEJhQzNYb0xjSHBXZlc0T3JnMjBEQ3ZDOXg3WUxGR2UzeUJOMy1rU21lajlVY192WnQtMFdaMloyZlRVOW00VldaTUQ4LUwxN0FKY25TT3B2b2hyS2ZlUzY4SHhIZFVxR0hfaFAyV3Eyd21pMnA5Q3g0OEt1cWRCOFBpU25udDZGbHpmbWVrTml0cjdNeEZrNHRmS0JJYU9IOXBkQ3RB?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQMFFXeDktWmp1YUJMUm9qd0diQXZoSlRVdUdNZnd2VUpLMWJSQk1zcmJaSzVvdHhOX1JDbkhRRmNQUllaMW83UW53cWpHbGlVdTJEZ1V5MVU1ZzRDWnFlM0MzN1ZNWUNPUXNsbGszVFU3YXZzTzFNb3I5UXFrMXpBejVpVHZPSTZtQmJJYkhSNFl5R25nZ3pFZTJNZENrSl9pMjJydjNoR3R0UkE3QVNoZDZDUDJxVURFUmpqbmJfanpwS3RMSDdYcDlIa0pMNGVNVGJyS29MdFVTeUx6WTgzOFJGTFVzRkFTUnRvMGJIRDVscTBTM0tmWHFHdVY0Y0xNVV9ISE9FWG9reVB0b0lv?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOVFHZ0VvRUdaRHFFRFcyUkN4bGVNZ2dsbC1YT0xVRHlCc3lCNzFHSWFWZGZXdWtaZjY3NkpRcml3WllLNHNiX3lkelVNdnJMdm9tbEZGMjFGY0EwcXNkNDNmUGd1TDNBYnNDalRBNU42akgzZTBtNWNEZUJ3VlZTSDhSb3dxaDNReVcwOXNGMlhDd9IBlwFBVV95cUxPSEUzTm1QSU9EOG03TGRmTTJZangyUFdEYnlXd2xCZEN1OEl2WWQ5bkZqWWY5WFhRRWtyODBLMXItbW9YWF9nUEtPVHliOXB3aUhGTF9hMkM4b1pIN3N5T2dlTVRtUmZkQ0RNUi1kZno0eEJkVXdSS3hQaHFtZG9VR01sUHA1YVBlcGo2aU9DaEV4RXp4ejlv?oc=5"
+   },
+   {
+    "name": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVUNaS1lwbml5QWhpRGY0cHI0Sm1XVmwtWjlHUlZnb1M0a0pRS2QyUTFSVzlsblJCbVY1Mzl5QWwzN1NNWDVFUGItUEc3X1Q5b3gxbkhBekRBY0NxZlpWWVZHSW92ZjBsUWhaZDBqOXdld1BjN1FZelU3V2U1aC1qbk9tXzJSSnB0Zk1qSkdXME00bW03MndYRnB1N2Jkc0RnNFFyZFo5LTFvbUQ2eUZyM2NWb0J3QVpC?oc=5"
+   },
+   {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVE9ZOGlNaWRaUEhxU0l3QVNQVldKR3dETFQzaHJUX3doN09kZkYxaUY1S0V0cTljUWJjYmNoanhOXzJpMk5ZS29OTEZXWjBmTWhJXzN6dTA1OG5SbUpmUUE5OFRzNGdIMTYxUW4zZkk4c0JqZGkzdnQzTEwzeDBSdGNGeEVrM2NIYXFXM09jS09acmlHdDVINktycnUzWkJnbDJDNlpzWnd5aVVLYmpRWnRjeXNFNW84b0xpd2tjUkwzUFVvU0RKUURoa1A?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWUw4R0I0TjZZWVFOV2dOMjNHMVEtVjVRSkpMdC1pWTBvS2VvRnNrenl4VkhFUHZvcTdoM2ZuVkM3TlBKTi03SDRaMExzTmZkSUZoTGZMS0FMRXFXbkI3OENFQ05VZnlzUUpNQnE2MFpSMjNOT3JxYmJ2NjJxZzBRemY1RnI3bW5tMnYzWl9B0gGTAUFVX3lxTFBZVi1tSnNJalhHdkZKdXpTcEFRcS1NclVOUTlzNXo3SGowYm9XTTFuc2owbjV2Q08yRm1RejAyYVJXclpNZVVLS1ktQTZkTUZVb1JhTXVxRlNDbU80OWJVUUliM0dnQW9tSG43RTNaZE9OZnR6STVhZENJOWJYOXNWTHlmQTZ6TkF2b0VLdEtvNGhtSQ?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSC1JYVBkbkdzZWtlOUJ3Yk14VEJYZ3B2bU5QS3FpUFVWVzdVRDl3aHFHNENYV002ZWF4TkxNZWpqM0xxZ2tPcTVSbXc0TmJJb2E1LUwyUzQ4T0o5UTMtU1RBZHB4QlRPNzM0X3VhcTJ1Sk1HcnNfRDdXdGlXZnd1LUt2OGJMTmY5cHVzWUhyd3lxbXlEQ2lfU18zTHlZd0XSAZsBQVVfeXFMTzJHbU5tX1J0bDZrckZxUXZkemtSaV9Ec2FaQ2lJOWN0VmhkaFVZTjlBNG1ubXRranNrdG04OWtfYURtNF90bXdhd01kaFZ6LUtORXlhLWwybjVQYjdSWkp6Tkk0WlRnM2pfNkJLaG9xcDYtTUx5YkJYdDdKLUJCcTRzMWJwUEIwbW8yVTQ2TmZZODYxS180VUZGcWc?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVZhMFFXYzRFRFQ3UWhpSkw0VFM1YmtNWUVqUENhdkJyTmhjVUZLVXFzNkFrVHVtU2RKa3RfU0ZkbzJFODZOeFc2UzlmYnNLdkV3MksyMHd0VG51c0o1ZXpEQi14bDhFNFU1dTFreHVmc1R0UTBpcE9YU1dxOHRsQ05zMlYyNTVvbS0zYjhJZFZXemFEQy14aTgzTm1DXy1HZGRFdXhQSVU4MFE1Q3c?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "USO",
+    "direction": "up",
+    "t0": 1798019238,
+    "reason": "חשש משיבושי אספקה אזוריים כתוצאה מהסלים",
+    "reason_i18n": {
+     "he": "חשש משיבושי אספקה אזוריים כתוצאה מהסלים",
+     "en": "Fears of regional supply disruptions from escalating conflict",
+     "ar": "مخاوف من انقطاع الإمدادات بسبب تصعيد الصراع",
+     "ru": "Опасения перебоев с поставками из-за эскалации конфликта"
+    },
+    "name_i18n": {
+     "he": "קרן סל על נפט גולמי",
+     "en": "USO - Crude Oil ETF",
+     "ar": "صندوق النفط الخام",
+     "ru": "ETF на нефть"
+    },
+    "price_at_alert": 142.59
+   },
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1798019238,
+    "reason": "החמרת הלחימה מעלה את הציפייה להזמנות ביטחוניות",
+    "reason_i18n": {
+     "he": "החמרת הלחימה מעלה את הציפייה להזמנות ביטחוניות",
+     "en": "Intensifying war increases expectations for defense spending",
+     "ar": "تزايد القتال يعزز توقعات الإنفاق الدفاعي",
+     "ru": "Усиление войны повышает ожидания оборонных расходов"
+    },
+    "name_i18n": {
+     "he": "קרן סל תעופה וביטחון",
+     "en": "ITA - Aerospace & Defense ETF",
+     "ar": "صندوق الدفاع الجوي",
+     "ru": "ETF аэрокосмической и оборонной промышленности"
+    },
+    "price_at_alert": 74.33
+   }
+  ],
+  "id": "2f582fed8e58"
+ },
+ {
+  "ts": 1798019238,
+  "time": "2026-12-23T09:47Z",
+  "title": "חברת לאונרדו חותמת על חוזה ימי באיטליה",
+  "summary": "קבוצת אינטרמרין ולאונרדו חתמו על תוספת חוזה עם נאווראם לרכש שולת מוקשים חופית שישית עבור הצי האיטלקי.",
+  "kid": "חברת הביטחון לאונרדו קיבלה הזמנה לייצר ספינה מיוחדת לצי האיטלקי. חוזה כזה יכול לעזור למניה שלה ושל מדדי הביטחון באירופה.",
+  "i18n": {
+   "title": {
+    "he": "חברת לאונרדו חותמת על חוזה ימי באיטליה",
+    "en": "Leonardo Secures Naval Procurement Addendum in Italy",
+    "ar": "ليوناردو توقع ملحق عقد بحري في إيطاليا",
+    "ru": "Leonardo подписывает контракт на поставку кораблей в Италии"
+   },
+   "summary": {
+    "he": "קבוצת אינטרמרין ולאונרדו חתמו על תוספת חוזה עם נאווראם לרכש שולת מוקשים חופית שישית עבור הצי האיטלקי.",
+    "en": "Intermarine and Leonardo signed an addendum with Navram to procure the sixth next-generation coastal minehunter for the Italian Navy.",
+    "ar": "وقّعت مجموعة إنترمارين وليوناردو ملحق عقد لتوريد كاشفة ألغام ساحلية بحرية للبحرية الإيطالية.",
+    "ru": "Intermarine и Leonardo подписали дополнение к контракту на поставку тральщика для ВМС Италии."
+   },
+   "kid": {
+    "he": "חברת הביטחון לאונרדו קיבלה הזמנה לייצר ספינה מיוחדת לצי האיטלקי. חוזה כזה יכול לעזור למניה שלה ושל מדדי הביטחון באירופה.",
+    "en": "Defense firm Leonardo got an order to build a special ship for the Italy navy. Orders like this can support its stock and European defense sectors.",
+    "ar": "حصلت شركة ليوناردو للدفاع على طلب لبناء سفينة للبحرية الإيطالية، مما يدعم أسهمها.",
+    "ru": "Оборонная компания Leonardo получила заказ на строительство корабля для ВМС Италии."
+   }
+  },
+  "category": "contracts",
+  "severity": 3,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: big deals",
+    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSzRBck1lbVgxS1pvVXQzd0g1QVBFbllzV2xrT1hadlBOeVAxdi1ROFNfLVJFbmxhb1UwbUFsVTNfMHRQNmdaWWxmbmMzZUpNeGdpU2lmVlNpSmVfbmlSWE9OQUdQM0hXVGpoSXk4UWJHN0RvLWxkN2FtZk92dUNCYzFNSTdKVnplVXhCSjNIaTYyUl9DOWthV3pGVGE5bXpteV9MLS1ZNV9NM091Y0Z1N2FPc3Z6R1JRTFZQQkFwQzF2VExJWlZQbC1xVnFocUxUSl8ycEJoTjhDWHFsTjBaajhHVmFiYWc4MzBYNUV1STBZaEVFYVJCRXVKbE1Za3JBVms2bkZaS0VpYUE?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "VGK",
+    "direction": "up",
+    "t0": 1798019238,
+    "reason": "חיזוק מגזר התעשייה והביטחון האירופי בהזמנות ממשלתיות",
+    "reason_i18n": {
+     "he": "חיזוק מגזר התעשייה והביטחון האירופי בהזמנות ממשלתיות",
+     "en": "Boost to European industrial and defense contracting",
+     "ar": "تعزيز العقود الصناعية والدفاعية الأوروبية",
+     "ru": "Поддержка европейских промышленных и оборонных контрактов"
+    },
+    "name_i18n": {
+     "he": "VGK - קרן סל מניות אירופה",
+     "en": "VGK - Vanguard FTSE Europe ETF",
+     "ar": "صندوق أسهم أوروبا",
+     "ru": "ETF европейских акций"
+    },
+    "price_at_alert": 84.02
+   }
+  ],
+  "id": "1b0a602a4a96"
+ },
+ {
+  "ts": 1798019238,
+  "time": "2026-12-23T09:47Z",
+  "title": "שוודיה מצטרפת לגרמניה בפיתוח טילי טורוס",
+  "summary": "שוודיה הצטרפה לגרמניה במהלך לפיתוח ורכישה משותפת של טיל השיוט המתקדם טורוס נאו.",
+  "kid": "שתי מדינות באירופה החליטו לפתח יחד טילים חדשים ומתקדמים. זה טוב לחברות הביטחון באירופה ובעולם שמייצרות נשק.",
+  "i18n": {
+   "title": {
+    "he": "שוודיה מצטרפת לגרמניה בפיתוח טילי טורוס",
+    "en": "Sweden Joins Germany to Develop Taurus Neo Missile",
+    "ar": "السويد تنضم إلى ألمانيا لتطوير صاروخ توروس",
+    "ru": "Швеция присоединяется к Германии в разработке ракет Taurus Neo"
+   },
+   "summary": {
+    "he": "שוודיה הצטרפה לגרמניה במהלך לפיתוח ורכישה משותפת של טיל השיוט המתקדם טורוס נאו.",
+    "en": "Sweden joined Germany in an agreement to develop and purchase the Taurus Neo cruise missile system.",
+    "ar": "انضمت السويد إلى ألمانيا في اتفاق لتطوير وشراء نظام صواريخ توروس نيو.",
+    "ru": "Швеция присоединилась к Германии в соглашении о разработке и покупке крылатых ракет Taurus Neo."
+   },
+   "kid": {
+    "he": "שתי מדינות באירופה החליטו לפתח יחד טילים חדשים ומתקדמים. זה טוב לחברות הביטחון באירופה ובעולם שמייצרות נשק.",
+    "en": "Two European countries agreed to jointly develop and buy advanced new missiles. This helps European and global defense manufacturing companies.",
+    "ar": "اتفقت دولتان أوروبيتان على تطوير وشراء صواريخ متطورة، مما يعود بالنفع على شركات الدفاع.",
+    "ru": "Две европейские страны договорились о совместной разработке ракет, что поддерживает оборонные компании."
+   }
+  },
+  "category": "contracts",
+  "severity": 3,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1VnhiWUg1RU0yRTM5cmN1TGhrZnNZNzdxTGhKM3Mtc1g5emdRaGg5MnRzd0REdW1DUm1ISlZrd3RRUE9zckRDcFoxTW5Ya3lUZy04QWhYUHRJUS1IUU9Zd0NuczZQYlFFLWczRVN5RWZIUQ?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "EWG",
+    "direction": "up",
+    "t0": 1798019238,
+    "reason": "השקיעו בפרויקטים ביטחוניים משותפים שמחזקים את התעשייה",
+    "reason_i18n": {
+     "he": "השקיעו בפרויקטים ביטחוניים משותפים שמחזקים את התעשייה",
+     "en": "Joint defense procurement projects support domestic industrials",
+     "ar": "مشاريع الشراء الدفاعي المشتركة تدعم الصناعات المحلية",
+     "ru": "Совместные оборонные закупки поддерживают промышленность"
+    },
+    "name_i18n": {
+     "he": "EWG - קרן סל מניות גרמניה",
+     "en": "EWG - iShares MSCI Germany ETF",
+     "ar": "صندوق أسهم ألمانيا",
+     "ru": "ETF акций Германии"
+    },
+    "price_at_alert": 40.3
+   },
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1798019238,
+    "reason": "הגדלת תקציבי הפיתוח הביטחוני בעולם",
+    "reason_i18n": {
+     "he": "הגדלת תקציבי הפיתוח הביטחוני בעולם",
+     "en": "Increased international defense research and manufacturing outlays",
+     "ar": "زيادة الإنفاق الدولي على البحث والتصنيع الدفاعي",
+     "ru": "Увеличение международных расходов на оборонные разработки"
+    },
+    "name_i18n": {
+     "he": "ITA - קרן סל תעופה וביטחון",
+     "en": "ITA - Aerospace & Defense ETF",
+     "ar": "صندوق الدفاع الجوي",
+     "ru": "ETF аэрокосмической и оборонной промышленности"
+    },
+    "price_at_alert": 74.33
+   }
+  ],
+  "id": "905be3fa6cb2"
+ },
+ {
+  "ts": 1798019238,
+  "time": "2026-12-23T09:47Z",
+  "title": "הכטב\"ם התת-קרקעי והימי של הצי האמריקאי משלים טיסת מבחן ארוכה",
+  "summary": "הצי האמריקאי דיווח כי כטב\"ם התדלוק MQ-25 סטינגריי השלים טיסת מבחן ארוכה של 875 מייל ברציפות לבחינת בסיס.",
+  "kid": "צבא ארה\"ב בדק בהצלחה מטוס ללא טייס חדש שיכול לטוס מרחקים ארוכים. זה יכול לעזור לחברות הביטחון שמייצרות טכנולוגיות צבאיות מתקדמות.",
+  "i18n": {
+   "title": {
+    "he": "הכטב\"ם התת-קרקעי והימי של הצי האמריקאי משלים טיסת מבחן ארוכה",
+    "en": "US Navy MQ-25 Stingray Drone Completes Long Nonstop Flight",
+    "ar": "طائرة الاستطلاع الأمريكية بدون طيار تكمل رحلة طويلة بدون توقف",
+    "ru": "Беспилотник ВМС США совершил успешный длительный полет"
+   },
+   "summary": {
+    "he": "הצי האמריקאי דיווח כי כטב\"ם התדלוק MQ-25 סטינגריי השלים טיסת מבחן ארוכה של 875 מייל ברציפות לבחינת בסיס.",
+    "en": "The US Navy announced its MQ-25 Stingray tanker drone successfully flew 875 miles nonstop to test base infrastructure.",
+    "ar": "أعلن البحرية الأمريكية أن طائرة التزود بالوقود بدون طيار MQ-25 أكملت رحلة اختبارية طويلة لمسافة 875 ميلاً.",
+    "ru": "ВМС США сообщили, что беспилотник-заправщик MQ-25 Stingray совершил успешный беспосадочный полет на 875 миль."
+   },
+   "kid": {
+    "he": "צבא ארה\"ב בדק בהצלחה מטוס ללא טייס חדש שיכול לטוס מרחקים ארוכים. זה יכול לעזור לחברות הביטחון שמייצרות טכנולוגיות צבאיות מתקדמות.",
+    "en": "The US military successfully tested a new autonomous drone that can fly long distances. This can boost confidence in advanced defense technology stocks.",
+    "ar": "اختبر الجيش الأمريكي بنجاح طائرة بدون طيار جديدة تسافر لمسافات طويلة، مما يدعم شركات التكنولوجيا الدفاعية.",
+    "ru": "Военные США успешно испытали новый беспилотник большой дальности, что поддерживает акции оборонных компаний."
+   }
+  },
+  "category": "contracts",
+  "severity": 3,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: defense contracts",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZTTU2RUc2WGw1S2J3aGoyZVpNb2tYSXFuTjVPSER5elRvenZ6S3dKUHRhVFUwTHVOODBiakJ0bDVhUnZlMkdPOS15YjV3YzhIUEd2SXpVbXBNTHVOREkteVBoRzRRcEllWnVN?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "BA",
+    "direction": "up",
+    "t0": 1798019238,
+    "reason": "התקדמות מוצלחת בפרויקטי כטב\"מים מתקדמים לצי",
+    "reason_i18n": {
+     "he": "התקדמות מוצלחת בפרויקטי כטב\"מים מתקדמים לצי",
+     "en": "Successful milestone testing for military drone programs",
+     "ar": "تقدم ناجح في اختبارات برامج الطائرات بدون طيار العسكرية",
+     "ru": "Успешные испытания программ военных беспилотников"
+    },
+    "name_i18n": {
+     "he": "בואינג - יצרנית מטוסים וביטחון",
+     "en": "Boeing - Aircraft and defense manufacturer",
+     "ar": "بوينغ - مصنع الطائرات والدفاع",
+     "ru": "Boeing - производитель самолетов и оборонной техники"
+    },
+    "price_at_alert": 161.02
+   },
+   {
+    "ticker": "XAR",
+    "direction": "up",
+    "t0": 1798019238,
+    "reason": "התקדמות טכנולוגית בצבא ארה\"ב מחזקת את סקטור הביטחון",
+    "reason_i18n": {
+     "he": "התקדמות טכנולוגית בצבא ארה\"ב מחזקת את סקטור הביטחון",
+     "en": "Advanced military technology deployment supports sector sentiment",
+     "ar": "نشر التكنولوجيا العسكرية المتقدمة يدعم معنويات القطاع",
+     "ru": "Внедрение передовых военных технологий поддерживает сектор"
+    },
+    "name_i18n": {
+     "he": "XAR - קרן סל תעופה וביטחון",
+     "en": "XAR - Aerospace & Defense ETF",
+     "ar": "صندوق الدفاع الجوي",
+     "ru": "ETF аэрокосмической и оборонной промышленности"
+    },
+    "price_at_alert": 238.0
+   }
+  ],
+  "id": "9aec617037bd"
  }
 ]

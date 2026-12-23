@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T02:50Z",
+ "generated": "2026-12-23T09:48Z",
  "first_alert": "2026-11-02T13:37Z",
- "total_alerts": 2014,
+ "total_alerts": 2019,
  "overall": {
   "n": 1708,
   "hits": 857,
@@ -83,14 +83,14 @@
  },
  "by_ticker": {
   "USO": {
-   "mentions": 224,
+   "mentions": 225,
    "n": 220,
    "hits": 110,
    "name": {
     "he": "קרן סל על נפט גולמי",
-    "en": "United States Oil Fund",
-    "ar": "صندوق النفط الخام الأمريكي",
-    "ru": "Нефтяной фонд США"
+    "en": "USO - Crude Oil ETF",
+    "ar": "صندوق النفط الخام",
+    "ru": "ETF на нефть"
    },
    "avg_edge": -0.08
   },
@@ -155,13 +155,13 @@
    "avg_edge": -0.16
   },
   "ITA": {
-   "mentions": 352,
+   "mentions": 354,
    "n": 350,
    "hits": 249,
    "name": {
-    "he": "ETF תעופה וביטחון",
-    "en": "Aerospace & Defense ETF",
-    "ar": "صندوق الطيران والدفاع",
+    "he": "ITA - קרן סל תעופה וביטחון",
+    "en": "ITA - Aerospace & Defense ETF",
+    "ar": "صندوق الدفاع الجوي",
     "ru": "ETF аэрокосмической и оборонной промышленности"
    },
    "avg_edge": -0.15
@@ -226,14 +226,14 @@
    "avg_edge": -0.69
   },
   "SPY": {
-   "mentions": 199,
+   "mentions": 200,
    "n": 198,
    "hits": 88,
    "name": {
-    "he": "מדד S&P 500",
-    "en": "S&P 500 index",
-    "ar": "مؤشر S&P 500",
-    "ru": "Индекс S&P 500"
+    "he": "SPY - קרן סל מדד S&P 500",
+    "en": "SPY - S&P 500 ETF",
+    "ar": "صندوق مؤشر إس آند بي 500",
+    "ru": "ETF на индекс S&P 500"
    },
    "avg_edge": -0.15
   },
@@ -286,14 +286,14 @@
    "avg_edge": 0.79
   },
   "TLT": {
-   "mentions": 68,
+   "mentions": 69,
    "n": 67,
    "hits": 37,
    "name": {
-    "he": "תעודת סל אג\"ח לטווח ארוך",
-    "en": "Long-term bond ETF",
-    "ar": "صندوق استثمار للسندات طويلة الأجل",
-    "ru": "ETF долгосрочных облигаций"
+    "he": "TLT - קרן סל אג\"ח ממשלתי ארוך",
+    "en": "TLT - Long-Term US Treasury ETF",
+    "ar": "صندوق سندات الخزانة الأمريكية طويلة الأجل",
+    "ru": "ETF долгосрочных гособлигаций США"
    },
    "avg_edge": 0.01
   },
@@ -526,26 +526,26 @@
    "avg_edge": 0.37
   },
   "EWG": {
-   "mentions": 23,
+   "mentions": 24,
    "n": 23,
    "hits": 9,
    "name": {
-    "he": "גרמניה (ETF)",
-    "en": "Germany ETF",
-    "ar": "صندوق ألمانيا",
-    "ru": "ETF Германии"
+    "he": "EWG - קרן סל מניות גרמניה",
+    "en": "EWG - iShares MSCI Germany ETF",
+    "ar": "صندوق أسهم ألمانيا",
+    "ru": "ETF акций Германии"
    },
    "avg_edge": -0.5
   },
   "VGK": {
-   "mentions": 73,
+   "mentions": 74,
    "n": 73,
    "hits": 35,
    "name": {
-    "he": "VGK - קרן סל על מניות אירופה",
-    "en": "VGK – European Stock ETF",
-    "ar": "VGK - صندوق أسهم أوروبا",
-    "ru": "VGK — ETF европейских акций"
+    "he": "VGK - קרן סל מניות אירופה",
+    "en": "VGK - Vanguard FTSE Europe ETF",
+    "ar": "صندوق أسهم أوروبا",
+    "ru": "ETF европейских акций"
    },
    "avg_edge": -0.09
   },
@@ -814,26 +814,26 @@
    "avg_edge": -0.47
   },
   "BA": {
-   "mentions": 25,
+   "mentions": 26,
    "n": 25,
    "hits": 12,
    "name": {
-    "he": "בואינג – שותפה בפרויקט חץ",
-    "en": "Boeing – Arrow project partner",
-    "ar": "بوينغ – شريكة في مشروع حيتس",
-    "ru": "Boeing – партнер по проекту Arrow"
+    "he": "בואינג - יצרנית מטוסים וביטחון",
+    "en": "Boeing - Aircraft and defense manufacturer",
+    "ar": "بوينغ - مصنع الطائرات والدفاع",
+    "ru": "Boeing - производитель самолетов и оборонной техники"
    },
    "avg_edge": 0.36
   },
   "XAR": {
-   "mentions": 27,
+   "mentions": 28,
    "n": 27,
    "hits": 17,
    "name": {
-    "he": "XAR - קרן סל על תעופה וביטחון",
-    "en": "XAR - SPDR S&P Aerospace & Defense ETF",
-    "ar": "XAR - صندوق قطاع الفضاء والدفاع",
-    "ru": "XAR - ETF аэрокосмической и оборонной промышленности"
+    "he": "XAR - קרן סל תעופה וביטחון",
+    "en": "XAR - Aerospace & Defense ETF",
+    "ar": "صندوق الدفاع الجوي",
+    "ru": "ETF аэрокосмической и оборонной промышленности"
    },
    "avg_edge": 1.11
   },
