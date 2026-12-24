@@ -27410,7 +27410,18 @@
      "ar": "النفط الخام",
      "ru": "Сырая нефть"
     },
-    "price_at_alert": 137.94
+    "price_at_alert": 137.94,
+    "entry_price": 142.13,
+    "entry_time": "2026-12-22T14:30+00:00",
+    "exit_price": 137.46,
+    "exit_date": "2026-12-23",
+    "change_pct": -3.29,
+    "bench": "SPY",
+    "bench_change_pct": 0.76,
+    "excess_pct": -4.05,
+    "edge_pct": -4.05,
+    "hit": false,
+    "hit_raw": false
    }
   ],
   "id": "9688253181d1",
@@ -27428,7 +27439,8 @@
     }
    }
   ],
-  "last_update": 1797889362
+  "last_update": 1797889362,
+  "evaluated": true
  },
  {
   "ts": 1797830048,
@@ -27639,14 +27651,6 @@
   "sources": [
    {
     "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQmVNd0dGWnhibDhhdmdERmZOQXRiZWV1eWwwUFFYeVl1TWhDei0zSjFOWmdlRkd3OEpkaDlSa0EtWF8taWhGazhyMjdiY0R0Sm41Wl9rMXE3QzNzdkV2ZHNGME96c29ncmtrNXBCckNVLUNNWWY0dEZQRkRwTUkwVnFuYW96bHQyYzBXQ0JlWWRKX0VLZWp5MGcxalpuWjhKVWFjN3J5ZnhxQQ?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRERMY0ZFY1I0SEJIcVhnT0h4cXRzY2h5WEo2dk5sQWNWNWpHdG1FZzNMNjREVnRWRFNWejJZU3M4b3hqeTBVOEZKN3hPWXJmcFcxT05Rd01GM2VNTnUtYjlKMVd0Nk1UV1NmQ3dvY2dxZ0hZVXF4VzhDeUVJRGFoZmpjZ21DRTVJYjdEVVdJOHc5cG5DTTM4UV9samUyczlEQU9KRHRRZk8zcmFKSmlj?oc=5"
-   },
-   {
-    "name": "Google News: trade & policy",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ1FsUEk0b3hOTGNqbHQ0NDlYckxza05sRDluaGpFN1dvMDRnM0luUVI1NG56ZC1oUU9OM3FwbkdZZ1FwQW9IMzNXaUxiZWF2V3R5TldwN21qUExqN3ZCLUp5SDRWcUowQXAxdFhrRmlpRUNORVhna0g1cDBraGoxZmVSVUxSeGhqWFpvSjVReFFoeUZWS0gwREl5a3dWSHRPR0lDUHZQVTlaVl9XcHhWT0RTcE9rcGdyREN2M2E4bmtoRlJCTVdvZ25Hc3ZuQWU2VUhNSw?oc=5"
    },
    {
@@ -27660,6 +27664,14 @@
    {
     "name": "Google News: trade & policy",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPanl1TmFUNlZuZWhPS0J6SUUydldERWZBSGpZdjI0MnhyVm0wTjVaM2RlYlZfN3p4a3c0d3E1cEVxeGRPNnpNVXZNNkRLdmpxVEFqcDdsbXZyZlJ2QzJXT2dtUUtrdzRpcldhQWwyMElaWUtNdmN5c0p1VExtWlhySm9WRXg1NjVO?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQemhIamZsT1dEcXl2cktySW5JblViS1VDYVkxZVRCSmZxQldZbThaN19aVkZiWDZOdU1iQUFQZThXTS1jaWZlMTRkZkFjS25QenpRQUZ1QlVLSG80bjhLbEhDSDR4Yk1GeVZ2eldxc0ZPbDRNQUhNeExVNVM2NkRGT0VOZGNobjNTTEJTeldOZWl5d0poMXp1VDVPVUdkM2FCaEx2Z1FSQWlCMW9wcGpZRmswYlJ1RmxGeXZYWHBCamlxblpYNUVYQkFaU09sbnMwaXdrSUxBUV9JSzdyYzFJ0gHkAUFVX3lxTE1HenFlcWd1NDQ0QlhEZ0tJbnZXQVVBSGFVZEE4UTZudVJIYjFBVjF6NnJUS18wVnpWVHpZOGgxc2VwTjEtVTFNVzdYVkkyUTFzYmhvQV9PQUxLTzRDaDlhTURlVlhWbUgzTlFlNUljZzFxbWk2bXRJTVN6Q29vclgySVNfc3MxR0JOWUttb1hSZHJyb296ZHJhSlRRLWc3YlBVdGtkalVUQWdpNG8yVXpkc3ZqYmVQZmJXeWlpZ2VDb01MWWxLY2I4Q3NibDY2SGNJR2FHdzhGNzQ2NmJESXg4dTNSaA?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZmhVTDdFR3pWUTg3ZDhXSU4zU1A4V0t3WEJ3WDFiU0FMZHdRMk5aRzZqSVZfeUY4NC1HUndhQ3M3SVVXWlk2R2JFczZLVGltRDhDUmI2YjJmNkxrSmtkamNmNm8yWHR0RGQ0OU1heXNWbUI3OEpvMktfU1A5TkVtaVdTQkpjS2F4VlBPSy1KbjFZMF82R0VUTnM5bFRmNFItR01nMnk5RzVQeTFQRFdrbFNqcURVaEctYW1TM3cwONIBxAFBVV95cUxPUlE5RWdiWU9qOTh0Mm5nZ3d0N1JtS3RuRHlaT2ttZFFYWmhkLVZWeUlwa0hKcU9aYmdRZ044aXJRMUwwWlM3cXg0dy1scnJkWjItX2liZDV5S04tbFhXUFZKb0wtZVVKZ1J5OVFmLWlDcHhrZHIxV0hXa3AyRFJsTmpQQWFxRDduMnRXMk1VemNmdXVFcHMyZkV4RzZ6eU1hY3l3NUNLaVk1d3d4c1Y5bmFveDBPLXJoeVNOWG95NllXUDc2?oc=5"
    }
   ],
   "impacts": [
@@ -27680,7 +27692,18 @@
      "ar": "إنفيديا - صانعة رقائق",
      "ru": "Nvidia - производитель чипов"
     },
-    "price_at_alert": 141.44
+    "price_at_alert": 141.44,
+    "entry_price": 134.91,
+    "entry_time": "2026-12-22T14:30+00:00",
+    "exit_price": 140.72,
+    "exit_date": "2026-12-23",
+    "change_pct": 4.31,
+    "bench": "SPY",
+    "bench_change_pct": 0.76,
+    "excess_pct": 3.54,
+    "edge_pct": -3.54,
+    "hit": false,
+    "hit_raw": false
    },
    {
     "ticker": "SMH",
@@ -27699,7 +27722,18 @@
      "ar": "صندوق استثمار لقطاع أشباه الموصلات",
      "ru": "ETF полупроводникового сектора"
     },
-    "price_at_alert": 465.93
+    "price_at_alert": 465.93,
+    "entry_price": 444.52,
+    "entry_time": "2026-12-22T14:30+00:00",
+    "exit_price": 451.83,
+    "exit_date": "2026-12-23",
+    "change_pct": 1.64,
+    "bench": "SPY",
+    "bench_change_pct": 0.76,
+    "excess_pct": 0.88,
+    "edge_pct": -0.88,
+    "hit": false,
+    "hit_raw": false
    },
    {
     "ticker": "ASML",
@@ -27718,7 +27752,18 @@
      "ar": "صانع معدات الرقائق",
      "ru": "Производитель оборудования для чипов"
     },
-    "price_at_alert": 1408.5601
+    "price_at_alert": 1408.5601,
+    "entry_price": 1345.104,
+    "entry_time": "2026-12-22T14:30+00:00",
+    "exit_price": 1365.01,
+    "exit_date": "2026-12-23",
+    "change_pct": 1.48,
+    "bench": "SPY",
+    "bench_change_pct": 0.76,
+    "excess_pct": 0.72,
+    "edge_pct": -0.72,
+    "hit": false,
+    "hit_raw": false
    },
    {
     "ticker": "AMD",
@@ -27801,9 +27846,21 @@
      "ar": "אפרא אלסוואט אלסאיד (US Congress passed bill tightening AI chip export controls with 331-0 vote)",
      "ru": "Конгресс США одобрил законопроект об ужесточении экспортного контроля чипов ИИ голосами 331 против 0, при этом Трамп пока не подписал его."
     }
+   },
+   {
+    "ts": 1798078959,
+    "time": "2026-12-24T02:22Z",
+    "severity": 5,
+    "summary": "אנליסטים בוחנים מחדש את כדאיות ההשקעה בחברות כמו AMD ו-KLA לאור החמרת בקרת היצוא של ארה\"ב על שבבים מתקדמים.",
+    "i18n": {
+     "he": "אנליסטים בוחנים מחדש את כדאיות ההשקעה בחברות כמו AMD ו-KLA לאור החמרת בקרת היצוא של ארה\"ב על שבבים מתקדמים.",
+     "en": "Analysts are reassessing investments in chipmakers like AMD and KLA following tightening US export controls on advanced semiconductors.",
+     "ar": "يعيد المحللون تقييم الاستثمار في شركات مثل AMD و KLA في ضوء تشديد ضوابط التصدير الأمريكية על أشباه الموصلات.",
+     "ru": "Аналитики переоценивают инвестиции в производителей чипов вроде AMD и KLA на фоне ужесточения экспортного контроля США."
+    }
    }
   ],
-  "last_update": 1797994194
+  "last_update": 1798078959
  },
  {
   "ts": 1797889362,
@@ -27837,27 +27894,27 @@
   "sources": [
    {
     "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FYTlMc1d4c2RGcEpfOVRjRndONjJKVWtrbEVoVUdmbUdFMW9XR3MzOFRyT2NoaEhBY3VaTm0tenJPR2ZjdWxOSnllYi1WLVdXY2N3dV9vWlplWjFDR05oNU9BQQ?oc=5"
    },
    {
     "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX2JISUtKNlRzTE9VazRVWlZpNzY0LVlqSzhuc2JwLXU5YWpiU1NZZzY2SFk5Mnp5UFR5VklqeGhaTXdqempRZ2tqWGR1UDVOVWJyaThzMUUzaGM4Rk13TlRqLWV1czJaQ1dxb21aZlN6YlA3blhPOHhXZWR5bzI3NnN6YnZ2WGIxeXNiRldpSDIwLXJpMVloaHR2aHBuMnlSTWxlc2twNnJaRW13Ny0zWW84ZXJhU2EyV1pmNThZZ1XSAcYBQVVfeXFMT1JfdWRwU0lqM2JxYk5YWVdFRmI4Y0oxUS1POFVwcHRsZGdXeHdWaGRzTHlhN2p0VGVsdnJUbUZRQ1BXQmZkeXRiRW1Hd0Q5eG1TT1g2bUpSUXhENmQxMEpRVVJmZmREcVBwMXNNTG9MODRCYk5LbWs5Q2VYN3FHSVp6U2JvTVlSUXgwM2dwR01NVTQ2UGt0OFZFSWpzQ0ZjdnVrVmNOc1RnRjhGekJKMTdQRU1KT28yQXRvSlN0Vk45X3RjNnF3?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaFpPcUE5M3pVREhjcXZ1ejZuZ3JCQTV1VzV0TXdDMVpzM3NpRUdUUklsbWEyN1pOYmpuUXBQMmdKU0txMjdYdTZRYWZ2S1AyZUctbXlMVW5EQ3JYcGNmX1JScXZWbDg5WUM4WDhhOHlSeE1aQkNtOG1TaHZZNkJHaWZ4ZWoySTdQY05JbC1jVFZhYXhiVWdRRmZkUUpzWWtyYzBkWXhOVnk3T2thdkxmLWE0aW5PTDJRSFRzLXQ4MF9wMG1YZDRmRThtVmRBMVRhc3fSAdcBQVVfeXFMUE42WUd5WTdsU3pUOEg0bXhiZ0dhd2pwMlFNWWVKNE5mU3U3aHBOT1JGUnpRVE80NjZGTzdRbEFnNWMtWldZOE5va19mNTN5bEFuM2ZBc0FxMFFnYjhhdUVFbHpCNkpSNDNkN0hWZTF4OVNJNUtMdkxBWWZHSk9zVHdtUndyZjFiVy1VNFZSTkFaaWMwMjZRZUU1NDZDZmd5TzlmZzRCZFlfd3FySjRYRERaR2dsUGpXUmUzRW4xX3dkcUt6UnhVZDhISG5ycEIxU2hDclg5YTg?oc=5"
    },
    {
     "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTHQ4S29hbEkxSEMzUVhWb0dmR3paNUdWbmhtdjR6VWJQXzk0VE01YTZvTVFGbjNucFp4YXBfeFl4aER5NFRkbnNYSGNES0xVWURUY3JoZ0RVVWE5cTZTTzN3LXFXUzIxNXg0Q0hNQl9CYVNxZDVXcnQ1UVVvY1pqYlNYTWIzVmthM1dVQ25Gd3NWU1U5N3N1eUEyNGpvcS1IM0ROZl80YTFyS2M3aFZUNg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa0ktaXFtdlh2NXNVNWw2ZWFqN2xrblNXWU4zZzZCQ2ZwampJb3hRV0txcVhleWV1bzZsWFFsNTNjcEhHVTRpOGtPa1BKNmQzb0VNX2g1cm4ycTFpRzFHZEpUNGF6RnVHazdQa2wwdmdCZU44UVo3dWNkMmRIUFVuNUZMcFZsZVk?oc=5"
    },
    {
     "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUlhkZlNFNUpabDFOLXRxcXJITE9JU3kwTkFwNFEzN2dsTmgxcWhUc1F2a3huYXJSbzk2cDRmY2tTWExETERkbFUyc2U4cUl6WkltcTdrd3BiRk9oWEhIdXVGZm5xRzZla2xOV3VFbldhXzdPOC12WUthWXlNLVVzUS1DQkFubDFrb0JxSXM0SjhiS0ZoWFlxcDBwOW8yQTJhemVIOWVRMWNYY19ERFNpZ2xEcmVZSXA5VHhYWTN4T0dVdDZBMUxsQmZiU2UtbFNB?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdzN3Y1RtdlYyVFBxYUZ5NlpNRnBLd0VQd0JxU01MSi1UM1FqVGNCVjBEN1EyVFhWQkIyWENGaHBrVjE3UVVDNTM1ZXlCWHRXb1pOZEF4eHE5ZnRpTGUxeHFJci1VcUtYZGlJNVhxQ2RnUkI3TFB0YlkydVp0Y05lc0FhSnFZTFdhTnVUTWlZTV9hd2U2WlRtQTN1V0FfVEdISHBQbA?oc=5"
    },
    {
     "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR01kamRDSFF1WkJMUktIVFZIWlFES21FY1hoZVZhbnZFWk5oTk1nLThzNjlnS1k3b3Vmb1NyeWVFTTF6V1JIUndCRzAzRUxla2JmLXo1bmtfVFBKeVJWWlR5OVB5MWdBbUV2eWRKckRTNFRfdTRCUDBXWUl6VE41bWNVeG1MOFpuaXhxTzd4QkNLZEkzQXZXTkd1YUtyZmk5LUpJUlhJdWpHUUFwTG44Ng?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQm5yMHl4aHRDazJYdkIzMHM5M3dleF9uZTZsSFRTUlpjV1FTU2pNMUdaQnlfRTQ3cGZ5UlpPdk11REVfZ2JTLTNVcVRBVDRmMFg2dTE5NTk2WGd1TEVKSjE2UF85NGxVakNqanUwYUlLUDNOS01lVGdBS0xURzczTzY3bHB0WnNNaHozNEhJVGtkWUdTQUNmRFo0ei1DVmY1WFlwbHFpYjVhZw?oc=5"
    },
    {
     "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHBsN21uckl0TmVtcmUzOUVaVk9aeHFBT3AwSDhkcGFCdndvRUhQQXZ4LW93Um5rLUNjVms1NHpnWXhpNFZfVFg3bl9RS2Z5bXQzdUczRXdHbGVvRmlHOUpLZ2RDbjNSYmtSN0swR2JncGRKZFlEWjlNZklRTUc0cXRWdkpMdFYtXzZhN2hFQngyX1Z3SGpybmVuSG1PN0FWQnR5d3dXOGFDcExjOGlDWUR3?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZGlsYnIyYWxZTXg0VGo4SGFma1pqZXFPQ0lkTmE5U0plcDNBaUtfd2FoZ3pudTJhN2F4OVdnU0lQNDB2cEtoZURvTUlUampLcnBVUFNVOUtuc1hXODVGaGZjMjVVVkxfaVlUVENlQ1J1czlLQkdSVUpyZlFJU0czUHJ4UHMtaTdOcmwxXzdGck9NbklFWV9zeW55R0JMM0ZQcEs4Y3NmZHdGNGtaT0NDenZSc2VzTmxOVXhRTnhabFBtTzQ1WTJOVW9tRFNhbE5MTnAzRWVkeFZKUmJwOHR6MllZQktBcXluNlZTRkF1ejJPMVd4U3VoQW1SVkoyRWw5UkRCYlVTbEV1MktR0gGSAkFVX3lxTE45Ty1LYUdSSTZ4RXNkd0VoLW9mSTlqUkFSOHgya2ZYZXdDSWJuWHIzX1U4UU0wcmdDVmdHLVJsZVdoc29XYzJlaUEwRjBBcGVLVlBMWi1QMjFiR0I2UjQ4cUNiSWd4eElKWlc4dEJWM3hrS2Zta19GTkctdl9jQ01CZTh2VmpFUkc3TkV1TUhBM2VhMWVXSWJ3c1g1cmxwOUthSW9EdHRKY2ZZWURiRmY1eV9XNWJIaU5TcDdqOHJEMjAwVFhVQ2FDMjR0a2x3UnVnOVVSQ3BpWmYzcU1MdU1DZ0Z2NXJOXzFiaFQwM2RQY20zM0JHYVBhUjlpazkwRFVhSGpkOG1YQ1R0T2VqbS1IWWc?oc=5"
    }
   ],
   "impacts": [
@@ -27878,7 +27935,18 @@
      "ar": "صندوق استثمار للسندات طويلة الأجل",
      "ru": "ETF долгосрочных облигаций"
     },
-    "price_at_alert": 79.98
+    "price_at_alert": 79.98,
+    "entry_price": 79.97,
+    "entry_time": "2026-12-22T14:30+00:00",
+    "exit_price": 79.89,
+    "exit_date": "2026-12-23",
+    "change_pct": -0.1,
+    "bench": "SPY",
+    "bench_change_pct": 0.76,
+    "excess_pct": -0.86,
+    "edge_pct": 0.86,
+    "hit": true,
+    "hit_raw": true
    },
    {
     "ticker": "SPY",
@@ -27897,7 +27965,18 @@
      "ar": "مؤشر S&P 500",
      "ru": "Индекс S&P 500"
     },
-    "price_at_alert": 731.48
+    "price_at_alert": 731.48,
+    "entry_price": 728.9,
+    "entry_time": "2026-12-22T14:30+00:00",
+    "exit_price": 734.46,
+    "exit_date": "2026-12-23",
+    "change_pct": 0.76,
+    "bench": null,
+    "bench_change_pct": 0.0,
+    "excess_pct": 0.76,
+    "edge_pct": -0.76,
+    "hit": false,
+    "hit_raw": false
    },
    {
     "ticker": "GLD",
@@ -27917,6 +27996,25 @@
      "ru": "Золотой ETF"
     },
     "price_at_alert": 329.68
+   },
+   {
+    "ticker": "UUP",
+    "direction": "up",
+    "t0": 1798078959,
+    "reason": "ציפיות לריבית גבוהה לאורך זמן תומכות בחוזקת הדולר.",
+    "reason_i18n": {
+     "he": "ציפיות לריבית גבוהה לאורך זמן תומכות בחוזקת הדולר.",
+     "en": "Expectations of sustained high interest rates support the US dollar.",
+     "ar": "توقعات استمرار ارتفاع أسعار الفائدة تدعم قوة الدولار.",
+     "ru": "Ожидания сохранения высоких процентных ставок поддерживают доллар."
+    },
+    "name_i18n": {
+     "he": "UUP - קרן הדולר האמריקאי",
+     "en": "UUP - US Dollar Bullish ETF",
+     "ar": "UUP - صندوق الدولار الأمريكي",
+     "ru": "UUP - ETF доллара США"
+    },
+    "price_at_alert": 29.75
    }
   ],
   "id": "aa12aeaf6646",
@@ -27932,9 +28030,21 @@
      "ar": "يحتفظ المتداولون في جميع أنحاء العالم بمراكزهم ثابتة بينما ينتظرون تقرير تضخم PCE الأمريكي الحاسم.",
      "ru": "Тренд на рынках остается сдержанным в ожидании ключевого отчета по инфляции PCE в США, который определит дальнейшие действия ФРС."
     }
+   },
+   {
+    "ts": 1798078959,
+    "time": "2026-12-24T02:22Z",
+    "severity": 6,
+    "summary": "דונלד טראמפ תקף חזיתית את הבנק המרכזי בשל ריביות 'מגוחכות', בעוד השווקים מעכלים נתוני אינפלציה שמחזקים את הציפיות להמשך מדיניות נוקשה.",
+    "i18n": {
+     "he": "דונלד טראמפ תקף חזיתית את הבנק המרכזי בשל ריביות 'מגוחכות', בעוד השווקים מעכלים נתוני אינפלציה שמחזקים את הציפיות להמשך מדיניות נוקשה.",
+     "en": "Donald Trump lashed out at the Federal Reserve over 'ridiculous' interest rates, as markets digest inflation data fueling rate hike bets.",
+     "ar": "هاجم دونالد ترامب البنك المركزي بشدة بسبب أسعار الفائدة 'المضحكة'، بينما تستوعب الأسواق بيانات التضخم التي تعزز توقعات رفع الفائدة.",
+     "ru": "Дональд Трамп резко критиковал Федеральную резервную систему за «нелепые» процентные ставки на фоне данных по инфляции."
+    }
    }
   ],
-  "last_update": 1797994194
+  "last_update": 1798078959
  },
  {
   "ts": 1797889362,
@@ -27993,7 +28103,18 @@
      "ar": "فرييبورت-ماكموران - تعدين النحاس",
      "ru": "Freeport-McMoRan - добыча меди"
     },
-    "price_at_alert": 51.53
+    "price_at_alert": 51.53,
+    "entry_price": 50.44,
+    "entry_time": "2026-12-22T14:30+00:00",
+    "exit_price": 51.525,
+    "exit_date": "2026-12-23",
+    "change_pct": 2.15,
+    "bench": "SPY",
+    "bench_change_pct": 0.76,
+    "excess_pct": 1.39,
+    "edge_pct": 1.39,
+    "hit": true,
+    "hit_raw": true
    },
    {
     "ticker": "CPER",
@@ -28012,10 +28133,22 @@
      "ar": "صندوق استثمار للنحاس",
      "ru": "ETF на медь"
     },
-    "price_at_alert": 32.64
+    "price_at_alert": 32.64,
+    "entry_price": 32.4,
+    "entry_time": "2026-12-22T14:30+00:00",
+    "exit_price": 32.62,
+    "exit_date": "2026-12-23",
+    "change_pct": 0.68,
+    "bench": "SPY",
+    "bench_change_pct": 0.76,
+    "excess_pct": -0.08,
+    "edge_pct": -0.08,
+    "hit": false,
+    "hit_raw": true
    }
   ],
-  "id": "489988b0986f"
+  "id": "489988b0986f",
+  "evaluated": true
  },
  {
   "ts": 1797908099,
@@ -28090,7 +28223,18 @@
      "ar": "صندوق النفط المتداول",
      "ru": "Нефтяной ETF"
     },
-    "price_at_alert": 137.94
+    "price_at_alert": 137.94,
+    "entry_price": 142.13,
+    "entry_time": "2026-12-22T14:30+00:00",
+    "exit_price": 137.46,
+    "exit_date": "2026-12-23",
+    "change_pct": -3.29,
+    "bench": "SPY",
+    "bench_change_pct": 0.76,
+    "excess_pct": -4.05,
+    "edge_pct": -4.05,
+    "hit": false,
+    "hit_raw": false
    },
    {
     "ticker": "XLE",
@@ -28109,7 +28253,18 @@
      "ar": "قطاع الطاقة",
      "ru": "Сектор энергетики"
     },
-    "price_at_alert": 60.55
+    "price_at_alert": 60.55,
+    "entry_price": 61.47,
+    "entry_time": "2026-12-22T14:30+00:00",
+    "exit_price": 61.53,
+    "exit_date": "2026-12-23",
+    "change_pct": 0.1,
+    "bench": "SPY",
+    "bench_change_pct": 0.76,
+    "excess_pct": -0.67,
+    "edge_pct": -0.67,
+    "hit": false,
+    "hit_raw": true
    },
    {
     "ticker": "RTX",
@@ -28128,7 +28283,18 @@
      "ar": "الشركة المصنعة لنظام باتريوت",
      "ru": "Производитель системы Patriot"
     },
-    "price_at_alert": 205.41
+    "price_at_alert": 205.41,
+    "entry_price": 207.28,
+    "entry_time": "2026-12-22T14:30+00:00",
+    "exit_price": 209.33,
+    "exit_date": "2026-12-23",
+    "change_pct": 0.99,
+    "bench": "SPY",
+    "bench_change_pct": 0.76,
+    "excess_pct": 0.23,
+    "edge_pct": 0.23,
+    "hit": true,
+    "hit_raw": true
    }
   ],
   "id": "475a07780128",
@@ -28146,7 +28312,8 @@
     }
    }
   ],
-  "last_update": 1797933605
+  "last_update": 1797933605,
+  "evaluated": true
  },
  {
   "ts": 1797933605,
@@ -28205,7 +28372,18 @@
      "ar": "لوكهيد مارتن",
      "ru": "Lockheed Martin"
     },
-    "price_at_alert": 609.81
+    "price_at_alert": 609.81,
+    "entry_price": 614.0,
+    "entry_time": "2026-12-22T14:30+00:00",
+    "exit_price": 620.64,
+    "exit_date": "2026-12-23",
+    "change_pct": 1.08,
+    "bench": "SPY",
+    "bench_change_pct": 0.76,
+    "excess_pct": 0.32,
+    "edge_pct": 0.32,
+    "hit": true,
+    "hit_raw": true
    },
    {
     "ticker": "ITA",
@@ -28224,7 +28402,18 @@
      "ar": "صندوق الدفاع",
      "ru": "Оборонный ETF"
     },
-    "price_at_alert": 74.67
+    "price_at_alert": 74.67,
+    "entry_price": 74.38,
+    "entry_time": "2026-12-22T14:30+00:00",
+    "exit_price": 75.29,
+    "exit_date": "2026-12-23",
+    "change_pct": 1.22,
+    "bench": "SPY",
+    "bench_change_pct": 0.76,
+    "excess_pct": 0.46,
+    "edge_pct": 0.46,
+    "hit": true,
+    "hit_raw": true
    },
    {
     "ticker": "RTX",
@@ -28316,10 +28505,22 @@
      "ar": "قطاع المرافق",
      "ru": "Сектор коммунальных услуг"
     },
-    "price_at_alert": 42.84
+    "price_at_alert": 42.84,
+    "entry_price": 43.02,
+    "entry_time": "2026-12-22T14:30+00:00",
+    "exit_price": 43.34,
+    "exit_date": "2026-12-23",
+    "change_pct": 0.74,
+    "bench": "SPY",
+    "bench_change_pct": 0.76,
+    "excess_pct": -0.02,
+    "edge_pct": -0.02,
+    "hit": false,
+    "hit_raw": true
    }
   ],
-  "id": "30a4bd97d01f"
+  "id": "30a4bd97d01f",
+  "evaluated": true
  },
  {
   "ts": 1797933605,
@@ -28374,10 +28575,22 @@
      "ar": "صندوق شركات الطيران",
      "ru": "ETF авиакомпаний"
     },
-    "price_at_alert": 28.0
+    "price_at_alert": 28.0,
+    "entry_price": 27.65,
+    "entry_time": "2026-12-22T14:30+00:00",
+    "exit_price": 28.145,
+    "exit_date": "2026-12-23",
+    "change_pct": 1.79,
+    "bench": "SPY",
+    "bench_change_pct": 0.76,
+    "excess_pct": 1.03,
+    "edge_pct": -1.03,
+    "hit": false,
+    "hit_raw": false
    }
   ],
-  "id": "159bed7d1d96"
+  "id": "159bed7d1d96",
+  "evaluated": true
  },
  {
   "ts": 1797960568,
@@ -28432,10 +28645,22 @@
      "ar": "إنفيديا",
      "ru": "Nvidia"
     },
-    "price_at_alert": 134.1239
+    "price_at_alert": 134.1239,
+    "entry_price": 134.12,
+    "entry_time": "2026-12-22T17:30+00:00",
+    "exit_price": 140.72,
+    "exit_date": "2026-12-23",
+    "change_pct": 4.92,
+    "bench": "SPY",
+    "bench_change_pct": 1.34,
+    "excess_pct": 3.58,
+    "edge_pct": -3.58,
+    "hit": false,
+    "hit_raw": false
    }
   ],
-  "id": "740f467f10be"
+  "id": "740f467f10be",
+  "evaluated": true
  },
  {
   "ts": 1797960568,
@@ -28494,7 +28719,18 @@
      "ar": "صندوق النفط الخام",
      "ru": "ETF на сырую нефть"
     },
-    "price_at_alert": 142.32
+    "price_at_alert": 142.32,
+    "entry_price": 142.32,
+    "entry_time": "2026-12-22T17:30+00:00",
+    "exit_price": 137.46,
+    "exit_date": "2026-12-23",
+    "change_pct": -3.41,
+    "bench": "SPY",
+    "bench_change_pct": 1.34,
+    "excess_pct": -4.76,
+    "edge_pct": -4.76,
+    "hit": false,
+    "hit_raw": false
    },
    {
     "ticker": "XLE",
@@ -28513,10 +28749,22 @@
      "ar": "قطاع الطاقة",
      "ru": "Сектор энергетики"
     },
-    "price_at_alert": 61.32
+    "price_at_alert": 61.32,
+    "entry_price": 61.32,
+    "entry_time": "2026-12-22T17:30+00:00",
+    "exit_price": 61.53,
+    "exit_date": "2026-12-23",
+    "change_pct": 0.34,
+    "bench": "SPY",
+    "bench_change_pct": 1.34,
+    "excess_pct": -1.0,
+    "edge_pct": -1.0,
+    "hit": false,
+    "hit_raw": true
    }
   ],
-  "id": "5f78e89191fa"
+  "id": "5f78e89191fa",
+  "evaluated": true
  },
  {
   "ts": 1797960568,
@@ -28591,7 +28839,18 @@
      "ar": "صندوق الطيران والدفاع",
      "ru": "ETF аэрокосмической и оборонной промышленности"
     },
-    "price_at_alert": 74.16
+    "price_at_alert": 74.16,
+    "entry_price": 74.16,
+    "entry_time": "2026-12-22T17:30+00:00",
+    "exit_price": 75.29,
+    "exit_date": "2026-12-23",
+    "change_pct": 1.52,
+    "bench": "SPY",
+    "bench_change_pct": 1.34,
+    "excess_pct": 0.18,
+    "edge_pct": 0.18,
+    "hit": true,
+    "hit_raw": true
    },
    {
     "ticker": "USO",
@@ -28695,7 +28954,18 @@
      "ar": "موديرنا",
      "ru": "Moderna"
     },
-    "price_at_alert": 243.15
+    "price_at_alert": 243.15,
+    "entry_price": 242.97,
+    "entry_time": "2026-12-22T17:30+00:00",
+    "exit_price": 252.1,
+    "exit_date": "2026-12-23",
+    "change_pct": 3.76,
+    "bench": "SPY",
+    "bench_change_pct": 1.34,
+    "excess_pct": 2.41,
+    "edge_pct": 2.41,
+    "hit": true,
+    "hit_raw": true
    },
    {
     "ticker": "XLV",
@@ -28714,10 +28984,22 @@
      "ar": "قطاع الرعاية الصحية",
      "ru": "Сектор здравоохранения"
     },
-    "price_at_alert": 178.58
+    "price_at_alert": 178.58,
+    "entry_price": 178.59,
+    "entry_time": "2026-12-22T17:30+00:00",
+    "exit_price": 179.75,
+    "exit_date": "2026-12-23",
+    "change_pct": 0.65,
+    "bench": "SPY",
+    "bench_change_pct": 1.34,
+    "excess_pct": -0.69,
+    "edge_pct": -0.69,
+    "hit": false,
+    "hit_raw": true
    }
   ],
-  "id": "7bc9d6a32dad"
+  "id": "7bc9d6a32dad",
+  "evaluated": true
  },
  {
   "ts": 1797978100,
@@ -28799,32 +29081,32 @@
    }
   },
   "category": "cyber",
-  "severity": 5,
+  "severity": 6,
   "confidence": "high",
   "sources": [
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNcm9WS3BvRDV6Q05tQmJlS0JYM3hUX2U2b1FWaXNqa1NsbjJQUjF4SVYtZjh2MHlzY1R6WERjUnFxUzZ4dFVCcC1XZ2tRTGZ0UU0xUHRHUVRPby1EU3lIRW9NR21ZZGRKV2RRRE5JQXBINHNEMFI2cGhsbnAxU0hIc1BKeG9zX3B0N1h5b29HdTdvZDVZbnBIOTRILXZhczRsVE9zWkJHRHNVRnFkclUyTXJsT1Y2Vk1ZQkpFQUV5a0dTYmVwMk5aWi15UDZieGd6MFBPYnZfU2gzaWtmSXVzdXhUc2h3eW9IcnRWdUZYTUlHR2pNbGlVRWl2RWhMdXE2Y0R0U3I5dEYxQdIBjwJBVV95cUxNbkt5RGdyX2JaeHIzT3JYZm16SjBYdktGeGp1ZDllMkVhWHIwcG9ocUMydHdTSUVmMDhrb0RkR0RoVDhLWDJyeE90TnBLZndHY1dSbUE0dHFFRVN6T3hHM3RuVnBPZHV5Q240YzgyREFrZnA0R0xyN3dpUUJEdlBJa2pkQ1c2OUw4cXFkY1ZzYkNCZUZQbjY1VVd1VWFrNEVWZXlyTHBBNUhxZFRIQmpoTXJnSzliSGdJNGlMU21TNEhkeUJ0b0JOSkhYa2FXeFlCejNpb0xrYU9yRWF4SnlwcTVaWXFtSUZENkQzcVp6eThvQjVVbFRXaDdOR3pDc3dsXzJVMXVjRGxfODhGODY0?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWHA3QTRHemxwbTBaUkpGaE9NTlBwWUZneFRHRnJiWmZTdE10M0ZyUDAwRExCX2VfM3AycFdIdVRtT01ybzFPaW5venNrOEdTMHpRZkVWVU5kM0h5U191RmhXY1M2MjdPbmFtOHlmWElDdWdTTUtQNUs0djZoYWxfZ2dxLXpxeXIyZXdpeTYxUHZYSVNiRFNKdTF3YUFqemlsTVN4cHVfeHNIUQ?oc=5"
    },
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNOWxwZk1Sc2trN3Y5RHB5RzBnTU9iNnptYkExcm5SSGlEeE1fYzh2bndMZUZ2cUx4clhac3pHT2pzRWFWRkgyN0llVk1haWZjZmVfZnlKUnNDdUU4clUtd0xPbmo5WURpOWRKQldrVEhDMkN6bHgyek1xSnVSY0wtQXcxUG8xNjVCeG1feUZaX2VueDhzb19GZ3NydzN6djg1LWZYbndrejFxSmJscjRRdFpneGFLN1hMNzViS1BZOHR3MzhlbEEtc3BqTi1heWFSa1VYU1A2cHFFa2xJWEZsd3hBWUJNY28zN0lqelljMVVveV9aaFp6STMwSFo?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdmY0REM4anEwVGpoR2s4YmVKSTdzcjUzUG5rVlhiTmlxRWNDaWJwNTJLQWNPY3VkVmdERlFZVmlocERUVHdEWVd6RTQ4ZnVqNEtIQjd2c0NJUUF1UDU0cTVmTzAtR01URzNOUkNYbHZnNS1SakdlUkhBb29kMjBYaVFZa1RpQ3J0ZDdXaGNZQUpyd2M?oc=5"
    },
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMWcxbEFFZnFfUEVxMUZ1cTRjT2FVVjVjUllmU1dyajB4WkJ5bmc0R0VqZjJjWnNDRHIxOWhtUENrQzRKRWxyX3VDQ3hlemlFa2ZmekEtTGpBU1Q1bm5jWkNyMEFrLTNlZi1ScElyV0hJcF9lR0tDYTdjaWhpcl9VNE9xVW9Dbnp0SjJncXp1dHVwN0I5eFJBZkFFcTByd2MwS1g3cXFwTQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mOFdFQkVHMmtndVhWNFpoRzRnY2RkRmtYUEJLMUZYeHh6NDBQRktaNnBjTnRDd2lHZUtzQ1hNbkwxaHRhMlgtRmVtMHRZQWdLOUJESWdDNVA?oc=5"
    },
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPODZZU0tMMU5NWi1iUThlNWtsM21LUDIwNkU2SFVpS010cTNFQUtaTllMNUZiUUFDTDU5OE9hdUllcjBrYWFMbUdsZW1kZERkSVR3dktlZUpyTUVtMzZBNHppRW1hQ21rVFVQWXBrTmZLUFFBS01RRll0X2NSZm04Unk0blRPNDg0cDBudEZhdWstTW1PdDhYODdBZEtXQ1FRaWd5a3pB?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY0ZORExWTzdUM3pNbktROEZRamwyRXBzazRiNU9XYm1KWjhXeDBUZExQQWlfZVljeS1UU21KRDZlUlRLdGJfMEpSdlUwOFRSU1NKT2dSeHFYeXc2MmkxR0YwZGJnVFRGQXJlQmFxNGJ2bWR4OTlyS2Fwb0RTMHl0UE9tQ1U5MklFbGJFa0l5dVBQWlVSN2I2STBGc18?oc=5"
    },
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM0t5QjJ1am5HazN2NU9rNHBHek5oeGxTLWJCTV9ranNOSHBpRjJqdzRNQy1ieWtvM2ROeDdENXF2R1hxX05PZDJ6RWhaa1A4ZGl3MVM1ckRPcUJVRXdiNjBaNHpEVG5fa1dEcXpVRUNJcFROanlvSFE2SjY3dWE3TDlzQjF2TUtwVlpsdnA4ZmFMTlg3QVZSNzFYcjJycG5teGt1emF3RzR3VEtjQlQ4RE9xRm1JX0U2Q2xpcHFNZ2xLcHFTMnM3d3FMNmoxYnotR0E?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTzRzYXRyY3hnRVE4ajI4LUhQVzdmdExsaVJNUXB4QWsybUwtNEdZOWdIelF0RlZfaG45V0loOFVsU0JUUG1URGZnRmVZeHNyYS1zUl9UZmRWTTlFMmlSa21EUjRXTkZ1MzlVcUpTMXNoZktINGN2dlRwcXhOc2FTNms2bUVkR0hWYWZlR0hNU2VEcUp6UUJpc2tsMGhlYzhnTUFtazVIbFhWOC04?oc=5"
    },
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdUt3Zk1nZ2I4cHpFbWIxTUJzZjNHcW1NR2F0YVJzMUxENEY5VXVDZG85TV80TmpleG1Md1BjNHVES3RpdnhPWm45Ui03cGh4WmZ0a18tOG9jcy1jNkdBUUhzN241UmRYTWxIX3NtU3huN1NUTlVNRXN0X0hiQy1HSmtyakJfNnlNNTI2WDhvS1pvSWxBRzl4ZV9hZw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRkVlOVVaSUZ1SWpWUzdCYnlyOUgwb1l6T1hMYW9vUFBVbGdYMUJvaWhlaWRBXzlZaTRtQXlSbEVQM2c4LWowbU9oRUdmWFBkcGpqeXdyUHJyaXlBRmZjUDVoVWptSk15dV94OVcwc25NSlpOcHR5bGQ5SFNHMk03SW5yMktoT1ByVmNDcEJYREVDeUNjOUhfaTBlMDdzckZaWXdnNk1fTjBOLW9ac3NvMG5ncks0T2ZzWmpBRGgyeFZ4cHQxSlRuT0NzQ2ZxcFhRUzBQMzRR0gHbAUFVX3lxTFBJLTN6bjRMeWNNSzA5a2NiMmt1aEI0MG42NTgxNTA5cFcxTjREQ2xDS28tbW5qX2VIeVNRYXZBd1BFMThpcld3VzhQMkZJZFpHZnh3YWpuMElNMTlZSGJ2R01mdU5KX3c1d1NaTjNBRjZ5VDd6b1ROb3E3OFVtTHg2TnFuRUVLbEhXLUpVdUVzdHppSmRaV3lXakozZzhLSDQ3Q2NacS0zeklNYjVZbWdWMTBNSWpYOWNIelg5aXZtdUpfQVZTbmdQNktrZ1JFRExUOUZxLWt2enJEZw?oc=5"
    }
   ],
   "impacts": [
@@ -28861,9 +29143,21 @@
      "ar": "تعرضت عدة كيانات لهجمات سيبرانية أسفرت عن تسريب بيانات شخصية وملفات موظفين.",
      "ru": "Несколько организаций столкнулись с кибератаками, приведшими к утечкам персональных данных."
     }
+   },
+   {
+    "ts": 1798078959,
+    "time": "2026-12-24T02:22Z",
+    "severity": 6,
+    "summary": "מתקפות סייבר משבשות שירותי ממשלה באוסטרליה, שירותי דם בקנדה וקמעונאים באירופה, ומאלצות חברות להיערך לשיבושים ממושכים.",
+    "i18n": {
+     "he": "מתקפות סייבר משבשות שירותי ממשלה באוסטרליה, שירותי דם בקנדה וקמעונאים באירופה, ומאלצות חברות להיערך לשיבושים ממושכים.",
+     "en": "Cyberattacks are disrupting government services in Australia, blood services in Canada, and European retailers, forcing businesses to prepare for long outages.",
+     "ar": "تعطل الهجمات السيبرانية الخدمات الحكومية في أستراليا، وخدمات الدم في كندا، وتجار التجزئة في أوروبا، مما يجبر الشركات على الاستعداد لانقطاعات طويلة.",
+     "ru": "Кибератаки нарушают работу госсегмента в Австралии, службы крови в Канаде и ритейлеров в Европе, вынуждая компании готовиться к сбоям."
+    }
    }
   ],
-  "last_update": 1798019238
+  "last_update": 1798078959
  },
  {
   "ts": 1797994194,
@@ -29815,5 +30109,601 @@
    }
   ],
   "id": "7ca1c9debfd7"
+ },
+ {
+  "ts": 1798078959,
+  "time": "2026-12-24T02:22Z",
+  "title": "תחילת הפסקת אש זמנית בין רוסיה לאוקראינה",
+  "summary": "הפסקת אש זמנית בת יומיים לרגל חג המולד החלה בין רוסיה לאוקראינה, כאשר שני הצדדים מזהירים כי יגיבו על כל הפרה.",
+  "kid": "רוסיה ואוקראינה עצרו את הלחימה ליומיים לכבוד החג, אבל אולי זה ייגמר מהר. אם המלחמה תיעצר לגמרי, מחירי הדלק והחיטה עשויים לרדת כי יהיה יותר קל לסחור בהם.",
+  "i18n": {
+   "title": {
+    "he": "תחילת הפסקת אש זמנית בין רוסיה לאוקראינה",
+    "en": "Russia-Ukraine temporary Christmas ceasefire begins",
+    "ar": "بدء وقف إطلاق نار مؤقت لعيد الميلاد بين روسيا وأوكرانيا",
+    "ru": "Начало временного рождественского перемирия между Россией и Украиной"
+   },
+   "summary": {
+    "he": "הפסקת אש זמנית בת יומיים לרגל חג המולד החלה בין רוסיה לאוקראינה, כאשר שני הצדדים מזהירים כי יגיבו על כל הפרה.",
+    "en": "A two-day Christmas ceasefire has begun between Russia and Ukraine, with both sides warning they will respond to any violations.",
+    "ar": "بدأ وقف إطلاق نار مؤقت لمدة يومين بمناسبة عيد الميلاد بين روسيا وأوكرانيا، مع تحذير الجانبين من الرد على أي خروقات.",
+    "ru": "Между Россией и Украиной началось двухдневное рождественское перемирие, обе стороны предупреждают об ответе на любые нарушения."
+   },
+   "kid": {
+    "he": "רוסיה ואוקראינה עצרו את הלחימה ליומיים לכבוד החג, אבל אולי זה ייגמר מהר. אם המלחמה תיעצר לגמרי, מחירי הדלק והחיטה עשויים לרדת כי יהיה יותר קל לסחור בהם.",
+    "en": "Russia and Ukraine paused fighting for two days for the holiday, but it might not last long. If peace happens, oil and food prices could go down because trading will be easier.",
+    "ar": "توقفت روسيا وأوكرانيا عن القتال ليومين بسبب العطلة، لكن قد لا يستمر ذلك طويلاً. إذا حدث سلام، فقد تنخفض أسعار النفط والغذاء لأن التجارة ستصبح أسهل.",
+    "ru": "Россия и Украина приостановили боевые действия на два дня из-за праздника, но это может продлиться недолго. Если наступит мир, цены на нефть и еду могут снизиться, так как торговать станет проще."
+   }
+  },
+  "category": "geopolitics",
+  "severity": 5,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX2xHdDhkNlZhVlFoVFYwMGdFUFFNRWl1elVRZnpxSm1SOVZaNC1Nbk44NTAwaXBud1Y5X3BVSWY3RmF0TGloVkhXRWJ1aTViWHI0akowd3g1SnM4ZnBnQ0VVd3ZpVTgzajFwbG01a2t6aEwxNWp1ZURaMlBfcWd5aHRBc3Z1WGszVDdFX3pHcllNM3VCLUVtag?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbTk3WDlOTkN5eTVmZVNDczItYnF1Y0lDMVozNnJaSzVOSGRrT2o1aU0wdWkwTnFVZHdVemxKd2VaQ1BhWFEwaHBFRjBaQ01fOUJLM203cWU3VDNxUXg4bDlVUFMzT1M0SXVhWTdqcjczdFRVQmRtRndoZHJDb3JZOXFuMlVKeTNiR3pPZEQ1Ukl2UDBTd0h6T3VBa1ZQclJ0NVpQakE1dU5WZkpOMHRmcEJTX29nQmgyY3d5ZWRCdGM0aWdPeFZn?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOT2NnMXFMNEctY3ZGMjFaM205WHlmNFM2a3RzdEs4QmtoRlozTE9yRHhZVGhYazlQWXdmNHlSMEJzQTY3UkRsUlF0S2luSGhwdmZOVlJCbnVQSXQ0cnQ4QTIwOHZfS2ZiSVVvVDJjTlN5eW5LSFE5WVgtQ0RlWkNRNzMzM25rampWS1RleHFHd1l2RWMwQ09hZDJQcm82V0p4VlhJWnAxNGc2Mm9RZG1LTnR3LW0xZ3pPV1A3cklPT2d3bUhLa3AyLWd3REh0YU8zMmZueXRPb20xVkNMSDBxcjVoMXJVN3lZSHkwRDRFT3plUUdR0gH7AUFVX3lxTE5IcnVlb2NCaWZ3REtNeWlkRFlBaUFDUk1fTzNDRWlFLXdIdF9ndDlOeTFhVC16bk9HV2dKRG1Tb1Z5aXdrQkhBTEZOTVByLUVFbXY4Z2JrUUQ3elROVEJlaDlGeUh6UkxvUEQwR0tJVzFWUXVKUHFqRkZMRzduVjd2LU1hY2VoQkRfbVRWTnFFWWJGbS1EeWlHVUs2bnBRSXVxYlhfV0U0T2MxX2tZcnJiR3lHYWRfc2tJcXJDc2VQTmN0WkowcWJYS1VKeG00bXpKVHNYWDNib0oyaXJ4eTdiZWdCOWl3WEhveTVGNlpZV3VBYkN1YldLM3k4?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tSS1yLTB6MEwtQlJyV0NsMmtabmNsQ0hMTkNYVWhEMzBFZHgzNS0yMVZmVlFaNDFQb0ItWWxlLTdtUHhMeF9fcVNMeUQ3cnFFLWRrT2VoM0FtSzRpdl8zbElzSHRqRDJ2WHpJbHI5S3RTZ1BR?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMXVVY3JQTmJZRGt0Sk90X25pU3dqLUViQU81X2tlTmxJbFI0WG1KNHlKbzhVVGJWQ3BFcVJHR1UtVDFXWEhaWnc0YnhPaFUtSkxLVWI2YlQ5WE9jYWxXZmJhRW5LVVhZblZYUm5tZzQyekx6U19TZ2FLSkQ2bEJNOUVwRWcxNk9wNVRSYnFPYlVaWnV5ZFJPNlROZG5OYnVLNjBxYmVSYmxLdDBsNWhfZTZ6SENWM3R3XzQ0M3BxMnF0ei1O?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRmM1ZEF0T2pId2hzT2lISUtwVklBSGxCcnlQNzcyaWFxR2UycG50MGpvdEFEQkUxN0IwakJNMlJmTHNmZUZsVk5yU2RoRXRoMnRPMHpzWXBPSU9zb0N3MWk3U1lhdWFKaTZnMmFBR0ZWVFNmT1dDdnBpV3QwTGw3MHhhUURxYllrNXBQMEJ3Z3p5SkcxbHB3M01DYnpRYXRVWGVkWmtoRXBIazFpdXRmZmFINU5HTHBNbHNGa0htVWNEVVBnRUlxd0FRNUVneDhZdDJWMUFKMmhLczVMTGU1NWlMZDgxeG11MHNKalVyWdIB9AFBVV95cUxOdG9Xd2wxekhZMlJ5Qm1acTl3ZGh6N2VKS3VHQlo0aFdSX19WN2prUHZRZHFJZGZRanB1NXJ5MXZDSWtDcndHdE5MdGtKcUo0amdiZGFZTWJubjZ5YjF5VVpIdnFnNVNzRGg3R2hxOTA3WkUtQ2p4T2h5XzU1ekx3MWFaeTR3U012XzhFdVA1eVZEMTEzYV94RVNkd1lBMGo1TTZIZTVmWG9XbmJueW9oUnNMYWN3ZW9yVUF0dXMtb0taS2wyNkhuUUZrN3RtYUlDak1Fbzd0R0gtaEcyUldaeUVZdnpTNkJUQWhUOWVKMm1ZMWNy?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XZXFXMEVJRWFjSDJvZ3RGRGNVNkNNMVJJSzBpbEZabDlzLUEwTGlwTUhlM2ktSVRTUjlBcUQ4OWI1NlRMT2pGVmxlb2RxbGlLSmprM2NHVmxXdw?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzA1c2JpUHV3TmJySjJtZlZ1XzA4aEZHc2FiRTBiN1NvZmJSalFNdmZzZ0RKZ3FJM2hPcGlBWldRTHY5S1h1RGNQeGFlNXNVRU0zZEU2NndVSXpILUc3UzB2aDdpakRLN3Z1OHdudXdIYm1jbVRJYkljak9XOGUzamh5SmRYeXNSalEtSDhfUlZOVWNpRnJJVlMzd2cwUHRDZURBbG9pR2REdUU1ZUFCZ2hGUW5hZ0JTc0E?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSzRWcVV6WmRHVTJhSFUxZlQ3MjNYbDFQYkV1QUZBVndCUWhHSUtmS2JZMGRFbW0zLWxfUkdSZklvRnlUeG04RUJoRmNVWjJkV0dHVmxNSzRaVm5aSVdBTU5SV0haMnA5d180Z0ExR3Y1X0Mwajg0Zl9BNDNJamdxZEVB?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcjd5MHpuNW9IY1E4U1VoRGpsWHRUUnpyRU1keF9mZFp3UzhTRURERF8yNmNMVjgzTkVkTk41V19IWU1Jc2tvS3B5bGl3Ylh1Wlp4QXMzOFAtX3pMeGZDSjA3cXFZc3dpd3BoQkZBQzEzWVVyZnNTYWt2TDdOS09GS21aak5xMVVnUEtFeXNmdGFQbjJObjZRUDZjQXpmbHViR19LdEFlekFuZ1k?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "USO",
+    "direction": "down",
+    "t0": 1798078959,
+    "reason": "הפסקת אש עשויה להפחית חששות לשיבושי אנרגיה ולהוריד את מחירי הנפט.",
+    "reason_i18n": {
+     "he": "הפסקת אש עשויה להפחית חששות לשיבושי אנרגיה ולהוריד את מחירי הנפט.",
+     "en": "A ceasefire could reduce energy disruption fears and lower oil prices.",
+     "ar": "قد يقلل وقف إطلاق النار من مخاوف اضطراب الطاقة ويخفض أسعار النفط.",
+     "ru": "Перемирие может снизить опасения по поводу перебоев с энергетикой и снизить цены на нефть."
+    },
+    "name_i18n": {
+     "he": "USO - קרן מחירי הנפט",
+     "en": "USO - Crude Oil Fund",
+     "ar": "USO - صندوق النفط الخام",
+     "ru": "USO - Фонд нефти"
+    },
+    "price_at_alert": 137.47
+   },
+   {
+    "ticker": "WEAT",
+    "direction": "down",
+    "t0": 1798078959,
+    "reason": "סיכוי להסדר עשוי לשפר את יצוא התבואה מאזור הים הבלטי.",
+    "reason_i18n": {
+     "he": "סיכוי להסדר עשוי לשפר את יצוא התבואה מאזור הים הבלטי.",
+     "en": "Chances for a settlement could improve grain exports from the region.",
+     "ar": "فرص التسوية قد تحسن صادرات الحبوب من المنطقة.",
+     "ru": "Шансы на урегулирование могут улучшить экспорта зерна из региона."
+    },
+    "name_i18n": {
+     "he": "WEAT - קרן חיטה",
+     "en": "WEAT - Wheat Fund",
+     "ar": "WEAT - صندوق القمح",
+     "ru": "WEAT - Фонд пшеницы"
+    },
+    "price_at_alert": 20.3
+   }
+  ],
+  "id": "7735eb124441"
+ },
+ {
+  "ts": 1798078959,
+  "time": "2026-12-24T02:22Z",
+  "title": "הקואליציה בראשות סעודיה יירטה טיל בליסטי וכטב\"מים של החות'ים",
+  "summary": "הקואליציה בהובלת סעודיה יירטה טיל בליסטי וכמה כטב\"מים שכוון לעבר מזרח סעודיה, על רקע מתקפות חוזרות מצד החות'ים.",
+  "kid": "טיל וכטב\"מים ששוגרו לעבר סעודיה יורטו בהצלחה. אירועים כאלו במזרח התיכון עלולים להקפיץ את מחירי הדלק בעולם.",
+  "i18n": {
+   "title": {
+    "he": "הקואליציה בראשות סעודיה יירטה טיל בליסטי וכטב\"מים של החות'ים",
+    "en": "Saudi-led coalition intercepts Houthi ballistic missile and drones",
+    "ar": "التحالف بقيادة السعودية يعترض صاروخاً باليستياً ومسيّرات للحوثيين",
+    "ru": "Коалиция во главе с Саудовской Аравией перехватила баллистическую ракету и беспилотники хуситов"
+   },
+   "summary": {
+    "he": "הקואליציה בהובלת סעודיה יירטה טיל בליסטי וכמה כטב\"מים שכוון לעבר מזרח סעודיה, על רקע מתקפות חוזרות מצד החות'ים.",
+    "en": "The Saudi-led coalition intercepted a ballistic missile and several drones targeting eastern Saudi Arabia, amid ongoing attacks.",
+    "ar": "اعترض التحالف الذي تقوده السعودية صاروخاً باليستياً وعدة مسيّرات استهدفت شرق السعودية، وسط هجمات مستمرة.",
+    "ru": "Коалиция во главе с Саудовской Аравией перехватила баллистическую ракету и несколько беспилотников, нацеленных на восток страны."
+   },
+   "kid": {
+    "he": "טיל וכטב\"מים ששוגרו לעבר סעודיה יורטו בהצלחה. אירועים כאלו במזרח התיכון עלולים להקפיץ את מחירי הדלק בעולם.",
+    "en": "A missile and drones fired toward Saudi Arabia were successfully intercepted. Such Middle East attacks can push global fuel prices higher.",
+    "ar": "تم اعتراض صاروخ ومسيّرات أُطلقت نحو السعودية بنجاح. مثل هذه الهجمات في الشرق الأوسط يمكن أن ترفع أسعار الوقود عالمياً.",
+    "ru": "Ракета и беспилотники, запущенные в сторону Саудовской Аравии, были успешно перехвачены. Подобные атаки на Ближнем Востоке могут поднять мировые цены на топливо."
+   }
+  },
+  "category": "geopolitics",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZU5EV3JHcnY1MFZQSE5vbE5paFNnV2xPR0hCTVFzbnZuRkRqWlFYczhac0ZvN2JkdXdzLWN1T1Q4OHRSOElHQktHZEpZa1B3SkktQk5EUTJ1bDMyWWxWNXd4MmlKbWZnZ3VGX08wSmIwa3VUSk03LWFKb1h0Yi1QUHZKZFhNcFVUOVpkN3pwV2Zoamhib1ZaU3RuS2M0cU42eUQ5XzlzdERNWUhhYy1FcGRuM3lFTlFxRy1IN1Rwd29qUUg0Q1E?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOejJtNzRGbDVSalJzYnhBTmhOT1oxaVh4cWxpbnROa2dlM2lWRUxfYk9tclVBSlB6dmRreTlZZmgwOF9xcW1vTFNfSFNQcVpBNG1ybERfM1NoTHhoTjhIcmlsX2dSU04ydERMWmtBNzR6MDBpbHhlM1pHQUZvQVVtbzRkWWtENDEyNXYxUGhPTVN5R1RIM2pvQUNUdWZtS21aWjJzY2V4YmFFWWgybTZYODBHRjdua20wVENYZElZaElUOF9pU09XeldhY0F5N28zRWtfUWxxN3Iydw?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeHk1YTZvMjlhVzNfT0hDa1QwcEc3ZVdmbS1hZ04zNmI3VGZWeFpiWjlzMVNTcVpUN21BLWppQ25TRjRocWNMVDFwNUtQQ1VsNjJmWkt0azF6eUVmUGhzTk5EcDdIMkMtTENIQ3dXei1IR0xtUS14S0l3UXVJbmxXVGNzQUZsRXY4elUzTVp3d1o0WTd5cHV2ZWNoRVd1c05XSncwQmYxaTN0dHhGZ2h3ZHptVlZWZTg5MFdhVHBlUlhBNG9w?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "XLE",
+    "direction": "up",
+    "t0": 1798078959,
+    "reason": "חשש לפגיעה באספקת הנפט במפרץ עשוי לחזק את מניות האנרגיה.",
+    "reason_i18n": {
+     "he": "חשש לפגיעה באספקת הנפט במפרץ עשוי לחזק את מניות האנרגיה.",
+     "en": "Concerns over Gulf oil supply risks can boost energy stocks.",
+     "ar": "الخاوف بشأن مخاطر إمدادات النفط في الخليج قد تعزز أسهم الطاقة.",
+     "ru": "Опасения по поводу рисков поставок нефти в Персидском заливе могут поддержать акции энергетических компаний."
+    },
+    "name_i18n": {
+     "he": "XLE - מגזר האנרגיה בארה\"ב",
+     "en": "XLE - US Energy Sector ETF",
+     "ar": "XLE - صندوق قطاع الطاقة الأمريكي",
+     "ru": "XLE - ETF энергетического сектора США"
+    },
+    "price_at_alert": 61.54
+   }
+  ],
+  "id": "1ba5b053524c"
+ },
+ {
+  "ts": 1798078959,
+  "time": "2026-12-24T02:22Z",
+  "title": "ארה\"ב מציעה מכסים של 30% על בשר כבש מאוסטרליה וניו זילנד",
+  "summary": "ארה\"ב המליצה על מכסים של 30% על יבוא בשר כבש, מה שמעורר חששות בקרב יצואנים חקלאיים מפני עלויות גבוהות.",
+  "kid": "ארה\"ב עשויה להטיל מס גבוה על בשר כבש מיובא. זה עלול לייקר את הבשר ולפגוע בחקלאים במדינות אחרות.",
+  "i18n": {
+   "title": {
+    "en": "US proposes 30% tariffs on New Zealand and Australian lamb",
+    "he": "ארה\"ב מציעה מכסים של 30% על בשר כבש מאוסטרליה וניו זילנד",
+    "ar": "الولايات المتحدة تقترح رسوماً بنسبة 30% على لحم الضأن النيوزيلندي والأسترالي",
+    "ru": "США предлагают ввести 30% пошлины на баранину из Новой Зеландии и Австралии"
+   },
+   "summary": {
+    "en": "The US has recommended 30% tariffs on imported lamb, raising concerns among agricultural exporters that costs could surge significantly.",
+    "he": "ארה\"ב המליצה על מכסים של 30% על יבוא בשר כבש, מה שמעורר חששות בקרב יצואנים חקלאיים מפני עלויות גבוהות.",
+    "ar": "أوصت الولايات المتحدة بفرض رسوم بنسبة 30% على واردات لحم الضأن، مما يثير مخاوف المصدرين الزراعيين من ارتفاع التكاليف.",
+    "ru": "США рекомендовали ввести 30% пошлины на импортную баранину, что вызывает опасения у аграрных экспортеров."
+   },
+   "kid": {
+    "en": "The US might tax imported lamb meat heavily. This could make meat more expensive and hurt farmers in other countries.",
+    "he": "ארה\"ב עשויה להטיל מס גבוה על בשר כבש מיובא. זה עלול לייקר את הבשר ולפגוע בחקלאים במדינות אחרות.",
+    "ar": "قد تفرض الولايات المتحدة ضريبة ثقيلة على لحم الضأن المستورد. قد يجعل هذا اللحم أكثر غلاء ويضر بالمزارعين في الدول الأخرى.",
+    "ru": "США могут ввести высокий налог на импортную баранину. Это может сделать мясо дороже и навредить фермерам в других странах."
+   }
+  },
+  "category": "trade",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNRXY1T2dpN3NEb3ZqeWk1bHM4ZHd2TVZJZjlVMWNpdldVUTJBZm9EMDcyRUJhS0t4dkNpdHF6bHR1NUl4NVI5OGRSajJKbEtxOS04cTZDYVY0RzV4Yl9TcFh0cW9KQ0hKYUhUWkY1M2toMXoxWkxmbUFKRW9nYXNaY2lOTU96WWJLWEZ3dGg5TmMxSEVoOUhYUFcyM0tfcFZ2TVVkVXFOUE4wYVZaQktCbEM0ajlzaFgtdzRueF9fUzQ1VVhHNlRRb0RsbWZ5RlJqR192VzVuOXBuZ3JZTTJpVUJJbXR4S0dWV25aQ0ZmVHUyY2Z1SzB2Q3VmWUtCaV9QVV82S0g1R01NOEtJdFo1Qkd6eFhNRmJZZ0xKU0NRc2xtN0k?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc19ONWl5SF9IZDFuTUxjWnR5MHVVckQyX1pvU3RKSGVIUWNrajlwUnJTNVBGcl9QdzlqS3dOZUlnVl9EU2RyYnVLY05CajJ2MHZFbWwwMTk4QWdoLTFCNUdNTmZHMHlralpOOXZKVWdqQ0NEYXd6cGw4bXRTT1gwbVhkcms4Ty00ZVVLeTA5QQ?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1ZENk9fby1YaDhnNlhvZGZMclhCU3JKaW94VVhnUTI5SW1saUsxSlNjZW12Rm9kaEFqc1Y3UWNid0ZMMjd2NG9HUVV1ZWY0TDQ2S2VvWFhZMk9nZzBKQ3RhVmZxVVZhdDVEQm5RYjVnTXNoX1JVS3hOX1Y1SGZzdFVFNVc3V1JaY0MxNUtIdW5wbmRuQkRWQm5qMWh1MUNYRVJBb1BnYzdSRER1LWo1eFZ3?oc=5"
+   },
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNczhfVkJMSmhJZWpleGxMVUhVTnJSUGl1R1NSX0FyVWVqNXp6MVYteGhVNUNyWkFYRTBPUW9YdEkxemppdWZ3U0xDUV8zUkFuYkg1QVF3NTlFWlByOW54Q1ZWb1hKVE1BR3FKMFRSR19aOGpQNFE0ckJSYTM3S0pfVHhEZTF4S29ubVotcHAtenZHRVFDTzVFZGVjb1Mya1NoR3R6b050cEVsM2ktTThDTGl1LXJLOGxwVXhkNml2aHgwbnhSbE5GY0RMVktfTGIwZlFmU0VJMlZTTWRPaVUxSmJ5SzdpRmQ5N2hHZm1oTFFxV0JoZ3VnWjhZM09hQQ?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "DBA",
+    "direction": "up",
+    "t0": 1798078959,
+    "reason": "מכסים חקלאיים חדשים עלולים לשנות את מחירי המזון והסחורות בארה\"ב.",
+    "reason_i18n": {
+     "he": "מכסים חקלאיים חדשים עלולים לשנות את מחירי המזון והסחורות בארה\"ב.",
+     "en": "New agricultural tariffs could alter food prices and trade flows.",
+     "ar": "الرسوم الزراعية الجديدة قد تغير أسعار الغذاء وتدفقات التجارة.",
+     "ru": "Новые сельскохозяйственные пошлины могут изменить цены на продукты питания."
+    },
+    "name_i18n": {
+     "he": "DBA - קרן חקלאות וסחורות",
+     "en": "DBA - Agriculture ETF",
+     "ar": "DBA - صندوق السلع الزراعية",
+     "ru": "DBA - Сельскохозяйственный ETF"
+    },
+    "price_at_alert": 25.83
+   }
+  ],
+  "id": "c3f6553cef3e"
+ },
+ {
+  "ts": 1798078959,
+  "time": "2026-12-24T02:22Z",
+  "title": "מטוסי קרב פיניים הפילו עצם חשוד במרחב האווירי של המדינה",
+  "summary": "מטוסי קרב של פינלנד הפילו כטב\"ם או טיל חשוד שחדר למרחב האווירי של המדינה, על רקע המתיחות הביטחונית באירופה.",
+  "kid": "פינלנד הפילה מטוס ללא טייס או טיל לא מוכרים שנכנסו לשמיים שלה. אירוע כזה מעלה את הדאגה הביטחונית באירופה.",
+  "i18n": {
+   "title": {
+    "he": "מטוסי קרב פיניים הפילו עצם חשוד במרחב האווירי של המדינה",
+    "en": "Finnish jets shoot down suspected drone or missile in airspace",
+    "ar": "مقاتلات فنلندية تسقط طائرة مسيّرة أو صاروخاً مشتبهاً به في مجالها الجوي",
+    "ru": "Финские истребители сбили предполагаемый беспилотник или ракету в своем воздушном пространстве"
+   },
+   "summary": {
+    "he": "מטוסי קרב של פינלנד הפילו כטב\"ם או טיל חשוד שחדר למרחב האווירי של המדינה, על רקע המתיחות הביטחונית באירופה.",
+    "en": "Finnish jets shot down a suspected drone or missile that entered the country's airspace, amid heightened security tensions in Europe.",
+    "ar": "أسقطت مقاتلات فنلندية طائرة مسيّرة أو صاروخاً مشتبهاً به دخل المجال الجوي للبلاد، وسط توترات أمنية.",
+    "ru": "Финские истребители сбили предполагаемый дрон или ракету, залетевшие в воздушное пространство страны на фоне напряженности."
+   },
+   "kid": {
+    "he": "פינלנד הפילה מטוס ללא טייס או טיל לא מוכרים שנכנסו לשמיים שלה. אירוע כזה מעלה את הדאגה הביטחונית באירופה.",
+    "en": "Finland shot down an unidentified drone or missile entering its skies. This raises security worries in Europe.",
+    "ar": "أسقطت فنلندا طائرة مسيّرة أو صاروخاً مجهولاً دخل أجواءها. هذا يرفع المخاوف الأمنية في أوروبا.",
+    "ru": "Финляндия сбила неизвестный дрон или ракету, залетевшие в ее небо. Это усиливает тревогу в Европе."
+   }
+  },
+  "category": "geopolitics",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOENZVzQxV096Y2k5N3ViaWJmU191MHQzWGduMXlna1pYb3FXVGZrMGpnM2JORnZDbG01SzRTaXh1TnhfdTA2cWlnNU1UVl8xd1JEeVhCTkVsajdyZGRuM1dBN1NJR25XMm1nS2s0cm1YcnpaLTByWDBjN2NvZjN0anFsYWVGb2xjSzhaa0FrYTh1RnJIYnZOWFM5UHRlX21wNi1FMW5nbkpKTE0?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1798078959,
+    "reason": "הגברת תקריות ביטחוניות באירופה מחזקת את הביקוש למערכות הגנה.",
+    "reason_i18n": {
+     "he": "הגברת תקריות ביטחוניות באירופה מחזקת את הביקוש למערכות הגנה.",
+     "en": "Increasing security incidents in Europe reinforce demand for defense systems.",
+     "ar": "زيادة الحوادث الأمنية في أوروبا تعزز الطلب على أنظمة الدفاع.",
+     "ru": "Увеличение числа инцидентов безопасности в Европе укрепляет спрос на оборонные системы."
+    },
+    "name_i18n": {
+     "he": "ITA - קרן סל תעופה וביטחון בארה\"ב",
+     "en": "ITA - US Aerospace & Defense ETF",
+     "ar": "ITA - صندوق قطاع الطيران والدفاع الأمريكي",
+     "ru": "ITA - ETF аэрокосмической и оборонной промышленности США"
+    },
+    "price_at_alert": 75.31
+   }
+  ],
+  "id": "2d7041f81202"
+ },
+ {
+  "ts": 1798078959,
+  "time": "2026-12-24T02:22Z",
+  "title": "סערות קשות ושיטפונות פוקדים אזורים נרחבים בארה\"ב ובעולם",
+  "summary": "סערות חורף קשות, אזהרות מפני שיטפונות ושלגים כבדים משבשים את נסיעות החג והתשתיות במספר אזורים בארה\"ב ובעולם.",
+  "kid": "סערות חזקות ושלגים יוצרים בעיות גדולות לנוסעים לקראת החג בארה\"ב ובעולם. זה עלול לעכב טיסות ולפגוע בפעילות של חברות תעופה.",
+  "i18n": {
+   "title": {
+    "he": "סערות קשות ושיטפונות פוקדים אזורים נרחבים בארה\"ב ובעולם",
+    "en": "Severe storms and floods strike US and international regions",
+    "ar": "عواصف شديدة وفيضانات تضرب مناطق واسعة في أمريكا والعالم",
+    "ru": "Мощные штормы и наводнения обрушились на регионы США и мира"
+   },
+   "summary": {
+    "he": "סערות חורף קשות, אזהרות מפני שיטפונות ושלגים כבדים משבשים את נסיעות החג והתשתיות במספר אזורים בארה\"ב ובעולם.",
+    "en": "Severe winter storms, flood warnings, and heavy precipitation are disrupting holiday travel and infrastructure across parts of the US and globally.",
+    "ar": "عواصف شتوية شديدة وتحذيرات من الفيضانات وهطول أمطار غزيرة تعطل سفر العطلات والبنية التحتية في أجزاء من أمريكا والعالم.",
+    "ru": "Суровые зимние штормы, предупреждения о наводнениях и обильные осадки нарушают праздничные поездки в США и мире."
+   },
+   "kid": {
+    "he": "סערות חזקות ושלגים יוצרים בעיות גדולות לנוסעים לקראת החג בארה\"ב ובעולם. זה עלול לעכב טיסות ולפגוע בפעילות של חברות תעופה.",
+    "en": "Strong storms and snow are causing major travel problems for the holidays. This can delay flights and hurt airlines.",
+    "ar": "العواصف القوية والثلوج تسبب مشاكل كبيرة للمسافرين بمناسبة العطلة. قد يؤدي ذلك إلى تأخير الرحلات الجوية.",
+    "ru": "Сильные штормы и снег создают проблемы для путешественников перед праздниками, что может задержать рейсы."
+   }
+  },
+  "category": "climate",
+  "severity": 4,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "BBC World",
+    "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNGRyQzZXZWtEdExfVjIyLWsyN1pJZGx6TDdTSWVydTdjM1NKaEdfVVh0QXRnY3NEanhKQXJwWGZYV244enBFbnFGb21nWG1HZDFUal9DMGlNS2sxbFp3OWdZNUFNczhLclRfM2w4d0s4LXRaVWtEejBiTGxuRjhMaUd3ZXZ3TUxvV2JWWVFSaVZjZ0g2MDRIM0xEczQ4RlBGU1E1dERoUUtEdDB3ZW1nQV9qdzZTUlg1Und3?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTWNlWjMtLTZrREM3cEJ4d2dtd2lqbEtUTTZ0QTFkLXlxTWJHZ2hEWHJGRUpheXhNQmNOdkp1R2FwcVZzYnltR0R3U3RpS3E0X0JqYTBCY2c4R1pyNURZa2xCdHFBc1Z3WkVZU1I2LXM0MFNJZk85QnlnZmxXckpETjkyZXRySkhJeUhGYU5hNXhsTjNU?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbENOUHJWQUl6dTR2Uk5WOWRpSE53Z0RrMnZwT2ttMjQ0OW5URlAwRUZxWE02Vmg2ODRlQ3lHMEwzU3JpbmxoUUhSZFIwd3NzeFRwVjMtZUJkdUhQV2FRbFkyLXlPUTBCU25MaW44amF2eWlXSGRmYmF5VXc0TWZOX1FROGt3aWRxZnc2YVRR?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT29BU1N6TjZjMWJ1aGktRDR2SHV3VkxRR1hfV09hTEQ3OXJlbm5TLU5HUGZJQk5EZ2dHS0p3bXJGX1pPUjItNzg0cEFnY0xzeldObnFwODNNVHZMRVJHaHNlWFQxVEl0ZTE0QmhlUWFqMm11UHh4RHl4WGlScFhwZDNRZjhHWmpsRW1pSnJHYjQ4cEgxNm9TRGxIUEk?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSjltTE0yOGM0VHVvZmFJdW85TGVaY3hEYkw5TGpDRHhRdlhVYnVRWnRfV25xNXM3bURfaXh1a3FHcjNhWnV1RFBqem81U1o2M1dPMFh5TFYwYjZqU2l4Ynp5WG0xVFlKc1lILUVhenhBSjFNRUpQNm1zSW5LNkIyVTlGNXFyWHc3bGFNUFBaQWV1dktYeW4xMVVyRmJhY0JGX01VRWVyNUdhTlBEVy1qRw?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVUJYQ25UMC10Vnp3SlcySVYzajU5X2cyTVozM3BNam4xTE90ME1XNUdzRjR6dlZpWWdSaVZYQTZGLTZEcjdMZ1VYU0hDbm1Kb0pxY25peUdMQUdWZEk5ek91UUFhTFE2UmlVSFl6dVVnYzNiSWVPMzkwbTQwZXFRR3ZlREMxUVU4M19JNWIyOFIzNlVvSVA3NWFHOGFfR29KY3pVdy1oYmZPUUlGZVVJaGJsS1JNYzZvSjZ0RExvUdIBxAFBVV95cUxQVzN1ek9PWWNqRGJCS0dqMEl4VUpUWTU2S0pGVXpZTFJTUm5fUHplUHJnZllKTnZCTmI3ekFJVFNWMk5qQXhEclIzZFpuVzJzSGlMVjZDUWFpMU1zdmpWeXVXbFFSRGhHMV9IcEwxUXoxdDhCTjV3YVkyWTQtOE55M1JVN1BKZ2ZVNU5EU25RM0txeWYteWI0SUdIVHBSb0dhS0VQMVpub3NfSEZIcHIzTW5LUWtUVUJsZnFyWnI5eFN5U1g2?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU0pKd21oaklxMUl3ZVVhWXlhZUVhNHhJWUtBNmtyYzBINkJfVnNQYXFIM083OGJHMDViTTUzVWtlN3BCUlk5WEtTMm1nOGZCYXRsVlVJcnZrcG90SmFoelFuaTlRVl91QWVOZ0JDakdVXzFJRzFia1BUSVNFUWF5ZXJEVVJTT3pFZ0dGTFE1ZzNKRTc3Mk9yVFcyWkdBX1ByZ1RnaNIBsgFBVV95cUxQTTdURjhSTGh4WFFfRlZRM3hTZ3RyM2o1LVNkQXZmeDZtMW9rVXRfSVJrejFad09TNUg1SWRmd2NyT3YwTXhWYS01NjBadHNxbW04NDhybFl6NGtWUmlUbDE0X2Q1eC1tMXpEUnVuRkN2Z2M0SEo3SDhhbElTQ0ExeWtTaE5DWVdsSkhoUnEzN2Z3NHRQZGdwNjlBdmpENXFMMU1wNTIyaDhyWVI0OUsyMERn?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcFFmOWxnRHRGSkN3RzJuckRpWk92V19pOGZlZGdja09hcy10S0c2VEx3dWltUGtoSWpYNUVxUzFVLUpKckZDamMtbm1xeURLendWMnJ1ZjktMklVQUxBZjN1elh4c3V5cDdqTUdCTGhqZEpONDE4WVN4aFJVRTgycEtONlJ4bVFjOHc?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ0w1a0tIVlM3SUVTOXpTN2FsSWlidDRMZHB2T3dlc1VuRC0tYjFhVTk4a28xWnN0Z21HYjBMdkFzRHIzYmRLRjg3UGg1NUg0VG1aXzdURXBkRmdsMi16T1M5ME9uQ211V0NuWEZVQXZQM3NqOGdXR0dTNk9YM2czYjY1RVVmVmFqTGlHOXBpajE4d9IBlwFBVV95cUxQMENIRDFYZlJRUGlWT0g0ejFrYm5PRHY4NldMeERFMDJMUTJnV1lqT3RvVVJfd1hmclg4X29wU2xvYVlXcktLTlFTOGN1TDNRanFUUksyWnRVMHJtNEk0R0JyMVhDQjJPQjVKcXdrWUlHX1FLNTY0SlU3OTQ2Wlh2cFdNRDBWZEwteU5pVVkxU0FlWmt6R0lr?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVV9rbWhyOW9jNXF6bm4wR0JZMk9QVjcyVnhEWWZUMnhVN3BVZkRVZG5ZSTRpTkxyS0l6Y20xelJjdXhqOXhpYmpOWDhpMUExWXZZTndfZDNOQkprZFdYb2JfaFctU2U3ZjBTd1dGc0pLX3ZMbktXeDJsYkY0MmQ2NkFBZVdDZ1hVbjJGcg?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU1hCTUxlTzNZVnRuVWlLellSbTRuZmp5SUtLX21hdTYtUWJaZEVaR05vV0hVNDhFdjNXaEtTVll5Qy1mZUVHWTVHbXhpSnpiandHU3dCT3dMUi1kMWhTNnRiRGpQOW5Qb3lxZkVEMWMwY01qeHBJRXdPNDVKM3Rha29EMzZHYWtCVmNJQk5kejZJRUxpaW9jZUlCeFpNS0U5dFJN?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMDczYWF6Rjg0TUNKemhhYmNuMi1SWEctemRBOHdQUUs1aEtnWFFES19lcW9iNFZpZjBRY3F6aEwtYkZWVnl4X0hsVzM1NkFiSU9TV2ZEZ3JjdkxSaHdFaHA0ODNxY2ZDWmtlOWlwTG8wUGFPWlJRcTVaajBYTFViLVZXZDRDaDIybE40cTRoYmZDRDA0MnlJOGNwczV1Y3pjSmE4c0daelBwbDFteXVPUk1HMTNicmNvaXp2aDV5b0hiYXlLc1FWb1owbnZYUEZQTWMtZTdUQQ?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTNPNVJKSlhvOWZpRUkzZUZYTnJOaDlTM3VnR1FFMjdTTDhid2huWHRFdmV2SEYxaEIzalZmV2JWUS1MMHlycnVBRkZVeXoya1RvcjEwYXBDYVNBWW9ldGZrai1IQ1JDeXR3X2VvaWlpazFEbll6VV8yWkV0T1M0dDl2YmFlYXJNS25hX0o3NzVXQzA?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYXd5Vy1BX0xzMGhudU5oWWpxQ0hlVnBVUS1TZk51SmxCQVBOS29lcGdDWFFXSDVxNVR6OHBhNlQ4MnB6a3dMTUFicjBXam5odmtjNHBad1VHdnVhWGpaSV9xTm1MTnc3VVp5YkF3ZHF2aDhfVk5fV0xDM3NMdlhFdEEzQUw1R0g1LXFJUkZDaF91VXZvTkJ5ZzVLRFdKazliR0NaR3JULTd5clVtaUs1VnExWl9tQTMtdUsyeElSQTlIMzg?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSXIzbjhsaGcxN1NlOHk2dnpJZG5hZDVpaHc2cVBjNVJDc1lROHhwVnFJVm5Wa0k2U3l3Rlp3Qk5pMV9QM0F6ODkwME56c2YxTHhEZloyRl9QRldxWk5VU2dpYW9OOFRES3RfWTRsejFTLWZiR1BvUjhmV0R2Vm1aeGNKTUFleDR1T25pM3FsVzgzUjlDUXpkbnpuaw?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc2xGOEdUWUlJRnA2OUxHdU1Ua2loVnNZcnloOEVnaGU4TzUzY0ZrYTBhY1dVS3pzT2s1TVFWWmt6UFJZckxPWEFHdlcyaUdtdmhyc3hKYjVic2UyeGpkV3pxbVFhdjE4WW11NmViSVRuVGU3Z2R1bDliRndsVWc2NFBJVlRlb2xrUWNXcnNrbw?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOWJmTWVEMmtBY1dXRDBwOE5KQ1BOdkpCQ0w2QnZWT1FtVnRLMFJzOVZ5OEhHU3lZOU9Jcl9iZ0s4Vl8ycXNFM2FOcnpPQlNrRUltOE05dldGbkJCX01lTmFnZzJpTlFSbVZJQVNBcU1EbkJiLTlyeUhJajlMNWJiaTR0c3F5WEtTVlRXNm5Ecw?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV09NZlBBZ2c1WFQtZHp6eW14Tkg5aFZWckk4NnA3NHk4NGtWUGdlalZoR3JUTEhyVE1LNmZ3SktLNXJWdXdEamgzRndsM204SkJEVmVUeTRZMUdwX29pVU9NaVhCMV9iUzA5TGVGQWpqUHZPZWphdHRLTGZsZmNNeFlfdFNIYW1mY3l1S3BNT28?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEZQTlZoWjl1YnpLaWZMelFyX0xZY2FyUkRCbUlCRENRLVhYbVY3TjNBbERCaFV3b0hhLTRlOVRqSVU4Ykl1QnJOSXVGcDJPd093eklQaEQxd0FRSkRWY2V6NUV3czhXcGV6bklHVDZocVBUeG5BNVB0QTUtUlA2MXVZRlBwck83?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdTdLN3dTVy1YdFBvbkVURXhxRlBDUF9XTHg0MU1DdTJCRkhpR0ZDbFhTZVFOTTktbUlJYmY5d3l5aGYyakNvN09yTzZ4LVFOenJnZF94WjZRYjRjV1Y1cloyVTlTdG41c2NfNTYxMzFWaEEyMHRxSGlMSlJTM1g0S0hUZkRSQXI2bFotMVFLbjhUNW0yOEVSTTNId3BCWGIzNk11dnVnalQwTDF1M3RGQw?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM29PNGdnQUdPanE5aG9Dejk2V3dmYnlIVHU4bkYtUE9FWWpkNHhJSUFnNThOWmQxUHBqdzZPQkdZbkxiOG5MSS04ME90ODRrNFdqVGkwWGl3ZlVPb1Rmak9kWWRXSXRMcTA1WTVFVXhiN1A1OUJmUUpsWk9oQWlzQWc1TmpjYU1Kc0hSdVdrYXFQUDAwTEhj?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTkotX0c3QUdodzMxeDE1UDB1ZXNXdFFadkx1cjBLUjY0UVNkM1N2TG5vaXNDZHM0d0g3cWZzVUpIeVh5UDBqdGhZTkQ0NEZvQ2Y1Xzd4QVhPTWxjQU4yV3VDbTMwX2dLYWFlWnBydjRDQnRaLWZMNlFtWjZyQlNnNXY5LWpwSDItc0doX01RU0Y?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUlabEVqUFNsN1BtN3RNc1FpUV90b1hpQW1qdmRmVWtxOUo1NG5QZ0JLRGV2aGh1VVA4OExKSWdBa21fYjdPMHR1N0dqeVZZX1NPcXR6Z2pwRVBoWkVFVEMyWElSVlZCZUdTS01NUDlES09wU2swdnNydF9YbW9fU3ZDZGszRV9JaUE2VGFHWERfa1E?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "DAL",
+    "direction": "down",
+    "t0": 1798078959,
+    "reason": "תנאי מזג אוויר קשים ותקיפי סערה מעכבים טיסות וגורמים לביטולים יקרים.",
+    "reason_i18n": {
+     "he": "תנאי מזג אוויר קשים ותקיפי סערה מעכבים טיסות וגורמים לביטולים יקרים.",
+     "en": "Severe weather conditions delay flights and cause costly cancellations.",
+     "ar": "تؤخر ظروف الطقس السيئة الرحلات الجوية وتسبب إلغاءات مكلفة.",
+     "ru": "Суровые погодные условия задерживают рейсы и вызывают дорогостоящие отмены."
+    },
+    "name_i18n": {
+     "he": "DAL - דלתא איירליינס",
+     "en": "DAL - Delta Air Lines",
+     "ar": "DAL - خطوط دلتا الجوية",
+     "ru": "DAL - Delta Air Lines"
+    },
+    "price_at_alert": 83.6
+   },
+   {
+    "ticker": "JETS",
+    "direction": "down",
+    "t0": 1798078959,
+    "reason": "שיבושים נרחבים בתנועה האווירית בתקופת החגים פוגעים ברווחיות חברות התעופה.",
+    "reason_i18n": {
+     "he": "שיבושים נרחבים בתנועה האווירית בתקופת החגים פוגעים ברווחיות חברות התעופה.",
+     "en": "Widespread holiday air traffic disruptions hurt airline profitability.",
+     "ar": "اضطرابات حركة الطيران الواسعة في العطلات تضر بربحية شركات الطيران.",
+     "ru": "Широкие сбои в воздушном сообщении в праздники бьют по прибыльности авиакомпаний."
+    },
+    "name_i18n": {
+     "he": "JETS - קרן סל תעופה",
+     "en": "JETS - US Global Jets ETF",
+     "ar": "JETS - صندوق قطاع الطيران",
+     "ru": "JETS - ETF авиакомпаний"
+    },
+    "price_at_alert": 28.13
+   }
+  ],
+  "id": "5ceee4f8adc0"
+ },
+ {
+  "ts": 1798078959,
+  "time": "2026-12-24T02:22Z",
+  "title": "זיג'ין גולד מעלה את מגבלות העסקאות להרחבת מכרות",
+  "summary": "חברת זיג'ין גולד אינטרנשיונל הגדילה את תקרות הרכש והשירותים לשנת 2027 כדי לתמוך בהרחבת פעילות המכרות שלה.",
+  "kid": "חברת כרייה גדולה מגדילה את ההוצאות שלה על ציוד ושירותים כדי להפיק יותר זהב. זה יכול לעזור לספקים שלה להרוויח יותר.",
+  "i18n": {
+   "title": {
+    "he": "זיג'ין גולד מעלה את מגבלות העסקאות להרחבת מכרות",
+    "en": "Zijin Gold raises transaction limits for mine expansion",
+    "ar": "زيجين جولد ترفع حد المعاملات لتوسيع المناجم",
+    "ru": "Zijin Gold увеличивает лимиты транзакций для расширения рудников"
+   },
+   "summary": {
+    "he": "חברת זיג'ין גולד אינטרנשיונל הגדילה את תקרות הרכש והשירותים לשנת 2027 כדי לתמוך בהרחבת פעילות המכרות שלה.",
+    "en": "Zijin Gold International has raised its procurement and service caps for 2027 to support its mine expansion and development plans.",
+    "ar": "رفعت شركة زيجين جولد إنترناشيونال سقف المشتريات والخدمات لعام 2027 لدعم خطط توسيع مناجمها.",
+    "ru": "Zijin Gold International повысила лимиты на закупки и услуги на 2027 год для поддержки расширения рудников."
+   },
+   "kid": {
+    "he": "חברת כרייה גדולה מגדילה את ההוצאות שלה על ציוד ושירותים כדי להפיק יותר זהב. זה יכול לעזור לספקים שלה להרוויח יותר.",
+    "en": "A major mining company is increasing its spending on equipment and services to dig more gold, helping its suppliers.",
+    "ar": "شركة تعدين كبرى تزيد إنفاقها على المعدات والخدمات لاستخراج المزيد من الذهب، مما يساعد مورديها.",
+    "ru": "Крупная горнодобывающая компания увеличивает расходы на оборудование и услуги для добычи золота."
+   }
+  },
+  "category": "commodities",
+  "severity": 3,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: big deals",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX1prX0NHMlZzTVpfZkdkdHpUQXJweUNVcUU5eVhuUTFDQmZYc0xkWHFWaUZCWlBudU91VmdCT2dzWU93NUtMSGw0VlRLdHdKWVJFQ1laTExWWi15WUhjQkhsdWZjTWZsN1RWUGs2NlRReXdPeHZMZGt0OXI3alFGR1N4ZFh2Rng2SWxGVw?oc=5"
+   },
+   {
+    "name": "Google News: big deals",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVGYzZUZaUkhjb3N3OW5qUnRkX3g0b2d0MU5rSk9kRWNvQWE4dVBXRExCMDBOWnBjck15aU1yQkpXQWtSU0RxRGRxb1ZFRHJydlRoSFRoaTVsYnZOSHU2RmtCZ1RWd2labWhSY2ZVVGwxU2hOdGdBamZOSVpqV0NfaE5CNFhDTW5zZmpITFlXR2NaMlRDXzRyam10SFBhQ1hkNmxodXgzNnpvRkFvYzR1RlN6YjA0X01FUWQtdFN3?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "GLD",
+    "direction": "up",
+    "t0": 1798078959,
+    "reason": "הגדלת השקעות בכרייה מעידה על ביטחון ארוך טווח בשוק הזהב.",
+    "reason_i18n": {
+     "he": "הגדלת השקעות בכרייה מעידה על ביטחון ארוך טווח בשוק הזהב.",
+     "en": "Increased mining investment signals long-term confidence in gold production.",
+     "ar": "زيادة الاستثمار في التعدين تشير إلى الثقة طويلة الأجل في إنتاج الذهب.",
+     "ru": "Увеличение инвестиций в добычу свидетельствует о долгосрочной уверенности в рынке золота."
+    },
+    "name_i18n": {
+     "he": "GLD - קרן סל זהב",
+     "en": "GLD - SPDR Gold Shares",
+     "ar": "GLD - صندوق الذهب",
+     "ru": "GLD - Золотой ETF"
+    },
+    "price_at_alert": 331.31
+   }
+  ],
+  "id": "b5225a9baa50"
+ },
+ {
+  "ts": 1798078959,
+  "time": "2026-12-24T02:22Z",
+  "title": "שריפת בר טבעת חדשה דווחה במחוז לוס אנג'לס",
+  "summary": "שריפת טבעת חדשה פרצה במחוז לוס אנג'לס ב-23 בדצמבר, והרשויות נערכות למאבק בלהבות על רקע תנאי מזג אוויר קשים.",
+  "kid": "שריפת יער חדשה התחילה ליד לוס אנג'לס. מקרים כאלו יכולים להשפיע על חברות הביטוח שמשלמות על נזקי רכוש.",
+  "i18n": {
+   "title": {
+    "he": "שריפת בר טבעת חדשה דווחה במחוז לוס אנג'לס",
+    "en": "New wildfire reported in Los Angeles County",
+    "ar": "الإبلاغ عن حريق غابات جديد في مقاطعة لوس أنجلوس",
+    "ru": "Сообщение о новом лесном пожаре в округе Лос-Анджелес"
+   },
+   "summary": {
+    "he": "שריפת טבעת חדשה פרצה במחוז לוס אנג'לס ב-23 בדצמבר, והרשויות נערכות למאבק בלהבות על רקע תנאי מזג אוויר קשים.",
+    "en": "A new wildfire broke out in Los Angeles County on December 23, prompting emergency responses amid tough weather conditions.",
+    "ar": "اندلع حريق غابات جديد في مقاطعة لوس أنجلوس يوم 23 ديسمبر، مما دفع السلطات للاستجابة وسط ظروف جوية صعبة.",
+    "ru": "Новый лесной пожар вспыхнул в округе Лос-Анджелес 23 декабря на фоне сложных погодных условий."
+   },
+   "kid": {
+    "he": "שריפת יער חדשה התחילה ליד לוס אנג'לס. מקרים כאלו יכולים להשפיע על חברות הביטוח שמשלמות על נזקי רכוש.",
+    "en": "A new wildfire started near Los Angeles. Such events can affect insurance companies that pay for property damages.",
+    "ar": "بدأ حريق غابات جديد قرب لوس أنجلوس. هذه الأحداث يمكن أن تؤثر على شركات التأمين التي تدفع تكاليف أضرار الممتلكات.",
+    "ru": "Новый лесной пожар начался возле Лос-Анджелеса. Это может повлиять на страховые компании, выплачивающие компенсации."
+   }
+  },
+  "category": "climate",
+  "severity": 3,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90T2ZXVjU3dUl2Qk8zWVgxODk2akc0U3ZNSlhZRFp5VG5adjg5TmlPX2xKcTBtM2p3dVc5Ni1SNTl6UjJaQnFDbW5DRl9MbllOa0JnYU90RnkyZTA5RkxqWEhZSVVBM1dROTRXZkJuRzVqVDJY?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "TRV",
+    "direction": "down",
+    "t0": 1798078959,
+    "reason": "שריפות ענק מחייבות תשלום תביעות ביטוח רכוש רבות.",
+    "reason_i18n": {
+     "he": "שריפות ענק מחייבות תשלום תביעות ביטוח רכוש רבות.",
+     "en": "Major wildfires typically trigger numerous property insurance claims.",
+     "ar": "حرائق الغابات الكبرى تؤدي عادة إلى مطالبات تأمين عديدة.",
+     "ru": "Крупные лесные пожары обычно вызывают многочисленные страховые иски."
+    },
+    "name_i18n": {
+     "he": "TRV - חברת הביטוח טרוולרס",
+     "en": "TRV - Travelers Companies (Insurance)",
+     "ar": "TRV - ترافلرز للتأمين",
+     "ru": "TRV - Страховая компания Travelers"
+    },
+    "price_at_alert": 383.15
+   }
+  ],
+  "id": "5c1aa43bbcc2"
  }
 ]
