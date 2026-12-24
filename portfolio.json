@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T16:35Z",
+ "generated": "2026-12-24T21:29Z",
  "trade_size": 1000,
  "important": {
-  "trades": 665,
-  "wins": 340,
-  "hits": 334,
-  "pnl": 2402.4,
-  "bench_pnl": -2169.8,
+  "trades": 678,
+  "wins": 348,
+  "hits": 342,
+  "pnl": 2413.6,
+  "bench_pnl": -1989.4,
   "invested_per_trade": 1000,
   "best": {
    "date": "2026-11-05",
@@ -221,9 +221,261 @@
     "date": "2026-12-23",
     "equity": 2402.4,
     "bench": -2169.8
+   },
+   {
+    "date": "2026-12-24",
+    "equity": 2413.6,
+    "bench": -1989.4
    }
   ],
   "recent": [
+   {
+    "date": "2026-12-24",
+    "ticker": "XLE",
+    "dir": "up",
+    "severity": 7,
+    "cat": "geopolitics",
+    "id": "5dfcfff7a82f",
+    "title": "איראן מאיימת לשבור את המצור הימי האמריקאי",
+    "title_i18n": {
+     "he": "איראן מאיימת לשבור את המצור הימי האמריקאי",
+     "en": "Iran threatens to break US naval blockade",
+     "ar": "إيران تهدد بكسر الحصار البحري الأمريكي",
+     "ru": "Иран угрожает прорвать морскую блокаду США"
+    },
+    "change_pct": 1.83,
+    "hit": true,
+    "pnl": 18.3,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "USO",
+    "dir": "up",
+    "severity": 6,
+    "cat": "geopolitics",
+    "id": "b31c27718394",
+    "title": "אוקראינה ביצעה תקיפה ראשונה עם טיל בליסטי מתוצרת עצמית",
+    "title_i18n": {
+     "he": "אוקראינה ביצעה תקיפה ראשונה עם טיל בליסטי מתוצרת עצמית",
+     "en": "Ukraine conducts first strike with domestic ballistic missile",
+     "ar": "أوكرانيا تنفذ أول ضربة بصاروخ باليستي محلي الصنع",
+     "ru": "Украина нанесла первый удар баллистической ракетой собственного производства"
+    },
+    "change_pct": -0.66,
+    "hit": false,
+    "pnl": -6.6,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "UNG",
+    "dir": "up",
+    "severity": 7,
+    "cat": "geopolitics",
+    "id": "2f582fed8e58",
+    "title": "תקיפות נרחבות של רוסיה באוקראינה לקראת הפסקת האש",
+    "title_i18n": {
+     "he": "תקיפות נרחבות של רוסיה באוקראינה לקראת הפסקת האש",
+     "en": "Massive Russian Strikes on Ukraine Ahead of Ceasefire",
+     "ar": "ضربات روسية واسعة النطاق على أوكرانيا عشية وقف إطلاق النار",
+     "ru": "Массированные удары России по Украине накануне прекращения огня"
+    },
+    "change_pct": -1.56,
+    "hit": false,
+    "pnl": -15.6,
+    "bench_pnl": 11.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "TLT",
+    "dir": "down",
+    "severity": 7,
+    "cat": "macro",
+    "id": "fe61a6b7d364",
+    "title": "השווקים ממתינים לנתוני האינפלציה (PCE) בארה\"ב",
+    "title_i18n": {
+     "he": "השווקים ממתינים לנתוני האינפלציה (PCE) בארה\"ב",
+     "en": "Markets Await US PCE Inflation Data",
+     "ar": "الأسواق ترقب بيانات التضخم الأمريكية",
+     "ru": "Рынки ждут данные по инфляции в США"
+    },
+    "change_pct": -0.36,
+    "hit": true,
+    "pnl": 3.6,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "SPY",
+    "dir": "up",
+    "severity": 7,
+    "cat": "macro",
+    "id": "fe61a6b7d364",
+    "title": "השווקים ממתינים לנתוני האינפלציה (PCE) בארה\"ב",
+    "title_i18n": {
+     "he": "השווקים ממתינים לנתוני האינפלציה (PCE) בארה\"ב",
+     "en": "Markets Await US PCE Inflation Data",
+     "ar": "الأسواق ترقب بيانات التضخم الأمريكية",
+     "ru": "Рынки ждут данные по инфляции в США"
+    },
+    "change_pct": 1.48,
+    "hit": true,
+    "pnl": 14.8,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "RTX",
+    "dir": "up",
+    "severity": 6,
+    "cat": "contracts",
+    "id": "00f60bad20fc",
+    "title": "ארה\"ב אישרה מכירת מערכת התרעה לערב הסעודית",
+    "title_i18n": {
+     "he": "ארה\"ב אישרה מכירת מערכת התרעה לערב הסעודית",
+     "en": "US clears $12B Saudi missile warning system sale",
+     "ar": "الولايات المتحدة توافق على بيع نظام إنذار صاروخي للسعودية بقيمة 12 مليار دولار",
+     "ru": "США одобрили продажу Саудовской Аравии системы предупреждения о ракетном нападении за 12 млрд долларов"
+    },
+    "change_pct": 1.41,
+    "hit": true,
+    "pnl": 14.1,
+    "bench_pnl": 11.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "NVDA",
+    "dir": "down",
+    "severity": 8,
+    "cat": "trade",
+    "id": "531e47ecaf48",
+    "title": "סין שוקלת הגבלות על עפרות נדירות; ASML מתנגדת להגבלות ארה\"ב",
+    "title_i18n": {
+     "he": "סין שוקלת הגבלות על עפרות נדירות; ASML מתנגדת להגבלות ארה\"ב",
+     "en": "China weighs rare earth curbs; ASML fights US chip bill",
+     "ar": "الصين تدرس قيوداً على المعادن النادرة؛ وASML تعارض مشروع قانون الرقائق الأمريكي",
+     "ru": "Китай рассматривает ограничения на редкоземельные металлы; ASML выступает против закона США о чипах"
+    },
+    "change_pct": 3.84,
+    "hit": false,
+    "pnl": -38.4,
+    "bench_pnl": 11.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "ITA",
+    "dir": "up",
+    "severity": 7,
+    "cat": "geopolitics",
+    "id": "2f582fed8e58",
+    "title": "תקיפות נרחבות של רוסיה באוקראינה לקראת הפסקת האש",
+    "title_i18n": {
+     "he": "תקיפות נרחבות של רוסיה באוקראינה לקראת הפסקת האש",
+     "en": "Massive Russian Strikes on Ukraine Ahead of Ceasefire",
+     "ar": "ضربات روسية واسعة النطاق على أوكرانيا عشية وقف إطلاق النار",
+     "ru": "Массированные удары России по Украине накануне прекращения огня"
+    },
+    "change_pct": 1.91,
+    "hit": true,
+    "pnl": 19.1,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "GLD",
+    "dir": "up",
+    "severity": 7,
+    "cat": "macro",
+    "id": "aa12aeaf6646",
+    "title": "תשואות אג\"ח ארה\"ב עולות לקראת נתוני אינפלציה",
+    "title_i18n": {
+     "he": "תשואות אג\"ח ארה\"ב עולות לקראת נתוני אינפלציה",
+     "en": "US Treasury yields rise ahead of inflation data",
+     "ar": "ارتفاع عوائد سندات الخزانة الأمريكية قبل بيانات التضخم",
+     "ru": "Доходность казначейских облигаций США растет перед данными по инфляции"
+    },
+    "change_pct": 1.55,
+    "hit": true,
+    "pnl": 15.5,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "EWC",
+    "dir": "down",
+    "severity": 6,
+    "cat": "trade",
+    "id": "62185c4880a2",
+    "title": "מכסים אמריקאיים של 50% על קנדה מעוררים חששות",
+    "title_i18n": {
+     "he": "מכסים אמריקאיים של 50% על קנדה מעוררים חששות",
+     "en": "50% US Tariffs on Canada Spark Concerns",
+     "ar": "تعريفات جمركية أمريكية بنسبة 50% على كندا تثير المخاوف",
+     "ru": "50% пошлины США на товары из Канады вызывают опасения"
+    },
+    "change_pct": 1.64,
+    "hit": false,
+    "pnl": -16.4,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "CRWD",
+    "dir": "up",
+    "severity": 6,
+    "cat": "cyber",
+    "id": "0e36692cc3e5",
+    "title": "גל מתקפות סייבר משבש אתרי ממשלה ותשתיות באירופה ואוסטרליה",
+    "title_i18n": {
+     "he": "גל מתקפות סייבר משבש אתרי ממשלה ותשתיות באירופה ואוסטרליה",
+     "en": "Wave of Cyberattacks Disrupts Government Sites and Retailers in Europe and Australia",
+     "ar": "موجة من الهجمات السيبرانية تعطيل المواقع الحكومية وقطاع التجزئة في أوروبا وأستراليا",
+     "ru": "Волна кибератак нарушает работу сайтов правительств и ритейлеров в Европе и Австралии"
+    },
+    "change_pct": 2.62,
+    "hit": true,
+    "pnl": 26.2,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "ASML",
+    "dir": "down",
+    "severity": 8,
+    "cat": "trade",
+    "id": "531e47ecaf48",
+    "title": "סין שוקלת הגבלות על עפרות נדירות; ASML מתנגדת להגבלות ארה\"ב",
+    "title_i18n": {
+     "he": "סין שוקלת הגבלות על עפרות נדירות; ASML מתנגדת להגבלות ארה\"ב",
+     "en": "China weighs rare earth curbs; ASML fights US chip bill",
+     "ar": "الصين تدرس قيوداً على المعادن النادرة؛ وASML تعارض مشروع قانون الرقائق الأمريكي",
+     "ru": "Китай рассматривает ограничения на редкоземельные металлы; ASML выступает против закона США о чипах"
+    },
+    "change_pct": -0.03,
+    "hit": true,
+    "pnl": 0.3,
+    "bench_pnl": 11.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "AMD",
+    "dir": "down",
+    "severity": 8,
+    "cat": "trade",
+    "id": "2c9dbbc4dbf5",
+    "title": "הקונגרס האמריקאי מחמיר את בקרת הייצוא על שבבי בינה מלאכותית",
+    "title_i18n": {
+     "he": "הקונגרס האמריקאי מחמיר את בקרת הייצוא על שבבי בינה מלאכותית",
+     "en": "US Congress tightens AI chip export controls",
+     "ar": "الكونغرس الأمريكي يشدد ضوابط تصدير رقائق الذكاء الاصطناعي",
+     "ru": "Конгресс США ужесточает экспортный контроль над чипами ИИ"
+    },
+    "change_pct": 2.37,
+    "hit": false,
+    "pnl": -23.7,
+    "bench_pnl": 14.8
+   },
    {
     "date": "2026-12-23",
     "ticker": "XLE",
@@ -546,262 +798,15 @@
     "hit": true,
     "pnl": 33.3,
     "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "USO",
-    "dir": "down",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "4c577476b973",
-    "title": "זלנסקי מציג תוכנית הפסקת אש",
-    "title_i18n": {
-     "he": "זלנסקי מציג תוכנית הפסקת אש",
-     "en": "Zelenskyy outlines ceasefire plan",
-     "ar": "زيلينسكي يعلن خطة لوقف إطلاق النار",
-     "ru": "Зеленский представил план прекращения огня"
-    },
-    "change_pct": 3.33,
-    "hit": false,
-    "pnl": -33.3,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "TSM",
-    "dir": "down",
-    "severity": 7,
-    "cat": "trade",
-    "id": "b3ac059cd095",
-    "title": "החמרת בקרות ייצוא טכנולוגי",
-    "title_i18n": {
-     "he": "החמרת בקרות ייצוא טכנולוגי",
-     "en": "Tightening of tech export controls",
-     "ar": "تشديد ضوابط تصدير التكنولوجيا",
-     "ru": "Ужесточение экспортного контроля технологий"
-    },
-    "change_pct": -3.85,
-    "hit": true,
-    "pnl": 38.5,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "TLT",
-    "dir": "down",
-    "severity": 6,
-    "cat": "macro",
-    "id": "a279add2c076",
-    "title": "אי-ודאות כלכלית וחששות מאינפלציה",
-    "title_i18n": {
-     "he": "אי-ודאות כלכלית וחששות מאינפלציה",
-     "en": "Economic uncertainty and inflation concerns",
-     "ar": "عدم اليقين الاقتصادي ومخاوف التضخم",
-     "ru": "Экономическая неопределенность и опасения по поводу инфляции"
-    },
-    "change_pct": 0.08,
-    "hit": false,
-    "pnl": -0.8,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "SPY",
-    "dir": "down",
-    "severity": 6,
-    "cat": "geopolitics",
-    "id": "50db20959f43",
-    "title": "אוקראינה תקפה את גשר קרים",
-    "title_i18n": {
-     "he": "אוקראינה תקפה את גשר קרים",
-     "en": "Ukraine strikes Crimea bridge",
-     "ar": "أوكرانيا تضرب جسر القرم",
-     "ru": "Украина нанесла удар по Крымскому мосту"
-    },
-    "change_pct": -0.36,
-    "hit": true,
-    "pnl": 3.6,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "SMH",
-    "dir": "down",
-    "severity": 7,
-    "cat": "trade",
-    "id": "b3ac059cd095",
-    "title": "החמרת בקרות ייצוא טכנולוגי",
-    "title_i18n": {
-     "he": "החמרת בקרות ייצוא טכנולוגי",
-     "en": "Tightening of tech export controls",
-     "ar": "تشديد ضوابط تصدير التكنولوجيا",
-     "ru": "Ужесточение экспортного контроля технологий"
-    },
-    "change_pct": -5.37,
-    "hit": true,
-    "pnl": 53.7,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "SMH",
-    "dir": "up",
-    "severity": 6,
-    "cat": "macro",
-    "id": "fe576ed5701f",
-    "title": "מיקרון מדווחת על צמיחה בביקוש ל-AI",
-    "title_i18n": {
-     "he": "מיקרון מדווחת על צמיחה בביקוש ל-AI",
-     "en": "Micron reports AI demand growth",
-     "ar": "ميكرون تبلغ عن نمو في الطلب على الذكاء الاصطناعي",
-     "ru": "Micron сообщает о росте спроса на ИИ"
-    },
-    "change_pct": -5.37,
-    "hit": false,
-    "pnl": -53.7,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "NVDA",
-    "dir": "up",
-    "severity": 6,
-    "cat": "trade",
-    "id": "21a9c3fc0358",
-    "title": "ארה\"ב מוסיפה שלוש חברות בינה מלאכותית יפניות לרשימת בקרות הייצוא",
-    "title_i18n": {
-     "he": "ארה\"ב מוסיפה שלוש חברות בינה מלאכותית יפניות לרשימת בקרות הייצוא",
-     "en": "Three Japanese AI firms added to US export control list",
-     "ar": "إضافة ثلاث شركات ذكاء اصطناعي يابانية إلى قائمة ضوابط التصدير الأمريكية",
-     "ru": "Три японские компании по искусственному интеллекту внесены в список экспортного контроля США"
-    },
-    "change_pct": -6.97,
-    "hit": false,
-    "pnl": -69.7,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "NVDA",
-    "dir": "down",
-    "severity": 7,
-    "cat": "trade",
-    "id": "b3ac059cd095",
-    "title": "החמרת בקרות ייצוא טכנולוגי",
-    "title_i18n": {
-     "he": "החמרת בקרות ייצוא טכנולוגי",
-     "en": "Tightening of tech export controls",
-     "ar": "تشديد ضوابط تصدير التكنولوجيا",
-     "ru": "Ужесточение экспортного контроля технологий"
-    },
-    "change_pct": -6.97,
-    "hit": true,
-    "pnl": 69.7,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "NOC",
-    "dir": "up",
-    "severity": 6,
-    "cat": "geopolitics",
-    "id": "a52ce45c109f",
-    "title": "סין ביצעה לראשונה שיגור טיל מלוויין בחלל",
-    "title_i18n": {
-     "he": "סין ביצעה לראשונה שיגור טיל מלוויין בחלל",
-     "en": "China reportedly fires a missile from a satellite in a world first",
-     "ar": "الصين تطلق صاروخاً من قمر صناعي في خطوة هي الأولى من نوعها",
-     "ru": "Сообщается, что Китай впервые запустил ракету со спутника в космосе"
-    },
-    "change_pct": 2.19,
-    "hit": true,
-    "pnl": 21.9,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "MU",
-    "dir": "up",
-    "severity": 6,
-    "cat": "macro",
-    "id": "fe576ed5701f",
-    "title": "מיקרון מדווחת על צמיחה בביקוש ל-AI",
-    "title_i18n": {
-     "he": "מיקרון מדווחת על צמיחה בביקוש ל-AI",
-     "en": "Micron reports AI demand growth",
-     "ar": "ميكرون تبلغ عن نمو في الطلب على الذكاء الاصطناعي",
-     "ru": "Micron сообщает о росте спроса на ИИ"
-    },
-    "change_pct": -3.69,
-    "hit": false,
-    "pnl": -36.9,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "LMT",
-    "dir": "up",
-    "severity": 6,
-    "cat": "contracts",
-    "id": "c685e52e3281",
-    "title": "הסנאטורית שאוהין קוראת לממשל טראמפ לבטל עסקת נשק בסך 6 מיליארד דולר לישראל",
-    "title_i18n": {
-     "he": "הסנאטורית שאוהין קוראת לממשל טראמפ לבטל עסקת נשק בסך 6 מיליארד דולר לישראל",
-     "en": "Senator Shaheen urges Trump administration to reverse $6bn arms sale to Israel",
-     "ar": "السيناتور شاهين تحث إدارة ترامب على إلغاء صفقة أسلحة بقيمة 6 مليارات دولار لإسرائيل",
-     "ru": "Сенатор Шахин призывает администрацию Трампа отменить сделку по продаже оружия Израилю на 6 млрд долларов"
-    },
-    "change_pct": 1.5,
-    "hit": true,
-    "pnl": 15.0,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "LMT",
-    "dir": "down",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "4c577476b973",
-    "title": "זלנסקי מציג תוכנית הפסקת אש",
-    "title_i18n": {
-     "he": "זלנסקי מציג תוכנית הפסקת אש",
-     "en": "Zelenskyy outlines ceasefire plan",
-     "ar": "زيلينسكي يعلن خطة لوقف إطلاق النار",
-     "ru": "Зеленский представил план прекращения огня"
-    },
-    "change_pct": 1.5,
-    "hit": false,
-    "pnl": -15.0,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "KTOS",
-    "dir": "up",
-    "severity": 6,
-    "cat": "contracts",
-    "id": "f74a243c2684",
-    "title": "ארה\"ב חושפת תוכנית רחפנים ומערכות אוטונומיות בשווי 11.7 מיליארד דולר",
-    "title_i18n": {
-     "he": "ארה\"ב חושפת תוכנית רחפנים ומערכות אוטונומיות בשווי 11.7 מיליארד דולר",
-     "en": "US Unveils $11.7 Billion Drone and Autonomous Systems Plan",
-     "ar": "الولايات المتحدة تكشف عن خطة للطائرات بدون طيار والأنظمة المستقلة بقيمة 11.7 مليار دولار",
-     "ru": "США представили план по развитию дронов и автономных систем на $11,7 млрд"
-    },
-    "change_pct": -0.14,
-    "hit": true,
-    "pnl": -1.4,
-    "bench_pnl": -3.6
    }
   ]
  },
  "all": {
-  "trades": 1724,
-  "wins": 870,
-  "hits": 863,
-  "pnl": 2217.4,
-  "bench_pnl": -5882.9,
+  "trades": 1744,
+  "wins": 885,
+  "hits": 873,
+  "pnl": 2304.2,
+  "bench_pnl": -5601.9,
   "invested_per_trade": 1000,
   "best": {
    "date": "2026-11-05",
@@ -1016,9 +1021,394 @@
     "date": "2026-12-23",
     "equity": 2217.4,
     "bench": -5882.9
+   },
+   {
+    "date": "2026-12-24",
+    "equity": 2304.2,
+    "bench": -5601.9
    }
   ],
   "recent": [
+   {
+    "date": "2026-12-24",
+    "ticker": "XLE",
+    "dir": "up",
+    "severity": 7,
+    "cat": "geopolitics",
+    "id": "5dfcfff7a82f",
+    "title": "איראן מאיימת לשבור את המצור הימי האמריקאי",
+    "title_i18n": {
+     "he": "איראן מאיימת לשבור את המצור הימי האמריקאי",
+     "en": "Iran threatens to break US naval blockade",
+     "ar": "إيران تهدد بكسر الحصار البحري الأمريكي",
+     "ru": "Иран угрожает прорвать морскую блокаду США"
+    },
+    "change_pct": 1.83,
+    "hit": true,
+    "pnl": 18.3,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "XAR",
+    "dir": "up",
+    "severity": 3,
+    "cat": "contracts",
+    "id": "9aec617037bd",
+    "title": "הכטב\"ם התת-קרקעי והימי של הצי האמריקאי משלים טיסת מבחן ארוכה",
+    "title_i18n": {
+     "he": "הכטב\"ם התת-קרקעי והימי של הצי האמריקאי משלים טיסת מבחן ארוכה",
+     "en": "US Navy MQ-25 Stingray Drone Completes Long Nonstop Flight",
+     "ar": "طائرة الاستطلاع الأمريكية بدون طيار تكمل رحلة طويلة بدون توقف",
+     "ru": "Беспилотник ВМС США совершил успешный длительный полет"
+    },
+    "change_pct": 1.12,
+    "hit": false,
+    "pnl": 11.2,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "WYY",
+    "dir": "up",
+    "severity": 4,
+    "cat": "contracts",
+    "id": "4bd106e4cc6b",
+    "title": "WidePoint זכתה בחוזה של 3.1 מיליארד דולר",
+    "title_i18n": {
+     "he": "WidePoint זכתה בחוזה של 3.1 מיליארד דולר",
+     "en": "WidePoint wins $3.1 billion contract",
+     "ar": "WidePoint تفوز بعقد بقيمة 3.1 مليار دولار",
+     "ru": "WidePoint выиграла контракт на 3,1 миллиарда долларов"
+    },
+    "change_pct": 0.49,
+    "hit": false,
+    "pnl": 4.9,
+    "bench_pnl": 11.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "VGK",
+    "dir": "up",
+    "severity": 3,
+    "cat": "contracts",
+    "id": "1b0a602a4a96",
+    "title": "חברת לאונרדו חותמת על חוזה ימי באיטליה",
+    "title_i18n": {
+     "he": "חברת לאונרדו חותמת על חוזה ימי באיטליה",
+     "en": "Leonardo Secures Naval Procurement Addendum in Italy",
+     "ar": "ليوناردو توقع ملحق عقد بحري في إيطاليا",
+     "ru": "Leonardo подписывает контракт на поставку кораблей в Италии"
+    },
+    "change_pct": 1.31,
+    "hit": false,
+    "pnl": 13.1,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "USO",
+    "dir": "up",
+    "severity": 6,
+    "cat": "geopolitics",
+    "id": "b31c27718394",
+    "title": "אוקראינה ביצעה תקיפה ראשונה עם טיל בליסטי מתוצרת עצמית",
+    "title_i18n": {
+     "he": "אוקראינה ביצעה תקיפה ראשונה עם טיל בליסטי מתוצרת עצמית",
+     "en": "Ukraine conducts first strike with domestic ballistic missile",
+     "ar": "أوكرانيا تنفذ أول ضربة بصاروخ باليستي محلي الصنع",
+     "ru": "Украина нанесла первый удар баллистической ракетой собственного производства"
+    },
+    "change_pct": -0.66,
+    "hit": false,
+    "pnl": -6.6,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "UNG",
+    "dir": "up",
+    "severity": 7,
+    "cat": "geopolitics",
+    "id": "2f582fed8e58",
+    "title": "תקיפות נרחבות של רוסיה באוקראינה לקראת הפסקת האש",
+    "title_i18n": {
+     "he": "תקיפות נרחבות של רוסיה באוקראינה לקראת הפסקת האש",
+     "en": "Massive Russian Strikes on Ukraine Ahead of Ceasefire",
+     "ar": "ضربات روسية واسعة النطاق على أوكرانيا عشية وقف إطلاق النار",
+     "ru": "Массированные удары России по Украине накануне прекращения огня"
+    },
+    "change_pct": -1.56,
+    "hit": false,
+    "pnl": -15.6,
+    "bench_pnl": 11.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "TLT",
+    "dir": "down",
+    "severity": 7,
+    "cat": "macro",
+    "id": "fe61a6b7d364",
+    "title": "השווקים ממתינים לנתוני האינפלציה (PCE) בארה\"ב",
+    "title_i18n": {
+     "he": "השווקים ממתינים לנתוני האינפלציה (PCE) בארה\"ב",
+     "en": "Markets Await US PCE Inflation Data",
+     "ar": "الأسواق ترقب بيانات التضخم الأمريكية",
+     "ru": "Рынки ждут данные по инфляции в США"
+    },
+    "change_pct": -0.36,
+    "hit": true,
+    "pnl": 3.6,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "SPY",
+    "dir": "up",
+    "severity": 7,
+    "cat": "macro",
+    "id": "fe61a6b7d364",
+    "title": "השווקים ממתינים לנתוני האינפלציה (PCE) בארה\"ב",
+    "title_i18n": {
+     "he": "השווקים ממתינים לנתוני האינפלציה (PCE) בארה\"ב",
+     "en": "Markets Await US PCE Inflation Data",
+     "ar": "الأسواق ترقب بيانات التضخم الأمريكية",
+     "ru": "Рынки ждут данные по инфляции в США"
+    },
+    "change_pct": 1.48,
+    "hit": true,
+    "pnl": 14.8,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "RTX",
+    "dir": "up",
+    "severity": 6,
+    "cat": "contracts",
+    "id": "00f60bad20fc",
+    "title": "ארה\"ב אישרה מכירת מערכת התרעה לערב הסעודית",
+    "title_i18n": {
+     "he": "ארה\"ב אישרה מכירת מערכת התרעה לערב הסעודית",
+     "en": "US clears $12B Saudi missile warning system sale",
+     "ar": "الولايات المتحدة توافق على بيع نظام إنذار صاروخي للسعودية بقيمة 12 مليار دولار",
+     "ru": "США одобрили продажу Саудовской Аравии системы предупреждения о ракетном нападении за 12 млрд долларов"
+    },
+    "change_pct": 1.41,
+    "hit": true,
+    "pnl": 14.1,
+    "bench_pnl": 11.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "NVDA",
+    "dir": "down",
+    "severity": 8,
+    "cat": "trade",
+    "id": "531e47ecaf48",
+    "title": "סין שוקלת הגבלות על עפרות נדירות; ASML מתנגדת להגבלות ארה\"ב",
+    "title_i18n": {
+     "he": "סין שוקלת הגבלות על עפרות נדירות; ASML מתנגדת להגבלות ארה\"ב",
+     "en": "China weighs rare earth curbs; ASML fights US chip bill",
+     "ar": "الصين تدرس قيوداً على المعادن النادرة؛ وASML تعارض مشروع قانون الرقائق الأمريكي",
+     "ru": "Китай рассматривает ограничения на редкоземельные металлы; ASML выступает против закона США о чипах"
+    },
+    "change_pct": 3.84,
+    "hit": false,
+    "pnl": -38.4,
+    "bench_pnl": 11.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "ITA",
+    "dir": "up",
+    "severity": 7,
+    "cat": "geopolitics",
+    "id": "2f582fed8e58",
+    "title": "תקיפות נרחבות של רוסיה באוקראינה לקראת הפסקת האש",
+    "title_i18n": {
+     "he": "תקיפות נרחבות של רוסיה באוקראינה לקראת הפסקת האש",
+     "en": "Massive Russian Strikes on Ukraine Ahead of Ceasefire",
+     "ar": "ضربات روسية واسعة النطاق على أوكرانيا عشية وقف إطلاق النار",
+     "ru": "Массированные удары России по Украине накануне прекращения огня"
+    },
+    "change_pct": 1.91,
+    "hit": true,
+    "pnl": 19.1,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "GLD",
+    "dir": "up",
+    "severity": 7,
+    "cat": "macro",
+    "id": "aa12aeaf6646",
+    "title": "תשואות אג\"ח ארה\"ב עולות לקראת נתוני אינפלציה",
+    "title_i18n": {
+     "he": "תשואות אג\"ח ארה\"ב עולות לקראת נתוני אינפלציה",
+     "en": "US Treasury yields rise ahead of inflation data",
+     "ar": "ارتفاع عوائد سندات الخزانة الأمريكية قبل بيانات التضخم",
+     "ru": "Доходность казначейских облигаций США растет перед данными по инфляции"
+    },
+    "change_pct": 1.55,
+    "hit": true,
+    "pnl": 15.5,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "FCX",
+    "dir": "up",
+    "severity": 4,
+    "cat": "commodities",
+    "id": "404ad6c18e58",
+    "title": "אנגלו אמריקן תחת חקירה וזימונים לצ'ילה בעקבות דליפת חומצה",
+    "title_i18n": {
+     "he": "אנגלו אמריקן תחת חקירה וזימונים לצ'ילה בעקבות דליפת חומצה",
+     "en": "Anglo American Executives Charged, CEO Summoned Over Chile Mine Spill",
+     "ar": "Anglo American executives charged, CEO summoned over Chile mine spill",
+     "ru": "Руководителям Anglo American предъявлены обвинения из-за утечки на шахте в Чили"
+    },
+    "change_pct": 1.27,
+    "hit": false,
+    "pnl": 12.7,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "EWG",
+    "dir": "up",
+    "severity": 3,
+    "cat": "contracts",
+    "id": "905be3fa6cb2",
+    "title": "שוודיה מצטרפת לגרמניה בפיתוח טילי טורוס",
+    "title_i18n": {
+     "he": "שוודיה מצטרפת לגרמניה בפיתוח טילי טורוס",
+     "en": "Sweden Joins Germany to Develop Taurus Neo Missile",
+     "ar": "السويد تنضم إلى ألمانيا لتطوير صاروخ توروس",
+     "ru": "Швеция присоединяется к Германии в разработке ракет Taurus Neo"
+    },
+    "change_pct": 1.49,
+    "hit": true,
+    "pnl": 14.9,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "EWC",
+    "dir": "down",
+    "severity": 6,
+    "cat": "trade",
+    "id": "62185c4880a2",
+    "title": "מכסים אמריקאיים של 50% על קנדה מעוררים חששות",
+    "title_i18n": {
+     "he": "מכסים אמריקאיים של 50% על קנדה מעוררים חששות",
+     "en": "50% US Tariffs on Canada Spark Concerns",
+     "ar": "تعريفات جمركية أمريكية بنسبة 50% على كندا تثير المخاوف",
+     "ru": "50% пошлины США на товары из Канады вызывают опасения"
+    },
+    "change_pct": 1.64,
+    "hit": false,
+    "pnl": -16.4,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "CRWD",
+    "dir": "up",
+    "severity": 6,
+    "cat": "cyber",
+    "id": "0e36692cc3e5",
+    "title": "גל מתקפות סייבר משבש אתרי ממשלה ותשתיות באירופה ואוסטרליה",
+    "title_i18n": {
+     "he": "גל מתקפות סייבר משבש אתרי ממשלה ותשתיות באירופה ואוסטרליה",
+     "en": "Wave of Cyberattacks Disrupts Government Sites and Retailers in Europe and Australia",
+     "ar": "موجة من الهجمات السيبرانية تعطيل المواقع الحكومية وقطاع التجزئة في أوروبا وأستراليا",
+     "ru": "Волна кибератак нарушает работу сайтов правительств и ритейлеров в Европе и Австралии"
+    },
+    "change_pct": 2.62,
+    "hit": true,
+    "pnl": 26.2,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "CPER",
+    "dir": "up",
+    "severity": 4,
+    "cat": "commodities",
+    "id": "404ad6c18e58",
+    "title": "אנגלו אמריקן תחת חקירה וזימונים לצ'ילה בעקבות דליפת חומצה",
+    "title_i18n": {
+     "he": "אנגלו אמריקן תחת חקירה וזימונים לצ'ילה בעקבות דליפת חומצה",
+     "en": "Anglo American Executives Charged, CEO Summoned Over Chile Mine Spill",
+     "ar": "Anglo American executives charged, CEO summoned over Chile mine spill",
+     "ru": "Руководителям Anglo American предъявлены обвинения из-за утечки на шахте в Чили"
+    },
+    "change_pct": 1.66,
+    "hit": true,
+    "pnl": 16.6,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "BA",
+    "dir": "up",
+    "severity": 3,
+    "cat": "contracts",
+    "id": "9aec617037bd",
+    "title": "הכטב\"ם התת-קרקעי והימי של הצי האמריקאי משלים טיסת מבחן ארוכה",
+    "title_i18n": {
+     "he": "הכטב\"ם התת-קרקעי והימי של הצי האמריקאי משלים טיסת מבחן ארוכה",
+     "en": "US Navy MQ-25 Stingray Drone Completes Long Nonstop Flight",
+     "ar": "طائرة الاستطلاع الأمريكية بدون طيار تكمل رحلة طويلة بدون توقف",
+     "ru": "Беспилотник ВМС США совершил успешный длительный полет"
+    },
+    "change_pct": 0.22,
+    "hit": false,
+    "pnl": 2.2,
+    "bench_pnl": 14.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "ASML",
+    "dir": "down",
+    "severity": 8,
+    "cat": "trade",
+    "id": "531e47ecaf48",
+    "title": "סין שוקלת הגבלות על עפרות נדירות; ASML מתנגדת להגבלות ארה\"ב",
+    "title_i18n": {
+     "he": "סין שוקלת הגבלות על עפרות נדירות; ASML מתנגדת להגבלות ארה\"ב",
+     "en": "China weighs rare earth curbs; ASML fights US chip bill",
+     "ar": "الصين تدرس قيوداً على المعادن النادرة؛ وASML تعارض مشروع قانون الرقائق الأمريكي",
+     "ru": "Китай рассматривает ограничения на редкоземельные металлы; ASML выступает против закона США о чипах"
+    },
+    "change_pct": -0.03,
+    "hit": true,
+    "pnl": 0.3,
+    "bench_pnl": 11.8
+   },
+   {
+    "date": "2026-12-24",
+    "ticker": "AMD",
+    "dir": "down",
+    "severity": 8,
+    "cat": "trade",
+    "id": "2c9dbbc4dbf5",
+    "title": "הקונגרס האמריקאי מחמיר את בקרת הייצוא על שבבי בינה מלאכותית",
+    "title_i18n": {
+     "he": "הקונגרס האמריקאי מחמיר את בקרת הייצוא על שבבי בינה מלאכותית",
+     "en": "US Congress tightens AI chip export controls",
+     "ar": "الكونغرس الأمريكي يشدد ضوابط تصدير رقائق الذكاء الاصطناعي",
+     "ru": "Конгресс США ужесточает экспортный контроль над чипами ИИ"
+    },
+    "change_pct": 2.37,
+    "hit": false,
+    "pnl": -23.7,
+    "bench_pnl": 14.8
+   },
    {
     "date": "2026-12-23",
     "ticker": "XLV",
@@ -1208,386 +1598,6 @@
     "hit": true,
     "pnl": 37.6,
     "bench_pnl": 13.4
-   },
-   {
-    "date": "2026-12-23",
-    "ticker": "LMT",
-    "dir": "up",
-    "severity": 6,
-    "cat": "contracts",
-    "id": "00f60bad20fc",
-    "title": "ארה\"ב אישרה מכירת מערכת התרעה לערב הסעודית",
-    "title_i18n": {
-     "he": "ארה\"ב אישרה מכירת מערכת התרעה לערב הסעודית",
-     "en": "US clears $12B Saudi missile warning system sale",
-     "ar": "الولايات المتحدة توافق على بيع نظام إنذار صاروخي للسعودية بقيمة 12 مليار دولار",
-     "ru": "США одобрили продажу Саудовской Аравии системы предупреждения о ракетном нападении за 12 млрд долларов"
-    },
-    "change_pct": 1.08,
-    "hit": true,
-    "pnl": 10.8,
-    "bench_pnl": 7.6
-   },
-   {
-    "date": "2026-12-23",
-    "ticker": "JETS",
-    "dir": "down",
-    "severity": 4,
-    "cat": "climate",
-    "id": "159bed7d1d96",
-    "title": "סופת שלגים משבשת טיסות בארה\"ב",
-    "title_i18n": {
-     "he": "סופת שלגים משבשת טיסות בארה\"ב",
-     "en": "Winter storm disrupts US travel",
-     "ar": "عاصفة شتوية تعطل السفر في الولايات المتحدة",
-     "ru": "Зимний шторм нарушает авиасообщение в США"
-    },
-    "change_pct": 1.79,
-    "hit": false,
-    "pnl": -17.9,
-    "bench_pnl": 7.6
-   },
-   {
-    "date": "2026-12-23",
-    "ticker": "ITA",
-    "dir": "up",
-    "severity": 6,
-    "cat": "contracts",
-    "id": "00f60bad20fc",
-    "title": "ארה\"ב אישרה מכירת מערכת התרעה לערב הסעודית",
-    "title_i18n": {
-     "he": "ארה\"ב אישרה מכירת מערכת התרעה לערב הסעודית",
-     "en": "US clears $12B Saudi missile warning system sale",
-     "ar": "الولايات المتحدة توافق على بيع نظام إنذار صاروخي للسعودية بقيمة 12 مليار دولار",
-     "ru": "США одобрили продажу Саудовской Аравии системы предупреждения о ракетном нападении за 12 млрд долларов"
-    },
-    "change_pct": 1.22,
-    "hit": true,
-    "pnl": 12.2,
-    "bench_pnl": 7.6
-   },
-   {
-    "date": "2026-12-23",
-    "ticker": "FCX",
-    "dir": "up",
-    "severity": 5,
-    "cat": "commodities",
-    "id": "489988b0986f",
-    "title": "שיבושים באספקת נחושת עקב השבתות מכרות",
-    "title_i18n": {
-     "he": "שיבושים באספקת נחושת עקב השבתות מכרות",
-     "en": "Copper supply disruptions due to mine shutdowns",
-     "ar": "اضطرابات في إمدادات النحاس بسبب إغلاق المناجم",
-     "ru": "Перебои в поставках меди из-за закрытия шахт"
-    },
-    "change_pct": 2.15,
-    "hit": true,
-    "pnl": 21.5,
-    "bench_pnl": 7.6
-   },
-   {
-    "date": "2026-12-23",
-    "ticker": "CPER",
-    "dir": "up",
-    "severity": 5,
-    "cat": "commodities",
-    "id": "489988b0986f",
-    "title": "שיבושים באספקת נחושת עקב השבתות מכרות",
-    "title_i18n": {
-     "he": "שיבושים באספקת נחושת עקב השבתות מכרות",
-     "en": "Copper supply disruptions due to mine shutdowns",
-     "ar": "اضطرابات في إمدادات النحاس بسبب إغلاق المناجم",
-     "ru": "Перебои в поставках меди из-за закрытия шахт"
-    },
-    "change_pct": 0.68,
-    "hit": false,
-    "pnl": 6.8,
-    "bench_pnl": 7.6
-   },
-   {
-    "date": "2026-12-23",
-    "ticker": "ASML",
-    "dir": "down",
-    "severity": 8,
-    "cat": "trade",
-    "id": "2c9dbbc4dbf5",
-    "title": "הקונגרס האמריקאי מחמיר את בקרת הייצוא על שבבי בינה מלאכותית",
-    "title_i18n": {
-     "he": "הקונגרס האמריקאי מחמיר את בקרת הייצוא על שבבי בינה מלאכותית",
-     "en": "US Congress tightens AI chip export controls",
-     "ar": "الكونغرس الأمريكي يشدد ضوابط تصدير رقائق الذكاء الاصطناعي",
-     "ru": "Конгресс США ужесточает экспортный контроль над чипами ИИ"
-    },
-    "change_pct": 1.48,
-    "hit": false,
-    "pnl": -14.8,
-    "bench_pnl": 7.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "ZIM",
-    "dir": "up",
-    "severity": 6,
-    "cat": "geopolitics",
-    "id": "3f4c358aea33",
-    "title": "גרמניה מארחת שיחות על ביטחון ימי על רקע התקפות בים התיכון ובמפרץ",
-    "title_i18n": {
-     "he": "גרמניה מארחת שיחות על ביטחון ימי על רקע התקפות בים התיכון ובמפרץ",
-     "en": "Germany hosts talks on maritime security amid shipping attacks",
-     "ar": "ألمانيا تستضيف محادثات حول الأمن البحري وسط هجمات الشحن",
-     "ru": "Германия принимает переговоры по морской безопасности на фоне атак на судоходство"
-    },
-    "change_pct": 2.41,
-    "hit": true,
-    "pnl": 24.1,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "XOM",
-    "dir": "up",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "3c39e5d9f3cc",
-    "title": "הסלמה במתיחות מול איראן ורוסיה",
-    "title_i18n": {
-     "he": "הסלמה במתיחות מול איראן ורוסיה",
-     "en": "Escalating tensions with Iran and Russia",
-     "ar": "تصاعد التوترات مع إيران وروسיה",
-     "ru": "Эскалация напряженности в отношениях с Ираном и Россией"
-    },
-    "change_pct": 2.39,
-    "hit": true,
-    "pnl": 23.9,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "XLK",
-    "dir": "up",
-    "severity": 6,
-    "cat": "cyber",
-    "id": "5d7edb6532af",
-    "title": "מתקפות סייבר משבשות שירותי ממשלה ומערכות בריאות בארה\"ב",
-    "title_i18n": {
-     "he": "מתקפות סייבר משבשות שירותי ממשלה ומערכות בריאות בארה\"ב",
-     "en": "Cyberattacks disrupt US state health exchanges and unemployment systems",
-     "ar": "هجمات سيبرانية تعطل منصات الرعاية الصحية وأنظمة البطالة الأمريكية",
-     "ru": "Кибератаки нарушают работу систем здравоохранения и занятости в США"
-    },
-    "change_pct": -2.4,
-    "hit": false,
-    "pnl": -24.0,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "XLF",
-    "dir": "down",
-    "severity": 6,
-    "cat": "cyber",
-    "id": "5bc096871d39",
-    "title": "מנכ\"ל בנק אמריקאי מזהיר מפני מתקפות סייבר מונעות בינה מלאכותית",
-    "title_i18n": {
-     "he": "מנכ\"ל בנק אמריקאי מזהיר מפני מתקפות סייבר מונעות בינה מלאכותית",
-     "en": "US banking CEO sounds alarm on AI-fueled cyberattack threat",
-     "ar": "رئيس تنفيذي لمصرف أمريكي يحذر من تهديدات الهجمات السيبرانية المدعومة بالذكاء الاصطناعي",
-     "ru": "Глава американского банка бьет тревогу из-за кибератак с использованием ИИ"
-    },
-    "change_pct": 0.69,
-    "hit": false,
-    "pnl": -6.9,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "XLE",
-    "dir": "down",
-    "severity": 4,
-    "cat": "trade",
-    "id": "7a1109111112",
-    "title": "ארה\"ב מסירה סנקציות מחברות ומכליות נפט הקשורות לאיראן",
-    "title_i18n": {
-     "he": "ארה\"ב מסירה סנקציות מחברות ומכליות נפט הקשורות לאיראן",
-     "en": "US lifts sanctions on companies and oil tankers linked to Iran",
-     "ar": "الولايات المتحدة ترفع العقوبات عن الشركات وناقلات النفط المرتبطة بإيران",
-     "ru": "США снимают санкции с компаний и нефтяных танкеров, связанных с Ираном"
-    },
-    "change_pct": 2.9,
-    "hit": false,
-    "pnl": -29.0,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "XLE",
-    "dir": "up",
-    "severity": 8,
-    "cat": "commodities",
-    "id": "5d34c0c48a27",
-    "title": "האפלוד-לויד מעלה את תעריפי ההובלה הימית ב-1,000 דולר לקונטיינר",
-    "title_i18n": {
-     "he": "האפלוד-לויד מעלה את תעריפי ההובלה הימית ב-1,000 דולר לקונטיינר",
-     "en": "Hapag-Lloyd announces US$1,000 per-container freight rate hike",
-     "ar": "هاباج-لويد تعلن عن زيادة في أسعار الشحن بمقدار 1000 دولار لكل حاوية",
-     "ru": "Hapag-Lloyd объявляет о повышении фрахтовых ставок на $1000 за контейнер"
-    },
-    "change_pct": 2.9,
-    "hit": true,
-    "pnl": 29.0,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "WEAT",
-    "dir": "up",
-    "severity": 4,
-    "cat": "commodities",
-    "id": "f7d8ae3d696f",
-    "title": "מונסון לקוי ומחסור בלחות בקרקע בהודו פוגעים בזריעת החיטה",
-    "title_i18n": {
-     "he": "מונסון לקוי ומחסור בלחות בקרקע בהודו פוגעים בזריעת החיטה",
-     "en": "Deficient monsoon and dry soil in India hit Rabi wheat sowing",
-     "ar": "الرياح الموسمية الضعيفة وجفاف التربة في الهند يؤثران على زراعة قمح رابي",
-     "ru": "Дефицит муссонов и сухая почва в Индии бьют по севу пшеницы раби"
-    },
-    "change_pct": -1.2,
-    "hit": false,
-    "pnl": -12.0,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "VGK",
-    "dir": "down",
-    "severity": 6,
-    "cat": "geopolitics",
-    "id": "50db20959f43",
-    "title": "אוקראינה תקפה את גשר קרים",
-    "title_i18n": {
-     "he": "אוקראינה תקפה את גשר קרים",
-     "en": "Ukraine strikes Crimea bridge",
-     "ar": "أوكرانيا تضرب جسر القرم",
-     "ru": "Украина нанесла удар по Крымскому мосту"
-    },
-    "change_pct": 0.76,
-    "hit": false,
-    "pnl": -7.6,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "USO",
-    "dir": "up",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "3c39e5d9f3cc",
-    "title": "הסלמה במתיחות מול איראן ורוסיה",
-    "title_i18n": {
-     "he": "הסלמה במתיחות מול איראן ורוסיה",
-     "en": "Escalating tensions with Iran and Russia",
-     "ar": "تصاعد التوترات مع إيران وروسיה",
-     "ru": "Эскалация напряженности в отношениях с Ираном и Россией"
-    },
-    "change_pct": 3.33,
-    "hit": true,
-    "pnl": 33.3,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "USO",
-    "dir": "down",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "4c577476b973",
-    "title": "זלנסקי מציג תוכנית הפסקת אש",
-    "title_i18n": {
-     "he": "זלנסקי מציג תוכנית הפסקת אש",
-     "en": "Zelenskyy outlines ceasefire plan",
-     "ar": "زيلينسكي يعلن خطة لوقف إطلاق النار",
-     "ru": "Зеленский представил план прекращения огня"
-    },
-    "change_pct": 3.33,
-    "hit": false,
-    "pnl": -33.3,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "TUR",
-    "dir": "down",
-    "severity": 4,
-    "cat": "climate",
-    "id": "938554c1c48b",
-    "title": "רעידת אדמה חזקה בעוצמה של 5.8 פקדה את מחוז ואן בטורקיה",
-    "title_i18n": {
-     "he": "רעידת אדמה חזקה בעוצמה של 5.8 פקדה את מחוז ואן בטורקיה",
-     "en": "Strong magnitude 5.8 earthquake strikes Van province in Turkey",
-     "ar": "زلزال قوي بقوة 5.8 درجة يضرب ولاية فان في تركيا",
-     "ru": "Сильное землетрясение магнитудой 5,8 произошло в провинции Ван в Турции"
-    },
-    "change_pct": -1.33,
-    "hit": true,
-    "pnl": 13.3,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "TSM",
-    "dir": "down",
-    "severity": 7,
-    "cat": "trade",
-    "id": "b3ac059cd095",
-    "title": "החמרת בקרות ייצוא טכנולוגי",
-    "title_i18n": {
-     "he": "החמרת בקרות ייצוא טכנולוגי",
-     "en": "Tightening of tech export controls",
-     "ar": "تشديد ضوابط تصدير التكنولوجيا",
-     "ru": "Ужесточение экспортного контроля технологий"
-    },
-    "change_pct": -3.85,
-    "hit": true,
-    "pnl": 38.5,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "TLT",
-    "dir": "down",
-    "severity": 6,
-    "cat": "macro",
-    "id": "a279add2c076",
-    "title": "אי-ודאות כלכלית וחששות מאינפלציה",
-    "title_i18n": {
-     "he": "אי-ודאות כלכלית וחששות מאינפלציה",
-     "en": "Economic uncertainty and inflation concerns",
-     "ar": "عدم اليقين الاقتصادي ومخاوف التضخم",
-     "ru": "Экономическая неопределенность и опасения по поводу инфляции"
-    },
-    "change_pct": 0.08,
-    "hit": false,
-    "pnl": -0.8,
-    "bench_pnl": -3.6
-   },
-   {
-    "date": "2026-12-22",
-    "ticker": "SPY",
-    "dir": "up",
-    "severity": 4,
-    "cat": "trade",
-    "id": "0f24903b0590",
-    "title": "הודו וארה\"ב מסכמות הסכם סחר להגנה על החקלאות והגישה לשווקים",
-    "title_i18n": {
-     "he": "הודו וארה\"ב מסכמות הסכם סחר להגנה על החקלאות והגישה לשווקים",
-     "en": "India and US Finalize Trade Agreement Protecting Farm Interests",
-     "ar": "الهند والولايات المتحدة تضعان اللمسات الأخيرة على اتفاقية تجارية تحمي مصالح الزراعة",
-     "ru": "Индия и США финализируют торговое соглашение для защиты интересов сельского хозяйства"
-    },
-    "change_pct": -0.36,
-    "hit": false,
-    "pnl": -3.6,
-    "bench_pnl": -3.6
    }
   ]
  }

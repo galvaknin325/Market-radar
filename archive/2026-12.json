@@ -27599,7 +27599,18 @@
      "ar": "قطاع الطاقة",
      "ru": "Энергетический сектор"
     },
-    "price_at_alert": 61.45
+    "price_at_alert": 61.45,
+    "entry_price": 61.0,
+    "entry_time": "2026-12-23T14:30+00:00",
+    "exit_price": 62.115,
+    "exit_date": "2026-12-24",
+    "change_pct": 1.83,
+    "bench": "SPY",
+    "bench_change_pct": 1.48,
+    "excess_pct": 0.35,
+    "edge_pct": 0.35,
+    "hit": true,
+    "hit_raw": true
    }
   ],
   "id": "5dfcfff7a82f",
@@ -27617,7 +27628,8 @@
     }
    }
   ],
-  "last_update": 1797978100
+  "last_update": 1797978100,
+  "evaluated": true
  },
  {
   "ts": 1797889362,
@@ -27782,7 +27794,37 @@
      "ar": "AMD",
      "ru": "AMD"
     },
-    "price_at_alert": 475.64
+    "price_at_alert": 475.64,
+    "entry_price": 470.0,
+    "entry_time": "2026-12-23T14:30+00:00",
+    "exit_price": 481.12,
+    "exit_date": "2026-12-24",
+    "change_pct": 2.37,
+    "bench": "SPY",
+    "bench_change_pct": 1.48,
+    "excess_pct": 0.89,
+    "edge_pct": -0.89,
+    "hit": false,
+    "hit_raw": false
+   },
+   {
+    "ticker": "TSM",
+    "direction": "down",
+    "t0": 1798147736,
+    "reason": "הגבלות ייצוא חדשות עלולות לפגוע בביקושים ובשרשרת האספקה.",
+    "reason_i18n": {
+     "he": "הגבלות ייצוא חדשות עלולות לפגוע בביקושים ובשרשרת האספקה.",
+     "en": "New export limits could hurt demand and supply chains.",
+     "ar": "قيود التصدير الجديدة قد تضر بالطلب.",
+     "ru": "Новые ограничения могут ударить по спросу."
+    },
+    "name_i18n": {
+     "he": "TSMC - יצרנית שבבים",
+     "en": "TSMC - chip maker",
+     "ar": "TSMC - صانعة الرقائق",
+     "ru": "TSMC - производитель чипов"
+    },
+    "price_at_alert": 348.11
    }
   ],
   "id": "2c9dbbc4dbf5",
@@ -27858,9 +27900,22 @@
      "ar": "يعيد المحللون تقييم الاستثمار في شركات مثل AMD و KLA في ضوء تشديد ضوابط التصدير الأمريكية על أشباه الموصلات.",
      "ru": "Аналитики переоценивают инвестиции в производителей чипов вроде AMD и KLA на фоне ужесточения экспортного контроля США."
     }
+   },
+   {
+    "ts": 1798147736,
+    "time": "2026-12-24T21:28Z",
+    "severity": 6,
+    "summary": "נשיא ארה\"ב צפוי לחתום על חקיקת בקרת ייצוא רחבה המכוונת נגד סין, למרות חששות מהסלמה במלחמת הסחר.",
+    "i18n": {
+     "he": "נשיא ארה\"ב צפוי לחתום על חקיקת בקרת ייצוא רחבה המכוונת נגד סין, למרות חששות מהסלמה במלחמת הסחר.",
+     "en": "The US president is set to sign sweeping export controls targeting China despite trade war concerns, impacting chip and tech sectors.",
+     "ar": "من المقرر أن يوقع الرئيس الأمريكي على تشريع واسع لضوابط التصدير يستهدف الصين.",
+     "ru": "Президент США намерен подписать масштабные экспортные ограничения против Китая."
+    }
    }
   ],
-  "last_update": 1798078959
+  "last_update": 1798147736,
+  "evaluated": true
  },
  {
   "ts": 1797889362,
@@ -27995,7 +28050,18 @@
      "ar": "صندوق الذهب المتداول",
      "ru": "Золотой ETF"
     },
-    "price_at_alert": 329.68
+    "price_at_alert": 329.68,
+    "entry_price": 327.51,
+    "entry_time": "2026-12-23T14:30+00:00",
+    "exit_price": 332.6,
+    "exit_date": "2026-12-24",
+    "change_pct": 1.55,
+    "bench": "SPY",
+    "bench_change_pct": 1.48,
+    "excess_pct": 0.08,
+    "edge_pct": 0.08,
+    "hit": true,
+    "hit_raw": true
    },
    {
     "ticker": "UUP",
@@ -28015,6 +28081,25 @@
      "ru": "UUP - ETF доллара США"
     },
     "price_at_alert": 29.75
+   },
+   {
+    "ticker": "KRE",
+    "direction": "down",
+    "t0": 1798147736,
+    "reason": "סביבת ריבית גבוהה ממושכת מכבידה על הבנקים האזוריים.",
+    "reason_i18n": {
+     "he": "סביבת ריבית גבוהה ממושכת מכבידה על הבנקים האזוריים.",
+     "en": "Prolonged high interest rates pressure regional banks.",
+     "ar": "بيئة الفائدة المرتفعة تضغط على البنوك الإقليمية.",
+     "ru": "Длительный период высоких ставок давит на региональные банки."
+    },
+    "name_i18n": {
+     "he": "קרן סל בנקים אזוריים",
+     "en": "Regional Bank ETF",
+     "ar": "صندوق البنوك الإقليمية",
+     "ru": "ETF региональных банков"
+    },
+    "price_at_alert": 61.54
    }
   ],
   "id": "aa12aeaf6646",
@@ -28042,9 +28127,21 @@
      "ar": "هاجم دونالد ترامب البنك المركزي بشدة بسبب أسعار الفائدة 'المضحكة'، بينما تستوعب الأسواق بيانات التضخم التي تعزز توقعات رفع الفائدة.",
      "ru": "Дональд Трамп резко критиковал Федеральную резервную систему за «нелепые» процентные ставки на фоне данных по инфляции."
     }
+   },
+   {
+    "ts": 1798147736,
+    "time": "2026-12-24T21:28Z",
+    "severity": 5,
+    "summary": "מדד האינפלציה המועדף על הפד נותר ברמה גבוהה, ומעורר דיונים על הצורך בהעלאת ריבית נוספת, בעוד טראמפ מבקר את הבנק המרכזי.",
+    "i18n": {
+     "he": "מדד האינפלציה המועדף על הפד נותר ברמה גבוהה, ומעורר דיונים על הצורך בהעלאת ריבית נוספת, בעוד טראמפ מבקר את הבנק המרכזי.",
+     "en": "The Fed's preferred inflation gauge remains high, fueling rate hike speculation and political criticism.",
+     "ar": "مقياس التضخم المفضل لدى الفيدرالي يظل مرتفعاً، مما يغذي تكهنات رفع الفائدة.",
+     "ru": "Предпочитаемый ФРС показатель инфляции остается высоким, вызывая спекуляции о повышении ставки."
+    }
    }
   ],
-  "last_update": 1798078959
+  "last_update": 1798147736
  },
  {
   "ts": 1797889362,
@@ -28432,7 +28529,18 @@
      "ar": "RTX",
      "ru": "RTX"
     },
-    "price_at_alert": 208.12
+    "price_at_alert": 208.12,
+    "entry_price": 208.22,
+    "entry_time": "2026-12-23T17:30+00:00",
+    "exit_price": 211.16,
+    "exit_date": "2026-12-24",
+    "change_pct": 1.41,
+    "bench": "SPY",
+    "bench_change_pct": 1.18,
+    "excess_pct": 0.23,
+    "edge_pct": 0.23,
+    "hit": true,
+    "hit_raw": true
    }
   ],
   "id": "00f60bad20fc",
@@ -28450,7 +28558,8 @@
     }
    }
   ],
-  "last_update": 1798044858
+  "last_update": 1798044858,
+  "evaluated": true
  },
  {
   "ts": 1797933605,
@@ -28869,7 +28978,18 @@
      "ar": "صندوق النفط الخام الأمريكي",
      "ru": "Нефтяной фонд США"
     },
-    "price_at_alert": 142.59
+    "price_at_alert": 142.59,
+    "entry_price": 137.45,
+    "entry_time": "2026-12-23T14:30+00:00",
+    "exit_price": 136.54,
+    "exit_date": "2026-12-24",
+    "change_pct": -0.66,
+    "bench": "SPY",
+    "bench_change_pct": 1.48,
+    "excess_pct": -2.14,
+    "edge_pct": -2.14,
+    "hit": false,
+    "hit_raw": false
    }
   ],
   "id": "b31c27718394",
@@ -28887,7 +29007,8 @@
     }
    }
   ],
-  "last_update": 1797994194
+  "last_update": 1797994194,
+  "evaluated": true
  },
  {
   "ts": 1797960568,
@@ -29049,10 +29170,22 @@
      "ar": "صندوق مؤشرات كندا",
      "ru": "ETF Канады"
     },
-    "price_at_alert": 57.18
+    "price_at_alert": 57.18,
+    "entry_price": 57.16,
+    "entry_time": "2026-12-23T14:30+00:00",
+    "exit_price": 58.1,
+    "exit_date": "2026-12-24",
+    "change_pct": 1.64,
+    "bench": "SPY",
+    "bench_change_pct": 1.48,
+    "excess_pct": 0.17,
+    "edge_pct": -0.17,
+    "hit": false,
+    "hit_raw": false
    }
   ],
-  "id": "62185c4880a2"
+  "id": "62185c4880a2",
+  "evaluated": true
  },
  {
   "ts": 1797994194,
@@ -29127,7 +29260,18 @@
      "ar": "CrowdStrike - شركة الأمن السيبراني",
      "ru": "CrowdStrike - компания кибербезопасности"
     },
-    "price_at_alert": 253.46
+    "price_at_alert": 253.46,
+    "entry_price": 253.0,
+    "entry_time": "2026-12-23T14:30+00:00",
+    "exit_price": 259.63,
+    "exit_date": "2026-12-24",
+    "change_pct": 2.62,
+    "bench": "SPY",
+    "bench_change_pct": 1.48,
+    "excess_pct": 1.14,
+    "edge_pct": 1.14,
+    "hit": true,
+    "hit_raw": true
    }
   ],
   "id": "0e36692cc3e5",
@@ -29157,7 +29301,8 @@
     }
    }
   ],
-  "last_update": 1798078959
+  "last_update": 1798078959,
+  "evaluated": true
  },
  {
   "ts": 1797994194,
@@ -29224,7 +29369,18 @@
      "ar": "Freeport-McMoRan - منتج رئيسي للنحاس",
      "ru": "Freeport-McMoRan - крупный производитель меди"
     },
-    "price_at_alert": 50.8
+    "price_at_alert": 50.8,
+    "entry_price": 50.61,
+    "entry_time": "2026-12-23T14:30+00:00",
+    "exit_price": 51.255,
+    "exit_date": "2026-12-24",
+    "change_pct": 1.27,
+    "bench": "SPY",
+    "bench_change_pct": 1.48,
+    "excess_pct": -0.2,
+    "edge_pct": -0.2,
+    "hit": false,
+    "hit_raw": true
    },
    {
     "ticker": "CPER",
@@ -29243,7 +29399,18 @@
      "ar": "صندوق النحاس المتداول",
      "ru": "Медный ETF"
     },
-    "price_at_alert": 32.54
+    "price_at_alert": 32.54,
+    "entry_price": 32.23,
+    "entry_time": "2026-12-23T14:30+00:00",
+    "exit_price": 32.7644,
+    "exit_date": "2026-12-24",
+    "change_pct": 1.66,
+    "bench": "SPY",
+    "bench_change_pct": 1.48,
+    "excess_pct": 0.18,
+    "edge_pct": 0.18,
+    "hit": true,
+    "hit_raw": true
    }
   ],
   "id": "404ad6c18e58",
@@ -29261,7 +29428,8 @@
     }
    }
   ],
-  "last_update": 1798103642
+  "last_update": 1798103642,
+  "evaluated": true
  },
  {
   "ts": 1798019238,
@@ -29364,7 +29532,18 @@
      "ar": "صندوق مؤشر إس آند بي 500",
      "ru": "ETF на индекс S&P 500"
     },
-    "price_at_alert": 728.7
+    "price_at_alert": 728.7,
+    "entry_price": 728.54,
+    "entry_time": "2026-12-23T14:30+00:00",
+    "exit_price": 739.299,
+    "exit_date": "2026-12-24",
+    "change_pct": 1.48,
+    "bench": null,
+    "bench_change_pct": 0.0,
+    "excess_pct": 1.48,
+    "edge_pct": 1.48,
+    "hit": true,
+    "hit_raw": true
    },
    {
     "ticker": "TLT",
@@ -29383,10 +29562,22 @@
      "ar": "صندوق سندات الخزانة الأمريكية طويلة الأجل",
      "ru": "ETF долгосрочных гособлигаций США"
     },
-    "price_at_alert": 79.88
+    "price_at_alert": 79.88,
+    "entry_price": 79.97,
+    "entry_time": "2026-12-23T14:30+00:00",
+    "exit_price": 79.68,
+    "exit_date": "2026-12-24",
+    "change_pct": -0.36,
+    "bench": "SPY",
+    "bench_change_pct": 1.48,
+    "excess_pct": -1.84,
+    "edge_pct": 1.84,
+    "hit": true,
+    "hit_raw": true
    }
   ],
-  "id": "fe61a6b7d364"
+  "id": "fe61a6b7d364",
+  "evaluated": true
  },
  {
   "ts": 1798019238,
@@ -29461,7 +29652,18 @@
      "ar": "صندوق النفط الخام",
      "ru": "ETF на нефть"
     },
-    "price_at_alert": 142.59
+    "price_at_alert": 142.59,
+    "entry_price": 137.45,
+    "entry_time": "2026-12-23T14:30+00:00",
+    "exit_price": 136.54,
+    "exit_date": "2026-12-24",
+    "change_pct": -0.66,
+    "bench": "SPY",
+    "bench_change_pct": 1.48,
+    "excess_pct": -2.14,
+    "edge_pct": -2.14,
+    "hit": false,
+    "hit_raw": false
    },
    {
     "ticker": "ITA",
@@ -29480,7 +29682,18 @@
      "ar": "صندوق الدفاع الجوي",
      "ru": "ETF аэрокосмической и оборонной промышленности"
     },
-    "price_at_alert": 74.33
+    "price_at_alert": 74.33,
+    "entry_price": 74.45,
+    "entry_time": "2026-12-23T14:30+00:00",
+    "exit_price": 75.875,
+    "exit_date": "2026-12-24",
+    "change_pct": 1.91,
+    "bench": "SPY",
+    "bench_change_pct": 1.48,
+    "excess_pct": 0.44,
+    "edge_pct": 0.44,
+    "hit": true,
+    "hit_raw": true
    },
    {
     "ticker": "UNG",
@@ -29499,7 +29712,18 @@
      "ar": "صندوق الغاز الطبيعي",
      "ru": "ETF на природный газ"
     },
-    "price_at_alert": 10.345
+    "price_at_alert": 10.345,
+    "entry_price": 10.29,
+    "entry_time": "2026-12-23T17:30+00:00",
+    "exit_price": 10.1291,
+    "exit_date": "2026-12-24",
+    "change_pct": -1.56,
+    "bench": "SPY",
+    "bench_change_pct": 1.18,
+    "excess_pct": -2.75,
+    "edge_pct": -2.75,
+    "hit": false,
+    "hit_raw": false
    },
    {
     "ticker": "WEAT",
@@ -29603,10 +29827,22 @@
      "ar": "صندوق أسهم أوروبا",
      "ru": "ETF европейских акций"
     },
-    "price_at_alert": 84.02
+    "price_at_alert": 84.02,
+    "entry_price": 84.5,
+    "entry_time": "2026-12-23T14:30+00:00",
+    "exit_price": 85.605,
+    "exit_date": "2026-12-24",
+    "change_pct": 1.31,
+    "bench": "SPY",
+    "bench_change_pct": 1.48,
+    "excess_pct": -0.17,
+    "edge_pct": -0.17,
+    "hit": false,
+    "hit_raw": true
    }
   ],
-  "id": "1b0a602a4a96"
+  "id": "1b0a602a4a96",
+  "evaluated": true
  },
  {
   "ts": 1798019238,
@@ -29661,7 +29897,18 @@
      "ar": "صندوق أسهم ألمانيا",
      "ru": "ETF акций Германии"
     },
-    "price_at_alert": 40.3
+    "price_at_alert": 40.3,
+    "entry_price": 40.62,
+    "entry_time": "2026-12-23T14:30+00:00",
+    "exit_price": 41.225,
+    "exit_date": "2026-12-24",
+    "change_pct": 1.49,
+    "bench": "SPY",
+    "bench_change_pct": 1.48,
+    "excess_pct": 0.01,
+    "edge_pct": 0.01,
+    "hit": true,
+    "hit_raw": true
    },
    {
     "ticker": "ITA",
@@ -29680,10 +29927,22 @@
      "ar": "صندوق الدفاع الجوي",
      "ru": "ETF аэрокосмической и оборонной промышленности"
     },
-    "price_at_alert": 74.33
+    "price_at_alert": 74.33,
+    "entry_price": 74.45,
+    "entry_time": "2026-12-23T14:30+00:00",
+    "exit_price": 75.875,
+    "exit_date": "2026-12-24",
+    "change_pct": 1.91,
+    "bench": "SPY",
+    "bench_change_pct": 1.48,
+    "excess_pct": 0.44,
+    "edge_pct": 0.44,
+    "hit": true,
+    "hit_raw": true
    }
   ],
-  "id": "905be3fa6cb2"
+  "id": "905be3fa6cb2",
+  "evaluated": true
  },
  {
   "ts": 1798019238,
@@ -29738,7 +29997,18 @@
      "ar": "بوينغ - مصنع الطائرات والدفاع",
      "ru": "Boeing - производитель самолетов и оборонной техники"
     },
-    "price_at_alert": 161.02
+    "price_at_alert": 161.02,
+    "entry_price": 161.5,
+    "entry_time": "2026-12-23T14:30+00:00",
+    "exit_price": 161.86,
+    "exit_date": "2026-12-24",
+    "change_pct": 0.22,
+    "bench": "SPY",
+    "bench_change_pct": 1.48,
+    "excess_pct": -1.25,
+    "edge_pct": -1.25,
+    "hit": false,
+    "hit_raw": true
    },
    {
     "ticker": "XAR",
@@ -29757,10 +30027,22 @@
      "ar": "صندوق الدفاع الجوي",
      "ru": "ETF аэрокосмической и оборонной промышленности"
     },
-    "price_at_alert": 238.0
+    "price_at_alert": 238.0,
+    "entry_price": 238.57,
+    "entry_time": "2026-12-23T14:30+00:00",
+    "exit_price": 241.25,
+    "exit_date": "2026-12-24",
+    "change_pct": 1.12,
+    "bench": "SPY",
+    "bench_change_pct": 1.48,
+    "excess_pct": -0.35,
+    "edge_pct": -0.35,
+    "hit": false,
+    "hit_raw": true
    }
   ],
-  "id": "9aec617037bd"
+  "id": "9aec617037bd",
+  "evaluated": true
  },
  {
   "ts": 1798044858,
@@ -29819,7 +30101,18 @@
      "ar": "إنفيديا",
      "ru": "Nvidia"
     },
-    "price_at_alert": 135.625
+    "price_at_alert": 135.625,
+    "entry_price": 136.58,
+    "entry_time": "2026-12-23T17:30+00:00",
+    "exit_price": 141.83,
+    "exit_date": "2026-12-24",
+    "change_pct": 3.84,
+    "bench": "SPY",
+    "bench_change_pct": 1.18,
+    "excess_pct": 2.66,
+    "edge_pct": -2.66,
+    "hit": false,
+    "hit_raw": false
    },
    {
     "ticker": "ASML",
@@ -29838,10 +30131,22 @@
      "ar": "ASML",
      "ru": "ASML"
     },
-    "price_at_alert": 1346.34
+    "price_at_alert": 1346.34,
+    "entry_price": 1345.9003,
+    "entry_time": "2026-12-23T17:30+00:00",
+    "exit_price": 1345.5,
+    "exit_date": "2026-12-24",
+    "change_pct": -0.03,
+    "bench": "SPY",
+    "bench_change_pct": 1.18,
+    "excess_pct": -1.21,
+    "edge_pct": 1.21,
+    "hit": true,
+    "hit_raw": true
    }
   ],
-  "id": "531e47ecaf48"
+  "id": "531e47ecaf48",
+  "evaluated": true
  },
  {
   "ts": 1798044858,
@@ -29904,7 +30209,37 @@
      "ar": "كراود سترايك",
      "ru": "CrowdStrike"
     },
-    "price_at_alert": 256.29
+    "price_at_alert": 256.29,
+    "entry_price": 256.231,
+    "entry_time": "2026-12-23T17:30+00:00",
+    "exit_price": 259.63,
+    "exit_date": "2026-12-24",
+    "change_pct": 1.33,
+    "bench": "SPY",
+    "bench_change_pct": 1.18,
+    "excess_pct": 0.14,
+    "edge_pct": 0.14,
+    "hit": true,
+    "hit_raw": true
+   },
+   {
+    "ticker": "XLK",
+    "direction": "up",
+    "t0": 1798147736,
+    "reason": "חברות טכנולוגיה ואבטחת מידע זוכות לתשומת לב מצד משקיעים עקב איומי סייבר.",
+    "reason_i18n": {
+     "he": "חברות טכנולוגיה ואבטחת מידע זוכות לתשומת לב מצד משקיעים עקב איומי סייבר.",
+     "en": "Tech and security companies gain investor attention due to cyber threats.",
+     "ar": "شركات التكنولوجيا تحظى بالاهتمام بسبب التهديدات السيبرانية.",
+     "ru": "Технологические компании привлекают внимание из-за киберугроз."
+    },
+    "name_i18n": {
+     "he": "קרן סל טכנולוגיה",
+     "en": "Technology Select Sector ETF",
+     "ar": "صندوق قطاع التكنولوجيا",
+     "ru": "ETF технологического сектора"
+    },
+    "price_at_alert": 167.56
    }
   ],
   "id": "6a7560b8c16a",
@@ -29920,9 +30255,22 @@
      "ar": "أبلغت شركة الأمن السيبراني كلاودفلير عن زيادة بنسبة 3000% في مكالمات الاستجابة مع لجوء المخترقين إلى الذكاء الاصطناعي المستقل.",
      "ru": "Компания Cloudflare сообщила о скачке обращений за помощью на 3000% из-за перехода хакеров на автономный ИИ для кибератак."
     }
+   },
+   {
+    "ts": 1798147736,
+    "time": "2026-12-24T21:28Z",
+    "severity": 5,
+    "summary": "חברות אבטחת מידע כמו קלאודפלייר מדווחות על זינוק של 3,000% בקריאות סיוע עקב מתקפות סייבר, לצד פריצות לבנקים ואתרים מסחריים.",
+    "i18n": {
+     "he": "חברות אבטחת מידע כמו קלאודפלייר מדווחות על זינוק של 3,000% בקריאות סיוע עקב מתקפות סייבר, לצד פריצות לבנקים ואתרים מסחריים.",
+     "en": "Cybersecurity firms report a massive surge in cyberattacks and data leaks affecting financial and retail systems.",
+     "ar": "شركات الأمن السيبراني تقرير طفرة هائلة في الهجمات السيبرانية وتسريبات البيانات.",
+     "ru": "Киберкомпании сообщают о резком росте кибератак и утечек данных, затрагивающих финансовые системы."
+    }
    }
   ],
-  "last_update": 1798103642
+  "last_update": 1798147736,
+  "evaluated": true
  },
  {
   "ts": 1798044858,
@@ -29977,10 +30325,22 @@
      "ar": "WidePoint",
      "ru": "WidePoint"
     },
-    "price_at_alert": 10.66
+    "price_at_alert": 10.66,
+    "entry_price": 10.4837,
+    "entry_time": "2026-12-23T17:30+00:00",
+    "exit_price": 10.535,
+    "exit_date": "2026-12-24",
+    "change_pct": 0.49,
+    "bench": "SPY",
+    "bench_change_pct": 1.18,
+    "excess_pct": -0.69,
+    "edge_pct": -0.69,
+    "hit": false,
+    "hit_raw": true
    }
   ],
-  "id": "4bd106e4cc6b"
+  "id": "4bd106e4cc6b",
+  "evaluated": true
  },
  {
   "ts": 1798062764,
@@ -30184,22 +30544,6 @@
   "sources": [
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX2xHdDhkNlZhVlFoVFYwMGdFUFFNRWl1elVRZnpxSm1SOVZaNC1Nbk44NTAwaXBud1Y5X3BVSWY3RmF0TGloVkhXRWJ1aTViWHI0akowd3g1SnM4ZnBnQ0VVd3ZpVTgzajFwbG01a2t6aEwxNWp1ZURaMlBfcWd5aHRBc3Z1WGszVDdFX3pHcllNM3VCLUVtag?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbTk3WDlOTkN5eTVmZVNDczItYnF1Y0lDMVozNnJaSzVOSGRrT2o1aU0wdWkwTnFVZHdVemxKd2VaQ1BhWFEwaHBFRjBaQ01fOUJLM203cWU3VDNxUXg4bDlVUFMzT1M0SXVhWTdqcjczdFRVQmRtRndoZHJDb3JZOXFuMlVKeTNiR3pPZEQ1Ukl2UDBTd0h6T3VBa1ZQclJ0NVpQakE1dU5WZkpOMHRmcEJTX29nQmgyY3d5ZWRCdGM0aWdPeFZn?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOT2NnMXFMNEctY3ZGMjFaM205WHlmNFM2a3RzdEs4QmtoRlozTE9yRHhZVGhYazlQWXdmNHlSMEJzQTY3UkRsUlF0S2luSGhwdmZOVlJCbnVQSXQ0cnQ4QTIwOHZfS2ZiSVVvVDJjTlN5eW5LSFE5WVgtQ0RlWkNRNzMzM25rampWS1RleHFHd1l2RWMwQ09hZDJQcm82V0p4VlhJWnAxNGc2Mm9RZG1LTnR3LW0xZ3pPV1A3cklPT2d3bUhLa3AyLWd3REh0YU8zMmZueXRPb20xVkNMSDBxcjVoMXJVN3lZSHkwRDRFT3plUUdR0gH7AUFVX3lxTE5IcnVlb2NCaWZ3REtNeWlkRFlBaUFDUk1fTzNDRWlFLXdIdF9ndDlOeTFhVC16bk9HV2dKRG1Tb1Z5aXdrQkhBTEZOTVByLUVFbXY4Z2JrUUQ3elROVEJlaDlGeUh6UkxvUEQwR0tJVzFWUXVKUHFqRkZMRzduVjd2LU1hY2VoQkRfbVRWTnFFWWJGbS1EeWlHVUs2bnBRSXVxYlhfV0U0T2MxX2tZcnJiR3lHYWRfc2tJcXJDc2VQTmN0WkowcWJYS1VKeG00bXpKVHNYWDNib0oyaXJ4eTdiZWdCOWl3WEhveTVGNlpZV3VBYkN1YldLM3k4?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tSS1yLTB6MEwtQlJyV0NsMmtabmNsQ0hMTkNYVWhEMzBFZHgzNS0yMVZmVlFaNDFQb0ItWWxlLTdtUHhMeF9fcVNMeUQ3cnFFLWRrT2VoM0FtSzRpdl8zbElzSHRqRDJ2WHpJbHI5S3RTZ1BR?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMXVVY3JQTmJZRGt0Sk90X25pU3dqLUViQU81X2tlTmxJbFI0WG1KNHlKbzhVVGJWQ3BFcVJHR1UtVDFXWEhaWnc0YnhPaFUtSkxLVWI2YlQ5WE9jYWxXZmJhRW5LVVhZblZYUm5tZzQyekx6U19TZ2FLSkQ2bEJNOUVwRWcxNk9wNVRSYnFPYlVaWnV5ZFJPNlROZG5OYnVLNjBxYmVSYmxLdDBsNWhfZTZ6SENWM3R3XzQ0M3BxMnF0ei1O?oc=5"
    },
    {
@@ -30263,7 +30607,22 @@
     "price_at_alert": 20.3
    }
   ],
-  "id": "7735eb124441"
+  "id": "7735eb124441",
+  "updates": [
+   {
+    "ts": 1798147736,
+    "time": "2026-12-24T21:28Z",
+    "severity": 5,
+    "summary": "למרות הפסקת האש לחג המולד, שני הצדדים מדווחים על עשרות תקריות אש והפרות בשטח.",
+    "i18n": {
+     "he": "למרות הפסקת האש לחג המולד, שני הצדדים מדווחים על עשרות תקריות אש והפרות בשטח.",
+     "en": "Despite the Christmas ceasefire, both sides report numerous clashes and violations along the front lines.",
+     "ar": "على الرغم من هدنة عيد الميلاد، يبلغ الجانبان عن وقوع اشتباكات وانتهاكات.",
+     "ru": "Несмотря на рождественское перемирие, обе стороны сообщают о столкновениях и нарушениях."
+    }
+   }
+  ],
+  "last_update": 1798147736
  },
  {
   "ts": 1798078959,
@@ -30490,78 +30849,6 @@
   "confidence": "high",
   "sources": [
    {
-    "name": "BBC World",
-    "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNGRyQzZXZWtEdExfVjIyLWsyN1pJZGx6TDdTSWVydTdjM1NKaEdfVVh0QXRnY3NEanhKQXJwWGZYV244enBFbnFGb21nWG1HZDFUal9DMGlNS2sxbFp3OWdZNUFNczhLclRfM2w4d0s4LXRaVWtEejBiTGxuRjhMaUd3ZXZ3TUxvV2JWWVFSaVZjZ0g2MDRIM0xEczQ4RlBGU1E1dERoUUtEdDB3ZW1nQV9qdzZTUlg1Und3?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTWNlWjMtLTZrREM3cEJ4d2dtd2lqbEtUTTZ0QTFkLXlxTWJHZ2hEWHJGRUpheXhNQmNOdkp1R2FwcVZzYnltR0R3U3RpS3E0X0JqYTBCY2c4R1pyNURZa2xCdHFBc1Z3WkVZU1I2LXM0MFNJZk85QnlnZmxXckpETjkyZXRySkhJeUhGYU5hNXhsTjNU?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbENOUHJWQUl6dTR2Uk5WOWRpSE53Z0RrMnZwT2ttMjQ0OW5URlAwRUZxWE02Vmg2ODRlQ3lHMEwzU3JpbmxoUUhSZFIwd3NzeFRwVjMtZUJkdUhQV2FRbFkyLXlPUTBCU25MaW44amF2eWlXSGRmYmF5VXc0TWZOX1FROGt3aWRxZnc2YVRR?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT29BU1N6TjZjMWJ1aGktRDR2SHV3VkxRR1hfV09hTEQ3OXJlbm5TLU5HUGZJQk5EZ2dHS0p3bXJGX1pPUjItNzg0cEFnY0xzeldObnFwODNNVHZMRVJHaHNlWFQxVEl0ZTE0QmhlUWFqMm11UHh4RHl4WGlScFhwZDNRZjhHWmpsRW1pSnJHYjQ4cEgxNm9TRGxIUEk?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSjltTE0yOGM0VHVvZmFJdW85TGVaY3hEYkw5TGpDRHhRdlhVYnVRWnRfV25xNXM3bURfaXh1a3FHcjNhWnV1RFBqem81U1o2M1dPMFh5TFYwYjZqU2l4Ynp5WG0xVFlKc1lILUVhenhBSjFNRUpQNm1zSW5LNkIyVTlGNXFyWHc3bGFNUFBaQWV1dktYeW4xMVVyRmJhY0JGX01VRWVyNUdhTlBEVy1qRw?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVUJYQ25UMC10Vnp3SlcySVYzajU5X2cyTVozM3BNam4xTE90ME1XNUdzRjR6dlZpWWdSaVZYQTZGLTZEcjdMZ1VYU0hDbm1Kb0pxY25peUdMQUdWZEk5ek91UUFhTFE2UmlVSFl6dVVnYzNiSWVPMzkwbTQwZXFRR3ZlREMxUVU4M19JNWIyOFIzNlVvSVA3NWFHOGFfR29KY3pVdy1oYmZPUUlGZVVJaGJsS1JNYzZvSjZ0RExvUdIBxAFBVV95cUxQVzN1ek9PWWNqRGJCS0dqMEl4VUpUWTU2S0pGVXpZTFJTUm5fUHplUHJnZllKTnZCTmI3ekFJVFNWMk5qQXhEclIzZFpuVzJzSGlMVjZDUWFpMU1zdmpWeXVXbFFSRGhHMV9IcEwxUXoxdDhCTjV3YVkyWTQtOE55M1JVN1BKZ2ZVNU5EU25RM0txeWYteWI0SUdIVHBSb0dhS0VQMVpub3NfSEZIcHIzTW5LUWtUVUJsZnFyWnI5eFN5U1g2?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU0pKd21oaklxMUl3ZVVhWXlhZUVhNHhJWUtBNmtyYzBINkJfVnNQYXFIM083OGJHMDViTTUzVWtlN3BCUlk5WEtTMm1nOGZCYXRsVlVJcnZrcG90SmFoelFuaTlRVl91QWVOZ0JDakdVXzFJRzFia1BUSVNFUWF5ZXJEVVJTT3pFZ0dGTFE1ZzNKRTc3Mk9yVFcyWkdBX1ByZ1RnaNIBsgFBVV95cUxQTTdURjhSTGh4WFFfRlZRM3hTZ3RyM2o1LVNkQXZmeDZtMW9rVXRfSVJrejFad09TNUg1SWRmd2NyT3YwTXhWYS01NjBadHNxbW04NDhybFl6NGtWUmlUbDE0X2Q1eC1tMXpEUnVuRkN2Z2M0SEo3SDhhbElTQ0ExeWtTaE5DWVdsSkhoUnEzN2Z3NHRQZGdwNjlBdmpENXFMMU1wNTIyaDhyWVI0OUsyMERn?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcFFmOWxnRHRGSkN3RzJuckRpWk92V19pOGZlZGdja09hcy10S0c2VEx3dWltUGtoSWpYNUVxUzFVLUpKckZDamMtbm1xeURLendWMnJ1ZjktMklVQUxBZjN1elh4c3V5cDdqTUdCTGhqZEpONDE4WVN4aFJVRTgycEtONlJ4bVFjOHc?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ0w1a0tIVlM3SUVTOXpTN2FsSWlidDRMZHB2T3dlc1VuRC0tYjFhVTk4a28xWnN0Z21HYjBMdkFzRHIzYmRLRjg3UGg1NUg0VG1aXzdURXBkRmdsMi16T1M5ME9uQ211V0NuWEZVQXZQM3NqOGdXR0dTNk9YM2czYjY1RVVmVmFqTGlHOXBpajE4d9IBlwFBVV95cUxQMENIRDFYZlJRUGlWT0g0ejFrYm5PRHY4NldMeERFMDJMUTJnV1lqT3RvVVJfd1hmclg4X29wU2xvYVlXcktLTlFTOGN1TDNRanFUUksyWnRVMHJtNEk0R0JyMVhDQjJPQjVKcXdrWUlHX1FLNTY0SlU3OTQ2Wlh2cFdNRDBWZEwteU5pVVkxU0FlWmt6R0lr?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVV9rbWhyOW9jNXF6bm4wR0JZMk9QVjcyVnhEWWZUMnhVN3BVZkRVZG5ZSTRpTkxyS0l6Y20xelJjdXhqOXhpYmpOWDhpMUExWXZZTndfZDNOQkprZFdYb2JfaFctU2U3ZjBTd1dGc0pLX3ZMbktXeDJsYkY0MmQ2NkFBZVdDZ1hVbjJGcg?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU1hCTUxlTzNZVnRuVWlLellSbTRuZmp5SUtLX21hdTYtUWJaZEVaR05vV0hVNDhFdjNXaEtTVll5Qy1mZUVHWTVHbXhpSnpiandHU3dCT3dMUi1kMWhTNnRiRGpQOW5Qb3lxZkVEMWMwY01qeHBJRXdPNDVKM3Rha29EMzZHYWtCVmNJQk5kejZJRUxpaW9jZUlCeFpNS0U5dFJN?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMDczYWF6Rjg0TUNKemhhYmNuMi1SWEctemRBOHdQUUs1aEtnWFFES19lcW9iNFZpZjBRY3F6aEwtYkZWVnl4X0hsVzM1NkFiSU9TV2ZEZ3JjdkxSaHdFaHA0ODNxY2ZDWmtlOWlwTG8wUGFPWlJRcTVaajBYTFViLVZXZDRDaDIybE40cTRoYmZDRDA0MnlJOGNwczV1Y3pjSmE4c0daelBwbDFteXVPUk1HMTNicmNvaXp2aDV5b0hiYXlLc1FWb1owbnZYUEZQTWMtZTdUQQ?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMTNPNVJKSlhvOWZpRUkzZUZYTnJOaDlTM3VnR1FFMjdTTDhid2huWHRFdmV2SEYxaEIzalZmV2JWUS1MMHlycnVBRkZVeXoya1RvcjEwYXBDYVNBWW9ldGZrai1IQ1JDeXR3X2VvaWlpazFEbll6VV8yWkV0T1M0dDl2YmFlYXJNS25hX0o3NzVXQzA?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYXd5Vy1BX0xzMGhudU5oWWpxQ0hlVnBVUS1TZk51SmxCQVBOS29lcGdDWFFXSDVxNVR6OHBhNlQ4MnB6a3dMTUFicjBXam5odmtjNHBad1VHdnVhWGpaSV9xTm1MTnc3VVp5YkF3ZHF2aDhfVk5fV0xDM3NMdlhFdEEzQUw1R0g1LXFJUkZDaF91VXZvTkJ5ZzVLRFdKazliR0NaR3JULTd5clVtaUs1VnExWl9tQTMtdUsyeElSQTlIMzg?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSXIzbjhsaGcxN1NlOHk2dnpJZG5hZDVpaHc2cVBjNVJDc1lROHhwVnFJVm5Wa0k2U3l3Rlp3Qk5pMV9QM0F6ODkwME56c2YxTHhEZloyRl9QRldxWk5VU2dpYW9OOFRES3RfWTRsejFTLWZiR1BvUjhmV0R2Vm1aeGNKTUFleDR1T25pM3FsVzgzUjlDUXpkbnpuaw?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc2xGOEdUWUlJRnA2OUxHdU1Ua2loVnNZcnloOEVnaGU4TzUzY0ZrYTBhY1dVS3pzT2s1TVFWWmt6UFJZckxPWEFHdlcyaUdtdmhyc3hKYjVic2UyeGpkV3pxbVFhdjE4WW11NmViSVRuVGU3Z2R1bDliRndsVWc2NFBJVlRlb2xrUWNXcnNrbw?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOWJmTWVEMmtBY1dXRDBwOE5KQ1BOdkpCQ0w2QnZWT1FtVnRLMFJzOVZ5OEhHU3lZOU9Jcl9iZ0s4Vl8ycXNFM2FOcnpPQlNrRUltOE05dldGbkJCX01lTmFnZzJpTlFSbVZJQVNBcU1EbkJiLTlyeUhJajlMNWJiaTR0c3F5WEtTVlRXNm5Ecw?oc=5"
-   },
-   {
     "name": "Google News: climate & disasters",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV09NZlBBZ2c1WFQtZHp6eW14Tkg5aFZWckk4NnA3NHk4NGtWUGdlalZoR3JUTEhyVE1LNmZ3SktLNXJWdXdEamgzRndsM204SkJEVmVUeTRZMUdwX29pVU9NaVhCMV9iUzA5TGVGQWpqUHZPZWphdHRLTGZsZmNNeFlfdFNIYW1mY3l1S3BNT28?oc=5"
    },
@@ -30624,9 +30911,43 @@
      "ru": "JETS - ETF авиакомпаний"
     },
     "price_at_alert": 28.13
+   },
+   {
+    "ticker": "TRV",
+    "direction": "down",
+    "t0": 1798147736,
+    "reason": "נזקי מזג אוויר ושיטפונות מעלים את תביעות הביטוח.",
+    "reason_i18n": {
+     "he": "נזקי מזג אוויר ושיטפונות מעלים את תביעות הביטוח.",
+     "en": "Weather damage and floods increase insurance claims.",
+     "ar": "أضرار الطقس تزيد مطالبات التأمين.",
+     "ru": "Ущерб от погоды увеличивает страховые иски."
+    },
+    "name_i18n": {
+     "he": "טרוולרס - חברת ביטוח",
+     "en": "Travelers - insurance company",
+     "ar": "Travelers - شركة تأمين",
+     "ru": "Travelers - страховая компания"
+    },
+    "price_at_alert": 385.98
    }
   ],
-  "id": "5ceee4f8adc0"
+  "id": "5ceee4f8adc0",
+  "updates": [
+   {
+    "ts": 1798147736,
+    "time": "2026-12-24T21:28Z",
+    "severity": 4,
+    "summary": "סערות חג מולד, גשמים עזים והצפות גורמים לביטולי טיסות נרחבים, חסימות כבישים ואזהרות שטפון באזורים רבים בארה\"ב.",
+    "i18n": {
+     "he": "סערות חג מולד, גשמים עזים והצפות גורמים לביטולי טיסות נרחבים, חסימות כבישים ואזהרות שטפון באזורים רבים בארה\"ב.",
+     "en": "Christmas storms, heavy rain, and floods cause widespread US flight delays, road closures, and flood warnings.",
+     "ar": "عواصف عيد الميلاد وأمطار غزيرة تسبب تأריخ الرحلات الجوية وإغلاق الطرق.",
+     "ru": "Рождественские штормы и наводнения вызывают задержки рейсов и перекрытия дорог в США."
+    }
+   }
+  ],
+  "last_update": 1798147736
  },
  {
   "ts": 1798078959,
@@ -30825,6 +31146,25 @@
      "ru": "ETF аэрокосмической и оборонной промышленности США"
     },
     "price_at_alert": 75.96
+   },
+   {
+    "ticker": "FXI",
+    "direction": "up",
+    "t0": 1798147736,
+    "reason": "עסקת ייצוא ביטחוני ענקית תומכת בתעשייה ובכלכלה הסינית.",
+    "reason_i18n": {
+     "he": "עסקת ייצוא ביטחוני ענקית תומכת בתעשייה ובכלכלה הסינית.",
+     "en": "A massive defense export deal supports China's industrial sector.",
+     "ar": "صفقة تصدير دفاعية ضخمة تدعم القطاع الصناعي الصيني.",
+     "ru": "Крупная сделка поддерживает промышленный сектор Китая."
+    },
+    "name_i18n": {
+     "he": "קרן סל מניות ענק סיניות",
+     "en": "iShares China Large-Cap ETF",
+     "ar": "صندوق الأسهم الصينية الكبرى",
+     "ru": "ETF крупных китайских акций"
+    },
+    "price_at_alert": 31.77
    }
   ],
   "id": "c7afc0e01f95",
@@ -30840,9 +31180,21 @@
      "ar": "بنغلاديش تمضي قدماً في صفقة شراء 20 طائرة مقاتلة صينية من طراز J-10CE.",
      "ru": "Бангладеш продвигает сделку по закупке 20 китайских истребителей J-10CE."
     }
+   },
+   {
+    "ts": 1798147736,
+    "time": "2026-12-24T21:28Z",
+    "severity": 4,
+    "summary": "בנגלדש חתמה על עסקה בשווי 2.3 מיליארד דולר לרכישת 20 מטוסי קרב מסוג J-10CE מתוצרת סין.",
+    "i18n": {
+     "he": "בנגלדש חתמה על עסקה בשווי 2.3 מיליארד דולר לרכישת 20 מטוסי קרב מסוג J-10CE מתוצרת סין.",
+     "en": "Bangladesh has signed a $2.3 billion deal to acquire 20 Chinese J-10CE fighter jets.",
+     "ar": "وقعت بنغلاديش صفقة بقيمة 2.3 مليار دولار لشراء 20 طائرة مقاتلة صينية.",
+     "ru": "Бангладеш подписала сделку на $2,3 млрд на покупку 20 китайских истребителей J-10CE."
+    }
    }
   ],
-  "last_update": 1798130075
+  "last_update": 1798147736
  },
  {
   "ts": 1798103642,
@@ -30902,9 +31254,43 @@
      "ru": "Moderna — разработчик биотехнологий и вакцин"
     },
     "price_at_alert": 252.12
+   },
+   {
+    "ticker": "XLV",
+    "direction": "up",
+    "t0": 1798147736,
+    "reason": "חשש מאירועים בריאותיים מעלה את הביקוש למניות הגנה רפואיות.",
+    "reason_i18n": {
+     "he": "חשש מאירועים בריאותיים מעלה את הביקוש למניות הגנה רפואיות.",
+     "en": "Fears of health events increase demand for defensive healthcare stocks.",
+     "ar": "الخوف من الأحداث الصحية يزيد الطلب على الأسهم الدفاعية.",
+     "ru": "Опасения по поводу здоровья повышают спрос на акции здравоохранения."
+    },
+    "name_i18n": {
+     "he": "קרן סל שירותי בריאות",
+     "en": "Health Care Select Sector ETF",
+     "ar": "صندوق قطاع الرعاية الصحية",
+     "ru": "ETF сектора здравоохранения"
+    },
+    "price_at_alert": 181.48
    }
   ],
-  "id": "d07bbcaa5754"
+  "id": "d07bbcaa5754",
+  "updates": [
+   {
+    "ts": 1798147736,
+    "time": "2026-12-24T21:28Z",
+    "severity": 3,
+    "summary": "ארגון הבריאות העולמי מעדכן על מקרי MERS, בעוד העולם הרפואי שומר על דריכות.",
+    "i18n": {
+     "he": "ארגון הבריאות העולמי מעדכן על מקרי MERS, בעוד העולם הרפואי שומר על דריכות.",
+     "en": "The World Health Organization is monitoring MERS cases as health authorities maintain vigilance.",
+     "ar": "منظمة الصحة العالمية تتابع حالات MERS بينما تبقى السلطات الصحية في حالة تأهب.",
+     "ru": "ВОЗ отслеживает случаи MERS, медицинские службы сохраняют бдительность."
+    }
+   }
+  ],
+  "last_update": 1798147736
  },
  {
   "ts": 1798103642,
@@ -31054,5 +31440,183 @@
    }
   ],
   "id": "0ca36dba1f85"
+ },
+ {
+  "ts": 1798147736,
+  "time": "2026-12-24T21:28Z",
+  "title": "טורקיה מעבירה מערכות הגנה S-400 לאינדונזיה",
+  "summary": "דיווחים כי טורקיה החלה בהעברת מערכות ההגנה האווירית הרוסיות S-400 לאינדונזיה בתוך שעות ספורות.",
+  "kid": "טורקיה מעבירה מערכות נשק רוסיות לאינדונזיה, מה שמשפיע על יחסי הביטחון והנשק הבינלאומיים.",
+  "i18n": {
+   "title": {
+    "he": "טורקיה מעבירה מערכות הגנה S-400 לאינדונזיה",
+    "en": "Turkey Transfers S-400 Systems to Indonesia",
+    "ar": "تركيا تنقل أنظمة S-400 إلى إندونيسيا",
+    "ru": "Турция передает системы S-400 Индонезии"
+   },
+   "summary": {
+    "he": "דיווחים כי טורקיה החלה בהעברת מערכות ההגנה האווירית הרוסיות S-400 לאינדונזיה בתוך שעות ספורות.",
+    "en": "Reports indicate Turkey is transferring its Russian S-400 air defense systems to Indonesia.",
+    "ar": "تقارير تشير إلى أن تركيا تنقل أنظمة الدفاع الجوي S-400 إلى إندونيسيا.",
+    "ru": "Сообщается, что Турция передает системы ПВО S-400 Индонезии."
+   },
+   "kid": {
+    "he": "טורקיה מעבירה מערכות נשק רוסיות לאינדונזיה, מה שמשפיע על יחסי הביטחון והנשק הבינלאומיים.",
+    "en": "Turkey is transferring Russian missile systems to Indonesia, impacting global defense dynamics.",
+    "ar": "تركيا تنقل أنظمة أسلحة روسية إلى إندونيسيا.",
+    "ru": "Турция передает российские системы вооружения Индонезии."
+   }
+  },
+  "category": "geopolitics",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1798147736,
+    "reason": "שינויים במיקום מערכות נשק מתקדמות מעלים את הביקוש הביטחוני באסיה.",
+    "reason_i18n": {
+     "he": "שינויים במיקום מערכות נשק מתקדמות מעלים את הביקוש הביטחוני באסיה.",
+     "en": "Shifts in advanced weapon systems increase defense demand in Asia.",
+     "ar": "تغيرات أنظمة الأسلحة تزيد الطلب الدفاعي.",
+     "ru": "Изменения систем вооружений повышают спрос в Азии."
+    },
+    "name_i18n": {
+     "he": "קרן סל תעופה וביטחון",
+     "en": "Aerospace & Defense ETF",
+     "ar": "صندوق قطاع الفضاء والدفاع",
+     "ru": "ETF аэрокосмической отрасли и обороны"
+    },
+    "price_at_alert": 75.85
+   }
+  ],
+  "id": "2aace89a8956"
+ },
+ {
+  "ts": 1798147736,
+  "time": "2026-12-24T21:28Z",
+  "title": "משרד האנרגיה בארה\"ב מציע הגבלות על ציוד זר ברשת החשמל",
+  "summary": "משרד האנרגיה האמריקאי הציע הגבלות ממוקדות על ציוד זר במטרה לאבטח את רשת החשמל הלאומית.",
+  "kid": "ארה\"ב רוצה להגביל שימוש ברכיבי חשמל מחו\"ל כדי להגן על תשתיות האנרגיה מפני ריגול או שיבוש.",
+  "i18n": {
+   "title": {
+    "he": "משרד האנרגיה בארה\"ב מציע הגבלות על ציוד זר ברשת החשמל",
+    "en": "US DOE Proposes Foreign Equipment Restrictions for Power Grid",
+    "ar": "وزارة الطاقة الأمريكية تقترح قيوداً على المعدات الأجنبية لشبكة الكهرباء",
+    "ru": "Министерство энергетики США предлагает ограничения на иностранное оборудование в энергосетях"
+   },
+   "summary": {
+    "he": "משרד האנרגיה האמריקאי הציע הגבלות ממוקדות על ציוד זר במטרה לאבטח את רשת החשמל הלאומית.",
+    "en": "The US Department of Energy proposed targeted foreign equipment restrictions to secure the bulk-power system.",
+    "ar": "اقترحت وزارة الطاقة الأمريكية قيوداً مستهدفة على المعدات الأجنبية لتأمين شبكة الطاقة.",
+    "ru": "Минэнерго США предложило целевые ограничения на иностранное оборудование для защиты энергосистемы."
+   },
+   "kid": {
+    "he": "ארה\"ב רוצה להגביל שימוש ברכיבי חשמל מחו\"ל כדי להגן על תשתיות האנרגיה מפני ריגול או שיבוש.",
+    "en": "The US wants to limit foreign electrical components to protect energy infrastructure from cyber or security threats.",
+    "ar": "تريد الولايات المتحدة تقييد مكونات الكهرباء الأجنبية لحماية البنية التحتية.",
+    "ru": "США хотят ограничить иностранные компоненты для защиты энергетической инфраструктуры."
+   }
+  },
+  "category": "policy",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "XLU",
+    "direction": "up",
+    "t0": 1798147736,
+    "reason": "חיזוק אבטחת רשת החשמל תומך בהשקעות בתשתיות מקומיות.",
+    "reason_i18n": {
+     "he": "חיזוק אבטחת רשת החשמל תומך בהשקעות בתשתיות מקומיות.",
+     "en": "Grid security enhancements support domestic infrastructure investments.",
+     "ar": "تعزيز أمان شبكة الكهرباء يدعم استثمارات البنية التحتية.",
+     "ru": "Укрепление безопасности энергосети поддерживает инвестиции в инфраструктуру."
+    },
+    "name_i18n": {
+     "he": "קרן סל תשתיות וחשמל",
+     "en": "Utilities Select Sector ETF",
+     "ar": "صندوق قطاع المرافق",
+     "ru": "ETF коммунального сектора"
+    },
+    "price_at_alert": 43.69
+   }
+  ],
+  "id": "2c509246526d"
+ },
+ {
+  "ts": 1798147736,
+  "time": "2026-12-24T21:28Z",
+  "title": "הפחתת הבהרות מצד קבוצת ממצאי נחושת בסין",
+  "summary": "מקורות מדווחים כי קבוצת ממצאי הנחושת בסין לא קבעה תחזית עמלות עיבוד (TC/RCs) לרבעון השמיני ברציפות.",
+  "kid": "חברות הנחושת בסין נמנעות ממתן תחזית מחירים, מה שמראה על חוסר ודאות בשוק המתכות.",
+  "i18n": {
+   "title": {
+    "he": "הפחתת הבהרות מצד קבוצת ממצאי נחושת בסין",
+    "en": "China Copper Smelters Group Holds Guidance",
+    "ar": "مجموعة صانعي النحاس في الصين تحجب التوجيهات",
+    "ru": "Китайская группа медеплавильных заводов воздерживается от прогнозов"
+   },
+   "summary": {
+    "he": "מקורות מדווחים כי קבוצת ממצאי הנחושת בסין לא קבעה תחזית עמלות עיבוד (TC/RCs) לרבעון השמיני ברציפות.",
+    "en": "Sources report that China's copper smelters group has not set TC/RCs guidance for the eighth consecutive quarter.",
+    "ar": "تشير المصادر إلى أن مجموعة صانعي النحاس في الصين لم تحدد توجيهات رسوم المعالجة.",
+    "ru": "Источники сообщают, что группа китайских медеплавильных заводов не установила ориентиры TC/RC."
+   },
+   "kid": {
+    "he": "חברות הנחושת בסין נמנעות ממתן תחזית מחירים, מה שמראה על חוסר ודאות בשוק המתכות.",
+    "en": "Chinese copper smelters are withholding price guidance, signaling metal market uncertainty.",
+    "ar": "تتجنب شركات النحاس في الصين تقديم توجيهات الأسعار.",
+    "ru": "Китайские плавильные заводы воздерживаются от прогнозов цен."
+   }
+  },
+  "category": "commodities",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "FCX",
+    "direction": "up",
+    "t0": 1798147736,
+    "reason": "חוסר ודאות באספקת הנחושת הגלובלית תומך במחירי המתכת.",
+    "reason_i18n": {
+     "he": "חוסר ודאות באספקת הנחושת הגלובלית תומך במחירי המתכת.",
+     "en": "Uncertainty in global copper supply supports metal prices.",
+     "ar": "عدم اليقين في إمدادات النحاس يدعم الأسعار.",
+     "ru": "Неопределенность в мировых поставках меди поддерживает цены."
+    },
+    "name_i18n": {
+     "he": "ฟรีפורט מקמوران - כריית נחושת",
+     "en": "Freeport-McMoRan - copper miner",
+     "ar": "Freeport-McMoRan - تعدين النحاس",
+     "ru": "Freeport-McMoRan - добыча меди"
+    },
+    "price_at_alert": 51.18
+   },
+   {
+    "ticker": "CPER",
+    "direction": "up",
+    "t0": 1798147736,
+    "reason": "התנהלות יצרניות הנחושת בסין מעידה על הדוק באספקה.",
+    "reason_i18n": {
+     "he": "התנהלות יצרניות הנחושת בסין מעידה על הדוק באספקה.",
+     "en": "Chinese copper producers' stance indicates tighter supply.",
+     "ar": "موقف منتجي النحاس يشير إلى شح الإمدادات.",
+     "ru": "Позиция производителей меди указывает на дефицит поставок."
+    },
+    "name_i18n": {
+     "he": "קרן סל נחושת",
+     "en": "United States Copper Index Fund",
+     "ar": "صندوق مؤشر النحاس",
+     "ru": "Медный ETF"
+    },
+    "price_at_alert": 32.75
+   }
+  ],
+  "id": "e28e6dda2838"
  }
 ]
