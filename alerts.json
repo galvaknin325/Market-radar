@@ -2,216 +2,6 @@
  {
   "ts": 1797501498,
   "time": "2026-12-17T09:58Z",
-  "title": "גרמניה אישרה מימון של 7.5 מיליארד דולר לרכש טילים מאלביט",
-  "summary": "ממשלת גרמניה אישרה תקציב של 7.5 מיליארד דולר לרכישת מערכות טילים מחברת אלביט מערכות הישראלית.",
-  "kid": "גרמניה תשלם הרבה כסף לחברת אלביט כדי לקנות ממנה טילים. זה חדשות טובות לחברה כי זה אומר שהיא תרוויח הרבה כסף.",
-  "i18n": {
-   "title": {
-    "he": "גרמניה אישרה מימון של 7.5 מיליארד דולר לרכש טילים מאלביט",
-    "en": "Germany approves $7.5 billion funding for Elbit missile procurement",
-    "ar": "ألمانيا توافق على تمويل بقيمة 7.5 مليار دولار لشراء صواريخ من إلبيت",
-    "ru": "Германия одобрила финансирование закупки ракет у Elbit на сумму 7,5 млрд долларов"
-   },
-   "summary": {
-    "he": "ממשלת גרמניה אישרה תקציב של 7.5 מיליארד דולר לרכישת מערכות טילים מחברת אלביט מערכות הישראלית.",
-    "en": "The German government has approved $7.5 billion in funding to procure missile systems from the Israeli defense firm Elbit Systems.",
-    "ar": "وافقت الحكومة الألمانية على تمويل بقيمة 7.5 مليار دولار لشراء أنظمة صواريخ من شركة إلبيت سيستمز الإسرائيلية.",
-    "ru": "Правительство Германии одобрило выделение 7,5 млрд долларов на закупку ракетных систем у израильской оборонной компании Elbit Systems."
-   },
-   "kid": {
-    "he": "גרמניה תשלם הרבה כסף לחברת אלביט כדי לקנות ממנה טילים. זה חדשות טובות לחברה כי זה אומר שהיא תרוויח הרבה כסף.",
-    "en": "Germany is paying a lot of money to a company called Elbit to buy their missiles. This is good news for the company because it means they will make a lot of money.",
-    "ar": "تدفع ألمانيا الكثير من المال لشركة إلبيت لشراء صواريخها. هذا خبر جيد للشركة لأنه يعني أنها ستجني الكثير من المال.",
-    "ru": "Германия платит много денег компании Elbit за покупку их ракет. Это хорошие новости для компании, потому что это значит, что они заработают много денег."
-   }
-  },
-  "category": "contracts",
-  "severity": 7,
-  "confidence": "high",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "ESLT",
-    "direction": "up",
-    "t0": 1797501498,
-    "reason": "זכייה בחוזה ענק מגרמניה",
-    "reason_i18n": {
-     "he": "זכייה בחוזה ענק מגרמניה",
-     "en": "Winning a massive contract from Germany",
-     "ar": "الفوز بعقد ضخم من ألمانيا",
-     "ru": "Получение крупного контракта от Германии"
-    },
-    "name_i18n": {
-     "he": "אלביט מערכות",
-     "en": "Elbit Systems",
-     "ar": "إلبيت سيستمز",
-     "ru": "Elbit Systems"
-    },
-    "price_at_alert": 820.81,
-    "entry_price": 834.89,
-    "entry_time": "2026-12-17T14:30+00:00",
-    "exit_price": 848.0,
-    "exit_date": "2026-12-18",
-    "change_pct": 1.57,
-    "bench": "SPY",
-    "bench_change_pct": 3.18,
-    "excess_pct": -1.61,
-    "edge_pct": -1.61,
-    "hit": false,
-    "hit_raw": true
-   },
-   {
-    "ticker": "ITA",
-    "direction": "up",
-    "t0": 1797501498,
-    "reason": "חיזוק הסקטור הביטחוני",
-    "reason_i18n": {
-     "he": "חיזוק הסקטור הביטחוני",
-     "en": "Strengthening of the defense sector",
-     "ar": "تعزيز قطاع الدفاع",
-     "ru": "Укрепление оборонного сектора"
-    },
-    "name_i18n": {
-     "he": "תעודת סל ביטחונית",
-     "en": "Aerospace & Defense ETF",
-     "ar": "صندوق استثمار في الدفاع والطيران",
-     "ru": "ETF на аэрокосмическую и оборонную промышленность"
-    },
-    "price_at_alert": 70.12,
-    "entry_price": 70.3,
-    "entry_time": "2026-12-17T14:30+00:00",
-    "exit_price": 73.16,
-    "exit_date": "2026-12-18",
-    "change_pct": 4.07,
-    "bench": "SPY",
-    "bench_change_pct": 3.18,
-    "excess_pct": 0.89,
-    "edge_pct": 0.89,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "f90ceeb30629",
-  "evaluated": true
- },
- {
-  "ts": 1797501498,
-  "time": "2026-12-17T09:58Z",
-  "title": "הפנטגון הזמין 60,000 רחפנים מתוקפים מיצרנים אמריקאים",
-  "summary": "משרד ההגנה האמריקאי הזמין 60,000 רחפנים מתאבדים מיצרנים מקומיים כחלק מהרחבת תוכנית הרכש הצבאית.",
-  "kid": "צבא ארה\"ב קונה המון רחפנים קטנים שיכולים לתקוף. זה אומר שחברות שמייצרות רחפנים יקבלו הרבה עבודה וכסף.",
-  "i18n": {
-   "title": {
-    "he": "הפנטגון הזמין 60,000 רחפנים מתוקפים מיצרנים אמריקאים",
-    "en": "Pentagon orders 60,000 one-way attack drones from US manufacturers",
-    "ar": "البنتاغون يطلب 60 ألف طائرة مسيرة هجومية من مصنعين أمريكيين",
-    "ru": "Пентагон заказал 60 000 ударных дронов у американских производителей"
-   },
-   "summary": {
-    "he": "משרד ההגנה האמריקאי הזמין 60,000 רחפנים מתאבדים מיצרנים מקומיים כחלק מהרחבת תוכנית הרכש הצבאית.",
-    "en": "The US Department of Defense has ordered 60,000 one-way attack drones from American manufacturers as part of an expansion of its military acquisition program.",
-    "ar": "طلبت وزارة الدفاع الأمريكية 60 ألف طائرة مسيرة هجومية من مصنعين محليين كجزء من توسيع برنامج المشتريات العسكرية.",
-    "ru": "Министерство обороны США заказало 60 000 ударных дронов у местных производителей в рамках расширения программы военных закупок."
-   },
-   "kid": {
-    "he": "צבא ארה\"ב קונה המון רחפנים קטנים שיכולים לתקוף. זה אומר שחברות שמייצרות רחפנים יקבלו הרבה עבודה וכסף.",
-    "en": "The US military is buying a lot of small drones that can attack. This means companies that make drones will get a lot of work and money.",
-    "ar": "يشتري الجيش الأمريكي الكثير من الطائرات المسيرة الصغيرة التي يمكنها الهجوم. هذا يعني أن الشركات التي تصنع الطائرات المسيرة ستحصل على الكثير من العمل والمال.",
-    "ru": "Армия США покупает много маленьких дронов, которые могут атаковать. Это значит, что компании, которые делают дроны, получат много работы и денег."
-   }
-  },
-  "category": "contracts",
-  "severity": 6,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "Defense News",
-    "url": "https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "AVAV",
-    "direction": "up",
-    "t0": 1797501498,
-    "reason": "מובילה בייצור רחפנים צבאיים",
-    "reason_i18n": {
-     "he": "מובילה בייצור רחפנים צבאיים",
-     "en": "Leader in military drone production",
-     "ar": "رائدة في إنتاج الطائرات المسيرة العسكرية",
-     "ru": "Лидер в производстве военных дронов"
-    },
-    "name_i18n": {
-     "he": "אירוויירונמנט",
-     "en": "AeroVironment",
-     "ar": "إيرو فايرونمنت",
-     "ru": "AeroVironment"
-    },
-    "price_at_alert": 123.46,
-    "entry_price": 124.26,
-    "entry_time": "2026-12-17T14:30+00:00",
-    "exit_price": 137.26,
-    "exit_date": "2026-12-18",
-    "change_pct": 10.46,
-    "bench": "SPY",
-    "bench_change_pct": 3.18,
-    "excess_pct": 7.28,
-    "edge_pct": 7.28,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "KTOS",
-    "direction": "up",
-    "t0": 1797501498,
-    "reason": "ספקית מרכזית של מערכות בלתי מאוישות",
-    "reason_i18n": {
-     "he": "ספקית מרכזית של מערכות בלתי מאוישות",
-     "en": "Major supplier of unmanned systems",
-     "ar": "مورد رئيسي للأنظمة غير المأهولة",
-     "ru": "Крупный поставщик беспилотных систем"
-    },
-    "name_i18n": {
-     "he": "קרטוס",
-     "en": "Kratos Defense",
-     "ar": "كراتوس للدفاع",
-     "ru": "Kratos Defense"
-    },
-    "price_at_alert": 31.53,
-    "entry_price": 31.77,
-    "entry_time": "2026-12-17T14:30+00:00",
-    "exit_price": 33.49,
-    "exit_date": "2026-12-18",
-    "change_pct": 5.41,
-    "bench": "SPY",
-    "bench_change_pct": 3.18,
-    "excess_pct": 2.24,
-    "edge_pct": 2.24,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "f2794e37027a",
-  "updates": [
-   {
-    "ts": 1797524785,
-    "time": "2026-12-17T16:26Z",
-    "severity": 5,
-    "summary": "שר ההגנה הגסט הודיע על הרחבת תוכנית 'Drone Dominance' לשמונה קטגוריות חדשות מעבר לרחפני תקיפה קטנים.",
-    "i18n": {
-     "he": "שר ההגנה הגסט הודיע על הרחבת תוכנית 'Drone Dominance' לשמונה קטגוריות חדשות מעבר לרחפני תקיפה קטנים.",
-     "en": "Defense Secretary Hegseth announced the expansion of the 'Drone Dominance' program to eight new categories beyond small attack drones.",
-     "ar": "أعلن وزير الدفاع هيغسيث عن توسيع برنامج 'هيمنة الطائرات بدون طيار' ليشمل ثماني فئات جديدة تتجاوز الطائرات بدون طيار الهجومية الصغيرة.",
-     "ru": "Министр обороны Хегсет объявил о расширении программы 'Доминирование дронов' на восемь новых категорий, помимо малых ударных беспилотников."
-    }
-   }
-  ],
-  "last_update": 1797524785,
-  "evaluated": true
- },
- {
-  "ts": 1797501498,
-  "time": "2026-12-17T09:58Z",
   "title": "סין מאשרת הארכת הפסקת האש במלחמת הסחר עם ארה\"ב",
   "summary": "סין אישרה כי הגיעה להסכמה עם ארה\"ב על הארכת הפסקת האש במלחמת הסחר, מה שמפחית את החששות מהטלת מכסים חדשים בטווח הקרוב.",
   "kid": "ארה\"ב וסין החליטו להמשיך להסתדר ולא להטיל קנסות יקרים על מוצרים אחד של השני. זה טוב לחברות שמוכרות דברים בין המדינות.",
@@ -440,101 +230,6 @@
   "evaluated": true
  },
  {
-  "ts": 1797501498,
-  "time": "2026-12-17T09:58Z",
-  "title": "אופ\"ק מורידה את תחזית הביקוש לנפט לשנת 2026",
-  "summary": "ארגון אופ\"ק עדכן כלפי מטה את תחזית הצמיחה בביקוש העולמי לנפט לשנת 2026, מה שמעיד על חששות מהאטה כלכלית.",
-  "kid": "מדינות הנפט חושבות שאנשים יקנו פחות נפט בעתיד. זה יכול לגרום למחיר הנפט לרדת, מה שמשפיע על חברות אנרגיה.",
-  "i18n": {
-   "title": {
-    "he": "אופ\"ק מורידה את תחזית הביקוש לנפט לשנת 2026",
-    "en": "OPEC lowers oil demand growth forecast for 2026",
-    "ar": "أوبك تخفض توقعات نمو الطلب على النفط لعام 2026",
-    "ru": "ОПЕК снизила прогноз роста спроса на нефть на 2026 год"
-   },
-   "summary": {
-    "he": "ארגון אופ\"ק עדכן כלפי מטה את תחזית הצמיחה בביקוש העולמי לנפט לשנת 2026, מה שמעיד על חששות מהאטה כלכלית.",
-    "en": "OPEC has revised downward its forecast for global oil demand growth for 2026, signaling concerns about an economic slowdown.",
-    "ar": "قامت منظمة أوبك بتعديل توقعات نمو الطلب العالمي على النفط لعام 2026 نحو الانخفاض، مما يشير إلى مخاوف بشأن تباطؤ اقتصادي.",
-    "ru": "ОПЕК пересмотрела в сторону понижения прогноз роста мирового спроса на нефть на 2026 год, что указывает на опасения по поводу замедления экономического роста."
-   },
-   "kid": {
-    "he": "מדינות הנפט חושבות שאנשים יקנו פחות נפט בעתיד. זה יכול לגרום למחיר הנפט לרדת, מה שמשפיע על חברות אנרגיה.",
-    "en": "Oil-producing countries think people will buy less oil in the future. This could make the price of oil go down, which affects energy companies.",
-    "ar": "تعتقد الدول المنتجة للنفط أن الناس سيشترون نفطاً أقل في المستقبل. هذا قد يجعل سعر النفط ينخفض، مما يؤثر على شركات الطاقة.",
-    "ru": "Нефтедобывающие страны считают, что люди будут покупать меньше нефти в будущем. Это может привести к снижению цены на нефть, что влияет на энергетические компании."
-   }
-  },
-  "category": "commodities",
-  "severity": 5,
-  "confidence": "medium",
-  "sources": [],
-  "impacts": [
-   {
-    "ticker": "USO",
-    "direction": "down",
-    "t0": 1797501498,
-    "reason": "תחזית ביקוש חלשה",
-    "reason_i18n": {
-     "he": "תחזית ביקוש חלשה",
-     "en": "Weak demand forecast",
-     "ar": "توقعات طلب ضعيفة",
-     "ru": "Слабый прогноз спроса"
-    },
-    "name_i18n": {
-     "he": "נפט גולמי",
-     "en": "Crude Oil ETF",
-     "ar": "صندوق النفط الخام",
-     "ru": "ETF на сырую нефть"
-    },
-    "price_at_alert": 132.34,
-    "entry_price": 135.84,
-    "entry_time": "2026-12-17T14:30+00:00",
-    "exit_price": 136.61,
-    "exit_date": "2026-12-18",
-    "change_pct": 0.57,
-    "bench": "SPY",
-    "bench_change_pct": 3.18,
-    "excess_pct": -2.61,
-    "edge_pct": 2.61,
-    "hit": true,
-    "hit_raw": false
-   },
-   {
-    "ticker": "XLE",
-    "direction": "down",
-    "t0": 1797501498,
-    "reason": "ירידה צפויה בהכנסות חברות הנפט",
-    "reason_i18n": {
-     "he": "ירידה צפויה בהכנסות חברות הנפט",
-     "en": "Expected decline in oil company revenues",
-     "ar": "انخفاض متوقع في إيرادات شركات النفط",
-     "ru": "Ожидаемое снижение доходов нефтяных компаний"
-    },
-    "name_i18n": {
-     "he": "סקטור האנרגיה",
-     "en": "Energy Sector ETF",
-     "ar": "قطاع الطاقة",
-     "ru": "Энергетический сектор"
-    },
-    "price_at_alert": 57.19,
-    "entry_price": 57.91,
-    "entry_time": "2026-12-17T14:30+00:00",
-    "exit_price": 60.07,
-    "exit_date": "2026-12-18",
-    "change_pct": 3.73,
-    "bench": "SPY",
-    "bench_change_pct": 3.18,
-    "excess_pct": 0.55,
-    "edge_pct": -0.55,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "8d76bb248f64",
-  "evaluated": true
- },
- {
   "ts": 1797524785,
   "time": "2026-12-17T16:26Z",
   "title": "העלאת ריבית ב-ECB ודנמרק",
@@ -667,84 +362,6 @@
    }
   ],
   "last_update": 1797551772,
-  "evaluated": true
- },
- {
-  "ts": 1797524785,
-  "time": "2026-12-17T16:26Z",
-  "title": "איראן עוקפת סנקציות באמצעות זהב",
-  "summary": "דיווחים על כך שאיראן משתמשת במיליארדי דולרים בזהב כדי לעקוף סנקציות אמריקאיות, מה שמעורר אזהרות חדשות למדינות המשתפות פעולה.",
-  "kid": "איראן מנסה להשיג כסף בדרכים עקיפות למרות הסנקציות. זה עלול להוביל לעוד הגבלות סחר מצד ארה\"ב.",
-  "i18n": {
-   "title": {
-    "he": "איראן עוקפת סנקציות באמצעות זהב",
-    "en": "Iran evades sanctions using gold",
-    "ar": "إيران تتهرب من العقوبات باستخدام الذهب",
-    "ru": "Иран обходит санкции с помощью золота"
-   },
-   "summary": {
-    "he": "דיווחים על כך שאיראן משתמשת במיליארדי דולרים בזהב כדי לעקוף סנקציות אמריקאיות, מה שמעורר אזהרות חדשות למדינות המשתפות פעולה.",
-    "en": "Reports indicate Iran is using billions in gold to bypass US sanctions, triggering new warnings to nations involved in the trade.",
-    "ar": "تشير التقارير إلى أن إيران تستخدم مليارات الدولارات من الذهب للالتفاف على العقوبات الأمريكية، مما أثار تحذيرات جديدة للدول المشاركة في التجارة.",
-    "ru": "Сообщается, что Иран использует миллиарды долларов в золоте для обхода санкций США, что вызвало новые предупреждения странам, участвующим в этой торговле."
-   },
-   "kid": {
-    "he": "איראן מנסה להשיג כסף בדרכים עקיפות למרות הסנקציות. זה עלול להוביל לעוד הגבלות סחר מצד ארה\"ב.",
-    "en": "Iran is trying to get money in indirect ways despite sanctions. This could lead to more trade restrictions from the US.",
-    "ar": "تحاول إيران الحصول على المال بطرق غير مباشرة رغم العقوبات. هذا قد يؤدي إلى المزيد من القيود التجارية من الولايات المتحدة.",
-    "ru": "Иран пытается получить деньги окольными путями, несмотря на санкции. Это может привести к новым торговым ограничениям со стороны США."
-   }
-  },
-  "category": "geopolitics",
-  "severity": 5,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT2k4QWs2clJSQnJObjVNQVFucmgxeExzZ3I5NTJnd1U1Z0pBa1loeU9ORnVrX1Z0UjN1blZ6SlJqNUVEM2d5a2F0Qkh4UFlvQ0ZpZ2JqX3h2TGFsMmZBV0FGZms2c0owcHh1ekpCNzgzcnZVeXkwRTVxdnNQNkdLOEd4U0dMXzRlT1k3NnpNU1luVm5lbGVvNw?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONXAwWU1hUVh6b1FUb2RoVmY5Z2pva005a3lDblJyX0pMaEN4YWNfakJ2VkpGY3dIMUFjVFVqaE82aF9ZQ0xJRDRXSkhIbUE5LVlmSmZwbkNZWXRBZHExay1ZWmxJRUROYmc0Sm96SGgxcnRsWTMtTDh3T192R0JmamEzbm9UZGlNaS1mMG95eUZILXAxMTU0adIBngFBVV95cUxQbGx1OEhRclUxNG1tSjVBRC1XMllDY09TbXd3ZHE0dlVWS0d2ak4xeWlVb3J5LTRvU2E0emYwR0J2ZzlVbDEwXzh1WGdaNl8wZk4wd2paSzR6X2FmX3NoMy15NGMwaEZZaUttYlZCdzZ6QTYxbmsxRUpHMzFoRjZGMzFhbE9wU0JYYmtYX0FqSVRIMElRRU1EZUxrd1Radw?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWkhJcFQzU1A3TUxPS0ROdnVjM1lkaHlwX3ZuTmdlc3ZwRFduRXJydVE5bDdabV83dGMzaUctTE05dng4eUxNVFBWcW1ELWl3ZWFnR251YnhucXV0RzY0UkpRaUhSLUpVZjlCclNPejhVazBuaVJnaHY3LVV4bjI4N0lVSDB2Q0th?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "GLD",
-    "direction": "up",
-    "t0": 1797524785,
-    "reason": "ביקוש מוגבר לזהב ככלי לעקיפת סנקציות.",
-    "reason_i18n": {
-     "he": "ביקוש מוגבר לזהב ככלי לעקיפת סנקציות.",
-     "en": "Increased demand for gold as a tool to bypass sanctions.",
-     "ar": "زيادة الطلب على الذهب كأداة للالتفاف على العقوبات.",
-     "ru": "Повышенный спрос на золото как инструмент обхода санкций."
-    },
-    "name_i18n": {
-     "he": "זהב",
-     "en": "Gold",
-     "ar": "الذهب",
-     "ru": "Золото"
-    },
-    "price_at_alert": 336.5263,
-    "entry_price": 336.535,
-    "entry_time": "2026-12-17T16:30+00:00",
-    "exit_price": 334.02,
-    "exit_date": "2026-12-18",
-    "change_pct": -0.75,
-    "bench": "SPY",
-    "bench_change_pct": 1.8,
-    "excess_pct": -2.55,
-    "edge_pct": -2.55,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "08f8b6cec774",
   "evaluated": true
  },
  {
@@ -13033,9 +12650,43 @@
      "ru": "Boeing — крупный американский производитель самолетов"
     },
     "price_at_alert": 161.19
+   },
+   {
+    "ticker": "ITA",
+    "direction": "down",
+    "t0": 1798130075,
+    "reason": "זכייה של יצרניות סיניות על חשבון חברות מערביות פוגעת פוטנציאלית בנתח השוק שלהן.",
+    "reason_i18n": {
+     "he": "זכייה של יצרניות סיניות על חשבון חברות מערביות פוגעת פוטנציאלית בנתח השוק שלהן.",
+     "en": "Chinese manufacturers winning contracts at the expense of Western firms impacts their market share potential.",
+     "ar": "فوز الشركات المصنعة الصينية بعقود على حساب الشركات الغربية يؤثر على حصتها في السوق.",
+     "ru": "Победа китайских производителей за счет западных фирм потенциально влияет на их рыночную долю."
+    },
+    "name_i18n": {
+     "he": "קרן סל לתעופה וביטחון",
+     "en": "ITA - US Aerospace & Defense ETF",
+     "ar": "صندوق الدفاع والفضاء الأمريكي",
+     "ru": "ETF аэрокосмической и оборонной промышленности США"
+    },
+    "price_at_alert": 75.96
    }
   ],
-  "id": "c7afc0e01f95"
+  "id": "c7afc0e01f95",
+  "updates": [
+   {
+    "ts": 1798130075,
+    "time": "2026-12-24T16:34Z",
+    "severity": 3,
+    "summary": "בנגלדש מתקדמת עם עסקת רכש של 20 מטוסי קרב מסוג J-10CE מתוצרת סין.",
+    "i18n": {
+     "he": "בנגלדש מתקדמת עם עסקת רכש של 20 מטוסי קרב מסוג J-10CE מתוצרת סין.",
+     "en": "Bangladesh is moving forward with a procurement deal to purchase 20 Chinese J-10CE fighter jets.",
+     "ar": "بنغلاديش تمضي قدماً في صفقة شراء 20 طائرة مقاتلة صينية من طراز J-10CE.",
+     "ru": "Бангладеш продвигает сделку по закупке 20 китайских истребителей J-10CE."
+    }
+   }
+  ],
+  "last_update": 1798130075
  },
  {
   "ts": 1798103642,
@@ -13175,5 +12826,77 @@
    }
   ],
   "id": "bbda0bfb8f9e"
+ },
+ {
+  "ts": 1798130075,
+  "time": "2026-12-24T16:34Z",
+  "title": "תקיפת מכליות במיצר הורמוז ומפרץ עומאן",
+  "summary": "לפחות שלוש מכליות נפגעו ממוקשים ימיים במיצר הורמוז, ושני אנשי צוות הודיים נעדרים לאחר פגיעה במכליות מול חופי עומאן.",
+  "kid": "סירות או מוקשים פגעו במכליות נפט גדולות במזרח התיכון. זה עלול לגרום למחירי הדלק והנפט בעולם לעלות.",
+  "i18n": {
+   "title": {
+    "he": "תקיפת מכליות במיצר הורמוז ומפרץ עומאן",
+    "en": "Tankers Struck in Strait of Hormuz and Gulf of Oman",
+    "ar": "ضرب ناقلات في مضيق هرمز وخليج عمان",
+    "ru": "Удары по танкерам в Ормузском проливе и Оманском заливе"
+   },
+   "summary": {
+    "he": "לפחות שלוש מכליות נפגעו ממוקשים ימיים במיצר הורמוז, ושני אנשי צוות הודיים נעדרים לאחר פגיעה במכליות מול חופי עומאן.",
+    "en": "At least three tankers were struck by naval mines in the Strait of Hormuz, and two Indian crew members are missing after tankers were hit off the Oman coast.",
+    "ar": "تعرضت ثلاث ناقلات على الأقل لضربات بأنغام بحرية في مضيق هرمز، وفقدان بحارين هنديين إثر استهداف ناقلات قبالة ساحل عمان.",
+    "ru": "По меньшей мере три танкера подорвались на морских минах в Ормузском проливе, два члена экипажа из Индии пропали без вести после ударов по танкерам у берегов Омана."
+   },
+   "kid": {
+    "he": "סירות או מוקשים פגעו במכליות נפט גדולות במזרח התיכון. זה עלול לגרום למחירי הדלק והנפט בעולם לעלות.",
+    "en": "Large oil tankers were hit by explosions or mines in the Middle East. This could make oil and gasoline prices go up.",
+    "ar": "تعرضت ناقلات نفط كبيرة لانفجارات أو ألغام في الشرق الأوسط. هذا قد يجعل أسعار النفط والبنزين ترتفع.",
+    "ru": "Крупные нефтяные танкеры подверглись ударам на Ближнем Востоке. Это может привести к росту цен на нефть и бензин."
+   }
+  },
+  "category": "commodities",
+  "severity": 7,
+  "confidence": "high",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "USO",
+    "direction": "up",
+    "t0": 1798130075,
+    "reason": "חשש שיבושים באספקת הנפט במיצר הורמוז מעלה את מחירי האנרגיה.",
+    "reason_i18n": {
+     "he": "חשש שיבושים באספקת הנפט במיצר הורמוז מעלה את מחירי האנרגיה.",
+     "en": "Fear of oil supply disruptions in the Strait of Hormuz pushes energy prices higher.",
+     "ar": "خوف من اضطرابات إمدادات النفط في مضيق هرمز يدفع أسعار الطاقة للارتفاع.",
+     "ru": "Опасения перебоев с поставками нефти в Ормузском проливе поднимают цены на энергоносители."
+    },
+    "name_i18n": {
+     "he": "קרן סל על נפט גולמי",
+     "en": "USO - Crude Oil Fund",
+     "ar": "صندوق النفط الخام",
+     "ru": "Фонд сырой нефти"
+    },
+    "price_at_alert": 136.6
+   },
+   {
+    "ticker": "XLE",
+    "direction": "up",
+    "t0": 1798130075,
+    "reason": "מחירי נפט גבוהים תומכים במניות חברות האנרגיה.",
+    "reason_i18n": {
+     "he": "מחירי נפט גבוהים תומכים במניות חברות האנרגיה.",
+     "en": "Higher oil prices support the stocks of energy companies.",
+     "ar": "أسعار النفط الأعلى تدعم أسهم شركات الطاقة.",
+     "ru": "Более высокие цены на нефть поддерживают акции энергетических компаний."
+    },
+    "name_i18n": {
+     "he": "סקטור האנרגיה בארה\"ב",
+     "en": "XLE - Energy Select Sector SPDR Fund",
+     "ar": "قطاع الطاقة الأمريكي",
+     "ru": "Энергетический сектор США"
+    },
+    "price_at_alert": 62.03
+   }
+  ],
+  "id": "0ca36dba1f85"
  }
 ]
