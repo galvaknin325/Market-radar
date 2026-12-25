@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T08:10Z",
+ "generated": "2026-12-25T15:47Z",
  "trade_size": 1000,
  "important": {
   "trades": 678,
@@ -802,11 +802,11 @@
   ]
  },
  "all": {
-  "trades": 1744,
+  "trades": 1745,
   "wins": 885,
   "hits": 873,
-  "pnl": 2304.2,
-  "bench_pnl": -5601.9,
+  "pnl": 2290.7,
+  "bench_pnl": -5602.3,
   "invested_per_trade": 1000,
   "best": {
    "date": "2026-11-05",
@@ -1026,9 +1026,33 @@
     "date": "2026-12-24",
     "equity": 2304.2,
     "bench": -5601.9
+   },
+   {
+    "date": "2026-12-25",
+    "equity": 2290.7,
+    "bench": -5602.3
    }
   ],
   "recent": [
+   {
+    "date": "2026-12-25",
+    "ticker": "ESLT.TA",
+    "dir": "up",
+    "severity": 3,
+    "cat": "contracts",
+    "id": "bbda0bfb8f9e",
+    "title": "אלביט מערכות מעמידה את חברת הבת קינטיקס למכירה ב-300 מיליון דולר",
+    "title_i18n": {
+     "he": "אלביט מערכות מעמידה את חברת הבת קינטיקס למכירה ב-300 מיליון דולר",
+     "en": "Elbit Systems Puts Kinetics Up for Sale at $300 Million",
+     "ar": "إلبيت سيستمز تعروض شركة كينيتكس التابعة للبيع مقابل 300 مليون دولار",
+     "ru": "Elbit Systems выставляет дочернюю компанию Kinetics на продажу за 300 млн долларов"
+    },
+    "change_pct": -1.35,
+    "hit": false,
+    "pnl": -13.5,
+    "bench_pnl": -0.4
+   },
    {
     "date": "2026-12-24",
     "ticker": "XLE",
@@ -1579,25 +1603,6 @@
     "hit": false,
     "pnl": -43.1,
     "bench_pnl": 7.6
-   },
-   {
-    "date": "2026-12-23",
-    "ticker": "MRNA",
-    "dir": "up",
-    "severity": 4,
-    "cat": "health",
-    "id": "7bc9d6a32dad",
-    "title": "עלייה חדה במקרי חצבת בעולם",
-    "title_i18n": {
-     "he": "עלייה חדה במקרי חצבת בעולם",
-     "en": "Sharp rise in measles cases globally",
-     "ar": "ارتفاع حاد في حالات الحصبة عالمياً",
-     "ru": "Резкий рост случаев кори по всему миру"
-    },
-    "change_pct": 3.76,
-    "hit": true,
-    "pnl": 37.6,
-    "bench_pnl": 13.4
    }
   ]
  }
