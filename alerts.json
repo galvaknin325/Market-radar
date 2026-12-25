@@ -1,434 +1,5 @@
 [
  {
-  "ts": 1797540222,
-  "time": "2026-12-17T20:43Z",
-  "title": "מתקפת סייבר משביתה את חברת האנרגיה הפולנית אורלן",
-  "summary": "חברת האנרגיה הפולנית אורלן אישרה כי מתקפת סייבר השביתה את מערכות ה-IT שלה ועצרה את המסחר בגז.",
-  "kid": "האקרים פרצו למחשבים של חברת אנרגיה גדולה. זה מראה כמה חשוב להגן על תשתיות מפני מתקפות סייבר.",
-  "i18n": {
-   "title": {
-    "he": "מתקפת סייבר משביתה את חברת האנרגיה הפולנית אורלן",
-    "en": "Cyberattack halts Polish energy giant Orlen",
-    "ar": "هجوم سيبراني يعطل شركة الطاقة البولندية أورلين",
-    "ru": "Кибератака парализовала работу польского энергетического гиганта Orlen"
-   },
-   "summary": {
-    "he": "חברת האנרגיה הפולנית אורלן אישרה כי מתקפת סייבר השביתה את מערכות ה-IT שלה ועצרה את המסחר בגז.",
-    "en": "Polish energy company Orlen confirmed a cyberattack that cut off IT systems and halted gas trading operations.",
-    "ar": "أكدت شركة الطاقة البولندية أورلين وقوع هجوم سيبراني أدى إلى قطع أنظمة تكنولوجيا المعلومات وإيقاف عمليات تجارة الغاز.",
-    "ru": "Польская энергетическая компания Orlen подтвердила кибератаку, которая отключила IT-системы и остановила торговлю газом."
-   },
-   "kid": {
-    "he": "האקרים פרצו למחשבים של חברת אנרגיה גדולה. זה מראה כמה חשוב להגן על תשתיות מפני מתקפות סייבר.",
-    "en": "Hackers broke into the computers of a big energy company. This shows how important it is to protect infrastructure from cyberattacks.",
-    "ar": "اخترق قراصنة حواسيب شركة طاقة كبيرة. هذا يظهر مدى أهمية حماية البنية التحتية من الهجمات السيبرانية.",
-    "ru": "Хакеры взломали компьютеры крупной энергетической компании. Это показывает, насколько важно защищать инфраструктуру от кибератак."
-   }
-  },
-  "category": "cyber",
-  "severity": 4,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qc3drbXlxR2pvSUVXNDJDMzF1OVBXMzR0a3lzQXlFeWJQNTBpLTJ6dHhTa2pOZlhuV25R?oc=5"
-   },
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV1pEbFpYSzhQU21qRFo5SGE1eGxtLUV2Y0Jkal9Gcml0OVVUS3JLdVlMX1d0NzVvMFJodFIzWTU2Q0Q2WWc3RWxSSk9FUWk0SzhYUEdVZGhoTjFkQlNfWFMyaGNGMHZGSTM2Z05ISTJHYWRQV1RmSUNKVjVOZjcwT3JHcnRWSTA4UjdEY0hMNFNUQQ?oc=5"
-   },
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xVDVnNXczOEF4WE4xTldxd29yTjhYNmxoTTVRVmFwb0Z0bU9pd1Q4a1F5OXNIVDA2dTdRNE9VR09NazNOdUFJNTZVRGxwQXRWVWlFdU4waXQwdjhfRXFzbGY2QVo5TWNudDdnM21sZEV4MTZOc1hXNkdwR0U2dVk?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "CRWD",
-    "direction": "up",
-    "t0": 1797540222,
-    "reason": "ביקוש מוגבר לאבטחת סייבר",
-    "reason_i18n": {
-     "he": "ביקוש מוגבר לאבטחת סייבר",
-     "en": "Increased demand for cybersecurity",
-     "ar": "زيادة الطلب على الأمن السيبراني",
-     "ru": "Повышенный спрос на кибербезопасность"
-    },
-    "name_i18n": {
-     "he": "קראודסטרייק",
-     "en": "CrowdStrike",
-     "ar": "كراود سترايك",
-     "ru": "CrowdStrike"
-    },
-    "price_at_alert": 242.01,
-    "entry_price": 247.115,
-    "entry_time": "2026-12-18T14:30+00:00",
-    "exit_price": 256.13,
-    "exit_date": "2026-12-21",
-    "change_pct": 3.65,
-    "bench": "SPY",
-    "bench_change_pct": 2.03,
-    "excess_pct": 1.62,
-    "edge_pct": 1.62,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "XLE",
-    "direction": "down",
-    "t0": 1797612533,
-    "reason": "חשש ממתקפות סייבר נוספות על תשתיות אנרגיה עולמיות",
-    "reason_i18n": {
-     "he": "חשש ממתקפות סייבר נוספות על תשתיות אנרגיה עולמיות",
-     "en": "Heightened concerns over cyber threats targeting critical energy infrastructure",
-     "ar": "تصاعد المخاوف بشأن التهديدات السيبرانية التي تستهدف البنية التحتية للطاقة",
-     "ru": "Рост опасений по поводу киберугроз для критической энергетической инфраструктуры"
-    },
-    "name_i18n": {
-     "he": "XLE - קרן סל אנרגיה",
-     "en": "XLE - Energy Select Sector SPDR Fund",
-     "ar": "XLE - صندوق قطاع الطاقة",
-     "ru": "XLE - ETF энергетического сектора"
-    },
-    "price_at_alert": 60.11,
-    "entry_price": 60.12,
-    "entry_time": "2026-12-18T17:30+00:00",
-    "exit_price": 60.54,
-    "exit_date": "2026-12-21",
-    "change_pct": 0.7,
-    "bench": "SPY",
-    "bench_change_pct": 0.49,
-    "excess_pct": 0.21,
-    "edge_pct": -0.21,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "5e91a3a31091",
-  "updates": [
-   {
-    "ts": 1797612533,
-    "time": "2026-12-18T16:48Z",
-    "severity": 4,
-    "summary": "חברת האנרגיה הפולנית אורלן משחזרת את המערכות המרכזיות שלה לאחר מתקפת סייבר שעל פי החשד קשורה לרוסיה.",
-    "i18n": {
-     "he": "חברת האנרגיה הפולנית אורלן משחזרת את המערכות המרכזיות שלה לאחר מתקפת סייבר שעל פי החשד קשורה לרוסיה.",
-     "en": "Polish energy company Orlen is restoring its key systems following a cyberattack, with suspicions pointing towards Russia.",
-     "ar": "تعمل شركة الطاقة البولندية أورلن على استعادة أنظمتها الرئيسية إثر هجوم سيبراني، مع وجود شكوك تشير إلى روسيا.",
-     "ru": "Польская энергетическая компания Orlen восстанавливает ключевые системы после кибератаки, подозрения падают на Россию."
-    }
-   }
-  ],
-  "last_update": 1797612533,
-  "evaluated": true
- },
- {
-  "ts": 1797570006,
-  "time": "2026-12-18T05:00Z",
-  "title": "האפלוד-לויד מעלה את תעריפי ההובלה הימית ב-1,000 דולר לקונטיינר",
-  "summary": "חברת הספנות הגדולה האפלוד-לויד הודיעה על העלאת תעריפים של 1,000 דולר לקונטיינר בנתיבי הודו-צפון אמריקה ואירופה החל מינואר 2027.",
-  "kid": "חברת ספנות גדולה מייקרת את מחיר הובלת המכולות שלה. זה יכול להשפיע על מחירי מוצרים ועל מניות חברות שילוח ימי.",
-  "i18n": {
-   "title": {
-    "he": "האפלוד-לויד מעלה את תעריפי ההובלה הימית ב-1,000 דולר לקונטיינר",
-    "en": "Hapag-Lloyd announces US$1,000 per-container freight rate hike",
-    "ar": "هاباج-لويد تعلن عن زيادة في أسعار الشحن بمقدار 1000 دولار لكل حاوية",
-    "ru": "Hapag-Lloyd объявляет о повышении фрахтовых ставок на $1000 за контейнер"
-   },
-   "summary": {
-    "he": "חברת הספנות הגדולה האפלוד-לויד הודיעה על העלאת תעריפים של 1,000 דולר לקונטיינר בנתיבי הודו-צפון אמריקה ואירופה החל מינואר 2027.",
-    "en": "Major shipping line Hapag-Lloyd announced a US$1,000 per-container freight rate hike on India-North America and Europe trade routes starting January 2027.",
-    "ar": "أعلنت شركة الشحن الكبرى هاباج-لويد عن زيادة في أسعار الشحن بمقدار 1000 دولار لكل حاوية على خطوط التجارة بين الهند وأمريكا الشمالية وأوروبا بدءا من يناير 2027.",
-    "ru": "Крупный судоходный оператор Hapag-Lloyd объявил о повышении фрахтовых ставок на $1000 за контейнер на маршрутах из Индии в Северную Америку и Европу с января 2027 года."
-   },
-   "kid": {
-    "he": "חברת ספנות גדולה מייקרת את מחיר הובלת המכולות שלה. זה יכול להשפיע על מחירי מוצרים ועל מניות חברות שילוח ימי.",
-    "en": "A major shipping company is raising the price of moving cargo containers. This can affect product prices and shipping stock shares.",
-    "ar": "شركة شحن كبرى ترفع أسعار نقل الحاويات. قد يؤثر ذلك على أسعار المنتجات وأسهم شركات الشحن.",
-    "ru": "Крупная судоходная компания поднимает цены на перевозку контейнеров. Это может повлиять на цены товаров и акции транспортных компаний."
-   }
-  },
-  "category": "commodities",
-  "severity": 8,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNlRWMGNCUk5OcF9aUzZhTXpGaEpoU1lOTXF6bWJwc1NmYi1IRlc0RllGZG1iWE9BbUFiazBORkwwMnRZUy1xZTJYdjNzZWg3NWFJYmRvd3BCdkJLS2R2MTlRYnllUk4yLWVLcGN5S05CV3FiZFU4YlZjN1E2ODd4ZXNhdUVDdm05b1djWnFwSUtxTEJ3T1hicDZKOU9MMU1FZHdFUVNmNVh1YWZLWmVHVGlBYW5MSEVrVkdvMmNJWnJPWnNNemh4eUtzaEdGR29CaG1NTjU5ay1rNFgwR0tJX2pKNEdEbktXUjlYLWpHNlZXWTNLYjEzOG1rakhXcTg?oc=5"
-   },
-   {
-    "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdlRUSUtGUkVWTTN2WmFURGNJOTMtWGZ4Tk5mTUdYX3VHSnN3M1VyNzRfeTNHcHFtNjkyNnJVUkZ1c1ZxR1ZsNmpnYUEwX3ZZdFRGVWU0RjRnX1BicTI4OHdLSmVnUGZyeWNlUXRLei1kd2F4aVFEcXFDSHl0SDQxQmlzd0Zid2NQUmtrZzRxY1pKbXpOcS12MmU5YzExcUpya1lVNG1GYmNHRms2QWc?oc=5"
-   },
-   {
-    "name": "CNBC World",
-    "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
-   },
-   {
-    "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeUU5eElrc0EzbjMycUVib05sanZpZWE4bTdkSUpzaGJRMEgxei11eDJiMzQxS3ZFeVQzQUYxX0dELVRmSFExTjZWUS1adEFmMkFhbTZmOFVrOTJuTmdOUUhEazRPUkk3ZS12NWlMSjY5Xzk2MDlOQ1l1NHhOWnlySXk0VFNDOUtISENpQU9mMzE3dzZqYm5aZTItMXZwTTNkaXVfTjJqbms1X0U?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "ZIM",
-    "direction": "up",
-    "t0": 1797570006,
-    "reason": "העלאות תעריפים רוחביות מצד חברות ענק תומכות בהכנסות הספנות למרות תנודתיות",
-    "reason_i18n": {
-     "he": "העלאות תעריפים רוחביות מצד חברות ענק תומכות בהכנסות הספנות למרות תנודתיות",
-     "en": "Broad rate hikes by industry giants support shipping revenues despite volatility",
-     "ar": "زيادات الأسعار الواسعة من قبل عمالقة الصناعة تدعم إيرادات الشحن",
-     "ru": "Широкое повышение ставок гигантами отрасли поддерживает доходы морских перевозчиков"
-    },
-    "name_i18n": {
-     "he": "צים – חברת ספנות מכולות בינלאומית",
-     "en": "ZIM – ZIM Integrated Shipping Services",
-     "ar": "ZIM – شركة زيم للشحن البحري",
-     "ru": "ZIM – судовладелец и контейнерный оператор"
-    },
-    "price_at_alert": 32.65,
-    "entry_price": 32.62,
-    "entry_time": "2026-12-18T14:30+00:00",
-    "exit_price": 33.12,
-    "exit_date": "2026-12-21",
-    "change_pct": 1.53,
-    "bench": "SPY",
-    "bench_change_pct": 2.03,
-    "excess_pct": -0.5,
-    "edge_pct": -0.5,
-    "hit": false,
-    "hit_raw": true
-   },
-   {
-    "ticker": "FDX",
-    "direction": "down",
-    "t0": 1797570006,
-    "reason": "עלויות שילוח גבוהות יותר עלולות ללחוץ על מרווחי הרווח של שרשרת האספקה",
-    "reason_i18n": {
-     "he": "עלויות שילוח גבוהות יותר עלולות ללחוץ על מרווחי הרווח של שרשרת האספקה",
-     "en": "Higher shipping costs can squeeze supply chain and logistics profit margins",
-     "ar": "تكاليف الشحن الأعلى قد تضغط على هوامش ربح سلاسل الإمداد",
-     "ru": "Более высокие расходы на доставку могут давить на маржу логистических компаний"
-    },
-    "name_i18n": {
-     "he": "פדקס – ענקית לוגיסטיקה ושילוח",
-     "en": "FDX – FedEx Corporation",
-     "ar": "FDX – شركةفيديكس للخدمات اللوجستية",
-     "ru": "FDX – логистический гигант FedEx"
-    },
-    "price_at_alert": 299.65,
-    "entry_price": 301.12,
-    "entry_time": "2026-12-18T14:30+00:00",
-    "exit_price": 303.15,
-    "exit_date": "2026-12-21",
-    "change_pct": 0.67,
-    "bench": "SPY",
-    "bench_change_pct": 2.03,
-    "excess_pct": -1.36,
-    "edge_pct": 1.36,
-    "hit": true,
-    "hit_raw": false
-   },
-   {
-    "ticker": "XLE",
-    "direction": "up",
-    "t0": 1797627099,
-    "reason": "חששות מהיצע נפט עקב שיבושים במצרי הורמוז.",
-    "reason_i18n": {
-     "he": "חששות מהיצע נפט עקב שיבושים במצרי הורמוז.",
-     "en": "Concerns over oil supply due to disruptions in the Strait of Hormuz.",
-     "ar": "مخاوف بشأن إمدادات النفط بسبب الاضطرابات في مضيق هرمز.",
-     "ru": "Опасения по поводу поставок нефти из-за перебоев в Ормузском проливе."
-    },
-    "name_i18n": {
-     "he": "סקטור האנרגיה",
-     "en": "Energy Sector",
-     "ar": "قطاع الطاقة",
-     "ru": "Энергетический сектор"
-    },
-    "price_at_alert": 60.105,
-    "entry_price": 59.71,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 61.44,
-    "exit_date": "2026-12-22",
-    "change_pct": 2.9,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": 3.26,
-    "edge_pct": 3.26,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "5d34c0c48a27",
-  "updates": [
-   {
-    "ts": 1797627099,
-    "time": "2026-12-18T20:51Z",
-    "severity": 8,
-    "summary": "התקפות על מכליות בים האדום ובמצרי הורמוז מובילות לירידה חדה בנפח התעבורה הימית ולעלייה בעלויות השילוח.",
-    "i18n": {
-     "he": "התקפות על מכליות בים האדום ובמצרי הורמוז מובילות לירידה חדה בנפח התעבורה הימית ולעלייה בעלויות השילוח.",
-     "en": "Attacks on tankers in the Red Sea and Strait of Hormuz are leading to a sharp drop in maritime traffic and rising shipping costs.",
-     "ar": "تؤدي الهجمات على الناقلات في البحر الأحمر ومضيق هرمز إلى انخفاض حاد في حركة الشحن البحري وارتفاع تكاليف الشحن.",
-     "ru": "Атаки на танкеры в Красном море и Ормузском проливе приводят к резкому сокращению морских перевозок и росту стоимости доставки."
-    }
-   }
-  ],
-  "last_update": 1797627099,
-  "evaluated": true
- },
- {
-  "ts": 1797570006,
-  "time": "2026-12-18T05:00Z",
-  "title": "מנכ\"ל בנק אמריקאי מזהיר מפני מתקפות סייבר מונעות בינה מלאכותית",
-  "summary": "מנכ\"ל של בנק אמריקאי גדול הזהיר מפני הסלמה חמורה באיומי מתקפות סייבר המונעות על ידי כלי בינה מלאכותית ומכוונות למגזר הפיננסי.",
-  "kid": "ראש בנק בארה\"ב אומר שמערכות מחשב עלולות לעבור התקפות סייבר חכמות במיוחד שמופעלות על ידי בינה מלאכותית. זה יכול לעזור למניות אבטחת מידע.",
-  "i18n": {
-   "title": {
-    "he": "מנכ\"ל בנק אמריקאי מזהיר מפני מתקפות סייבר מונעות בינה מלאכותית",
-    "en": "US banking CEO sounds alarm on AI-fueled cyberattack threat",
-    "ar": "رئيس تنفيذي لمصرف أمريكي يحذر من تهديدات الهجمات السيبرانية المدعومة بالذكاء الاصطناعي",
-    "ru": "Глава американского банка бьет тревогу из-за кибератак с использованием ИИ"
-   },
-   "summary": {
-    "he": "מנכ\"ל של בנק אמריקאי גדול הזהיר מפני הסלמה חמורה באיומי מתקפות סייבר המונעות על ידי כלי בינה מלאכותית ומכוונות למגזר הפיננסי.",
-    "en": "A major US banking CEO issued a stark warning regarding escalating AI-fueled cyberattack threats targeting the financial sector.",
-    "ar": "أطلق الرئيس التنفيذي لبنك أمريكي كبير تحذيرا شديد اللهجة بشأن تصاعد تهديدات الهجمات السيبرانية الموجهة بالذكاء الاصطناعي.",
-    "ru": "Глава крупного американского банка выступил с суровым предупреждением об эскалации киберугроз с ИИ, нацеленных на филсектор."
-   },
-   "kid": {
-    "he": "ראש בנק בארה\"ב אומר שמערכות מחשב עלולות לעבור התקפות סייבר חכמות במיוחד שמופעלות על ידי בינה מלאכותית. זה יכול לעזור למניות אבטחת מידע.",
-    "en": "A US bank chief says computer systems could face smart cyberattacks powered by artificial intelligence. This can help cybersecurity stock shares.",
-    "ar": "رئيس مصرف أمريكي يقول إن الأنظمة قد تواجه هجمات سيبرانية ذكية مدعومة بالذكاء الاصطناعي. قد يساعد ذلك أسهم الأمن السيبراني.",
-    "ru": "Глава банка в США заявил, что системы могут столкнуться с умными кибератаками на базе ИИ. Это может поддержать акции кибербезопасности."
-   }
-  },
-  "category": "cyber",
-  "severity": 6,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRTQ2US1lb1ZtcGNFUTloMnVnY1hRMnVxbEpOMXRDYUxCRGZ2YWJEMGZqVkU2MkhJX3B5X0U3QktOYXBLUjZMU0VXeUpMUm9FMVVZZ28ySklKYlU5N2hER3VDWmxrMGJpeXJkLWcydjVGcmQ1NFZ6ZDNaQ0NBYzVRWkZ0NE9CTUJLYWZJbDMyS0w5UGdia0FsUjBENzh0UkRWeFdCUkNqZFpsOUliYnFyWDZ0UGkwcVB6U1llQ2xpMmRTM2s?oc=5"
-   },
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMGdBQUhjZXBmQW82WkRvVTdiME5HemZzNHkzRXQxLTVMM0ZQaEFhWENTUGhnUXFrUXB2d2M1RXFDNzJzS2trRlZHU3VKWFBCd0V0b3lBNkltWG5oMzdlUmQyQ3VHZFYtRFFCVXRGM0RTaV9VQm8xbEZiaEFWbUFROWdBYTBKaU9oaDFZRERiV1dITWUybF9XYnlWNkUwaWppTVR3?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "CRWD",
-    "direction": "up",
-    "t0": 1797570006,
-    "reason": "איומי סייבר מתוחכמים המונעים ב-AI מעלים את הביקוש لפתרונות הגנה מתקדמים",
-    "reason_i18n": {
-     "he": "איומי סייבר מתוחכמים המונעים ב-AI מעלים את הביקוש لפתרונות הגנה מתקדמים",
-     "en": "Sophisticated AI-driven cyber threats increase demand for advanced protection solutions",
-     "ar": "التهديدات السيبرانية المدعومة بالذكاء الاصطناعي تزيد الطلب على حلول حماية متقدمة",
-     "ru": "Сложные киберугрозы на базе ИИ повышают спрос на передовые решения защиты"
-    },
-    "name_i18n": {
-     "he": "קראודסטרייק – חברת אבטחת מידע בענן",
-     "en": "CRWD – CrowdStrike Holdings",
-     "ar": "CRWD – كراودسترايك للأمن السيبراني",
-     "ru": "CRWD – компания кибербезопасности CrowdStrike"
-    },
-    "price_at_alert": 241.1,
-    "entry_price": 247.115,
-    "entry_time": "2026-12-18T14:30+00:00",
-    "exit_price": 256.13,
-    "exit_date": "2026-12-21",
-    "change_pct": 3.65,
-    "bench": "SPY",
-    "bench_change_pct": 2.03,
-    "excess_pct": 1.62,
-    "edge_pct": 1.62,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "KRE",
-    "direction": "down",
-    "t0": 1797570006,
-    "reason": "חששות מוגברים מפני מתקפות סייבר עלולים להכביד לטווח קצר על סנטימנט המניות במגזר הפיננסי",
-    "reason_i18n": {
-     "he": "חששות מוגברים מפני מתקפות סייבר עלולים להכביד לטווח קצר על סנטימנט המניות במגזר הפיננסי",
-     "en": "Elevated cyberattack concerns can briefly weigh on sentiment for financial sector stocks",
-     "ar": "المخاوف المتزايدة من الهجمات السيبرانية قد تضغط على معنويات أسهم القطاع المالي",
-     "ru": "Повышенные опасения кибератак могут краткосрочно давить на настроения в филсекторе"
-    },
-    "name_i18n": {
-     "he": "אי־טי־אף בנקים אזוריים בארה\"ב",
-     "en": "KRE – SPDR S&P Regional Banking ETF",
-     "ar": "KRE – صندوق البنوك الإقليمية الأمريكية",
-     "ru": "KRE – ETF региональных банков США"
-    },
-    "price_at_alert": 61.33,
-    "entry_price": 61.25,
-    "entry_time": "2026-12-18T14:30+00:00",
-    "exit_price": 60.69,
-    "exit_date": "2026-12-21",
-    "change_pct": -0.91,
-    "bench": "SPY",
-    "bench_change_pct": 2.03,
-    "excess_pct": -2.95,
-    "edge_pct": 2.95,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "XLF",
-    "direction": "down",
-    "t0": 1797627099,
-    "reason": "עלויות תפעול גבוהות יותר עקב איומי סייבר.",
-    "reason_i18n": {
-     "he": "עלויות תפעול גבוהות יותר עקב איומי סייבר.",
-     "en": "Higher operating costs due to cyber threats.",
-     "ar": "تكاليف تشغيل أعلى بسبب التهديدات السيبرانية.",
-     "ru": "Более высокие операционные расходы из-за киберугроз."
-    },
-    "name_i18n": {
-     "he": "סקטור הפיננסים",
-     "en": "Financial Sector",
-     "ar": "القطاع المالي",
-     "ru": "Финансовый сектор"
-    },
-    "price_at_alert": 54.945,
-    "entry_price": 54.85,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 55.23,
-    "exit_date": "2026-12-22",
-    "change_pct": 0.69,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": 1.06,
-    "edge_pct": -1.06,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "5bc096871d39",
-  "updates": [
-   {
-    "ts": 1797627099,
-    "time": "2026-12-18T20:51Z",
-    "severity": 6,
-    "summary": "בנקים אמריקאיים גדולים מקשרים עלייה במתקפות סייבר מתוחכמות לשימוש בבינה מלאכותית על ידי מדינות עוינות.",
-    "i18n": {
-     "he": "בנקים אמריקאיים גדולים מקשרים עלייה במתקפות סייבר מתוחכמות לשימוש בבינה מלאכותית על ידי מדינות עוינות.",
-     "en": "Major US banks are linking a surge in sophisticated cyberattacks to the use of AI by hostile states.",
-     "ar": "تربط البنوك الأمريكية الكبرى ارتفاع الهجمات السيبرانية المتطورة باستخدام الذكاء الاصطناعي من قبل دول معادية.",
-     "ru": "Крупные американские банки связывают рост числа сложных кибератак с использованием искусственного интеллекта враждебными государствами."
-    }
-   }
-  ],
-  "last_update": 1797627099,
-  "evaluated": true
- },
- {
   "ts": 1797592050,
   "time": "2026-12-18T11:07Z",
   "title": "אוקראינה תקפה את גשר קרים",
@@ -580,114 +151,6 @@
  {
   "ts": 1797612533,
   "time": "2026-12-18T16:48Z",
-  "title": "ריית'און (RTX) בוחרת בג'נרל מוטורס לייצור רכיבי טילי טומהוק",
-  "summary": "חברת הביטחון RTX העניקה subcontract לג'נרל מוטורס (GM Defense) לייצור רכיבים עבור טילי הטומהוק.",
-  "kid": "חברת RTX נותנת לחברת הרכב ג'נרל מוטורס עבודה לבנות חלקים לטילים. זה יכול לעזור למניות של שתי החברות להרוויח יותר כסף מטילים.",
-  "i18n": {
-   "title": {
-    "he": "ריית'און (RTX) בוחרת בג'נרל מוטורס לייצור רכיבי טילי טומהוק",
-    "en": "RTX awards subcontract to GM for Tomahawk missile components",
-    "ar": "RTX تمنح عقداً من الباطن لشركة جنرال موتورز لتصنيع مكونات صواريخ توماهوك",
-    "ru": "RTX заключает субподряд с GM на производство компонентов для ракет Томагавк"
-   },
-   "summary": {
-    "he": "חברת הביטחון RTX העניקה subcontract לג'נרל מוטורס (GM Defense) לייצור רכיבים עבור טילי הטומהוק.",
-    "en": "Defense contractor RTX has awarded a subcontract to General Motors (GM Defense) to manufacture components for Tomahawk missiles.",
-    "ar": "منحت شركة الدفاع RTX عقداً فرعياً لشركة جنرال موتورز (GM Defense) لتصنيع مكونات لصواريخ توماهوك.",
-    "ru": "Оборонный подрядчик RTX выдал субподряд компании General Motors (GM Defense) на производство компонентов для ракет Томагавк."
-   },
-   "kid": {
-    "he": "חברת RTX נותנת לחברת הרכב ג'נרל מוטורס עבודה לבנות חלקים לטילים. זה יכול לעזור למניות של שתי החברות להרוויח יותר כסף מטילים.",
-    "en": "RTX is paying General Motors to help build parts for missiles. This team-up could help both companies make more money from defense projects.",
-    "ar": "تقوم شركة RTX بتوظيف جنرال موتورز للمساعدة في بناء أجزاء للصواريخ، مما قد يساعد الشركتين على كسب المزيد من الأموال.",
-    "ru": "RTX нанимает General Motors для помощи в создании деталей для ракет. Это сотрудничество может помочь обеим компаниям заработать больше."
-   }
-  },
-  "category": "contracts",
-  "severity": 4,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMWE2aHhmS1ZPdTRBV1VhT3g1N3FyZUVPZVZEd1BfdThQbFhWTGhoVUx4U3JQR2M5OVY2cEhhdnhRXzMwY2FwRUJ0ZmxPOHZqOF9SWUc5THBZZE1rUTVNSC1Ca2hZLVJNN2ZUR1VJVDByRHA2Nk4xRlNQWHZFQ25VQkU5aDdwRlJaeEN5M05hWGpFR1M5U284bHVidl82Z3ZwREMxOGdwMA?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVEI5a2JBZERqYnNNSkhFMXBPU1hLcnNwUmdDZzdhbElwTVgta3VXV0NMRDNJc2FkTVgwaTN6TWkxVkd5X3FwVEd3Ti1OOHN2ZExYNDEtNXd3U1MxcE9rSW82dDV0Q3czYnIzeHNPQWl6eFA0NHQzVjhzcHdPWE9pakYxd2g3RWpIaGFRbkZxbkJKV21LQTNlNzRWUzd4MzRVdzNvMTVPUW5ESFRjNk93TUtCOXBLRGNZSl84ZGZhTGxKUQ?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEVqWVhDV2tadUZma1l4TFhPc1Rpd0cyTnhSRXl4OHloTGlWWGhfczd6RjlpallsdC1vUmYwVWk3VDJ0VFhWalRkTWtTOGdsNXdGdkduc1JJNVppNnlkdEt5aHJqNWlzd0V0cGhOdG1tU1BqdUZWWUdIUjRjbUhraWtETGExZkg2SWUweFRLa2p4b3IzcUlfd3FRN2ZzM1VCZ00zVElKckd6aXNONTYwOV91SlBLVC1wRk1n?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "RTX",
-    "direction": "up",
-    "t0": 1797612533,
-    "reason": "קיבלה חוזה ומפתחת את ייצור טילי הטומהוק",
-    "reason_i18n": {
-     "he": "קיבלה חוזה ומפתחת את ייצור טילי הטומהוק",
-     "en": "Secured components partnership for Tomahawk missile production",
-     "ar": "حصلت على شراكة لتصنيع مكونات صواريخ توماهوك",
-     "ru": "Получила партнерство по производству компонентов для ракет Томагавк"
-    },
-    "name_i18n": {
-     "he": "RTX - ענקית הגנה",
-     "en": "RTX - major defense contractor",
-     "ar": "RTX - مقاول دفاعي كبير",
-     "ru": "RTX - крупный оборонный подрядчик"
-    },
-    "price_at_alert": 202.4,
-    "entry_price": 201.89,
-    "entry_time": "2026-12-18T17:30+00:00",
-    "exit_price": 205.41,
-    "exit_date": "2026-12-21",
-    "change_pct": 1.74,
-    "bench": "SPY",
-    "bench_change_pct": 0.49,
-    "excess_pct": 1.25,
-    "edge_pct": 1.25,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "GM",
-    "direction": "up",
-    "t0": 1797612533,
-    "reason": "נכנסת לייצור רכיבים צבאיים וטילי טומהוק",
-    "reason_i18n": {
-     "he": "נכנסת לייצור רכיבים צבאיים וטילי טומהוק",
-     "en": "Expands into defense manufacturing contracts via RTX",
-     "ar": "تتوسع في عقود التصنيع الدفاعي عبر RTX",
-     "ru": "Расширяет деятельность в сфере оборонных контрактов через RTX"
-    },
-    "name_i18n": {
-     "he": "GM - יצרנית רכב",
-     "en": "GM - major automaker",
-     "ar": "GM - شركة تصنيع سيارات كبرى",
-     "ru": "GM - крупный автопроизводитель"
-    },
-    "price_at_alert": 85.68,
-    "entry_price": 85.275,
-    "entry_time": "2026-12-18T17:30+00:00",
-    "exit_price": 91.42,
-    "exit_date": "2026-12-21",
-    "change_pct": 7.21,
-    "bench": "SPY",
-    "bench_change_pct": 0.49,
-    "excess_pct": 6.72,
-    "edge_pct": 6.72,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "2faace4223b1",
-  "evaluated": true
- },
- {
-  "ts": 1797612533,
-  "time": "2026-12-18T16:48Z",
   "title": "רעידת אדמה בעוצמה 7.1-7.2 פקדה את מחוז הוקאידו ביפן",
   "summary": "רעידת אדמה חזקה בעוצמה של 7.1 עד 7.2 דרגות פקדה את אזור הוקאידו ביפן. אזהרות צונאמי שהוצאו תחילה בוטלו בהמשך.",
   "kid": "רעידת אדמה חזקה מאוד הכתה ליד יפן, והיו חששות מצונאמי שבינתיים בוטלו. זה עשוי להשפיע על המדדים ביפן ובמניות באזור.",
@@ -788,346 +251,6 @@
    }
   ],
   "last_update": 1797657904,
-  "evaluated": true
- },
- {
-  "ts": 1797612533,
-  "time": "2026-12-18T16:48Z",
-  "title": "וולוו שוקלת לייצר רכבי ג'ילי באירופה כדי לעקוף מכסי סחר",
-  "summary": "חברת וולוו שוקלת לייצר רכבים של חברת האם ג'ילי בתוך אירופה כדי להימנע ממכסים שמטיל האיחוד האירופי.",
-  "kid": "חברת הרכב וולוו רוצה לבנות מכוניות של חברת ג'ילי באירופה כדי לא לשלם מסים גבוהים (מכסים). זה עוזר להם לחסוך כסף.",
-  "i18n": {
-   "title": {
-    "he": "וולוו שוקלת לייצר רכבי ג'ילי באירופה כדי לעקוף מכסי סחר",
-    "en": "Volvo could build Geely cars in Europe to avoid EU tariffs",
-    "ar": "فولفو قد تصنع سيارات جيلي في أوروبا لتجنب الرسوم الجمركية للاتحاد الأوروبي",
-    "ru": "Volvo может начать производство автомобилей Geely в Европе во избежание пошлин ЕС"
-   },
-   "summary": {
-    "he": "חברת וולוו שוקלת לייצר רכבים של חברת האם ג'ילי בתוך אירופה כדי להימנע ממכסים שמטיל האיחוד האירופי.",
-    "en": "Volvo is considering manufacturing Geely cars within Europe to bypass incoming European Union tariffs on imported vehicles.",
-    "ar": "تدرس شركة فولفو تصنيع سيارات جيلي داخل أوروبا لتجنب الرسوم الجمركية التي يفرضها الاتحاد الأوروبي.",
-    "ru": "Volvo рассматривает возможность производства автомобилей Geely в Европе, чтобы обойти пошлины ЕС."
-   },
-   "kid": {
-    "he": "חברת הרכב וולוו רוצה לבנות מכוניות של חברת ג'ילי באירופה כדי לא לשלם מסים גבוהים (מכסים). זה עוזר להם לחסוך כסף.",
-    "en": "Volvo might build Geely cars inside Europe so they don't have to pay extra taxes on imports, helping protect their sales.",
-    "ar": "قد تقوم فولفو ببناء سيارات جيلي داخل أوروبا لتجنب دفع ضرائب استيراد إضافية، مما يساعد في حماية مبيعاتها.",
-    "ru": "Volvo может производить машины Geely в Европе, чтобы не платить дополнительные налоги на импорт, защищая прибыль."
-   }
-  },
-  "category": "trade",
-  "severity": 3,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM2M3V0cxRFFBNGh6ZGJUdHNzbDdWWVE1U3ZKRWw3YlMxcHVWVFAyU0t5Z2s2SnJmWHJuTHNndlFmOXhUa1NnUTc1bWdVeTV2UVJ4S0dCU1lvRmpYMThLWmlWY3FZYUVwdkZBSDlZOWVEYTU1X3lmTmlIVG5mUURkbWRwMFFRQk5G?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "XLY",
-    "direction": "up",
-    "t0": 1797612533,
-    "reason": "הסתגלות יצרניות הרכב למכסים אירופיים עשויה לשפר מרג'ינים",
-    "reason_i18n": {
-     "he": "הסתגלות יצרניות הרכב למכסים אירופיים עשויה לשפר מרג'ינים",
-     "en": "Automakers adapting to tariffs to protect margins",
-     "ar": "تكيف صانعي السيارات مع الرسوم الجمركية لحماية هوامش الربح",
-     "ru": "Адаптация автопроизводителей к пошлинам для защиты маржи"
-    },
-    "name_i18n": {
-     "he": "XLY - קרן סל צרכנות מחזורית",
-     "en": "XLY - Consumer Discretionary ETF",
-     "ar": "XLY - صندوق قطاع السلع الاستهلاكية التحويلية",
-     "ru": "XLY - ETF циклических потребительских товаров"
-    },
-    "price_at_alert": 118.325,
-    "entry_price": 118.2,
-    "entry_time": "2026-12-18T17:30+00:00",
-    "exit_price": 117.51,
-    "exit_date": "2026-12-21",
-    "change_pct": -0.58,
-    "bench": "SPY",
-    "bench_change_pct": 0.49,
-    "excess_pct": -1.07,
-    "edge_pct": -1.07,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "af3992a66792",
-  "evaluated": true
- },
- {
-  "ts": 1797627099,
-  "time": "2026-12-18T20:51Z",
-  "title": "זלנסקי מציג תוכנית הפסקת אש",
-  "summary": "נשיא אוקראינה זלנסקי הציג תוכנית הפסקת אש בשלושה שלבים שתחל ב-24 בדצמבר, בעקבות שיחות עם הנשיא הנבחר טראמפ.",
-  "kid": "אוקראינה מציעה להפסיק את הלחימה בקרוב. זה עשוי להשפיע על מחירי מניות של חברות נשק או אנרגיה.",
-  "i18n": {
-   "title": {
-    "he": "זלנסקי מציג תוכנית הפסקת אש",
-    "en": "Zelenskyy outlines ceasefire plan",
-    "ar": "زيلينسكي يعلن خطة لوقف إطلاق النار",
-    "ru": "Зеленский представил план прекращения огня"
-   },
-   "summary": {
-    "he": "נשיא אוקראינה זלנסקי הציג תוכנית הפסקת אש בשלושה שלבים שתחל ב-24 בדצמבר, בעקבות שיחות עם הנשיא הנבחר טראמפ.",
-    "en": "Ukrainian President Zelenskyy outlined a three-stage ceasefire plan starting December 24, following discussions with President-elect Trump.",
-    "ar": "عرض الرئيس الأوكراني زيلينسكي خطة لوقف إطلاق النار من ثلاث مراحل تبدأ في 24 ديسمبر، بعد محادثات مع الرئيس المنتخب ترامب.",
-    "ru": "Президент Украины Зеленский представил трехэтапный план прекращения огня, начинающийся 24 декабря, после переговоров с избранным президентом Трампом."
-   },
-   "kid": {
-    "he": "אוקראינה מציעה להפסיק את הלחימה בקרוב. זה עשוי להשפיע על מחירי מניות של חברות נשק או אנרגיה.",
-    "en": "Ukraine is suggesting a plan to stop fighting soon. This might change the stock prices of companies that make weapons or sell energy.",
-    "ar": "تقترح أوكرانيا خطة لوقف القتال قريباً. قد يؤثر هذا على أسعار أسهم شركات الأسلحة أو الطاقة.",
-    "ru": "Украина предлагает план скорого прекращения боевых действий. Это может повлиять на цены акций компаний, производящих оружие или продающих энергию."
-   }
-  },
-  "category": "geopolitics",
-  "severity": 7,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdjZJdjZqX1NPOFZ5ZklkVzVuY2t1d1VlQ18wN1J1dDdGbmltZjF3a2U3bHVySlRwSzBrNjNqT21CS3UtaGt5MmZydGxYXzhYaUdXT0tWZWNvNEl4NHg2Nk1nTk5jb1c3VmdEa09uVGZZRXItaDk5T0VoMFpoS0NyUlk0OUFWWjdWa2NBRnFKRjBmUnlfOGstZmJXRFJYeHJ1MVZyTU5HRTdzYVpPaFBFZ1VhcUpYS202NnNUTzA2MVB6bFnSAcgBQVVfeXFMT3JQamRtT2tYOThhaWxxR1JSVmFMc2F6T1dHekZkb19Bd3Q3RGQ5ZVhXN256WXlxdUNfZEQ3YTVuOWdmRFdFcUk4NHpwUnpyaTQ0aXNkbnQtaHk3Y2FZendtNllpRDBkY2xJX0JFamU0UVpDVE1LdGhnV3V1UUt1dzcxeDVZR3NIWk5CdFRDSl91T0gzbDJ1akVoTVFUTVlFakxsNWFZTVB5TW1mN1hzLVdkbnhVdFNraGpBSU1Zb21VRDUzNUd6akE?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "LMT",
-    "direction": "down",
-    "t0": 1797627099,
-    "reason": "ירידה אפשרית בביקוש לציוד צבאי עקב הפסקת אש.",
-    "reason_i18n": {
-     "he": "ירידה אפשרית בביקוש לציוד צבאי עקב הפסקת אש.",
-     "en": "Potential decrease in demand for military equipment due to ceasefire.",
-     "ar": "انخفاض محتمل في الطلب على المعدات العسكرية بسبب وقف إطلاق النار.",
-     "ru": "Возможное снижение спроса на военную технику из-за прекращения огня."
-    },
-    "name_i18n": {
-     "he": "לוקהיד מרטין",
-     "en": "Lockheed Martin",
-     "ar": "لوكهيد مارتن",
-     "ru": "Lockheed Martin"
-    },
-    "price_at_alert": 599.78,
-    "entry_price": 605.4,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 614.485,
-    "exit_date": "2026-12-22",
-    "change_pct": 1.5,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": 1.86,
-    "edge_pct": -1.86,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "USO",
-    "direction": "down",
-    "t0": 1797627099,
-    "reason": "הפחתת סיכונים גיאופוליטיים עשויה להוריד את מחירי הנפט.",
-    "reason_i18n": {
-     "he": "הפחתת סיכונים גיאופוליטיים עשויה להוריד את מחירי הנפט.",
-     "en": "Reduction in geopolitical risk may lower oil prices.",
-     "ar": "انخفاض المخاطر الجيوسياسية قد يؤدي إلى انخفاض أسعار النفط.",
-     "ru": "Снижение геополитических рисков может привести к падению цен на нефть."
-    },
-    "name_i18n": {
-     "he": "נפט גולמי",
-     "en": "Crude Oil",
-     "ar": "النفط الخام",
-     "ru": "Сырая нефть"
-    },
-    "price_at_alert": 136.7,
-    "entry_price": 137.97,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 142.57,
-    "exit_date": "2026-12-22",
-    "change_pct": 3.33,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": 3.7,
-    "edge_pct": -3.7,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "4c577476b973",
-  "evaluated": true
- },
- {
-  "ts": 1797627099,
-  "time": "2026-12-18T20:51Z",
-  "title": "מיקרון מדווחת על צמיחה בביקוש ל-AI",
-  "summary": "חברת מיקרון צופה הכפלה של הכנסותיה ברבעון הנוכחי ומדווחת על ביקוש חזק ללא האטה בתחום הבינה המלאכותית.",
-  "kid": "חברת שבבים אומרת שהיא מוכרת המון חלקים למחשבים חכמים. זה משמח את המשקיעים בטכנולוגיה.",
-  "i18n": {
-   "title": {
-    "he": "מיקרון מדווחת על צמיחה בביקוש ל-AI",
-    "en": "Micron reports AI demand growth",
-    "ar": "ميكرون تبلغ عن نمو في الطلب على الذكاء الاصطناعي",
-    "ru": "Micron сообщает о росте спроса на ИИ"
-   },
-   "summary": {
-    "he": "חברת מיקרון צופה הכפלה של הכנסותיה ברבעון הנוכחי ומדווחת על ביקוש חזק ללא האטה בתחום הבינה המלאכותית.",
-    "en": "Micron expects to triple its revenue in the current quarter and reports strong, unabated demand in the AI sector.",
-    "ar": "تتوقع شركة ميكرون تضاعف إيراداتها في الربع الحالي وتفيد بوجود طلب قوي دون تباطؤ في قطاع الذكاء الاصطناعي.",
-    "ru": "Компания Micron ожидает утроения выручки в текущем квартале и сообщает о сильном, не ослабевающем спросе в секторе ИИ."
-   },
-   "kid": {
-    "he": "חברת שבבים אומרת שהיא מוכרת המון חלקים למחשבים חכמים. זה משמח את המשקיעים בטכנולוגיה.",
-    "en": "A chip company says it is selling many parts for smart computers. This makes technology investors happy.",
-    "ar": "تقول شركة رقائق إنها تبيع الكثير من الأجزاء لأجهزة الكمبيوتر الذكية. هذا يجعل مستثمري التكنولوجيا سعداء.",
-    "ru": "Компания по производству чипов говорит, что продает много деталей для умных компьютеров. Это радует инвесторов в технологии."
-   }
-  },
-  "category": "macro",
-  "severity": 6,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "CNBC World",
-    "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "MU",
-    "direction": "up",
-    "t0": 1797627099,
-    "reason": "תחזית הכנסות חזקה מאוד.",
-    "reason_i18n": {
-     "he": "תחזית הכנסות חזקה מאוד.",
-     "en": "Very strong revenue guidance.",
-     "ar": "توقعات إيرادات قوية جداً.",
-     "ru": "Очень сильный прогноз по выручке."
-    },
-    "name_i18n": {
-     "he": "מיקרון",
-     "en": "Micron",
-     "ar": "ميكرون",
-     "ru": "Micron"
-    },
-    "price_at_alert": 803.121,
-    "entry_price": 803.555,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 773.92,
-    "exit_date": "2026-12-22",
-    "change_pct": -3.69,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": -3.32,
-    "edge_pct": -3.32,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "SMH",
-    "direction": "up",
-    "t0": 1797627099,
-    "reason": "אופטימיות לגבי המשך הצמיחה בתחום השבבים.",
-    "reason_i18n": {
-     "he": "אופטימיות לגבי המשך הצמיחה בתחום השבבים.",
-     "en": "Optimism regarding continued growth in the semiconductor sector.",
-     "ar": "تفاؤل بشأن استمرار النمو في قطاع أشباه الموصلات.",
-     "ru": "Оптимизм в отношении дальнейшего роста в секторе полупроводников."
-    },
-    "name_i18n": {
-     "he": "מדד השבבים",
-     "en": "Semiconductor ETF",
-     "ar": "صندوق أشباه الموصلات",
-     "ru": "ETF на полупроводники"
-    },
-    "price_at_alert": 468.545,
-    "entry_price": 469.12,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 443.93,
-    "exit_date": "2026-12-22",
-    "change_pct": -5.37,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": -5.01,
-    "edge_pct": -5.01,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "fe576ed5701f",
-  "evaluated": true
- },
- {
-  "ts": 1797627099,
-  "time": "2026-12-18T20:51Z",
-  "title": "גרמניה רוכשת מערכות פטריוט מ-RTX",
-  "summary": "גרמניה חתמה על עסקה בשווי 1.9 מיליארד דולר לרכישת יחידות אש של מערכת הפטריוט מבית ריית'און (RTX).",
-  "kid": "גרמניה קונה טילים יקרים מארה\"ב כדי להגן על עצמה. זה טוב לחברה שמייצרת אותם.",
-  "i18n": {
-   "title": {
-    "he": "גרמניה רוכשת מערכות פטריוט מ-RTX",
-    "en": "Germany buys Patriot systems from RTX",
-    "ar": "ألمانيا تشتري أنظمة باتريوت من شركة RTX",
-    "ru": "Германия закупает системы Patriot у RTX"
-   },
-   "summary": {
-    "he": "גרמניה חתמה על עסקה בשווי 1.9 מיליארד דולר לרכישת יחידות אש של מערכת הפטריוט מבית ריית'און (RTX).",
-    "en": "Germany signed a $1.9 billion deal to purchase Patriot fire units from Raytheon (RTX).",
-    "ar": "وقعت ألمانيا صفقة بقيمة 1.9 مليار دولار لشراء وحدات إطلاق نظام باتريوت من شركة رايثيون (RTX).",
-    "ru": "Германия подписала сделку на сумму 1,9 миллиарда долларов на закупку огневых установок Patriot у компании Raytheon (RTX)."
-   },
-   "kid": {
-    "he": "גרמניה קונה טילים יקרים מארה\"ב כדי להגן על עצמה. זה טוב לחברה שמייצרת אותם.",
-    "en": "Germany is buying expensive missiles from the US to protect itself. This is good for the company that makes them.",
-    "ar": "تشتري ألمانيا صواريخ باهظة الثمن من الولايات المتحدة لحماية نفسها. هذا جيد للشركة التي تصنعها.",
-    "ru": "Германия покупает дорогие ракеты у США для своей защиты. Это хорошо для компании, которая их производит."
-   }
-  },
-  "category": "contracts",
-  "severity": 5,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "Google News: big deals",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPandDTmFpWWIzaTdsR3hqZkRUcnZXZlBHRDZpUVI3UHB6aUZlMDloTWlHR2RBVW1sbkRjNzA3clhQRER5czB3amJOVHVuY2FfMmV6a1JXbnczcjMxbS02aERKMFc4Z0Z4MTJ6VDBzUU84SGYxS0pEaXBzTE9tcC13eGd4N0lvdWJYVklaSVh6Y0psX3hna2JicWVEblVzS2Uwa0N6cklWQjN0X3ptUkxBUWJqeVBhM09OdjJ2cDNMQU9ZZw?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "RTX",
-    "direction": "up",
-    "t0": 1797627099,
-    "reason": "חוזה משמעותי שמחזק את צבר ההזמנות.",
-    "reason_i18n": {
-     "he": "חוזה משמעותי שמחזק את צבר ההזמנות.",
-     "en": "Significant contract strengthening the order backlog.",
-     "ar": "عقد مهم يعزز تراكم الطلبات.",
-     "ru": "Значительный контракт, укрепляющий портфель заказов."
-    },
-    "name_i18n": {
-     "he": "ריית'און",
-     "en": "RTX",
-     "ar": "رايثيون",
-     "ru": "RTX"
-    },
-    "price_at_alert": 201.22,
-    "entry_price": 201.92,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 206.87,
-    "exit_date": "2026-12-22",
-    "change_pct": 2.45,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": 2.82,
-    "edge_pct": 2.82,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "9b4c97559b60",
   "evaluated": true
  },
  {
@@ -9990,27 +9113,27 @@
   "sources": [
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQmtKVU9mMGI0V3dvRkNtUWFXSUNlYkpsZmR6WW5rNGtlWnZ0Y04yR1h2V251QVp1TUVBRTZYM2lKWWp1ZnVsdTdCSGFvOFBxR1E4LUFHbzROZklpaWUxZkYxN2lFNmpHNWJUNEFKNy1kbXI4dWtxaTdQVDBzaTBwdnVR?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3aFFfYTBQNkNUeGhnZFZwcm16M2Y3TFd5WDYzNWVtem5DY3dWUUNQbjg2Zjctd2NhbVBDdWRUMlByLWdmcHBJcUxHRmF1dTRfeG50enVNbTZDd3hFbTJDUnE2WUxER1ZCN05yanh6ZTBoQQ?oc=5"
    },
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNclE4cm5POS1CYWVlLVNwRi1zODhrYW96OWtBWV8xdld4R1Y4OV9WMTBxQkVpcDNGeEVaR3haMk1oUjFrYko1YmNSclJsOUNnejJETDQ0b1ozTWRubjhzU0xlLXZZU0RiT2NYcEV5Rnk2bFhldHlPbk5qTVhvczI4T3BxcGI0NHNxUEowN1p6T0FEZnAxUmN5dkdlSzlWckpSRDJNQ3pMVGk?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdTBpcmRJWTQ3UE5fRkZ6aWxoWGJMb0wzekhXMEcweFRmX0lOYXViZTFZY2xBRXBNZl9FaW1ycGcwY1l4T1E1clc0TkltbUxhbzg2V2xzNThVX2piRkhJWExfZEsybW5iMEh3RWxPalJIc09adUJDRTkwdVlRTmN1Z29SMEc1QjJsU1NkRlotajQxc29Ra0VUbW5tYWNhelRhMll2NnR3?oc=5"
    },
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUVFHcTNpZWd5T29pZnRwVjh5TkV0eEY4M1FxSjJHVXlnblYwOTZyMG5fUTNhaHFsTFRDdlJraHRxeU1SR1YyVzQxNmcwa202OGU1TmVEWTdsYzBUS1BtSTZxdjl4eHR0SVltM0oyWDhCNHpzaklRZ1c4d0ljalY4SXFn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVkVBdm9GY0g0RGNkbXJhRTdUMGVTZWdiVW9vbW9IUW53SHlWU2hhOHhSdWthX0lJSXVaT2E3TExBVjBUNUR5X3BKeVhQczRvbHFEaGFOMDNJWXh0dndMOGs0clBGdTVaZ2Y5VUtWaW8zZVRGZERzenFxWUNRc09neGJUYklacXJqbTA1Rjk4cFJUZnR1YnFHVFFvRXZqa0pjSUVrUlhwT18xRUViNTNnTkRrNENHQmRncWNpbmF1STJxZVRXaUtHaWliaHVVdzIyOWc?oc=5"
    },
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTXQ0YXc3ZWhvdnpYcXhlejNpUTdEaXVCblpSS09UbTg2dFRxOVNBRmw0UXhTMHBDMzFkeWNxVW1OUzFIeGtnbE5YYXl4bFhSVHhucVRJWF9BS0FrVGt5b2JJa0tGQmpPc0p3M2J5aS1iMTd4T1V4RUtibHJiV2hLLWx6b25LWmxpLVlBSTBJWGhHdGVfQ01SQVlTWEhCSzFvTjNYMGRzbWxQUFdYTUN4dko4T25pY0FSZVZlb053VExmbGpVMVo4c2xSOXBKemthZWhVUQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTkM1VC14WG5pOWV0VXgtdXdFTUxqX1NfLWRfdGM3NTVETjFLZnhpUjVueGROYnN0TzB6cjZoclpQd1JNa2VhUTlnMTZGVEw3a2pTOUVXRlVKUHBDby1NM3Jpc3pqYkZDSjlZV3pxSWN4cEZZX1NDa3JtWm9DYjMtZHplbUQzc3VXc1RPVDdORDVTaWkxU2dyX1hUMHEzU0t3SE1mUU5qYjk3WHZkTkppd3dYcHJxLXJaQ0FkNUg4N1ZZdS1QSTdWeE84QjJuaC1xNzNjS0YySXkzdw?oc=5"
    },
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdTZPVFZoek5pTjFrcVZvOFNFTjczNEEzM3JNUlBJU3J2a1ZXN2ZUYzdJcVJXME5zZVprQ3VqekQ0MUNQUkQ3R1dNRllHdnRqRktuejVWMzI0NTNQX2xmbWdOTW80eERRZ2RjdmtSN1B2MlZ5ZThqMVZOSjcxRG1sYlhNV2JCOXlEZWtkQXl3LUxtZ1RiRDJfb1dENnV6T3VPdldBdGRhS3ZKRkFKeFJ0ZGdiTHV2Q1VD?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRG52b1J6M3lzQ0FEcXNOQ0s2VktUaFpSQ3NSRzhuNWhwZ3dyYWtreGt2MlpYdnk0VTVPY0VrT0d5UmJXbHphelAzN1ZLSkJUM3pTM1NOdlY5ampSWjZneVVWMk1feG50TXhPUFNKNXB5RS1tWFk2S2FFcktITGhIWmd0QW1vTjFaUklWd0ZBcFBoZ1hrenAxdEVzWTh1VVpIeUtqTVYwR0JNVTg1Ym1RMER3UWFmd3I1cHBuZlVxMWR5dHZsdXhpZQ?oc=5"
    },
    {
     "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BSUhkSUZ5elI3M1JFVS1EeGpINTJPbGRHeGR4SHZLRWZxV05xMlVqb0hpUzRQTFFobEY1UktxRzU2eWtKb0l5NDhFYl9jOENncnhnZi1oSGJxQQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYV9aRUstVGtRVER5U2phNlo4dGh6cmVQOEZ6VDRpT2R6TXN4WGtYa2VYejJrYkJqTTYtMFBjaThNclk1bm16a0NxOUNnaXJpbGpBYUlodGZzY2hyQnZ0SjAyZ3BEc3RVXzFqRVRCVDFGT1hjbEtmZDZmU1h6dTE4dU9QYjJrZjRJMk5DaUJMOWRjbTg?oc=5"
    }
   ],
   "impacts": [
@@ -10062,6 +9185,25 @@
      "ru": "ETF технологического сектора"
     },
     "price_at_alert": 167.56
+   },
+   {
+    "ticker": "KRE",
+    "direction": "down",
+    "t0": 1798232173,
+    "reason": "חששות מפני פגיעה תפעולית ואמון לקוחות עקב פריצות סייבר במגזר הפיננסי",
+    "reason_i18n": {
+     "he": "חששות מפני פגיעה תפעולית ואמון לקוחות עקב פריצות סייבר במגזר הפיננסי",
+     "en": "Fears of operational disruption and client trust erosion from financial cyber breaches",
+     "ar": "مخاوف بشأن التعطيل التشغيلي وتآكل ثقة العملاء بسبب الاختراقات المالية",
+     "ru": "Опасения операционных сбоев и потери доверия клиентов из-за кибератак в финсекторе"
+    },
+    "name_i18n": {
+     "he": "KRE – קרן סל של בנקים אזוריים בארה\"ב",
+     "en": "KRE – Regional Banking ETF",
+     "ar": "KRE – صندوق تداول البنوك الإقليمية الأمريكية",
+     "ru": "KRE – ETF региональных банков США"
+    },
+    "price_at_alert": 61.54
    }
   ],
   "id": "6a7560b8c16a",
@@ -10113,9 +9255,21 @@
      "ar": "أدت هجمات سيبرانية كبيرة إلى تعطيل أنظمة الرعاية الصحية في أورلاندو، ومواقع حكومية في راجستان، وأنظمة الحقائب لشركة إيبريا، وتسببت في تحذيرات بشأن النقد في كندا وأوروبا.",
      "ru": "Крупные кибератаки нарушили работу систем здравоохранения в Орландо, правительственных сайтов в Раджастхане, багажных систем Iberia и вызвали проблемы с наличными в Канаде и Европе."
     }
+   },
+   {
+    "ts": 1798232173,
+    "time": "2026-12-25T20:56Z",
+    "severity": 6,
+    "summary": "מספר גופים פיננסיים, רשתות בריאות וחנויות קמעונאות ברחבי העולם דיווחו על מתקפות סייבר ודליפות מידע שפגעו בפעילותם השוטפת.",
+    "i18n": {
+     "he": "מספר גופים פיננסיים, רשתות בריאות וחנויות קמעונאות ברחבי העולם דיווחו על מתקפות סייבר ודליפות מידע שפגעו בפעילותם השוטפת.",
+     "en": "Multiple financial institutions, hospital networks, and retail brands worldwide reported cyberattacks and data breaches affecting regular operations.",
+     "ar": "أبلغت مؤسسات مالية متعددة وشبكات مستشفيات وشركات تجزئة حول العالم عن هجمات سيبرانية واختراقات بيانات أثرت على عملياتها.",
+     "ru": "Многочисленные финансовые учреждения, больничные сети и ритейлеры по всему миру сообщили о кибератаках и утечках данных, затронувших их работу."
+    }
    }
   ],
-  "last_update": 1798213611,
+  "last_update": 1798232173,
   "evaluated": true
  },
  {
@@ -10390,27 +9544,27 @@
   "sources": [
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMXVVY3JQTmJZRGt0Sk90X25pU3dqLUViQU81X2tlTmxJbFI0WG1KNHlKbzhVVGJWQ3BFcVJHR1UtVDFXWEhaWnc0YnhPaFUtSkxLVWI2YlQ5WE9jYWxXZmJhRW5LVVhZblZYUm5tZzQyekx6U19TZ2FLSkQ2bEJNOUVwRWcxNk9wNVRSYnFPYlVaWnV5ZFJPNlROZG5OYnVLNjBxYmVSYmxLdDBsNWhfZTZ6SENWM3R3XzQ0M3BxMnF0ei1O?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbHEybnh0VWxmQW5WYWEyMnpmc0NnZWZHQ3B3UTNPSnBMdHhlZU1oTnppVVpYZHMyOTlpamtNTzFONi01Ri1uSVZXM1dUNndkNi04MU0tTHVfLTlWZHBTUGVxR3JqczRSdVhJdTNyTXdkNzc1cmNTTUxVSkR3LVd5a3RueEJTVUJkcVc1VExpM2lkeERSdEgzS211VjAxR0xCTmRWTi03UXdGYzM4N1F1bU5fWE9kT2RnS3B6TVBPdTA5TFVMQWFiZnhlUXFlX3NEWVZ0eEc3M2E4ZWc?oc=5"
    },
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRmM1ZEF0T2pId2hzT2lISUtwVklBSGxCcnlQNzcyaWFxR2UycG50MGpvdEFEQkUxN0IwakJNMlJmTHNmZUZsVk5yU2RoRXRoMnRPMHpzWXBPSU9zb0N3MWk3U1lhdWFKaTZnMmFBR0ZWVFNmT1dDdnBpV3QwTGw3MHhhUURxYllrNXBQMEJ3Z3p5SkcxbHB3M01DYnpRYXRVWGVkWmtoRXBIazFpdXRmZmFINU5HTHBNbHNGa0htVWNEVVBnRUlxd0FRNUVneDhZdDJWMUFKMmhLczVMTGU1NWlMZDgxeG11MHNKalVyWdIB9AFBVV95cUxOdG9Xd2wxekhZMlJ5Qm1acTl3ZGh6N2VKS3VHQlo0aFdSX19WN2prUHZRZHFJZGZRanB1NXJ5MXZDSWtDcndHdE5MdGtKcUo0amdiZGFZTWJubjZ5YjF5VVpIdnFnNVNzRGg3R2hxOTA3WkUtQ2p4T2h5XzU1ekx3MWFaeTR3U012XzhFdVA1eVZEMTEzYV94RVNkd1lBMGo1TTZIZTVmWG9XbmJueW9oUnNMYWN3ZW9yVUF0dXMtb0taS2wyNkhuUUZrN3RtYUlDak1Fbzd0R0gtaEcyUldaeUVZdnpTNkJUQWhUOWVKMm1ZMWNy?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUUh0TGduSEJMYVFjcjdFcjB0WkN3cUZKU3ZSZV8waDNQVlBSb1hFNG1CbXJoa0VqYy1taW5vVndFRDgxUEtvOEx5eGRPNnRrQ0tFaEJwaDVIamMwM3FJM2d0cE1VY08yZzRXRjJyQnlDS3RaRFFQNExfcTZ0d213X3gyRUhJZHlRamo3SFFuenhwN3JPMUh5NWJ1YkVNeUQ0Wk5KbDdR?oc=5"
+   },
+   {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss"
    },
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XZXFXMEVJRWFjSDJvZ3RGRGNVNkNNMVJJSzBpbEZabDlzLUEwTGlwTUhlM2ktSVRTUjlBcUQ4OWI1NlRMT2pGVmxlb2RxbGlLSmprM2NHVmxXdw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUjRsck8ya294cEtEM0t0Mlo0UTh0V1hTc1RqWVlWU0dfSmlDbFVUWlpOaWpYSGlXMXQ4M3VZUG9QS3M1bV9uSVJOWUFiaGUzSXVxdnMzZjk0UTd3T2M3REhqdG1LOVdZQ1d1b0Y4blc1WFJQX01tdVd1TnkxOVItVWRvVjViMjNzcS1BalJrVjRSR1Q5VFpMOE9BX1ZCbzhkdTlGeURfYnlNcWFCWUw5NC1TMVRGU3JSQ05Cc1FZeVJRcHVj?oc=5"
    },
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzA1c2JpUHV3TmJySjJtZlZ1XzA4aEZHc2FiRTBiN1NvZmJSalFNdmZzZ0RKZ3FJM2hPcGlBWldRTHY5S1h1RGNQeGFlNXNVRU0zZEU2NndVSXpILUc3UzB2aDdpakRLN3Z1OHdudXdIYm1jbVRJYkljak9XOGUzamh5SmRYeXNSalEtSDhfUlZOVWNpRnJJVlMzd2cwUHRDZURBbG9pR2REdUU1ZUFCZ2hGUW5hZ0JTc0E?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbGx0RGpPbHl2UVVTTmpuSXhHcVlHTzR0UFpHU2t1X1pPSmw5QXVXSWVvODVDSEVqTWp1OHNaVWtGWGlXakl5aU54amlud2trYWdHSmZHbWZXUjBpRnAzemxrUWh1U2EtUVVVc2Zqb3JCTmhFUlFrNGFvRElIbE9PdXFoUk5DZGVMSGVUcEhwSFdhcDdYQlA5bWdia2RUS1BBc2ZtZTRmRThFS25jY2w0R1JCVlpaaFU?oc=5"
    },
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSzRWcVV6WmRHVTJhSFUxZlQ3MjNYbDFQYkV1QUZBVndCUWhHSUtmS2JZMGRFbW0zLWxfUkdSZklvRnlUeG04RUJoRmNVWjJkV0dHVmxNSzRaVm5aSVdBTU5SV0haMnA5d180Z0ExR3Y1X0Mwajg0Zl9BNDNJamdxZEVB?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcjd5MHpuNW9IY1E4U1VoRGpsWHRUUnpyRU1keF9mZFp3UzhTRURERF8yNmNMVjgzTkVkTk41V19IWU1Jc2tvS3B5bGl3Ylh1Wlp4QXMzOFAtX3pMeGZDSjA3cXFZc3dpd3BoQkZBQzEzWVVyZnNTYWt2TDdOS09GS21aak5xMVVnUEtFeXNmdGFQbjJObjZRUDZjQXpmbHViR19LdEFlekFuZ1k?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQblg0eUp3anFhRVNHTEJwcFl1V2pwdWlGX3psamY4bHhKRmR1VWJ1YnF3NGJRd0RtaEFjWkdLSHJjcFJRMWNYaGs1ajZzSEtzbnh4MkpyY1FhZzlwYmVtODEtVnR2VHViY1l5TWYzRUhUQ2xoV2xjMHIzUVVDMGphcmZ5WFg2TklaU2M4UlJkT1dPM1RG?oc=5"
    }
   ],
   "impacts": [
@@ -10516,9 +9670,21 @@
      "ar": "روسيا وأوكرانيا تتبادلان الاتهامات بانتهاك هدنة عيد الميلاد المؤقتة، مع تقارير عن ضربات مستهدفة وضحايا وإجلاءات مستمرة.",
      "ru": "Россия и Украина обвиняют друг друга в нарушении временного рождественского перемирия, поступают сообщения о целенаправленных ударах и пострадавших."
     }
+   },
+   {
+    "ts": 1798232173,
+    "time": "2026-12-25T20:56Z",
+    "severity": 6,
+    "summary": "הפסקת האש הזמנית שתווכה באזור חג המולד הסתיימה, כאשר אוקראינה ורוסיה מדווחת הדדית על הפרות מרובות והמשך תקפות.",
+    "i18n": {
+     "he": "הפסקת האש הזמנית שתווכה באזור חג המולד הסתיימה, כאשר אוקראינה ורוסיה מדווחת הדדית על הפרות מרובות והמשך תקפות.",
+     "en": "The temporary Christmas-brokered ceasefire has concluded, with both Ukraine and Russia reporting multiple ongoing violations and active skirmishes.",
+     "ar": "انتهت هدنة عيد الميلاد المؤقتة، حيث تبادلت أوكرانيا وروسيا التقارير حول وقوع انتهاكات متكررة واستمرار الاشتباكات.",
+     "ru": "Временное рождественское перемирие завершилось, причем Украина и Россия сообщают о взаимных нарушениях и продолжении столкновений."
+    }
    }
   ],
-  "last_update": 1798186182
+  "last_update": 1798232173
  },
  {
   "ts": 1798078959,
@@ -11002,6 +10168,10 @@
    {
     "name": "Google News: big deals",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0lqOGdEdkpvMld2VVJ4b1NxNl9aVHpFcExyb2dteWtKeVAxRDJ4anE4Si1MakRyb19KRmUxRExvUHBRbzdaR2oxNjBRWnFEMWZjTF85YXlkaE9DV3BRdVRBdHphbWZYcDBmanhoT3ZLb2dFN3lmTjBJamxMWVZ5Tk5HWHBiYm5BdVp6U3pGR3VEVGVsaURPdEdfTWlFZjBF?oc=5"
+   },
+   {
+    "name": "Google News: big deals",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMWExWDQzUjNBWkI2UC1aX0JnYUNkamIxTDRObmV2UEo0azdMOEZUSDdlaUdIV2dIZG5RMmY2bk9jUVUxb2ZDWVdBV0QtbWpRZU1yZ3V2X3MxQXBYZFFnc21FRkZBY2N4bG1ZWkVlMm82aWpteDN3QVp5WDZYMW0zR25wZWdUenotVnNPLWFXVDdMcEh6?oc=5"
    }
   ],
   "impacts": [
@@ -11100,9 +10270,21 @@
      "ar": "وقعت بنغلاديش صفقة رسمية مع الصين للحصول على 20 طائرة مقاتلة من طراز J-10CE.",
      "ru": "Бангладеш подписала официальную сделку с Китаем на приобретение 20 боевых самолетов J-10CE."
     }
+   },
+   {
+    "ts": 1798232173,
+    "time": "2026-12-25T20:56Z",
+    "severity": 4,
+    "summary": "בנגלדש התקדמה בעסקת רכש של 20 מטוסי קרב וחתמה על הסכמים שיתוף פעולה רשמיים עם סין.",
+    "i18n": {
+     "he": "בנגלדש התקדמה בעסקת רכש של 20 מטוסי קרב וחתמה על הסכמים שיתוף פעולה רשמיים עם סין.",
+     "en": "Bangladesh has advanced a major 20-jet fighter procurement program by signing official agreements with China.",
+     "ar": "أحرزت بنجلاديش تقدمًا في برنامج شراء 20 مقاتلة من خلال توقيع اتفاقيات رسمية مع الصين.",
+     "ru": "Бангладеш продвинула программу закупки 20 истребителей, подписав официальные соглашения с Китаем."
+    }
    }
   ],
-  "last_update": 1798186182
+  "last_update": 1798232173
  },
  {
   "ts": 1798103642,
@@ -11613,6 +10795,10 @@
    {
     "name": "Google News: central banks",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5"
+   },
+   {
+    "name": "Google News: central banks",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80XzNzcFNGOW94alpkUkprNVFlMEhZSjdDeUVNdGdUUUlpN1pMLXlDdkNRM2lXSjM4YWRjemp2cTN4LXhFVnIzS3JrbmMxTGxDdlJnWg?oc=5"
    }
   ],
   "impacts": [
@@ -11668,9 +10854,21 @@
      "ar": "بلغ التضخم في طوكيو 3.1% في ديسمبر 2026، مما يبقي الضغط على بنك اليابان بشأن تشديد السياسة المستقبلية.",
      "ru": "Инфляция в Токио достигла 3.1% в декабре 2026 года, сохраняя давление на Банк Японии."
     }
+   },
+   {
+    "ts": 1798232173,
+    "time": "2026-12-25T20:56Z",
+    "severity": 5,
+    "summary": "מדד המחירים לצרכן הליבה בטוקיו עלה בקצב שנתי של 3.1%, הרמה הגבוהה ביותר מזה שנה וחצי, מה שמגביר את ההסתברות שהבנק המרכזי של יפן יעלה ריבית בקרוב.",
+    "i18n": {
+     "he": "מדד המחירים לצרכן הליבה בטוקיו עלה בקצב שנתי של 3.1%, הרמה הגבוהה ביותר מזה שנה וחצי, מה שמגביר את ההסתברות שהבנק המרכזי של יפן יעלה ריבית בקרוב.",
+     "en": "Tokyo's core Consumer Price Index rose 3.1% year-over-year, marking the highest rate in 18 months and increasing the odds of another policy tightening by the Bank of Japan.",
+     "ar": "ارتفع مؤشر أسعار المستهلكين الأساسي في طوكيو بنسبة 3.1% על أساس سنوي، مسجلاً أعلى مستوى في 18 شهرًا، مما يزيد من احتمالات قيام بنك اليابان برفع الفائدة.",
+     "ru": "Базовый индекс потребительских цен в Токио вырос на 3.1% в годовом исчислении, достигнув максимума за 1.5 года, что повышает шансы на ужесточение политики Банком Японии."
+    }
    }
   ],
-  "last_update": 1798186182
+  "last_update": 1798232173
  },
  {
   "ts": 1798162846,
@@ -12097,51 +11295,27 @@
   "sources": [
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5POFpXNEd6NV83bGJ4WmFPeTFwSHBnRmdKMUdQN01jMEpYNVh4c1ZDb2lkbEVLSXFUWVltYnJub1VNaC1udS05Y2VyVXFiYjhJQTZQVXRPUjlxbzBLTEJmZkdZbkxpU3FyallheUZnTXVhd21WM3BWR21KZ2M2SVU?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVndYN2k2R1gySWlhZzhzNUlsdXRWQnhJb21lNGVKVjFQSnhxYjgzeDhrN0NrQUFRZ0ZKZXZqdVhCQVZ5OENqYXY3OGY0MHo4ZlN4cmFhZVZwa2tzSFBkS1hrV3otM0J6X1o3SldkeTRLWG9zTXltZEpaSUc4NFlnZE9iOG9qS3NLMXVYaGFSOVg1RVYyQ2otNmVhWkc?oc=5"
    },
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRFBlQThQQ2dpbUp4ajY4UDFCWDI5SFFhMXhnMDQ4RTR3QUZFM2FTRmt0N1UwTWY0N2RDcmg2aHlJVVRJeUQxVXFsRTlDQWFrN1puaXdNamxpVTJPOUh5TkFMeDNITGF6ekpPdHdBRUJ5M280THMtbUpzN3hmdWt2SFhUTjdaZGZiRGVqa3hiUnkzaFNiVmtEdktVV3lvaHl1THJ3d2xaaUU1alptWFVLN3VtWmZOR08yRVE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVDNvZS02TllPNmtzdzM5eUFpREY2YjUxY3F1Yl9GcGk4d2JfQ1RLMWRJenUyaXh1N1lPODIyRnZQejlsbU5XMS1CMmNHNjBOcERhWEZVUGs5X0lhS0VORWRSaC0yWWhfNUVtUXBtYUdIQ0RnQi1TWGx2eGlXTlFtZ2V4amFZNnVKNmFXRzgzZEhaMVpHT2pmaWluX1hWUnJxc0ozVDUyQmhHeHFUMXVUWkV2c2U?oc=5"
    },
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUTlva3luZVF2TzFmVkxJWjJDTUIwamplU2NiS2JCX3NoN1JJWDRUNlRFN3hlWVJDUU50ODNRRXFiSnZhMGdzLWM0Wnp1YVR1S2Y4SkdxdnlYdF9tTk1qcUUtS0U3cWNJbzQyU19uTUhWRzlnQ3k1VWlCSVRsYllhdklXa0lWN0hmcGlHWFJJalVNWGR0ZEFuamFVTmcyckdoNGh0S2FPNUwybEZGdGZpd1hLaWM4Y1c0OF85bDRvajF1VVpPV1ZTcGhwU0I4VFJYcVE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYlJ4YWYyQ2hGR2Fiblg3eDVuZFJpMXRpQ1ozZHRIREdHalRrS3FhQUVkbkZlLVRwSE0zaTBDUVJYUjAzeUhFcThHUWxjVFVycEVkdnhpdGMwbXFoSGNkcEozRE5pZzF6SmhXWXdrMHdSMEJ3QklobkZ6QlBRVTg0aXdRR0NxdTR4VDVrcEN4M01QT3RobWw4Y3EtX0dHSjNXd2xwOXNFenUwOGU3UHlycHlrbWxUbE0?oc=5"
    },
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLTYwSmEzaXkyQ1A0c0Fic21WaFRPcWJ1MFlIY085R0hvOTlPeHQyU213ZE5hSWdhZGk0ZWMxTXNpTGtrMXNtVUQ3TFlSaFEwNE5mVE81VjZVSTJ4S3daUlZuNTY1YXNIb2FhWl96RUJXTHA2RjdGR3ktMURWQlhMeVpUS1paTmpSSUpDcmxuejdHelZEVURxOWc2ZndzaGt5VFp1TnRUQWpsa1IyNU5KWngxbzZsM3lUaFp0ejduenMtN3FnYkhId0tUblEtS0pvbnNzcEhwRzY4R2I5bnfSAdwBQVVfeXFMTVl3eWtBYlliWTMteWhaMWRXallNS2VMU2dVRGsyRnhscWpPOFhWcVpEdDNGVEd5Rmd2ZFhVczA2RHBKX1AxdDgtN1JHMlNGNVJJbFBsS1hlRGpyTGlCVHFDd1BYdTdFTTYwT3dhY1YzancyRkxseExRdTFVc1VuQUZNLXUyWmpJWXhwTWZUbzB5bHNycEt2QTFDcEFoT2xpc0FaNEpTTUpTQWh1RmpzdVgxb0tLQWF0VVE4NnRiNkEwVjQ2OXh2MjFuZW9heHcweDhkNFNVRjFjRlUxcQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObVBhOHBXV2lNd3hMLV9RdFE1bDUxdmM5T1Q0cnRaX0wxNVNHeTBxUVlBZUR3anRENkU0V1dxUXN3S2Y4dnlEOHg5V1JUV3Y4bXk0Q1N6aGVwQmNRWDdKNlJhY3RkWEpsRWQwRWNVQmdWbXhRVG9LeGVZOGFYMkx3UzdJT1NUamI0MVJ2eGJ1WUFjNktTQmM0?oc=5"
    },
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd3NpZ0U1cnVaSXdaaGZwWDlxbXh2ZnVyMFFmRnI5MWN2NjlJYzJrdG13aXB3c2dEMHRaNTR3c3JoS25TSXFoVkNCaTNBRGZMR184OUl2WDFpdGpfdTlSMkdnemVrSnFqeHZfM2ltQW5tdm5IMFNFcDd6b3hmRnMzZ0Vvejc0LWdYelgtM25wU0dhR1lDWEoyWm9qdmxQNUNk?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcEJXdnhNYXRKalJhanNneTVyRXFfeUZyU21qQU9HYU4zMzZhTC11T1ppQVpQZnZhOGcxWXdHX1V1NnBiMGc4RkthTUFkS2xHc0ZOczN1c0F2VkkyTTZiejg1aTZnTVpvMTZFM2JtVl9JYmZQMTV5eXd2cmRUQ0NxbmUxSklhT0R0XzJDeWlHOXhVbUp5QllxcWxLZlBOVkJOei1TbGRrNWVCZw?oc=5"
    },
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbUdjOEl3YWZjWXhINUlOYXRBdGF2OFdMM05DMU1vZEJMV3VHRmVVRThabkxjc3ZNaVNjVkNfYUdnMjZuMlJ2MUFLN19QUldoVEJ0Yk1JMnJYdjdqcGQ4c3liWHpiT1AwNTBNNlpQWW1sUHkxdG1uQnpGdHA0a1hpTGZuLXBoYjFFWUx3VXJJNjNsdllWZVJWb0hUVm1SdGwzRkZ4aHM0bmRlM0xOczQyX0tVXzRfb3RLMzZPSjJtVFJ2Nm5zX2ZSVGFiYjZla19MdXl4bEFkbldQd3ZxT0NwWFljWFNObEFVaVloS0dBS1EwbnI2RmZr?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSQ21OMW92M01fa1JqOGtmLUFMMWRFOU9vcEd3NXJQVTMzSzhMYzMyRnUtMkFVNDQzRmN0aHJnanlHMHpoM2pOQ3lROA?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5seHdEeWt5NTJZSjJzQVFwSXRBX0h1SXJNQjdvYzVnOFJIY04tVGdoZW1vXzRhWWNQMDZSX0x0aC14NFBxRGgxaGdkXzAyNDUyVTBKalB4WkV1SjZMY3R5Q2hUa3RkbGdlUnU4ejNB?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMUpuSEs3Y1BpclpNWnBwTTdtZ0pOZFNWR0lCVUFzd3BIenF3Ri1OYjNCOWVRUmYtclhVRHRhUDloZWxYUHNsZDBGeXBuQTVJV3NKTFM1UWxwTkluOG1hTDJhVktEZ1diaEE5Ml9uQmtYZ2o1Z2JqdnBnS1Y4T3h6Zg?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVFV5TDYzUm5mb3RIVi1TLW1nWlBrUjh4UGlPa2JQMmhtdzNUN1FvNUktcnZUdjBPU3dtcWEzbnV1YW8wM1djMHpDRUdVaUQ1MXJvcUFmVmxQdERlMzVJV2tDSlAyd0RMQk9jTFAxcnpJQm40NU1CUXVyQVI3eWUxUjNDWjZmQm05VDBBUkNTWmw4em8?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWUpwYm1MdlgwOHpLQkVLWVVEYkRUNHlXWnZCOWkzNEFYQWFBWTR1WFpyT0l0QnVqVGJERTd4dFhiUVcxMVFUMmJYU19HUjdneHo4d3lQRk5SSEdja05TWnF2ZmhsVGV3NHVhVk1xWm13NnFpTjdFQWxNZDJrc3VqZEJjRDRydWExdEJqUFNWbEtsSlhySmZHQXJETVVFUGFKZWE5cFNZVk5SaVI4dE11U3p5Rk8zZFNCS2FEOGN4b1pPSUlUb2tpdkJocnJ1X09kYVQzUHVib3FFZjcyeXZLTGx5bExpYUszTnM5VzdOMFhnbE00Mnc?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WVnNJR1pKWlpocENRTjBEdXEzOWdfSGRHSElBa2l1S19mUzROOU9Ta1RHVGt6b04tOTlhb09ZNE1BZkJOdGpFSHJXSGM2eUlSeW11aE9OLUZsUFZSV253?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlalBfRmM5S3Q4emRJVFBieDh2Q3VfU1gxM2J3MG9hY21zazRYWXVzaE9QR0Y2dVgxZHl6dEt2ckQyaWhRUnlUU05tNA?oc=5"
    }
   ],
   "impacts": [
@@ -12203,7 +11377,22 @@
     "price_at_alert": 85.61
    }
   ],
-  "id": "3dcd204fe52a"
+  "id": "3dcd204fe52a",
+  "updates": [
+   {
+    "ts": 1798232173,
+    "time": "2026-12-25T20:56Z",
+    "severity": 7,
+    "summary": "מנהיגי פינלנד ונאט\"ו אישרו כי כוחות ההגנה האווירית של פינלנד יירטו טיל שייט רוסי שחצה למרחב האווירי של המדינה למרחק של כ-300 קילומטרים.",
+    "i18n": {
+     "he": "מנהיגי פינלנד ונאט\"ו אישרו כי כוחות ההגנה האווירית של פינלנד יירטו טיל שייט רוסי שחצה למרחב האווירי של המדינה למרחק של כ-300 קילומטרים.",
+     "en": "Finnish and NATO leaders confirmed that Finland's air defense forces intercepted and shot down a Russian cruise missile that penetrated about 300 kilometers into Finnish airspace.",
+     "ar": "أكد زعماء فنلندا والناتو أن قوات الدفاع الجوي الفنلندية اعترضت وأسقطت صاروخ كروز روسي توغل لمسافة نحو 300 كيلومتر في المجال الجوي الفنلندي.",
+     "ru": "Лидеры Финляндии и НАТО подтвердили, что силы ПВО Финляндии перехватили и сбили российскую крылатую ракету, проникшую примерно на 300 километров в воздушное пространство страны."
+    }
+   }
+  ],
+  "last_update": 1798232173
  },
  {
   "ts": 1798213611,
@@ -12266,5 +11455,221 @@
    }
   ],
   "id": "54e37042c407"
+ },
+ {
+  "ts": 1798232173,
+  "time": "2026-12-25T20:56Z",
+  "title": "ארה\"ב שוקלת מכסים של עד 30% על בשר כבש מניו זילנד",
+  "summary": "ארה\"ב בוחנת הטלת מכסים בגובה של עד 30% על יבוא בשר כבש, מהלך המאיים על ייצוא בשווי 130 מיליון דולר מניו זילנד.",
+  "kid": "ארה\"ב עשויה להטיל מס גבוה על בשר שמגיע מניו זילנד. זה עלול לפגוע בחקלאים שם ובכלכלה המקומית.",
+  "i18n": {
+   "title": {
+    "he": "ארה\"ב שוקלת מכסים של עד 30% על בשר כבש מניו זילנד",
+    "en": "US considers up to 30% tariffs on New Zealand lamb exports",
+    "ar": "الولايات المتحدة تدرس فرض رسوم جمركية تصل إلى 30% على صادرات لحوم الضأن من نيوزيلندا",
+    "ru": "США рассматривают возможность введения пошлин до 30% на новозеландскую баранину"
+   },
+   "summary": {
+    "he": "ארה\"ב בוחנת הטלת מכסים בגובה של עד 30% על יבוא בשר כבש, מהלך המאיים על ייצוא בשווי 130 מיליון דולר מניו זילנד.",
+    "en": "The United States is weighing tariffs of up to 30% on imported lamb, threatening about $130 million in export revenue for New Zealand.",
+    "ar": "تدرس الولايات المتحدة فرض رسوم جمركية تصل إلى 30% على لحوم الضأن المستوردة، مما يهدد عائدات تصدير بقيمة 130 مليون دولار لنيوزيلندا.",
+    "ru": "США рассматривают введение пошлин до 30% на импортируемую баранину, что ставит под угрозу экспортную выручку Новой Зеландии на сумму около 130 млн долларов."
+   },
+   "kid": {
+    "he": "ארה\"ב עשויה להטיל מס גבוה על בשר שמגיע מניו זילנד. זה עלול לפגוע בחקלאים שם ובכלכלה המקומית.",
+    "en": "The US might tax meat coming from New Zealand. This could hurt farmers there and their local economy.",
+    "ar": "قد تفرض الولايات المتحدة ضرائب عالية على اللحوم القادمة من نيوزيلندا. قد يضر هذا بالمزارعين هناك واقتصادهم المحلي.",
+    "ru": "США могут ввести высокий налог на мясо из Новой Зеландии. Это может навредить местным фермерам и экономике страны."
+   }
+  },
+  "category": "trade",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: trade & policy",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTXJ6eHpCQXktYjJyeFRXTVgyOEVRZWlueXZNRFNsUG1SampyLW5vSGtzeDhzMV8zTmJ2LWZxeXlrdEpWSEUwd3IwdDIzcnhsX0xTUkRrci1zWGtMalNOUTdaWTFINlpOWmVsWVpsU0wydXpJWkxkZ00zcWRuWXJ1dWU2cEpSTkRfQ2hlZkdSTXVLanow?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "EWA",
+    "direction": "down",
+    "t0": 1798232173,
+    "reason": "איומי מכסים חדשים עלולים לפגוע בסקטור הייצוא של ניו זילנד",
+    "reason_i18n": {
+     "he": "איומי מכסים חדשים עלולים לפגוע בסקטור הייצוא של ניו זילנד",
+     "en": "New tariff threats could weigh on New Zealand's export-driven sectors",
+     "ar": "تهديدات الرسوم الجمركية الجديدة قد تضغط على قطاعات التصدير في نيوزيلندا",
+     "ru": "Угрозы новых пошлин могут оказать давление на экспортные сектора Новой Зеландии"
+    },
+    "name_i18n": {
+     "he": "EWA – קרן סל על שוק המניות באוסטרליה וניו זילנד",
+     "en": "EWA – Australia & Oceania regional exposure",
+     "ar": "EWA – صندوق استثمار أسواق أستراليا وأوقيانوسيا",
+     "ru": "EWA – ETF региона Австралии и Океании"
+    },
+    "price_at_alert": 27.21
+   }
+  ],
+  "id": "f595a9ebf336"
+ },
+ {
+  "ts": 1798232173,
+  "time": "2026-12-25T20:56Z",
+  "title": "גרמניה ושדדיה מסכימות על פיתוח משותף של טילי שייט ארוכי טווח מסוג TAURUS NEO",
+  "summary": "גרמניה ושבדיה חתמו על הסכם לשיתוף פעולה ביטחוני לפיתוח ורכש משותף של טילי שייט מתקדמים מסוג TAURUS NEO.",
+  "kid": "שבדיה וגרמניה יפתחו יחד טילי ענק חדשים. עסקאות צבאיות אלו מחזקות את החברות שמייצרות נשק באירופה ובארה\"ב.",
+  "i18n": {
+   "title": {
+    "he": "גרמניה ושדדיה מסכימות על פיתוח משותף של טילי שייט ארוכי טווח מסוג TAURUS NEO",
+    "en": "Sweden and Germany agree to jointly develop and procure TAURUS NEO long-range cruise missiles",
+    "ar": "السويد وألمانيا تتفقان على تطوير وشراء صواريخ كروز طويلة المدى من طراز TAURUS NEO بشكل مشترك",
+    "ru": "Швеция и Германия договорились о совместной разработке и закупке крылатых ракет TAURUS NEO"
+   },
+   "summary": {
+    "he": "גרמניה ושבדיה חתמו על הסכם לשיתוף פעולה ביטחוני לפיתוח ורכש משותף של טילי שייט מתקדמים מסוג TAURUS NEO.",
+    "en": "Germany and Sweden have entered a defense pact to jointly develop and procure the advanced TAURUS NEO long-range cruise missile system.",
+    "ar": "دخلت ألمانيا والسويد في اتفاقية دفاعية لتطوير وشراء نظام صواريخ الكروز بعيدة المدى المتقدم TAURUS NEO بشكل مشترك.",
+    "ru": "Германия и Швеция заключили оборонное соглашение о совместной разработке и закупке современных дальнобойных крылатых ракет TAURUS NEO."
+   },
+   "kid": {
+    "he": "שבדיה וגרמניה יפתחו יחד טילי ענק חדשים. עסקאות צבאיות אלו מחזקות את החברות שמייצרות נשק באירופה ובארה\"ב.",
+    "en": "Sweden and Germany will jointly develop new advanced missiles. Such defense deals strengthen companies that make military equipment in Europe and the US.",
+    "ar": "ستطور السويد وألمانيا صواريخ متطورة جديدة معًا. صفقات الدفاع هذه تقوي الشركات المصنعة للمعدات العسكرية في أوروبا وأمريكا.",
+    "ru": "Швеция и Германия будут совместно разрабатывать новые ракеты. Такие оборонные сделки укрепляют компании военпрома в Европе и США."
+   }
+  },
+  "category": "contracts",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcmVPZG1QWHQxaWNaN1JFcm95ZnRfNUpFdmtTRm1mUHlWVnlSUEV2Wm5qM0ZURVpCYkN5Z2dTdV9Ec192bERIUlMyWGVHNUIxdVByUTBfcnc1VURBQ2NMZ25NQU1rczVCeUVpNDdWcmcyb2l5OG5maDF5QnotR3VpYWE3LWxyN1VMejVRMTRYZzNjREgtSnRtZmNEYUdBeHYxTFYxTWhMcmxTR005Rm9sYmlpd0JDRWR4UGlZVjhmcG8ySEMtUWhmdjBfR2hndGFYV3hiU0VkRUxfU2vSAeABQVVfeXFMTXRFeU9HcVZOS1duY1pwM2l2WmVxOXRzeUxqYTBSeEF6X0pNWDZvT1gxSlJZamNZNGEyOFQ4dnl4NVY3a0d1cGdpdk5uZ25mcjNmRmstaEhVSWtVc0ZNZ1FlOHBET1lhTmI1YlZnbVpxMDhhdWhBUUFaR2FHT0FPaHVUeVJqSml6Y3dnZE1iMzZHZ0wzYXZYSmFWSS04YktKTXpTbkdoMGR2ZFlLNGc3a00wN2ZTVmhwQkd5OXhicXZUNlR3d1VlNmNBSkNsNlhyM2NOcnk4bHNWd0wyS2JEZ0w?oc=5"
+   },
+   {
+    "name": "Google News: big deals",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdUhTcHhpT0lmalljanRMQkJvQ05ib0pteTlWNFRpLUFwaFlhSWFEeFdHTWg0X25hczNYWGwyWU5VQVMtUy04UWlVUWw1QXlRQ2ZwaDlHTFNXM1pfX0hYMFBjX1puSzVqenhoMHh2N2RpTWlDczRsX2NXb0Y0ZVVaSEU2YnU0YkNJVkhha2VoVG9nRUFCd1duOWpCdk84cVNnRUdpa2Q1MlhQczlvMXlia19EcnotbkJVeW1nVEktY2VEVjBXMGw2Mm56TDNtTTY0ZVBkTzBvLW1KRUhhaHpIYlVNUDM?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1798232173,
+    "reason": "גידול בתקציבי הביטחון באירופה תומך במגזר הביטחוני הגלובלי",
+    "reason_i18n": {
+     "he": "גידול בתקציבי הביטחון באירופה תומך במגזר הביטחוני הגלובלי",
+     "en": "Expanding European defense budgets support the broader global defense sector",
+     "ar": "توسع ميزانيات الدفاع الأوروبية يدعم قطاع الدفاع العالمي بشكل أوسع",
+     "ru": "Рост оборонных бюджетов в Европе поддерживает глобальный оборонный сектор"
+    },
+    "name_i18n": {
+     "he": "ITA – קרן סל תעופה וביטחון אמריקאית",
+     "en": "ITA – US Aerospace & Defense ETF",
+     "ar": "ITA – صندوق قطاع الدفاع والطيران الأمريكي",
+     "ru": "ITA – ETF аэрокосмической и оборонной промышленности США"
+    },
+    "price_at_alert": 75.85
+   },
+   {
+    "ticker": "EWG",
+    "direction": "up",
+    "t0": 1798232173,
+    "reason": "חוזים ביטחוניים חדשים מחזקים את התעשייה הביטחונית והתעשייתית בגרמניה",
+    "reason_i18n": {
+     "he": "חוזים ביטחוניים חדשים מחזקים את התעשייה הביטחונית והתעשייתית בגרמניה",
+     "en": "New defense contracts bolster German industrial and aerospace performance",
+     "ar": "العقود الدفاعية الجديدة تعزز الأداء الصناعي وقطاع الطيران في ألمانيا",
+     "ru": "Новые оборонные контракты укрепляют промышленный сектор Германии"
+    },
+    "name_i18n": {
+     "he": "EWG – קרן סל על שוק המניות בגרמניה",
+     "en": "EWG – Germany ETF",
+     "ar": "EWG – صندوق استثمار أسهم ألمانيا",
+     "ru": "EWG – ETF немецких акций"
+    },
+    "price_at_alert": 41.24
+   }
+  ],
+  "id": "16fad0935018"
+ },
+ {
+  "ts": 1798232173,
+  "time": "2026-12-25T20:56Z",
+  "title": "צבא טאיוואן פורס רשמית טנקי אברמס תוצרת ארה\"ב בפעילות מבצעית",
+  "summary": "צבא טאיוואן הפעיל לראשונה במסגרת תרגילים מורכבים טנקי Abrams חדשים שסופקו על ידי ארה\"ב.",
+  "kid": "טאיוואן החלה להשתמש בטנקים אמריקאיים חדשים שקנתה. זה מראה על שיתוף פעולה צבאי חזק ומחזק את חברות הנשק המייצרות אותם בארה\"ב.",
+  "i18n": {
+   "title": {
+    "he": "צבא טאיוואן פורס רשמית טנקי אברמס תוצרת ארה\"ב בפעילות מבצעית",
+    "en": "Taiwan army deploys US-supplied Abrams tanks for advanced combined arms operations",
+    "ar": "جيش تايوان ينشر دبابات أبرامز الأمريكية الصنع في العمليات العسكرية المشتركة",
+    "ru": "Армия Тайваня разворачивает поставленные США танки Abrams для боевых операций"
+   },
+   "summary": {
+    "he": "צבא טאיוואן הפעיל לראשונה במסגרת תרגילים מורכבים טנקי Abrams חדשים שסופקו על ידי ארה\"ב.",
+    "en": "The Republic of China Army deployed its newly acquired US-supplied Abrams main battle tanks for high-complexity combined arms training.",
+    "ar": "نشر جيش جمهورية الصين (تايوان) دبابات أبرامز القتالية الرئيسية التي تلقتها حديثًا من الولايات المتحدة في تدريبات عسكرية معقدة.",
+    "ru": "Армия Тайваня задействовала недавно поставленные США основные боевые танки Abrams в сложных учениях."
+   },
+   "kid": {
+    "he": "טאיוואן החלה להשתמש בטנקים אמריקאיים חדשים שקנתה. זה מראה על שיתוף פעולה צבאי חזק ומחזק את חברות הנשק המייצרות אותם בארה\"ב.",
+    "en": "Taiwan started using new US-bought tanks. This shows strong military cooperation and supports US defense companies that make them.",
+    "ar": "بدأت تايوان في استخدام دبابات أمريكية جديدة اشترتها. هذا يظهر تعاونًا عسكريًا قويًا ويدعم شركات الدفاع الأمريكية المصنعة لها.",
+    "ru": "Тайвань начал использовать новые купленные у США танки. Это отражает военное сотрудничество и поддерживает американских оборонных производителей."
+   }
+  },
+  "category": "contracts",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: big deals",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1dJaXBNUlplTXA2OVFXanA1dWlTX3lKRnNUeV9RNWppM250Nkl1OFRtZ1BrSGVPVXZJTm8zN1BuejBlazZtWm02X0FLbzIyUklNbkh3MVNfcjBpX1poVFVXb29iMjB4bmxkWm5ZYlVrT0k0UUtnQ3RaRkhTbjlNeTZ2eW1fWG1LTHBzUFdMYTNEQQ?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "GD",
+    "direction": "up",
+    "t0": 1798232173,
+    "reason": "אספקה ופריסה מוצלחת של ציוד צבאי מתקדם מחזקת את המוניטין של יצרנית הטנקים",
+    "reason_i18n": {
+     "he": "אספקה ופריסה מוצלחת של ציוד צבאי מתקדם מחזקת את המוניטין של יצרנית הטנקים",
+     "en": "Successful deployment and operation of advanced armor reinforces the manufacturer's profile",
+     "ar": "نشر وتشغيل الدروع المتقدمة بنجاح يوثق مكانة الشركة المصنعة",
+     "ru": "Успешное развертывание передовой бронетехники укрепляет позиции производителя"
+    },
+    "name_i18n": {
+     "he": "ג'נרל דיינמיקס – יצרנית טנקי Abrams",
+     "en": "General Dynamics – maker of Abrams tanks",
+     "ar": "جنرال ديناميكس – الشركة المصنعة لدبابات أبرامز",
+     "ru": "General Dynamics – производитель танков Abrams"
+    },
+    "price_at_alert": 381.32
+   },
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1798232173,
+    "reason": "אספקת נשק מוצלחת לבעלות ברית באסיה מדגישה את חשיבותן של יצרניות הביטחון האמריקאיות",
+    "reason_i18n": {
+     "he": "אספקת נשק מוצלחת לבעלות ברית באסיה מדגישה את חשיבותן של יצרניות הביטחון האמריקאיות",
+     "en": "Successful defense deliveries to Asian allies highlight the vital role of US defense contractors",
+     "ar": "تسليم المعدات الدفاعية بنجاح للحلفاء الآسيويين يبرز الدور الحيوي للمقاولين الدفاعيين الأمريكيين",
+     "ru": "Успешные поставки оружия союзникам подчеркивают важную роль американских оборонных подрядчиков"
+    },
+    "name_i18n": {
+     "he": "ITA – קרן סל תעופה וביטחון אמריקאית",
+     "en": "ITA – US Aerospace & Defense ETF",
+     "ar": "ITA – صندوق قطاع الدفاع والطيران الأمريكي",
+     "ru": "ITA – ETF аэрокосмической и оборонной промышленности США"
+    },
+    "price_at_alert": 75.85
+   }
+  ],
+  "id": "82fbe3fe3de5"
  }
 ]
