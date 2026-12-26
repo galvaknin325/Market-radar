@@ -1,581 +1,5 @@
 [
  {
-  "ts": 1797592050,
-  "time": "2026-12-18T11:07Z",
-  "title": "אוקראינה תקפה את גשר קרים",
-  "summary": "אוקראינה ביצעה תקיפה נוספת על גשר קרים, מה שהוביל להשעיית תנועת הרכבות. רוסיה מדווחת על יירוט מאות רחפנים.",
-  "kid": "מלחמה באוקראינה ממשיכה, ופגיעה בתשתיות חשובות כמו גשרים יכולה להשפיע על מחירי סחורות ועל היציבות באזור.",
-  "i18n": {
-   "title": {
-    "he": "אוקראינה תקפה את גשר קרים",
-    "en": "Ukraine strikes Crimea bridge",
-    "ar": "أوكرانيا تضرب جسر القرم",
-    "ru": "Украина нанесла удар по Крымскому мосту"
-   },
-   "summary": {
-    "he": "אוקראינה ביצעה תקיפה נוספת על גשר קרים, מה שהוביל להשעיית תנועת הרכבות. רוסיה מדווחת על יירוט מאות רחפנים.",
-    "en": "Ukraine carried out another strike on the Crimea bridge, leading to the suspension of train services. Russia reports intercepting hundreds of drones.",
-    "ar": "نفذت أوكرانيا ضربة أخرى على جسر القرم، مما أدى إلى تعليق حركة القطارات. وتفيد روسيا باعتراض مئات الطائرات بدون طيار.",
-    "ru": "Украина нанесла очередной удар по Крымскому мосту, что привело к приостановке движения поездов. Россия сообщает о перехвате сотен беспилотников."
-   },
-   "kid": {
-    "he": "מלחמה באוקראינה ממשיכה, ופגיעה בתשתיות חשובות כמו גשרים יכולה להשפיע על מחירי סחורות ועל היציבות באזור.",
-    "en": "The war in Ukraine continues, and hitting important infrastructure like bridges can affect commodity prices and regional stability.",
-    "ar": "تستمر الحرب في أوكرانيا، وضرب البنية التحتية المهمة مثل الجسور يمكن أن يؤثر على أسعار السلع والاستقرار الإقليمي.",
-    "ru": "Война в Украине продолжается, и удары по важной инфраструктуре, такой как мосты, могут повлиять на цены на товары и региональную стабильность."
-   }
-  },
-  "category": "geopolitics",
-  "severity": 6,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "BBC World",
-    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "WEAT",
-    "direction": "up",
-    "t0": 1797592050,
-    "reason": "חששות משיבושי ייצוא חקלאי מהאזור",
-    "reason_i18n": {
-     "he": "חששות משיבושי ייצוא חקלאי מהאזור",
-     "en": "Concerns over agricultural export disruptions",
-     "ar": "مخاوف من اضطرابات الصادرات الزراعية",
-     "ru": "Опасения по поводу сбоев в экспорте сельхозпродукции"
-    },
-    "name_i18n": {
-     "he": "קרן סל חיטה",
-     "en": "Wheat ETF",
-     "ar": "صندوق القمح المتداول",
-     "ru": "ETF на пшеницу"
-    },
-    "price_at_alert": 20.03,
-    "entry_price": 20.01,
-    "entry_time": "2026-12-18T14:30+00:00",
-    "exit_price": 20.355,
-    "exit_date": "2026-12-21",
-    "change_pct": 1.72,
-    "bench": "SPY",
-    "bench_change_pct": 2.03,
-    "excess_pct": -0.31,
-    "edge_pct": -0.31,
-    "hit": false,
-    "hit_raw": true
-   },
-   {
-    "ticker": "SPY",
-    "direction": "down",
-    "t0": 1797657904,
-    "reason": "הסלמה צבאית באוקראינה מעלה את אי-הודאות בשווקים הגלובליים.",
-    "reason_i18n": {
-     "he": "הסלמה צבאית באוקראינה מעלה את אי-הודאות בשווקים הגלובליים.",
-     "en": "Military escalation in Ukraine raises uncertainty in global markets.",
-     "ar": "التصعيد العسكري في أوكرانيا يزيد من حالة عدم اليقين في الأسواق العالمية.",
-     "ru": "Военная эскалация на Украине усиливает неопределенность на глобальных рынках."
-    },
-    "name_i18n": {
-     "he": "SPY - מדד S&P 500",
-     "en": "SPY – S&P 500 ETF",
-     "ar": "SPY - صندوق مؤشر S&P 500",
-     "ru": "SPY – ETF индекса S&P 500"
-    },
-    "price_at_alert": 727.39,
-    "entry_price": 731.34,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 728.68,
-    "exit_date": "2026-12-22",
-    "change_pct": -0.36,
-    "bench": null,
-    "bench_change_pct": 0.0,
-    "excess_pct": -0.36,
-    "edge_pct": 0.36,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "VGK",
-    "direction": "down",
-    "t0": 1797657904,
-    "reason": "התקרבות הלחימה פוגעת בסנטימנט המשקיעים באירופה.",
-    "reason_i18n": {
-     "he": "התקרבות הלחימה פוגעת בסנטימנט המשקיעים באירופה.",
-     "en": "Closer proximity of conflict hurts investor sentiment in Europe.",
-     "ar": "اقتراب الصراع يضر بمعنويات المستثمرين في أوروبا.",
-     "ru": "Приближение конфликта негативно влияет на настроения инвесторов в Европе."
-    },
-    "name_i18n": {
-     "he": "VGK - תעודת סל על מניות אירופה",
-     "en": "VGK – European stock ETF",
-     "ar": "VGK - صندوق الأسهم الأوروبية",
-     "ru": "VGK – ETF европейских акций"
-    },
-    "price_at_alert": 82.62,
-    "entry_price": 83.4,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 84.03,
-    "exit_date": "2026-12-22",
-    "change_pct": 0.76,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": 1.12,
-    "edge_pct": -1.12,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "50db20959f43",
-  "updates": [
-   {
-    "ts": 1797657904,
-    "time": "2026-12-19T05:25Z",
-    "severity": 5,
-    "summary": "אוקראינה ביצעה מתקפה על גשר קרים, מה שהביא להשעיה זמנית של תנועת הרכבות על פי משרד התחבורה הרוסי.",
-    "i18n": {
-     "he": "אוקראינה ביצעה מתקפה על גשר קרים, מה שהביא להשעיה זמנית של תנועת הרכבות על פי משרד התחבורה הרוסי.",
-     "en": "Ukraine launched a strike on the Crimean bridge, causing a temporary suspension of train services, according to Russian transport officials.",
-     "ar": "شنّت أوكرانيا هجوماً على جسر القرم، مما أدى إلى تعليق مؤقت لخدمات القطارات بحسب وزارة النقل الروسية.",
-     "ru": "Украина нанесла удар по Крымскому мосту, в результате чего было временно приостановлено движение поездов, сообщил Минтранс РФ."
-    }
-   }
-  ],
-  "last_update": 1797657904,
-  "evaluated": true
- },
- {
-  "ts": 1797612533,
-  "time": "2026-12-18T16:48Z",
-  "title": "רעידת אדמה בעוצמה 7.1-7.2 פקדה את מחוז הוקאידו ביפן",
-  "summary": "רעידת אדמה חזקה בעוצמה של 7.1 עד 7.2 דרגות פקדה את אזור הוקאידו ביפן. אזהרות צונאמי שהוצאו תחילה בוטלו בהמשך.",
-  "kid": "רעידת אדמה חזקה מאוד הכתה ליד יפן, והיו חששות מצונאמי שבינתיים בוטלו. זה עשוי להשפיע על המדדים ביפן ובמניות באזור.",
-  "i18n": {
-   "title": {
-    "he": "רעידת אדמה בעוצמה 7.1-7.2 פקדה את מחוז הוקאידו ביפן",
-    "en": "7.1-7.2 magnitude earthquake jolts Hokkaido, Japan",
-    "ar": "زلزال بقوة 7.1-7.2 درجة يضرب هوكايدو في اليابان",
-    "ru": "Землетрясение магнитудой 7.1-7.2 произошло у берегов Хоккайдо, Япония"
-   },
-   "summary": {
-    "he": "רעידת אדמה חזקה בעוצמה של 7.1 עד 7.2 דרגות פקדה את אזור הוקאידו ביפן. אזהרות צונאמי שהוצאו תחילה בוטלו בהמשך.",
-    "en": "A strong earthquake of magnitude 7.1 to 7.2 struck near Hokkaido, Japan. Initial tsunami warnings and advisories were later lifted.",
-    "ar": "ضرب زلزال قوي بلغت قوته 7.1 إلى 7.2 درجة منطقة هوكايدو في اليابان، وتم رفع تحذيرات تسونامي لاحقاً.",
-    "ru": "Сильное землетрясение магнитудой от 7.1 до 7.2 произошло в районе Хоккайдо в Японии. Первоначальные предупреждения о цунами были отменены."
-   },
-   "kid": {
-    "he": "רעידת אדמה חזקה מאוד הכתה ליד יפן, והיו חששות מצונאמי שבינתיים בוטלו. זה עשוי להשפיע על המדדים ביפן ובמניות באזור.",
-    "en": "A massive earthquake hit near Japan, and tsunami alerts were cancelled. This can temporarily cause worry for Japanese stocks.",
-    "ar": "ضرب زلزال ضخم بالقرب من اليابان، وتم إلغاء تحذيرات تسونامي. قد يؤثر ذلك مؤقتاً على الأسهم في اليابان.",
-    "ru": "Мощное землетрясение произошло у берегов Японии, угроза цунами была отменена. Это может повлиять на японский рынок акций EWJ."
-   }
-  },
-  "category": "climate",
-  "severity": 5,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVi1qUFNUc2E2QWs5WGxNWEtIb1B1QkFoa1Y2VnNQVzh0M1diZVpUSXp0c1hZTGJRTEJnR0o5b3daMWpkT29mcXJXSF9GbF9nYmdYbkV5RDhoa0h6bUhHZWxTUGhHZzNCS3V4T2lfZklaVDBmWTRjbTIwTW16SVo2U2dpQUdBc1RILVZlcDdMZGhEampRQ3h6dTB0NTV0cU01OTJORUo0YU1ld1Q5RGhYd0lwVVJEOUtySDN2VHI3Yw?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUE5WdEszZ29KZTJlWW1HT0RDZ3UxZ1FPLWR1TmtjTmRPX3prUVJNVGtSNUViemZEMmdONzNNQTJrdEx6MWZESGRBM2JEV1lxcGRPUWtpbm96Uy1oRDVQcEdZTHdqVlJzQm80TllaUERhUzJkdHlrVjlULWhhdFNMTHB6QTJDM0FxalJpalJLR3NFczJGUnd4dXpQc19SYUdrYTNEYmVzMzJSMHA4U1dOMXZyWUtOWGVZTWZTWQ?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ00xWnRWSENvaEpaX2dhLXlnMVBPNFBDWWpXenh1Mlp0T0VjZGFCbXItc0F5MndfdnRVS2l4c0JsLUtFamhEMXQyamdibk1NWktfU1ZZcEstOFZtM0NRMl9Vcy1rUFNpWmFzUmR1WDZQNGNIbDV3b3VxYlFEOTRQNmFDX0xNSVhBd3BMc2dEQTd1aE5BSElISHRxUUFmZ1dVQ2JCR1FHSTNxX0hkQ0k5Q1AxOXdVUWdjMTRsTjBSdXJNaDA?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQnI5UUFkb2l5T2wwY05FbS1wUGxIZzNZdFNJNUJSZmZhOFBWTlc5ZHR0ODVEWnhlUXJQTVZEZG45c0c5MzRUajlFNE1pZ0Jxdm0xRm90MkJzb0VBanBBRWhjVXNLeS16SzVmWXZhSDlmVmU0eVVTMVd1Znd3NEhreFh2TmxKV3Y3WmVxRHRyQkxDdS1JbjZ3em5LQnVPQW5aRzlZYXpnMkZERHJNdEE?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMWlqeDVGUmJXSkUzLXBJUjAzZ2VuQmV6RmxuZUEzZl8xV2haZjg2WTRaNHRKWEhNcXB1RHBwTmhLSHppWnFFS3RKN0JUaEtvaUJVeWhRODFiVVh4Mzdkamo5eGk0NERsdGV2RndjaHdRUWpPM3JwSkhOY2lTRVBCWA?oc=5"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWVE3SGljTkhKem95a0ZzNUVha0RtOFF6c1hjS2I5XzVhQ1NCeTR2OWZOR3VJd05HbUV2NDZITWFiYmtmQUc4MjBKS3dJR3ljWGhIbUN3MG1XdjNtbnBZT3UyRzk0c3VwVy1vbFVZUEl1el9BeVdmbDYwQ1JGNEo1MzQyRjc5Tjh3dFNVdk92Z2dNZ2kzS0lHU0lkOTNNN2MydHpPb3poZkFRak9RS2IxUlhB?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "EWJ",
-    "direction": "down",
-    "t0": 1797612533,
-    "reason": "חשש מהשפעות כלכליות של רעידת אדמה חזקה בהוקאידו",
-    "reason_i18n": {
-     "he": "חשש מהשפעות כלכליות של רעידת אדמה חזקה בהוקאידו",
-     "en": "Uncertainty and potential disruptions from major earthquake in Hokkaido",
-     "ar": "حالة عدم اليقين والاضطرابات المحتملة جراء الزلزال الكبير في هوكايدو",
-     "ru": "Неопределенность и возможные сбои из-за крупного землетрясения на Хоккайдо"
-    },
-    "name_i18n": {
-     "he": "EWJ - קרן סל על מניות יפן",
-     "en": "EWJ - MSCI Japan ETF",
-     "ar": "EWJ - صندوق المؤشرات المتداولة لأسهم اليابان",
-     "ru": "EWJ - ETF японских акций"
-    },
-    "price_at_alert": 88.9,
-    "entry_price": 88.96,
-    "entry_time": "2026-12-18T17:30+00:00",
-    "exit_price": 89.43,
-    "exit_date": "2026-12-21",
-    "change_pct": 0.53,
-    "bench": "SPY",
-    "bench_change_pct": 0.49,
-    "excess_pct": 0.04,
-    "edge_pct": -0.04,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "b2cf9c20acb8",
-  "updates": [
-   {
-    "ts": 1797657904,
-    "time": "2026-12-19T05:25Z",
-    "severity": 5,
-    "summary": "רעידת אדמה בעוצמה 7.4 פקדה את אזור הוקאידו ביפן, מה שהוביל להוצאת אזהרה מפני רעידות אדמה חזקות נוספות באזור.",
-    "i18n": {
-     "he": "רעידת אדמה בעוצמה 7.4 פקדה את אזור הוקאידו ביפן, מה שהוביל להוצאת אזהרה מפני רעידות אדמה חזקות נוספות באזור.",
-     "en": "A 7.4-magnitude earthquake struck off Hokkaido in Japan, prompting authorities to issue a megaquake advisory for stronger tremors.",
-     "ar": "ضرب زلزال بقوة 7.4 درجة هوكايدو في اليابان، مما دفع السلطات إلى إصدار تحذير من وقوع هزات أرضية أكبر.",
-     "ru": "Землетрясение магнитудой 7.4 произошло у берегов Хоккайдо в Японии, что побудило власти выпустить предупреждение о возможных более сильных толчках."
-    }
-   }
-  ],
-  "last_update": 1797657904,
-  "evaluated": true
- },
- {
-  "ts": 1797639342,
-  "time": "2026-12-19T00:15Z",
-  "title": "הסלמה במתיחות מול איראן ורוסיה",
-  "summary": "דיווחים על תקיפות מל\"טים על ספינות בים השחור, איומים אמריקאיים על איראן, והמשך המתיחות באוקראינה לקראת הפסקת אש.",
-  "kid": "יש מתיחות גדולה במזרח התיכון ובמזרח אירופה. זה עלול להעלות את מחירי הנפט והגז כי קשה יותר להוביל אותם בבטחה.",
-  "i18n": {
-   "title": {
-    "he": "הסלמה במתיחות מול איראן ורוסיה",
-    "en": "Escalating tensions with Iran and Russia",
-    "ar": "تصاعد التوترات مع إيران وروسיה",
-    "ru": "Эскалация напряженности в отношениях с Ираном и Россией"
-   },
-   "summary": {
-    "he": "דיווחים על תקיפות מל\"טים על ספינות בים השחור, איומים אמריקאיים על איראן, והמשך המתיחות באוקראינה לקראת הפסקת אש.",
-    "en": "Reports of drone attacks on ships in the Black Sea, US threats against Iran, and ongoing tensions in Ukraine ahead of a holiday ceasefire.",
-    "ar": "تقارير عن هجمات بطائرات بدون طيار على سفن في البحر الأسود، وتهديدات أمريكية ضد إيران، وتوترات مستمرة في أوكرانيا قبل وقف إطلاق النار.",
-    "ru": "Сообщения о атаках беспилотников на суда в Черном море, угрозы США в адрес Ирана и сохраняющаяся напряженность в Украине в преддверии перемирия."
-   },
-   "kid": {
-    "he": "יש מתיחות גדולה במזרח התיכון ובמזרח אירופה. זה עלול להעלות את מחירי הנפט והגז כי קשה יותר להוביל אותם בבטחה.",
-    "en": "There is a lot of tension in the Middle East and Eastern Europe. This could make oil and gas prices go up because it is harder to transport them safely.",
-    "ar": "هناك الكثير من التوتر في الشرق الأوسط وأوروبا الشرقية. هذا قد يؤدي إلى ارتفاع أسعار النفط والغاز لأنه من الصعب نقلها بأمان.",
-    "ru": "На Ближнем Востоке и в Восточной Европе очень напряженная ситуация. Это может привести к росту цен на нефть и газ, так как их становится сложнее безопасно перевозить."
-   }
-  },
-  "category": "geopolitics",
-  "severity": 7,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNzFyTllsNTRpMVhrVWVteUNGQ1lqUnJmYWF2a2xNLU10aUJwNlZvdWp0V0JpQmwzTTJBNEo1Wk1QQi1nTXpOSnFwbzZnY01KeHVzS0s5T1d4cUNvS1B6dDlPMFpTQ0V5SU1aTG11Q3FxV2twZU81Q2RWTENlZzRjbm00QWhJaXB5ZUg2YmRQSVk?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUExXbG50YmstRXNxNXRjX1BhamdxNnpGbFpGMlFMSm4tQVVuQ3dHMTNqbnp0SW5KRW9oa25WZzE4WmZoQ1BNRHRxdTRhd1hLSzgtUHN4eXM4b28zRUNONXRBdlBOVE5XOGVWT1FvRmVXVWlLNVROeTA0WmNIbG5yblYtYzllVVpKUUFWQWxNUUZJN2ktUmUwX3h4MnN5RVFjWlJXTFB2MnoxS1dWdlRKLWxzLVh4TE9qRGVFNXMwZWVEaUdWWDRkc3pXTldiZXE1Z2I5eW5ubFpxWVcxOWZyeGI3OEFxRWZaY3k2bzBYMThTbk500gH6AUFVX3lxTE80b0hITDlYOG1pS2czT1BYSzJadlpGVFVBYWpCTUliQ2FtaGxCcE5ZYmgtWVVZb0M2Mkw5NkJRekJLTFhkTDNrbGYwZ3U0WXZYejkyN1plX3pqcHNzR1BXWEhCSXNteUdiRWxsamoxYklKUWR0TzZnWllMdWp2U2RGSV9RRjZPSWM3NDU2Q2pXS3dZc3I2MEc4OTJBcVJnNWsycU1GZkg2Zk9VYTNRaVlsNzhsLTdLZkFLZHVIMGo2RkJVNDVsY1JJamFGQlQzSTdRcWl3ckxDbzdnZC1Cak1tVTBuUGJjcnZKMk9uaEF6NmZ5ZGV0N1VybUE?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdy1KYlBoUTVURkFCb1NWOFZjWHE5VmNvaWhJc0ZKRWNVb0Jfc2x4QjdSd1ptdHY4dzJJLVF1Y1ZxSHZGSzFGamIydUpfazNnT19ITDhILTRGaG9kb2l2UW54dmhnNXlNenp5WTFoU2NxbDJkRGFkUXdKV0VZSTMtS0w4RkpCNDhLUHc?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sWTV6d0pIS0ZSVnhnclpOaFVyejh2Mm5oTE9wSHhZNVVRamExU2ZiUWtKUXA2Smp5ejlkVXp2dTFuTzhGaVRSeHRteExhZnp0Y2c?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUENSWWVReVBWcWszWlotUUdETVRJblZKUXh1NDFnUHJtYnNHdDNTdTdWbEhTRUtWWXhJZ1pUT2lLZEI1VXlrRm1TWWs5T2N3VTlaTmxSTlIzZFBwZUhjV3JWUjFqMF9XVC1oQ2RyZE1ENmxCdFZCUThHNmlwa0dqNFdJNTdRNF9QS29CZTloQkxLNmRqNE9KdWVSLUF3WGRzeWxDVXFPT1pwRzdmUHJzMGlRU2tCOEZlN3BlMWI3OVVyN2FCaTdhSkxvN1EyeDRMcV9lWHdGOEFFM2g3NVE?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "USO",
-    "direction": "up",
-    "t0": 1797639342,
-    "reason": "שיבושים באספקה מעלים את מחירי האנרגיה",
-    "reason_i18n": {
-     "he": "שיבושים באספקה מעלים את מחירי האנרגיה",
-     "en": "Supply disruptions increase energy prices",
-     "ar": "اضطرابات الإمدادات ترفع أسعار الطاقة",
-     "ru": "Перебои в поставках повышают цены на энергоносители"
-    },
-    "name_i18n": {
-     "he": "קרן סל נפט",
-     "en": "Oil ETF",
-     "ar": "صندوق النفط المتداول",
-     "ru": "Нефтяной ETF"
-    },
-    "price_at_alert": 136.62,
-    "entry_price": 137.97,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 142.57,
-    "exit_date": "2026-12-22",
-    "change_pct": 3.33,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": 3.7,
-    "edge_pct": 3.7,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "ITA",
-    "direction": "up",
-    "t0": 1797639342,
-    "reason": "עלייה בביקוש לציוד ביטחוני עקב מלחמות",
-    "reason_i18n": {
-     "he": "עלייה בביקוש לציוד ביטחוני עקב מלחמות",
-     "en": "Increased demand for defense equipment due to wars",
-     "ar": "زيادة الطلب على المعدات الدفاعية بسبب الحروب",
-     "ru": "Рост спроса на оборонное оборудование из-за войн"
-    },
-    "name_i18n": {
-     "he": "קרן סל ביטחון",
-     "en": "Defense ETF",
-     "ar": "صندوق الدفاع المتداول",
-     "ru": "Оборонный ETF"
-    },
-    "price_at_alert": 73.25,
-    "entry_price": 73.43,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 74.35,
-    "exit_date": "2026-12-22",
-    "change_pct": 1.25,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": 1.62,
-    "edge_pct": 1.62,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "XOM",
-    "direction": "up",
-    "t0": 1797657904,
-    "reason": "מתיחות גיאופולטיות באזור המפרץ תומכות במחירי הנפט ובמניות האנרגיה.",
-    "reason_i18n": {
-     "he": "מתיחות גיאופולטיות באזור המפרץ תומכות במחירי הנפט ובמניות האנרגיה.",
-     "en": "Geopolitical tensions in the Gulf region support oil prices and energy equities.",
-     "ar": "التوترات الجيوسياسية في منطقة الخليج تدعم أسعار النفط وأسهم الطاقة.",
-     "ru": "Геополитическая напряженность в районе Персидского залива поддерживает цены на нефть."
-    },
-    "name_i18n": {
-     "he": "XOM - אקסון מוביל, ענקית אנרגיה",
-     "en": "XOM – ExxonMobil energy giant",
-     "ar": "XOM - إكسون موبيل عملاق الطاقة",
-     "ru": "XOM – энергетический гигант ExxonMobil"
-    },
-    "price_at_alert": 154.31,
-    "entry_price": 154.98,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 158.69,
-    "exit_date": "2026-12-22",
-    "change_pct": 2.39,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": 2.76,
-    "edge_pct": 2.76,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "CVX",
-    "direction": "up",
-    "t0": 1797657904,
-    "reason": "הגבלות על ייצוא אנרגיה מאיראן מצמצמות את היצע הנפט העולמי.",
-    "reason_i18n": {
-     "he": "הגבלות על ייצוא אנרגיה מאיראן מצמצמות את היצע הנפט העולמי.",
-     "en": "Restrictions on Iranian energy exports tighten global oil supplies.",
-     "ar": "القيود المفروضة على صادرات الطاقة الإيرانية تضيق إمدادات النفط العالمية.",
-     "ru": "Ограничения на экспорт энергии из Ирана сокращают мировые поставки нефти."
-    },
-    "name_i18n": {
-     "he": "CVX - שברון, חברת אנרגיה",
-     "en": "CVX – Chevron energy company",
-     "ar": "CVX - شيفرون شركة الطاقة",
-     "ru": "CVX – энергетическая компания Chevron"
-    },
-    "price_at_alert": 200.57,
-    "entry_price": 201.56,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 208.34,
-    "exit_date": "2026-12-22",
-    "change_pct": 3.36,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": 3.73,
-    "edge_pct": 3.73,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "3c39e5d9f3cc",
-  "updates": [
-   {
-    "ts": 1797657904,
-    "time": "2026-12-19T05:25Z",
-    "severity": 5,
-    "summary": "כלכלת איראן ממשיכה להתמודד עם קשיים עקב סנקציות ומצור ימי, בזמן שארצות הברית מבצעת התאמות ביישום הסנקציות ומאבק בנפט האיראני.",
-    "i18n": {
-     "he": "כלכלת איראן ממשיכה להתמודד עם קשיים עקב סנקציות ומצור ימי, בזמן שארצות הברית מבצעת התאמות ביישום הסנקציות ומאבק בנפט האיראני.",
-     "en": "Iran's economy remains strained under sanctions and naval blockades, while the US adjusts enforcement strategies around oil exports and tanker restrictions.",
-     "ar": "لا يزال الاقتصاد الإيراني يعاني تحت وطأة العقوبات والحصار البحري، بينما تعدل الولايات المتحدة استراتيجيات إنفاذ العقوبات.",
-     "ru": "Экономика Ирана продолжает страдать под санкциями и морской блокадой, в то время как США корректируют меры по соблюдению ограничений."
-    }
-   }
-  ],
-  "last_update": 1797657904,
-  "evaluated": true
- },
- {
-  "ts": 1797639342,
-  "time": "2026-12-19T00:15Z",
-  "title": "אי-ודאות כלכלית וחששות מאינפלציה",
-  "summary": "חששות ממיתון עקב אינפלציה ושינויים אפשריים בהנהגת הפדרל ריזרב מעוררים תנודתיות בשווקים.",
-  "kid": "יש דאגה לגבי הכלכלה והאם המחירים ימשיכו לעלות. זה גורם למשקיעים להיות זהירים יותר עם הכסף שלהם.",
-  "i18n": {
-   "title": {
-    "he": "אי-ודאות כלכלית וחששות מאינפלציה",
-    "en": "Economic uncertainty and inflation concerns",
-    "ar": "عدم اليقين الاقتصادي ومخاوف التضخم",
-    "ru": "Экономическая неопределенность и опасения по поводу инфляции"
-   },
-   "summary": {
-    "he": "חששות ממיתון עקב אינפלציה ושינויים אפשריים בהנהגת הפדרל ריזרב מעוררים תנודתיות בשווקים.",
-    "en": "Recession fears due to inflation and potential changes in Federal Reserve leadership are causing market volatility.",
-    "ar": "مخاوف من الركود بسبب التضخم والتغييرات المحتملة في قيادة الاحتياطي الفيدرالي تسبب تقلبات في الأسواق.",
-    "ru": "Опасения рецессии из-за инфляции и возможные изменения в руководстве ФРС вызывают волатильность на рынках."
-   },
-   "kid": {
-    "he": "יש דאגה לגבי הכלכלה והאם המחירים ימשיכו לעלות. זה גורם למשקיעים להיות זהירים יותר עם הכסף שלהם.",
-    "en": "There is worry about the economy and whether prices will keep rising. This makes investors more careful with their money.",
-    "ar": "هناك قلق بشأن الاقتصاد وما إذا كانت الأسعار ستستمر في الارتفاع. هذا يجعل المستثمرين أكثر حذراً بأموالهم.",
-    "ru": "Существует беспокойство по поводу экономики и того, будут ли цены продолжать расти. Это заставляет инвесторов быть осторожнее со своими деньгами."
-   }
-  },
-  "category": "macro",
-  "severity": 6,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQWd0R19yMmRZV3JKbEtSb0ktWlY2WVhnWnAtMUVwdnBGci14UWJzaTVxeGlaU1N4T0UxWndRaVJWQm1HOUxSX0NzRFJxSlAwQjBrcGpMY25VVUQ2MlBsdV95Y3dsY0RIUzA3UlhtU0R0b19WUkxfVkRDQWVXb3RZZ0I3SzdWSXJUeE1tSks3a1pVNXIycHVhenU1Zl94WHdtNnplWUpTaFZ4bEl3ZVoyT2FWSFBvckhDLW5ERmZZb2VBMlV6amRPTnBQT01sSTYyTDhwWURUMGRwWUhJRnVJT3pOZWZIdC1mc2lNVE85RkQ?oc=5"
-   },
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5"
-   },
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZzdBUW56bWtPNktqdzFBSkx4cWRicFRUNG4wOUxvRFQtalNVWGJ4bVBVa3JZS1Zpdk1QQWt3UFRVa1JzZHdhSDdVNXZUbVRTVzlxSGU2RVFsZW1CbE5oOFRhTGNyZFNTUWM4WHRhNW01NEdpSHB4VTJXRnl1Q0hOd3BrSU11dnROMXBfZ1pFWlZEakZJVEJiV29LUlNLWXpmUFczVkhpQk5BMEE3OVB2SnNhVQ?oc=5"
-   },
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxORGxjSnBka1BJZFZmNC1NRzk1QldhVUFqNExjZmlQZlplWTRUUnd6cmRJQVBPaEx3V0UtaE5mOXZNaGNmTjRlakEzVGN3WWJSd0pLOXBUY1RsOXJwZTdDMHlyU0p1emRYV1BSUVNfZ05lQ1BIc19yU0JaZkVJaTVXeTJZbUlLVmhBS3JNRmpyUXBCdGRaRThWeUQ5OXMzWEg2UTBZb1FtQ2FzZjdTVjNyNlBiS1dkVWFTQ05ycVdrRnlGMWhfZGtNQzJrNnl6amRxMUF4MzgyZkZtdnBHaU8xOTlMaUk2NFdwdnNITEtkR0VFajhRV2ppelREeTI5TUhES2J1WkpvemJKYUdnaW1SN1QxNmhCdTFVLXFtWXVNTmVEZjhUcU9nc0RmZVJBQzQ2NDhpTEswWUlmd2ZNN0o0VnlMd09sRkU1aWNSVWtpVUFBb210dHk4YXdxbGJiNnhKZ0FPeGZCMUhlN2dhV3JsamxjTDJPeFh4dUJKSThvQ3VGaWkxYzBLZGJRSEVLcHR1eXo1REt5YTl0RWJTZUNSRHBfVTNXRWMzZmkzRlNCWU5oMEJmS2lSWXJlTHk5LWpVd3JMdGFHZDhtNEJvTG45SHMwVkQwVmFUZUQ4dUZHWHRvaHBwNU84YW50eTBCYVBHV21BaDZ6T2ZBdkphTWFqQmQ5Z1dtWDJBNEJkaEtTcDBTMjR2X3lz?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "SPY",
-    "direction": "down",
-    "t0": 1797639342,
-    "reason": "אי-ודאות לגבי ריבית ומדיניות מוניטרית",
-    "reason_i18n": {
-     "he": "אי-ודאות לגבי ריבית ומדיניות מוניטרית",
-     "en": "Uncertainty regarding interest rates and monetary policy",
-     "ar": "عدم اليقين بشأن أسعار الفائدة والسياسة النقدية",
-     "ru": "Неопределенность в отношении процентных ставок и денежно-кредитной политики"
-    },
-    "name_i18n": {
-     "he": "מדד S&P 500",
-     "en": "S&P 500 Index",
-     "ar": "مؤشر S&P 500",
-     "ru": "Индекс S&P 500"
-    },
-    "price_at_alert": 727.39,
-    "entry_price": 731.34,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 728.68,
-    "exit_date": "2026-12-22",
-    "change_pct": -0.36,
-    "bench": null,
-    "bench_change_pct": 0.0,
-    "excess_pct": -0.36,
-    "edge_pct": 0.36,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "TLT",
-    "direction": "down",
-    "t0": 1797657904,
-    "reason": "אי-ודאות פוליטית סביב ניהול המדיניות המונית לוחצת על שוק האג\"ח.",
-    "reason_i18n": {
-     "he": "אי-ודאות פוליטית סביב ניהול המדיניות המונית לוחצת על שוק האג\"ח.",
-     "en": "Political uncertainty surrounding monetary policy management pressures bonds.",
-     "ar": "عدم اليقين السياسي المحيط بإدارة السياسة النقدية يضغط على سوق السندات.",
-     "ru": "Политическая неопределенность вокруг денежно-кредитной политики давит на рынок облигаций."
-    },
-    "name_i18n": {
-     "he": "TLT - תעודת סל אג\"ח ממשלתי ארוך",
-     "en": "TLT – long-term US Treasury bond ETF",
-     "ar": "TLT - صندوق سندات الخزانة الأمريكية طويلة الأجل",
-     "ru": "TLT – ETF долгосрочных гособлигаций США"
-    },
-    "price_at_alert": 80.34,
-    "entry_price": 79.835,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 79.895,
-    "exit_date": "2026-12-22",
-    "change_pct": 0.08,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": 0.44,
-    "edge_pct": -0.44,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "a279add2c076",
-  "updates": [
-   {
-    "ts": 1797657904,
-    "time": "2026-12-19T05:25Z",
-    "severity": 4,
-    "summary": "נשיא ארה\"ב דונלד טראמפ ביקר בחריפות את מושלת הבנק הפדרלי ליסה קוק והביע רצון להדיחה מתפקידה.",
-    "i18n": {
-     "he": "נשיא ארה\"ב דונלד טראמפ ביקר בחריפות את מושלת הבנק הפדרלי ליסה קוק והביע רצון להדיחה מתפקידה.",
-     "en": "US President Donald Trump criticized Federal Reserve Governor Lisa Cook, calling her incompetent and expressing a desire to remove her.",
-     "ar": "انتقد الرئيس الأمريكي دونالد ترامب محافظة الاحتياطي الفيدرالي ليزا كوك، ووصفها بغير الكفؤة معرباً عن رغبته في إقالتها.",
-     "ru": "Президент США Дональд Трамп подверг резкой критике члена совета управляющих ФРС Лизу Кук, назвав ее некомпетентной."
-    }
-   }
-  ],
-  "last_update": 1797657904,
-  "evaluated": true
- },
- {
   "ts": 1797639342,
   "time": "2026-12-19T00:15Z",
   "title": "החמרת בקרות ייצוא טכנולוגי",
@@ -1221,180 +645,6 @@
    }
   ],
   "last_update": 1797719360,
-  "evaluated": true
- },
- {
-  "ts": 1797657904,
-  "time": "2026-12-19T05:25Z",
-  "title": "מחירי המזגנים עולים בהודו עקב זינוק במחירי הנחושת",
-  "summary": "מחירי המזגנים בהודו צפויים לעלות בעקבות עליית מחירי הנחושת, שהיא השנייה בחודשיים האחרונים.",
-  "kid": "עליית מחירי הנחושת מייקרת את ייצור המוצרים בהודו. זה משקף את ההשפעה של מחירי המתכות על מוצרי צריכה.",
-  "i18n": {
-   "title": {
-    "he": "מחירי המזגנים עולים בהודו עקב זינוק במחירי הנחושת",
-    "en": "AC prices rise in India due to surging copper prices",
-    "ar": "ارتفاع أسعار مكيفات الهواء في الهند بسبب قفزة أسعار النحاس",
-    "ru": "Цены на кондиционеры в Индии растут из-за скачка цен на медь"
-   },
-   "summary": {
-    "he": "מחירי המזגנים בהודו צפויים לעלות בעקבות עליית מחירי הנחושת, שהיא השנייה בחודשיים האחרונים.",
-    "en": "Air conditioner prices in India are set to rise due to soaring copper prices, marking the second hike in two months.",
-    "ar": "من المقرر أن ترتفع أسعار مكيفات الهواء في الهند بسبب ارتفاع أسعار النحاس، وهي الزيادة الثانية في شهرين.",
-    "ru": "Цены на кондиционеры в Индии вырастут из-за резкого роста цен на медь, что станет вторым повышением за два месяца."
-   },
-   "kid": {
-    "he": "עליית מחירי הנחושת מייקרת את ייצור המוצרים בהודו. זה משקף את ההשפעה של מחירי המתכות על מוצרי צריכה.",
-    "en": "Higher copper prices are making manufacturing more expensive in India, showing how metal costs affect consumer goods.",
-    "ar": "تؤدي أسعار النحاس المرتفعة إلى زيادة تكלّفة تصنيع السلع في الهند، مما يعكس تأثير أسعار المعادن.",
-    "ru": "Рост цен на медь удорожает производство товаров в Индии, показывая влияние стоимости металлов на потребительские товары."
-   }
-  },
-  "category": "commodities",
-  "severity": 3,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcEViNjhOd2ZpY3JnVmVNenN6LVdoN2FsYmxiRjZOSVdKTTRuUmRlTXE3TUROMDVGVWM1RUJlb19nV0VxTHg1Q3NmZ0Z0UTQ0UFpiYlZtQTNkbEx3cnZzTGY5ZHZYN2Q1OW54QVlmV3BmUEh3aGlfdkJrMVNXMTVlaGpMZnRtQjJhRzRqamJZaUpSNkVsSnJmSHFrTzhuYjAwSlVRNmdRa25UUlpCaVhuNG41V1ZyUdIBuwFBVV95cUxON1UyUmFiYTlWbnlLSEk3a0dfX1BnQkhZcFluZnJvUkxXTm9kUkdHRDdQUVpTUTkwMVB5VXd5UlgyNHZtRjUxVHduRzhlZjMwTkF1RUFuUUZIeGRTOWFNaVpZNFJBeVhUVHZMdW5fZmxLbnBFZllYczBfb3d4MHljdDY0UlBvc3hrUC1ORUNKN2V6SERSSVJSSjg1WkJ5eXptbVAtSXNpNDk1c1F4dlpkZjV5VFlHeU5YMTlF?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "FCX",
-    "direction": "up",
-    "t0": 1797657904,
-    "reason": "מחירי נחושת גבוהים תומכים ברווחיות חברות הכריה.",
-    "reason_i18n": {
-     "he": "מחירי נחושת גבוהים תומכים ברווחיות חברות הכריה.",
-     "en": "High copper prices support miner profitability.",
-     "ar": "أسعار النحاس المرتفعة تدعم ربحية شركات التعدين.",
-     "ru": "Высокие цены на медь поддерживают прибыльность горнодобывающих компаний."
-    },
-    "name_i18n": {
-     "he": "FCX - חברת כריית נחושת גדולה",
-     "en": "FCX – major copper miner",
-     "ar": "FCX - شركة كبرى لتعدين النحاس",
-     "ru": "FCX – крупная медобывающая компания"
-    },
-    "price_at_alert": 50.89,
-    "entry_price": 50.57,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 50.805,
-    "exit_date": "2026-12-22",
-    "change_pct": 0.46,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": 0.83,
-    "edge_pct": 0.83,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "CPER",
-    "direction": "up",
-    "t0": 1797657904,
-    "reason": "הביקוש והמחירים הגבוהים לנחושת משתקפים בביצועי הקרן.",
-    "reason_i18n": {
-     "he": "הביקוש והמחירים הגבוהים לנחושת משתקפים בביצועי הקרן.",
-     "en": "High demand and copper prices reflect in fund performance.",
-     "ar": "ينعكس الطلب والأسعار المرتفعة للنحاس على أداء الصندوق.",
-     "ru": "Высокий спрос и цены на медь отражаются на результатах фонда."
-    },
-    "name_i18n": {
-     "he": "CPER - קרן נחושת",
-     "en": "CPER – copper fund",
-     "ar": "CPER - صندوق النحاس",
-     "ru": "CPER – фонд меди"
-    },
-    "price_at_alert": 32.37,
-    "entry_price": 32.62,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 32.55,
-    "exit_date": "2026-12-22",
-    "change_pct": -0.21,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": 0.15,
-    "edge_pct": 0.15,
-    "hit": true,
-    "hit_raw": false
-   }
-  ],
-  "id": "727520b540b0",
-  "evaluated": true
- },
- {
-  "ts": 1797657904,
-  "time": "2026-12-19T05:25Z",
-  "title": "פיג'י מאריכה את מצב החירום בעקבות בצורת חמורה בהשפעת אל ניניו",
-  "summary": "ממשלת פיג'י האריכה את מצב החירום בעקבות בצורת קשה המונעת מתופעת אל ניניו, המאיימת על אספקת המים במדינה.",
-  "kid": "מזג אוויר יבש במיוחד פוגע במקורות המים בפיג'י, וממשלתה נאלצת להאריך את מצב החירום. מזג קיצוני עלול לפגוע בחקלאות המקומית.",
-  "i18n": {
-   "title": {
-    "he": "פיג'י מאריכה את מצב החירום בעקבות בצורת חמורה בהשפעת אל ניניו",
-    "en": "Fiji extends state of disaster as El Niño fuels severe drought",
-    "ar": "فيجي تمدد حالة الكارثة وسط جفاف حاد تغذيه ظاهرة إل نينيو",
-    "ru": "Фиджи продлевает режим ЧП из-за сильной засухи, вызванной Эль-Ниньо"
-   },
-   "summary": {
-    "he": "ממשלת פיג'י האריכה את מצב החירום בעקבות בצורת קשה המונעת מתופעת אל ניניו, המאיימת על אספקת המים במדינה.",
-    "en": "Fiji's Prime Minister extended the state of disaster as El Niño-driven drought threatens critical water supplies across the country.",
-    "ar": "مدد رئيس وزراء فيجي حالة الكارثة حيث تهدد موجة الجفاف الناتجة عن ظاهرة إل نينيو إمدادات المياه الحيوية.",
-    "ru": "Премьер-министр Фиджи продлил режим чрезвычайной ситуации, так как засуха, вызванная Эль-Ниньо, угрожает запасам воды."
-   },
-   "kid": {
-    "he": "מזג אוויר יבש במיוחד פוגע במקורות המים בפיג'י, וממשלתה נאלצת להאריך את מצב החירום. מזג קיצוני עלול לפגוע בחקלאות המקומית.",
-    "en": "Very dry weather is hurting water supplies in Fiji, forcing the government to extend emergency measures. Severe weather can disrupt local farming.",
-    "ar": "الطقس الجاف يضر بإمدادات المياه في فيجي، مما أجبر الحكومة على تمديد الطوارئ. الطقس القاسي يمكن أن يؤثر على الزراعة.",
-    "ru": "Сухая погода наносит ущерб водоснабжению Фиджи, заставляя продлевать чрезвычайные меры. Экстремальная погода вредит сельскому хозяйству."
-   }
-  },
-  "category": "climate",
-  "severity": 3,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "BBC World",
-    "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10bVo1NE1vejFCUmswM19IazVkRjhvdks4V0lCYVBfUmVlaXpqYVlMSkJLZ29UX0NkLXVVY1JIUExjU1NxaVFJT0lGX3hvTHA0WTBzTGFralBYMGw2YVE?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "DBA",
-    "direction": "up",
-    "t0": 1797657904,
-    "reason": "בצורת ממושכת באזורים שונים מעוררת חשש לפגיעה ביבולים ולהעלאת מחירי מזון.",
-    "reason_i18n": {
-     "he": "בצורת ממושכת באזורים שונים מעוררת חשש לפגיעה ביבולים ולהעלאת מחירי מזון.",
-     "en": "Prolonged droughts in various regions raise fears of crop damage and higher food prices.",
-     "ar": "الجفاف المطول في مناطق مختلفة يثير مخاوف تلف المحاصيل وارتفاع أسعار الغذاء.",
-     "ru": "Затяжные засухи в различных регионах вызывают опасения повреждения урожая и роста цен на продовольствие."
-    },
-    "name_i18n": {
-     "he": "DBA - תעודת סל על חקלאות",
-     "en": "DBA – agriculture fund",
-     "ar": "DBA - صندوق الزراعة",
-     "ru": "DBA – фонд сельского хозяйства"
-    },
-    "price_at_alert": 26.24,
-    "entry_price": 25.7,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 25.595,
-    "exit_date": "2026-12-22",
-    "change_pct": -0.41,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": -0.04,
-    "edge_pct": -0.04,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "8d1ed03ee225",
   "evaluated": true
  },
  {
@@ -9539,32 +8789,32 @@
    }
   },
   "category": "geopolitics",
-  "severity": 6,
+  "severity": 7,
   "confidence": "high",
   "sources": [
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbHEybnh0VWxmQW5WYWEyMnpmc0NnZWZHQ3B3UTNPSnBMdHhlZU1oTnppVVpYZHMyOTlpamtNTzFONi01Ri1uSVZXM1dUNndkNi04MU0tTHVfLTlWZHBTUGVxR3JqczRSdVhJdTNyTXdkNzc1cmNTTUxVSkR3LVd5a3RueEJTVUJkcVc1VExpM2lkeERSdEgzS211VjAxR0xCTmRWTi03UXdGYzM4N1F1bU5fWE9kT2RnS3B6TVBPdTA5TFVMQWFiZnhlUXFlX3NEWVZ0eEc3M2E4ZWc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVzA2QUw4NEVBM0RMeXM1MEV6NzFUNXlzNklsVTM3WHNjNWRPTkUyNEpnLVZvUUpxVkp3Z3J5NW1IbEFvTk5RTUd2dE44X1RaY0FQaHhKNU5EZXFYNkZEZGdDV0VySzNtXzRhOXlkaFhCWEVaNmFyMFdNZE1RY3V4NmxnbDBISUVmTVZnRTdYQzNtREdhUmFrZEV4UkZNWDFBbHVqN0lVUjdlZw?oc=5"
    },
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUUh0TGduSEJMYVFjcjdFcjB0WkN3cUZKU3ZSZV8waDNQVlBSb1hFNG1CbXJoa0VqYy1taW5vVndFRDgxUEtvOEx5eGRPNnRrQ0tFaEJwaDVIamMwM3FJM2d0cE1VY08yZzRXRjJyQnlDS3RaRFFQNExfcTZ0d213X3gyRUhJZHlRamo3SFFuenhwN3JPMUh5NWJ1YkVNeUQ0Wk5KbDdR?oc=5"
-   },
-   {
-    "name": "Al Jazeera",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss"
+    "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQcVNPN0w2NnJDMzVNSXN6MkcxMDMtRVFBd09vanE1TUtYWkRPbXJ3QmpTQ3NpM2sxN1c2NWJac05DZV94ZXZ5YkhvNnl2anJhd1Z3R0N4Uk5rc0pGWFY3RDBsTElad1I1c0xJaEdnLUJWZGNNWTQwdDBaeHVOa0J3NmtybWd2d2VlRW9KREdrS2tzc0hlWEFFVlNUWVlnbENfTWlGUmlyd2V4RXVXb21Ea29oRHVXamtUQko5U2psRGk5X1ZISUZrUXY0UzNnTEx1UmthNnJDUXl1cHBBTS1ITHZmUzJJazBoZnRqRHI1RHNuMnhucTdVTDgyZ1djT19VS2t2NjNwWDhjSTRKT1Z0UXkyc2MweGlDYXhlbG0yRnJXWnVyckpUQlI3LWRFUEs3eUJveTZCYWhyUWF4RXc2Ni1pWTdCUldt?oc=5"
    },
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUjRsck8ya294cEtEM0t0Mlo0UTh0V1hTc1RqWVlWU0dfSmlDbFVUWlpOaWpYSGlXMXQ4M3VZUG9QS3M1bV9uSVJOWUFiaGUzSXVxdnMzZjk0UTd3T2M3REhqdG1LOVdZQ1d1b0Y4blc1WFJQX01tdVd1TnkxOVItVWRvVjViMjNzcS1BalJrVjRSR1Q5VFpMOE9BX1ZCbzhkdTlGeURfYnlNcWFCWUw5NC1TMVRGU3JSQ05Cc1FZeVJRcHVj?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONy1ENVRUY2tscmZJdFdWN1Z5MG1MNjFkYjM1QklBN3dPSS1ZTG1YdkZhUW9vUTc4azFSWG9RdXk0XzN2WVNVVzZ6WGtmdzRCRWR0RDFxY3EzUVl5QW5FX2pJaGRmZU8tdVFBQXd3c0NBTFhkekN2ajJNMzZjaEJjUHRnS0RnNE05cGdKeVJoM3dzNEltQW1uMGJmMFd4b2NUY1BGbXdFbGdRY2VGeUt5YnNqcnZlZ9IBuwFBVV95cUxNMk01a25hQlVJWE9kNXFqa0haZFVYMU4yeXQ5QnE3TUpQZXprQkx2ZjVvY0pHYkRpQ1RWVmN3bjlsSFJBZ0J0M0hQeFhlQ2FtSkZ4cUIyWjRLZGIyNU1Zb0Y2MnFITDBPRHQxTDFWY1hxcHZ6aG9Eb3RaTmNLWTc4ODVTSDMtYkpNVHozdzk1QWlkMERia2tFTlg3cWZvTHcxS1h6UjJtdUFkWUlMSmpHNUhUQ19DLVdrYm44?oc=5"
    },
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbGx0RGpPbHl2UVVTTmpuSXhHcVlHTzR0UFpHU2t1X1pPSmw5QXVXSWVvODVDSEVqTWp1OHNaVWtGWGlXakl5aU54amlud2trYWdHSmZHbWZXUjBpRnAzemxrUWh1U2EtUVVVc2Zqb3JCTmhFUlFrNGFvRElIbE9PdXFoUk5DZGVMSGVUcEhwSFdhcDdYQlA5bWdia2RUS1BBc2ZtZTRmRThFS25jY2w0R1JCVlpaaFU?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSmpfcW82ZnZrOEZGZkZKSzhHUjZNQmxpUmcxSDAwVG11cS0tNHVvYl9PTFU5SWJxSkFRYmM2amJBSWtBVnhOTTNGZ0hOeDdlNUV0Q2I2VUdpVXE5RHBqRmVoNDVMOGIwa2VmYzg5V0Q0NENxUXRxSElKUmZ2LUViNV9CWGhJS3hsTEFqRW9UNUlqalZsdzFydlRvWC1tclVPckxn?oc=5"
    },
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQblg0eUp3anFhRVNHTEJwcFl1V2pwdWlGX3psamY4bHhKRmR1VWJ1YnF3NGJRd0RtaEFjWkdLSHJjcFJRMWNYaGs1ajZzSEtzbnh4MkpyY1FhZzlwYmVtODEtVnR2VHViY1l5TWYzRUhUQ2xoV2xjMHIzUVVDMGphcmZ5WFg2TklaU2M4UlJkT1dPM1RG?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbkRLZkd3bm9CZF9GQVpYZXMxeGRjS1JjZEN5aVBubGlTZTJtZkhkTUlLQWdJQjYtSEJJaUNveV9wWFNjSS1fSXNVcmFvaERzM2NycFFubER0YzZiRk1yYms3VlJPQXAwdlZQWjZRcTg0Q2t5TkFvejVYQ1B3YThWVkxUdUo0U1dZQVdSTzBFTjFLZ21HZHlkSkt1NEtjcXI4bkJqTjZCa2RybHd1Um9ldg?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KQ3E3U2lXaGM1eEg0UHd3SE5uTkFPWG51OEdzRURKQVF3WlZHQU9YVGVFTHE1M1c1NFl5RVp0Zy1RNGVjQ3ctQWZtbVRTTHhkWHVRdVpzOHUzY29CRUFKcEY4QQ?oc=5"
    }
   ],
   "impacts": [
@@ -9694,9 +8944,21 @@
      "ar": "انتهى وقف إطلاق النار المؤقت لعيد الميلاد بين روسيا وأوكرانيا، واستأنفت روسيا على الفور الهجمات الصاروخية على كييف وأصابت البنية التحتية.",
      "ru": "Временное рождественское перемирие между Россией и Украиной завершилось, Россия сразу же возобновила ракетные удары по Киеву и поразила инфраструктуру."
     }
+   },
+   {
+    "ts": 1798269008,
+    "time": "2026-12-26T07:10Z",
+    "severity": 7,
+    "summary": "רוסיה פתחה במתקפת טילים בליסטיים על קייב מיד עם סיום הפסקת האש לחג המולד. אוקראינה דיווחתה על אלפי הפרות של הפסקת האש במהלך התקופה.",
+    "i18n": {
+     "he": "רוסיה פתחה במתקפת טילים בליסטיים על קייב מיד עם סיום הפסקת האש לחג המולד. אוקראינה דיווחתה על אלפי הפרות של הפסקת האש במהלך התקופה.",
+     "en": "Russia launched ballistic missile strikes on Kyiv immediately following the expiration of the Christmas ceasefire. Ukraine reported thousands of ceasefire violations during the truce period.",
+     "ar": "شنت روسيا ضربات بصواريخ باليستية على كييف فور انتهاء وقف إطلاق النار بمناسبة عيد الميلاد. وأبلغت أوكرانيا عن آلاف الانتهاكات للهدنة خلال تلك الفترة.",
+     "ru": "Россия нанесла удары баллистическими ракетами по Киеву сразу после истечения срока рождественского перемирия. Украина сообщила о тысячах нарушений режима прекращения огня за этот период."
+    }
    }
   ],
-  "last_update": 1798246943
+  "last_update": 1798269008
  },
  {
   "ts": 1798078959,
@@ -9924,27 +9186,27 @@
   "sources": [
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV09NZlBBZ2c1WFQtZHp6eW14Tkg5aFZWckk4NnA3NHk4NGtWUGdlalZoR3JUTEhyVE1LNmZ3SktLNXJWdXdEamgzRndsM204SkJEVmVUeTRZMUdwX29pVU9NaVhCMV9iUzA5TGVGQWpqUHZPZWphdHRLTGZsZmNNeFlfdFNIYW1mY3l1S3BNT28?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQUlQd0hxMlo5cHFZT2laQkRMTmdHTUU5Q3czN09lOVZuOThhX0Uzam5ydERaTloxQmloNjJ4NklwVnhheVJPMzQ1ekJsbm13NnZoazNTVGxNdVZ2Nzd0V3dkeXhFT2VQV19sSVNaMDVNNHdYSzJsNUF3RVJQZVBVQ1JTWTJpS1ZhY2EzcDFaY2RuMUZQZEYzUk1uOERvTjNkamtuVA?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEZQTlZoWjl1YnpLaWZMelFyX0xZY2FyUkRCbUlCRENRLVhYbVY3TjNBbERCaFV3b0hhLTRlOVRqSVU4Ykl1QnJOSXVGcDJPd093eklQaEQxd0FRSkRWY2V6NUV3czhXcGV6bklHVDZocVBUeG5BNVB0QTUtUlA2MXVZRlBwck83?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaFJfLXl0bmxLUk56dEU4MFBMNW80d3AweklpWDFzNXpUeWZadHF3T0Z0TGltMW85X0drZUhMdFBxT3RjcG1vM2h3aXZUbmNDTXg4RlhWWWlSZWRSUV9rVEpWbEJsRnl6MmlENVNrNlZFSU1MVGwxQ1BxaWdFV3VUVVg2REl4dnBFRkYwZVp3?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdTdLN3dTVy1YdFBvbkVURXhxRlBDUF9XTHg0MU1DdTJCRkhpR0ZDbFhTZVFOTTktbUlJYmY5d3l5aGYyakNvN09yTzZ4LVFOenJnZF94WjZRYjRjV1Y1cloyVTlTdG41c2NfNTYxMzFWaEEyMHRxSGlMSlJTM1g0S0hUZkRSQXI2bFotMVFLbjhUNW0yOEVSTTNId3BCWGIzNk11dnVnalQwTDF1M3RGQw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2NtTk9Zc085V0dqcW1YUGZaazZqMjdORUViYWR2bVRrbVJOWTlTVnVoa19wTmVySkNlVWFzODNyZzlzVVJXNzhFdTdxSzJpYzVaRnNhWFVLaWRzZVFRNzdnczdodGJVd2owUHZ1WVIycF9lNmJzVTVqTG5QRzhMTXY1LTJXaHlxWG1KdkNRSFVySEtmcy12UW1qanRVTFBhYXZvUkFvWnhOOXVa?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM29PNGdnQUdPanE5aG9Dejk2V3dmYnlIVHU4bkYtUE9FWWpkNHhJSUFnNThOWmQxUHBqdzZPQkdZbkxiOG5MSS04ME90ODRrNFdqVGkwWGl3ZlVPb1Rmak9kWWRXSXRMcTA1WTVFVXhiN1A1OUJmUUpsWk9oQWlzQWc1TmpjYU1Kc0hSdVdrYXFQUDAwTEhj?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ2IyWlBram80aVNXMzdDcjE2dmc3TElvYWxYOXllSVE3dU5fZEdaclROUEV0VE0tRWlhM1RYQ05hMnhpdnpmQkZtUDhkMWNMZ1lyUkIxYjBLSGluN2FpVWlwSUFIbVRBdUhuRnRodHNsOHFMZUtTUlJXRmRsdHlUZk5GTXRzWVFuQWpsbnVPaG1YVzE1MlV6bGZEblFGVGxreWtlSkY2cUp0TC1t?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTkotX0c3QUdodzMxeDE1UDB1ZXNXdFFadkx1cjBLUjY0UVNkM1N2TG5vaXNDZHM0d0g3cWZzVUpIeVh5UDBqdGhZTkQ0NEZvQ2Y1Xzd4QVhPTWxjQU4yV3VDbTMwX2dLYWFlWnBydjRDQnRaLWZMNlFtWjZyQlNnNXY5LWpwSDItc0doX01RU0Y?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcndZX0g3LTBhcUNleTVEcnVUbHhzaWlucEFleW5iRzdzZnRmM3UxNGJ1NFFNWVFyUy00dmVueUpidmZjMmNhdkJTVkdZdTg5VHNmLW53TERkOEREWExzeVk1cjJ3MUZXdWd3TzRQY1g3WGhvYmZFOGFYN2pHZDdlTDhNUnZtUEZYc2t0UWl1VDFnSU81LVE?oc=5"
    },
    {
     "name": "Google News: climate & disasters",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUlabEVqUFNsN1BtN3RNc1FpUV90b1hpQW1qdmRmVWtxOUo1NG5QZ0JLRGV2aGh1VVA4OExKSWdBa21fYjdPMHR1N0dqeVZZX1NPcXR6Z2pwRVBoWkVFVEMyWElSVlZCZUdTS01NUDlES09wU2swdnNydF9YbW9fU3ZDZGszRV9JaUE2VGFHWERfa1E?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbzVyUFFNdG1NU3B5blhidnpHZWJ0UkVkeWQ1YnE1QV9UYjlVRElTMFRIaUl1R1gydmQ5UkdqR1UwZWw2VzFZT2RMWmRkd3NFNkh5WUxFTjg0OWdHdXl5YlNLRmlJZjkwcHZpM19LdHIxZEUxbTlkbXZyQWlaT2lsMnpVSnB3QkNPby1VaExfdV9odnVzRmY3VFJ1dTJRdG1PMUNNMk9KVWczSlRGeFE?oc=5"
    }
   ],
   "impacts": [
@@ -10004,6 +9266,25 @@
      "ru": "Travelers - страховая компания"
     },
     "price_at_alert": 385.98
+   },
+   {
+    "ticker": "ALL",
+    "direction": "down",
+    "t0": 1798269008,
+    "reason": "עלייה בתביעות ביטוח עקב נזקי מזג אוויר",
+    "reason_i18n": {
+     "he": "עלייה בתביעות ביטוח עקב נזקי מזג אוויר",
+     "en": "Increased insurance claims due to weather damage",
+     "ar": "زيادة مطالبات التأمين بسبب أضرار الطقس",
+     "ru": "Рост страховых выплат из-за ущерба от погодных условий"
+    },
+    "name_i18n": {
+     "he": "Allstate",
+     "en": "Allstate Insurance",
+     "ar": "شركة أولستيت للتأمين",
+     "ru": "Allstate Insurance"
+    },
+    "price_at_alert": 264.27
    }
   ],
   "id": "5ceee4f8adc0",
@@ -10019,9 +9300,21 @@
      "ar": "عواصف عيد الميلاد وأمطار غزيرة تسبب تأריخ الرحلات الجوية وإغلاق الطرق.",
      "ru": "Рождественские штормы и наводнения вызывают задержки рейсов и перекрытия дорог в США."
     }
+   },
+   {
+    "ts": 1798269008,
+    "time": "2026-12-26T07:10Z",
+    "severity": 4,
+    "summary": "אזהרות שיטפונות הונפקו עבור אזורים נרחבים בחוף המזרחי של ארה\"ב, כולל ניו יורק, פנסילבניה, פלורידה וג'ורג'יה, עקב סערות חורף.",
+    "i18n": {
+     "he": "אזהרות שיטפונות הונפקו עבור אזורים נרחבים בחוף המזרחי של ארה\"ב, כולל ניו יורק, פנסילבניה, פלורידה וג'ורג'יה, עקב סערות חורף.",
+     "en": "Flood warnings have been issued for large parts of the US East Coast, including New York, Pennsylvania, Florida, and Georgia, due to winter storms.",
+     "ar": "صدرت تحذيرات من فيضانات لأجزاء واسعة من الساحل الشرقي للولايات المتحدة، بما في ذلك نيويورك وبنسلفانيا وفلوريدا وجورجيا، بسبب العواصف الشتوية.",
+     "ru": "Предупреждения о наводнениях были выпущены для обширных районов восточного побережья США, включая Нью-Йорк, Пенсильванию, Флориду и Джорджию, из-за зимних штормов."
+    }
    }
   ],
-  "last_update": 1798147736
+  "last_update": 1798269008
  },
  {
   "ts": 1798078959,
@@ -10509,9 +9802,18 @@
    }
   },
   "category": "commodities",
-  "severity": 7,
+  "severity": 8,
   "confidence": "high",
-  "sources": [],
+  "sources": [
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSVowUUd3NUpVUG1wcG9VaUs2UlQyUXRac2V2YkpvdXRIMDZFcGpZSWx6bVF3aVNHazB4ZHd0bmY4TUpycGw4cDhHei13ZEVmbGVTRmJnVWN5bTNlVGZyZHJlOFd5S3VXRjlLMDdLQWl4azdLb0xKcHJDNjBJOWlfN18zd2FpYURxRG5yb3h2Sk9OS2lidGx2WEhyVEZRanBpZ0o2MWxyQ3ZlRTJGRE1GYnhzMGxmZ1VqeWVTTG1B0gHDAUFVX3lxTE9OR3JVQ3RZZTBiNXdBZ1dWblRhZDFQcmxONjRUYzlhLXhSNlY1eWx2SlgxNnd6LUE3OXZDcVFPTDN4TnYzc19TZjJfUWlQSnhxNTJkd3RZTnJheXptRUw4em5zaTJjdjRtRFNYRGhvYTVhbGVwQXZQbTNaWnBheTl5Z0QyX3d4U1IySWtfeUR4NjlwSnctSjNOWGhXOUhGV1MydWVZSGJwajZtREQyeDlYcHRfSUpHUEVyNFRBOHdYZDlTWQ?oc=5"
+   },
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQUR2SnFTaFdtLTNDbzBmajRNYTFBeGRqN2NWdk9QaE1ROWJNbVVielZvS2V0WlJYdGhfaUFoRFlPS2dXNHpXZDlINHNmUnpKYzhsS3BFOTBUMkVLRGVNQnpIUkF1S2U3NGMtWFhxQ1JDZnFscWR3TVVBVDZBcnUyQ0M2bnlrcXhkWXFoM3ZWLU5ZZ0VaemRRSXJ4RHJTUQ?oc=5"
+   }
+  ],
   "impacts": [
    {
     "ticker": "USO",
@@ -10569,6 +9871,25 @@
      "ru": "ExxonMobil - крупная энергетическая компания"
     },
     "price_at_alert": 160.16
+   },
+   {
+    "ticker": "UNG",
+    "direction": "up",
+    "t0": 1798269008,
+    "reason": "עלייה בביקוש לגז אמריקאי עקב שיבושים במזרח התיכון",
+    "reason_i18n": {
+     "he": "עלייה בביקוש לגז אמריקאי עקב שיבושים במזרח התיכון",
+     "en": "Increased demand for US gas due to Middle East disruptions",
+     "ar": "زيادة الطلب على الغاز الأمريكي بسبب الاضطرابات في الشرق الأوسط",
+     "ru": "Рост спроса на американский газ из-за перебоев на Ближнем Востоке"
+    },
+    "name_i18n": {
+     "he": "גז טבעי",
+     "en": "Natural Gas",
+     "ar": "الغاز الطبيعي",
+     "ru": "Природный газ"
+    },
+    "price_at_alert": 10.13
    }
   ],
   "id": "0ca36dba1f85",
@@ -10584,9 +9905,21 @@
      "ar": "العراق تبلغ عن أضرار تزيد عن 700 مليون دولار من هجمات بطائرات بدون طيار على الناقلات، بينما تراجعت أسعار النفط وسط تعليقات أمريكية وإيرانية.",
      "ru": "Ирак сообщает об ущербе более чем на $700 млн от атак дронов на танкеры, в то время как цены на нефть откатываются на фоне комментариев США и Ирана."
     }
+   },
+   {
+    "ts": 1798269008,
+    "time": "2026-12-26T07:10Z",
+    "severity": 8,
+    "summary": "מכליות נפט נפגעו ממוקשים במיצר הורמוז, מה שמוביל את קטאר לחפש אספקת גז חלופית מארה\"ב עקב שיבושי ייצוא.",
+    "i18n": {
+     "he": "מכליות נפט נפגעו ממוקשים במיצר הורמוז, מה שמוביל את קטאר לחפש אספקת גז חלופית מארה\"ב עקב שיבושי ייצוא.",
+     "en": "Oil tankers were damaged by mines in the Strait of Hormuz, prompting Qatar to seek alternative gas supplies from the US due to export disruptions.",
+     "ar": "تعرضت ناقلات نفط لأضرار بسبب ألغام في مضيق هرمز، مما دفع قطر للبحث عن إمدادات غاز بديلة من الولايات المتحدة بسبب تعطل الصادرات.",
+     "ru": "Нефтяные танкеры были повреждены минами в Ормузском проливе, что вынудило Катар искать альтернативные поставки газа из США из-за сбоев в экспорте."
+    }
    }
   ],
-  "last_update": 1798186182
+  "last_update": 1798269008
  },
  {
   "ts": 1798147736,
@@ -11723,9 +11056,18 @@
    }
   },
   "category": "cyber",
-  "severity": 4,
+  "severity": 5,
   "confidence": "high",
-  "sources": [],
+  "sources": [
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSnV0ZVdsUC1ocThISXU5OTNfSHZrWjMySGgwb2xNeGl5ZjdvY1NIb2V5TjNzdFI1YXBreEl3MkhUZ3U5bWFpaV9URGhBUUlZMjBBMjA1S0xRZ2lMTFQyaHJ5SzFYakZsbGJ5VTVjUExmWTNZWXNOQWJLbE1XT2I3T3hZaTdOdHpNOUtBYXBwSlREM09ST1EyNk0xdnhLR2FGZ0luN0x3ZnpWZzNVb0IwanJPUmE4RGU5NWc5Tk5kZU0yMXdLREMza3F2RUVGOWY0UjVTc1RaeDlUSkxiQjNTaWRBRXByd9IB6wFBVV95cUxPUlhYOUJfdGhJMnR3OFhfb1RUQ0V1bnBNdGN1SThhS1Y5YWhlM3MybTNOSEdqVnN1aHJabTRzYVEzWHlnaHFqSlNfNV9ubXczVVE4U045U3c5dlJObEpxQU00T0ZhTDlKcWplaTRTRWw3TFBwSTNUaVJwWTR2T1poLVVoU05VcDN3Z1lkREdsZFdTeE5hUEJJUjV5b3ZUTkFuei1RaFNmdmw2RlRVVDI2YjdKTnphOFZCN1BZWTdnYTRxNFAtblBtQlpOaEx6ZVpta1BxTUdvYkRJS0VkaTVCaVNYRzdnbjZ4Nnow?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV20ycWZ5MjltdDZqR1EzbFI2TFFzU1lKNnN2cDNxS3NiUEpYYTlTWnlyZHNjdE5NNl90aW52ajhnUXRUcEFzT1FfTml5aDV6M3RrUXlvM3pQeFFjZEFLUUxBR2NOcmRQV0J6clF2alBGQzRKcTFaQVdIaFg4N25nSUVEdUpGa0VzNldYcVRTVlRuUlNoNFZRN1l4cUs?oc=5"
+   }
+  ],
   "impacts": [
    {
     "ticker": "CRWD",
@@ -11747,7 +11089,22 @@
     "price_at_alert": 259.64
    }
   ],
-  "id": "50364144066e"
+  "id": "50364144066e",
+  "updates": [
+   {
+    "ts": 1798269008,
+    "time": "2026-12-26T07:10Z",
+    "severity": 5,
+    "summary": "שירות המכס של דרום קוריאה חוקר מתקפת סייבר מתוחכמת שחשפה נתונים של כ-860,000 נוסעים.",
+    "i18n": {
+     "he": "שירות המכס של דרום קוריאה חוקר מתקפת סייבר מתוחכמת שחשפה נתונים של כ-860,000 נוסעים.",
+     "en": "South Korea's Customs Service is investigating a sophisticated cyberattack that exposed data of approximately 860,000 travelers.",
+     "ar": "تحقق هيئة الجمارك في كوريا الجنوبية في هجوم سيبراني متطور أدى إلى كشف بيانات حوالي 860 ألف مسافر.",
+     "ru": "Таможенная служба Южной Кореи расследует сложную кибератаку, в результате которой были раскрыты данные около 860 000 путешественников."
+    }
+   }
+  ],
+  "last_update": 1798269008
  },
  {
   "ts": 1798246943,
@@ -11854,5 +11211,82 @@
    }
   ],
   "id": "ace736a4e805"
+ },
+ {
+  "ts": 1798269008,
+  "time": "2026-12-26T07:10Z",
+  "title": "יפן מאשרת תוכנית השקעות ענק בטכנולוגיה",
+  "summary": "ממשלת יפן אישרה תוכנית בהיקף של 160 טריליון ין לתמיכה ב-17 מגזרים, בדגש על מוליכים למחצה ובינה מלאכותית.",
+  "kid": "יפן משקיעה המון כסף כדי להיות טובה יותר בייצור שבבים ומחשבים חכמים. זה טוב לחברות טכנולוגיה.",
+  "i18n": {
+   "title": {
+    "he": "יפן מאשרת תוכנית השקעות ענק בטכנולוגיה",
+    "en": "Japan approves massive tech investment plan",
+    "ar": "اليابان تقر خطة استثمار ضخمة في التكنولوجيا",
+    "ru": "Япония утвердила масштабный план инвестиций в технологии"
+   },
+   "summary": {
+    "he": "ממשלת יפן אישרה תוכנית בהיקף של 160 טריליון ין לתמיכה ב-17 מגזרים, בדגש על מוליכים למחצה ובינה מלאכותית.",
+    "en": "The Japanese government approved a 160 trillion yen plan to support 17 sectors, with a focus on semiconductors and AI.",
+    "ar": "أقرت الحكومة اليابانية خطة بقيمة 160 تريليون ين لدعم 17 قطاعاً، مع التركيز على أشباه الموصلات والذكاء الاصطناعي.",
+    "ru": "Правительство Японии утвердило план на сумму 160 триллионов иен для поддержки 17 секторов, с упором на полупроводники и ИИ."
+   },
+   "kid": {
+    "he": "יפן משקיעה המון כסף כדי להיות טובה יותר בייצור שבבים ומחשבים חכמים. זה טוב לחברות טכנולוגיה.",
+    "en": "Japan is spending a lot of money to get better at making chips and smart computers. This is good for tech companies.",
+    "ar": "تستثمر اليابان الكثير من المال لتصبح أفضل في صناعة الرقائق وأجهزة الكمبيوتر الذكية. هذا جيد لشركات التكنولوجيا.",
+    "ru": "Япония вкладывает много денег, чтобы стать лучше в производстве чипов и умных компьютеров. Это хорошо для технологических компаний."
+   }
+  },
+  "category": "policy",
+  "severity": 6,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFVGWUlzTDZzX3VXRGYwdmhPUVBWT0dWLVNkdVZld2dJOWpTVlR1OGtFMUIyaWNXckE5RVdVLUZnaHJ5S0VCUldUUXRmVGFZMm92VzE1a3V0NzFvaEk1dzlSMkloSzU0c2JacV9TWHBiS0R1eFJwbUZkZF9zWmRVSmY0cUxQajBpUGhWMzk2bHIxYU11MWprMk5DeHRBemhybUE?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "SMH",
+    "direction": "up",
+    "t0": 1798269008,
+    "reason": "תמיכה ממשלתית מוגברת בתעשיית השבבים",
+    "reason_i18n": {
+     "he": "תמיכה ממשלתית מוגברת בתעשיית השבבים",
+     "en": "Increased government support for the chip industry",
+     "ar": "زيادة الدعم الحكومي لصناعة الرقائق",
+     "ru": "Увеличение государственной поддержки индустрии чипов"
+    },
+    "name_i18n": {
+     "he": "ETF מוליכים למחצה",
+     "en": "Semiconductor ETF",
+     "ar": "صندوق أشباه الموصلات",
+     "ru": "ETF полупроводников"
+    },
+    "price_at_alert": 448.65
+   },
+   {
+    "ticker": "NVDA",
+    "direction": "up",
+    "t0": 1798269008,
+    "reason": "השקעות בבינה מלאכותית מגדילות את הביקוש לשבבים",
+    "reason_i18n": {
+     "he": "השקעות בבינה מלאכותית מגדילות את הביקוש לשבבים",
+     "en": "AI investments increase demand for chips",
+     "ar": "استثمارات الذكاء الاصطناعي تزيد الطلب على الرقائق",
+     "ru": "Инвестиции в ИИ увеличивают спрос на чипы"
+    },
+    "name_i18n": {
+     "he": "Nvidia",
+     "en": "Nvidia",
+     "ar": "Nvidia",
+     "ru": "Nvidia"
+    },
+    "price_at_alert": 141.83
+   }
+  ],
+  "id": "c4f171561cf8"
  }
 ]
