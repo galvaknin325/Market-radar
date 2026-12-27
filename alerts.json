@@ -1522,181 +1522,6 @@
  {
   "ts": 1797719360,
   "time": "2026-12-19T22:29Z",
-  "title": "ארה\"ב מוסיפה שלוש חברות בינה מלאכותית יפניות לרשימת בקרות הייצוא",
-  "summary": "הממשל האמריקאי הוסיף שלוש חברות פיתוח בינה מלאכותית מיפן לרשימת בקרות הייצוא והמגבלות הטכנולוגיות.",
-  "kid": "ארה\"ב מטילה מגבלות על חברות טכנולוגיה מיופן כדי לפקח על טכנולוגיית בינה מלאכותית. זה יכול להשפיע על שיתופי פעולה טכנולוגיים בינלאומיים.",
-  "i18n": {
-   "title": {
-    "he": "ארה\"ב מוסיפה שלוש חברות בינה מלאכותית יפניות לרשימת בקרות הייצוא",
-    "en": "Three Japanese AI firms added to US export control list",
-    "ar": "إضافة ثلاث شركات ذكاء اصطناعي يابانية إلى قائمة ضوابط التصدير الأمريكية",
-    "ru": "Три японские компании по искусственному интеллекту внесены в список экспортного контроля США"
-   },
-   "summary": {
-    "he": "הממשל האמריקאי הוסיף שלוש חברות פיתוח בינה מלאכותית מיפן לרשימת בקרות הייצוא והמגבלות הטכנולוגיות.",
-    "en": "The US government has added three Japanese AI development firms to its export control and technology restriction list.",
-    "ar": "أضافت الحكومة الأمريكية ثلاث شركات لتطوير الذكاء الاصطناعي من اليابان إلى قائمة ضوابط التصدير.",
-    "ru": "Правительство США добавило три японские компании по разработке ИИ в свой список экспортного контроля."
-   },
-   "kid": {
-    "he": "ארה\"ב מטילה מגבלות על חברות טכנולוגיה מיופן כדי לפקח על טכנולוגיית בינה מלאכותית. זה יכול להשפיע על שיתופי פעולה טכנולוגיים בינלאומיים.",
-    "en": "The US is restricting certain foreign tech firms to control advanced AI development, impacting global technology supply chains.",
-    "ar": "تفرض الولايات المتحدة قيوداً على بعض شركات التكنولوجيا الأجنبية للسيطرة على تطوير الذكاء الاصطناعي.",
-    "ru": "США вводят ограничения на определенные зарубежные технологические компании для контроля над разработкой ИИ."
-   }
-  },
-  "category": "trade",
-  "severity": 6,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: trade & policy",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCR1c4Q0dROXRibk5McFBFOG4xTDVEQkRyN3FWY0RLNGM4OGprZUVoYWdoTVExYXFXMHJYT3I2akl4YjR4aFNzQ3d4cTJsTzdSSlBHQnhaWGpvOUU?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "EWJ",
-    "direction": "down",
-    "t0": 1797719360,
-    "reason": "מגבלות סחר אמריקאיות על חברות מקומיות יוצרות אי-ודאות בסคטור הטכנולוגי",
-    "reason_i18n": {
-     "he": "מגבלות סחר אמריקאיות על חברות מקומיות יוצרות אי-ודאות בסคטור הטכנולוגי",
-     "en": "US trade restrictions on local firms create uncertainty in the tech sector",
-     "ar": "قيود التجارة الأمريكية على الشركات المحلية تخلق عدم يقين في قطاع التكنولوجيا",
-     "ru": "Торговые ограничения США в отношении местных фирм создают неопределенность"
-    },
-    "name_i18n": {
-     "he": "קרן סל על שוק המניות ביפן",
-     "en": "Japan stock market ETF",
-     "ar": "صندوق استثماري لسوق الأسهم اليابانية",
-     "ru": "ETF японского фондового рынка"
-    },
-    "price_at_alert": 88.63,
-    "entry_price": 89.4,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 89.45,
-    "exit_date": "2026-12-22",
-    "change_pct": 0.06,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": 0.42,
-    "edge_pct": -0.42,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "NVDA",
-    "direction": "up",
-    "t0": 1797719360,
-    "reason": "הידוק הפיקוח הטכנולוגי מחזק את השליטה של מובילות השוק האמריקאיות",
-    "reason_i18n": {
-     "he": "הידוק הפיקוח הטכנולוגי מחזק את השליטה של מובילות השוק האמריקאיות",
-     "en": "Tightening tech oversight reinforces the market dominance of US leaders",
-     "ar": "تشديد الرقابة التكنولوجية يعزز هيمنة قادة السوق الأمريكيين",
-     "ru": "Ужесточение технологического контроля укрепляет доминирование лидеров США"
-    },
-    "name_i18n": {
-     "he": "אנבידיה – מפתחת שבבי AI מובילה",
-     "en": "Nvidia – leading AI chip developer",
-     "ar": "إنفيديا - مطور رئيسي لرقائق الذكاء الاصطناعي",
-     "ru": "Nvidia — ведущий разработчик чипов ИИ"
-    },
-    "price_at_alert": 141.22,
-    "entry_price": 145.01,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 134.91,
-    "exit_date": "2026-12-22",
-    "change_pct": -6.97,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": -6.6,
-    "edge_pct": -6.6,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "TSM",
-    "direction": "down",
-    "t0": 1797729672,
-    "reason": "החמרת הפיקוח האמריקאי על העברות שבבים באזור טאיוואן",
-    "reason_i18n": {
-     "he": "החמרת הפיקוח האמריקאי על העברות שבבים באזור טאיוואן",
-     "en": "Tightening US oversight on chip transfers in the Taiwan region",
-     "ar": "تشديد الرقابة الأمريكية على نقل الرقائق في تايوان",
-     "ru": "Ужесточение американского контроля за поставками чипов на Тайване"
-    },
-    "name_i18n": {
-     "he": "טאיוואן סמיקונדקטור - יצרנית השבבים הגדולה בעולם",
-     "en": "Taiwan Semiconductor - the world's largest chipmaker",
-     "ar": "تايوان سيميكوندكتور - أكبر شركة تصنيع رقائق في العالم",
-     "ru": "TSM - крупнейший производитель чипов в мире"
-    },
-    "price_at_alert": 355.06,
-    "entry_price": 361.11,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 347.19,
-    "exit_date": "2026-12-22",
-    "change_pct": -3.85,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": -3.49,
-    "edge_pct": 3.49,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "SMH",
-    "direction": "down",
-    "t0": 1797729672,
-    "reason": "חשש מהפרעות בשרשרת האספקה הגלובלית של חומרה וטכנולוגיה",
-    "reason_i18n": {
-     "he": "חשש מהפרעות בשרשרת האספקה הגלובלית של חומרה וטכנולוגיה",
-     "en": "Fears of disruption in the global hardware and tech supply chain",
-     "ar": "مخاوف من اضطرابات في سلاسل توريد التكنولوجيا العالمية",
-     "ru": "Опасения сбоев в глобальной цепочке поставок технологий"
-    },
-    "name_i18n": {
-     "he": "קרן סל לענף השבבים",
-     "en": "Semiconductor ETF",
-     "ar": "صندوق قطاع أشباه الموصلات",
-     "ru": "ETF полупроводниковой отрасли"
-    },
-    "price_at_alert": 470.61,
-    "entry_price": 469.12,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 443.93,
-    "exit_date": "2026-12-22",
-    "change_pct": -5.37,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": -5.01,
-    "edge_pct": 5.01,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "21a9c3fc0358",
-  "updates": [
-   {
-    "ts": 1797729672,
-    "time": "2026-12-20T01:21Z",
-    "severity": 6,
-    "summary": "ממשלת ארה\"ב הוסיפה 12 חברות מטאיוואן לרשימת ההגבלות (Entity List) עקב העברות שבבים.",
-    "i18n": {
-     "he": "ממשלת ארה\"ב הוסיפה 12 חברות מטאיוואן לרשימת ההגבלות (Entity List) עקב העברות שבבים.",
-     "en": "The U.S. added 12 Taiwan entities to its Entity List over chip transfer concerns.",
-     "ar": "أضافت حكومة الولايات المتحدة 12 كياناً من تايوان إلى قائمة القيود بسبب عمليات نقل الرقائق.",
-     "ru": "Правительство США добавило 12 тайваньских компаний в список экспортного контроля из-за поставок чипов."
-    }
-   }
-  ],
-  "last_update": 1797729672,
-  "evaluated": true
- },
- {
-  "ts": 1797719360,
-  "time": "2026-12-19T22:29Z",
   "title": "רעידת אדמה חזקה בעוצמה של 5.8 פקדה את מחוז ואן בטורקיה",
   "summary": "רעידת אדמה חזקה בעוצמה של 5.8 פקדה את אזור ואן שבמזרח טורקיה, ולוותה במספר רעידות משנה.",
   "kid": "רעידת אדמה חזקה התרחשה בטורקיה ויצרה חשש לנזק. אירוע כזה לא צפוי להשפיע הרבה על מניות בארה\"ב, אלא אם כן ייפגעו תשתיות קריטיות.",
@@ -1809,380 +1634,6 @@
    }
   ],
   "last_update": 1797858331,
-  "evaluated": true
- },
- {
-  "ts": 1797729672,
-  "time": "2026-12-20T01:21Z",
-  "title": "הבנק המרכזי של יפן מעלה את הריבית ל-1.5%",
-  "summary": "הבנק המרכזי של יפן העלה את שער הריבית ל-1.5%, ההעלאה השלישית השנה.",
-  "kid": "יפן העלתה את הריבית במשק. זה יכול להשפיע על שערי המטבעות ושווקים פיננסיים בעולם.",
-  "i18n": {
-   "title": {
-    "he": "הבנק המרכזי של יפן מעלה את הריבית ל-1.5%",
-    "en": "Bank of Japan Raises Interest Rate to 1.5%",
-    "ar": "بنك اليابان المركزي يرفع سعر الفائدة إلى 1.5%",
-    "ru": "Банк Японии поднял процентную ставку до 1,5%"
-   },
-   "summary": {
-    "he": "הבנק המרכזי של יפן העלה את שער הריבית ל-1.5%, ההעלאה השלישית השנה.",
-    "en": "The Bank of Japan has raised its policy interest rate to 1.5% in its third hike of the year.",
-    "ar": "رفع البنك المركزي الياباني سعر الفائدة الرئيسي إلى 1.5% في ثالث رفع له هذا العام.",
-    "ru": "Банк Японии поднял ключевую процентную ставку до 1,5% в третий раз за год."
-   },
-   "kid": {
-    "he": "יפן העלתה את הריבית במשק. זה יכול להשפיע על שערי המטבעות ושווקים פיננסיים בעולם.",
-    "en": "Japan has raised its interest rate. This can affect currency exchange rates and global financial markets.",
-    "ar": "رفعت اليابان أسعار الفائدة. يمكن أن يؤثر ذلك على أسعار العملات والأسواق المالية العالمية.",
-    "ru": "Япония повысила процентную ставку. Это может повлиять на обменные курсы валют и мировые рынки."
-   }
-  },
-  "category": "macro",
-  "severity": 6,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rWmdLZlNhdFdraXgtNUFvLS1UX2U3eDE3dG1NbFhtb0U4dFZfa2VwWFAtbkExZlN4RVJVLUljZUEwdUR3WlktejIyaEhMeUpfTm9kcmJqUFBJTXZuS0FNbGNxWERaNTlMSFI0Zm8tQXdTd2EtWnFDMWVBV19pQQ?oc=5"
-   },
-   {
-    "name": "Google News: central banks",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQUNHeDFLN3VnMWgyaVV1aUY1Q3ZiNHdSMnBxNnMyanJlYlpLeG04d19odFJHS2FCblJmN3ZDTGhnSllzTl9NQUM0MnV0eEhFdGN0TzF1b2dLVm11WVJqeEt4V19OVld0WFFNb2VxRUhHYzdiZzlfb05xQXQ1ODlMRDl3S0k0Q29mcGhwb3RBUW5hN0R0MWxJd1JSZnRGeU53dkhScDVhQ0dOOFk?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "FXY",
-    "direction": "up",
-    "t0": 1797729672,
-    "reason": "העלאת ריבית מחזקת את המטבע המקומי",
-    "reason_i18n": {
-     "he": "העלאת ריבית מחזקת את המטבע המקומי",
-     "en": "Higher interest rates typically strengthen the domestic currency",
-     "ar": "رفع أسعار الفائدة يميل لتعزيز العملة المحلية",
-     "ru": "Повышение процентных ставок обычно укрепляет национальную валюту"
-    },
-    "name_i18n": {
-     "he": "קרן סל על שער הין היפני",
-     "en": "Japanese Yen Currency ETF",
-     "ar": "صندوق عملة الين الياباني",
-     "ru": "ETF японской иены"
-    },
-    "price_at_alert": 56.6,
-    "entry_price": 56.63,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 56.665,
-    "exit_date": "2026-12-22",
-    "change_pct": 0.06,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": 0.43,
-    "edge_pct": 0.43,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "EWJ",
-    "direction": "down",
-    "t0": 1797729672,
-    "reason": "עלויות מימון גבוהות יותר לעסקים ביפן בעקבות העלאת הריבית",
-    "reason_i18n": {
-     "he": "עלויות מימון גבוהות יותר לעסקים ביפן בעקבות העלאת הריבית",
-     "en": "Higher borrowing costs for Japanese businesses following the rate hike",
-     "ar": "ارتفاع تكاليف الاقتراض للشركات اليابانية بسبب رفع الفائدة",
-     "ru": "Рост стоимости заимствований для японских компаний из-за повышения ставки"
-    },
-    "name_i18n": {
-     "he": "קרן סל למניות יפן",
-     "en": "Japan Stock Market ETF",
-     "ar": "صندوق الأسهم اليابانية",
-     "ru": "ETF японского рынка акций"
-    },
-    "price_at_alert": 88.63,
-    "entry_price": 89.4,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 89.45,
-    "exit_date": "2026-12-22",
-    "change_pct": 0.06,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": 0.42,
-    "edge_pct": -0.42,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "43c0f48725ce",
-  "evaluated": true
- },
- {
-  "ts": 1797729672,
-  "time": "2026-12-20T01:21Z",
-  "title": "גרמניה חותמת על עסקאות טילים עם ישראל",
-  "summary": "גרמניה חתמה על עסקאות בשווי 4.9 מיליארד דולר לרכישת טילי ארטילריה מסוג EXTRA מישראל.",
-  "kid": "גרמניה קונה טילים מישראל בסכום ענק. זה יכול לעזור למניות הביטחון לעלות.",
-  "i18n": {
-   "title": {
-    "he": "גרמניה חותמת על עסקאות טילים עם ישראל",
-    "en": "Germany Signs Missile Deals with Israel",
-    "ar": "ألمانيا توقع صفقات صواريخ مع إسرائيل",
-    "ru": "Германия подписывает ракетные сделки с Израилем"
-   },
-   "summary": {
-    "he": "גרמניה חתמה על עסקאות בשווי 4.9 מיליארד דולר לרכישת טילי ארטילריה מסוג EXTRA מישראל.",
-    "en": "Germany has signed $4.9 billion in deals to acquire EXTRA rocket artillery missiles from Israel.",
-    "ar": "وقعت ألمانيا صفقات بقيمة 4.9 مليارات دولار للحصول على صواريخ مدفعية إسرائيلية.",
-    "ru": "Германия подписала сделки на сумму 4,9 млрд долларов на приобретение израильских ракет EXTRA."
-   },
-   "kid": {
-    "he": "גרמניה קונה טילים מישראל בסכום ענק. זה יכול לעזור למניות הביטחון לעלות.",
-    "en": "Germany is buying missiles from Israel for a huge amount of money. This can help defense stocks go up.",
-    "ar": "تشتري ألمانيا صواريخ من إسرائيل بمبلغ ضخم. هذا يمكن أن يساعد أسهم الدفاع في الارتفاع.",
-    "ru": "Германия покупает ракеты у Израиля на огромную сумму. Это может помочь оборонным акциям расти."
-   }
-  },
-  "category": "contracts",
-  "severity": 5,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "Google News: Israeli defense",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGM3amxUMnI5eVI2TzJZdkJMVksxTEt0dTlDM0RRSkNQTjhwRHhlNUplaUVZb0diRmFFWTRyY09yLW0yR1owaENNVVBLRVNLUHVCMXp1ZW5iZlBEaXA5NW16M090cFhFTjNyRHkwbEp3WFJXN25oSDNxMEhGLVJ0QWtlY3JURlJ3TmVQT09wRmlqekhlcy1QVUJwQTVWaHBqZzR0VS12c1g2MHA3RlpGeVhMUE0?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "ESLT",
-    "direction": "up",
-    "t0": 1797729672,
-    "reason": "רווח פוטנציאלי מעסקאות ענק של ישראל בתחום הטילים עם גרמניה",
-    "reason_i18n": {
-     "he": "רווח פוטנציאלי מעסקאות ענק של ישראל בתחום הטילים עם גרמניה",
-     "en": "Potential benefit from major Israeli missile deals with Germany",
-     "ar": "استفادة محتملة من الصفقات الإسرائيلية الكبيرة مع ألمانيا",
-     "ru": "Потенциальная выгода от крупных израильских ракетных сделок с Германией"
-    },
-    "name_i18n": {
-     "he": "אלביט מערכות - חברת ביטחונית",
-     "en": "Elbit Systems - a defense company",
-     "ar": "إلبيط سيستمز - شركة دفاعية",
-     "ru": "Elbit Systems - оборонная компания"
-    },
-    "price_at_alert": 847.52,
-    "entry_price": 855.82,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 847.37,
-    "exit_date": "2026-12-22",
-    "change_pct": -0.99,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": -0.62,
-    "edge_pct": -0.62,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "ITA",
-    "direction": "up",
-    "t0": 1797729672,
-    "reason": "סנטימנט חיובי כללי לעסקאות נשק ביטחוניות",
-    "reason_i18n": {
-     "he": "סנטימנט חיובי כללי לעסקאות נשק ביטחוניות",
-     "en": "General positive sentiment for major defense arms deals",
-     "ar": "معنويات إيجابية عامة لصفقات الأسلحة الدفاعية",
-     "ru": "Общий позитивный настрой в отношении оборонных сделок"
-    },
-    "name_i18n": {
-     "he": "קרן סל לתחום התעופה והביטחון",
-     "en": "Aerospace & Defense ETF",
-     "ar": "صندوق استثماري لقطاع الدفاع",
-     "ru": "ETF аэрокосмической и оборонной промышленности"
-    },
-    "price_at_alert": 73.25,
-    "entry_price": 73.43,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 74.35,
-    "exit_date": "2026-12-22",
-    "change_pct": 1.25,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": 1.62,
-    "edge_pct": 1.62,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "c14b871be995",
-  "evaluated": true
- },
- {
-  "ts": 1797729672,
-  "time": "2026-12-20T01:21Z",
-  "title": "ארגון הבריאות העולמי מאשר מקרי הידבקות בנגיף ניפה בהודו",
-  "summary": "ארגון הבריאות העולמי אישר 7 מקרי הידבקות ו-5 מקרי מוות מנגיף ניפה בהודו, אך ציין כי הסיכון הגלובלי נמוך.",
-  "kid": "התפרצות קטנה של מחלת ניפה הקטלנית הודו. העולם עוקב אבל כרגע הסיכון מוגדר כנמוך.",
-  "i18n": {
-   "title": {
-    "he": "ארגון הבריאות העולמי מאשר מקרי הידבקות בנגיף ניפה בהודו",
-    "en": "WHO Confirms Nipah Virus Cases in India",
-    "ar": "منظمة الصحة العالمية تؤكد حالات إصابة بفيروس نيباه في الهند",
-    "ru": "ВОЗ подтвердила случаи заражения вирусом Нипах в Индии"
-   },
-   "summary": {
-    "he": "ארגון הבריאות העולמי אישר 7 מקרי הידבקות ו-5 מקרי מוות מנגיף ניפה בהודו, אך ציין כי הסיכון הגלובלי נמוך.",
-    "en": "The WHO confirmed 7 Nipah cases and 5 deaths in India, while stating the global risk is low.",
-    "ar": "أكدت منظمة الصحة العالمية تسجيل 7 إصابات و5 وفيات بفيروس نيباه في الهند، مشيرة إلى أن الخطر العالمي منخفض.",
-    "ru": "ВОЗ подтвердила 7 случаев заражения вирусом Нипах и 5 смертей в Индии, отметив низкий глобальный риск."
-   },
-   "kid": {
-    "he": "התפרצות קטנה של מחלת ניפה הקטלנית הודו. העולם עוקב אבל כרגע הסיכון מוגדר כנמוך.",
-    "en": "A small outbreak of the deadly Nipah virus in India. The world is watching, but the risk is currently deemed low.",
-    "ar": "تفشٍ صغير لفيروس نيباه المميت في الهند. العالم يتابع ولكن الخطر يعتبر منخفضاً حالياً.",
-    "ru": "Небольшая вспышка смертоносного вируса Нипах в Индии. Мир следит за ситуацией, но риск пока оценивается как низкий."
-   }
-  },
-  "category": "health",
-  "severity": 3,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNanpGSjI3NW1CRjlwVkxudml2dG9tUC0zUE1OWjFQUTl3dHpublVnZ1JRZHlEdWd3MjlDcTlUanR5Ukdqcm14TlBfaC1pUjFvaDNoUmxUd0ZxLWtlemc0NVhsdlBNSUdQQ2ZxTDJET0tTWVBSbTdLUlZNWmdaQ01aWkVIZUx0NzdrdnZ4emYxYXlJbklQS1F0UjFWdHBCNVVMMTVja09FTDBUbVlYM1BSVW5xUDlvUdIBuwFBVV95cUxOZ3gwWVhJRHprY3M3NF9fZUVNYnNhZUxHVXZtWnZ2Tk1xdzRTVzVVVWVac1liMkxGSUJCMGJPbDE5RGpyWGRibmltRDNXUUp4THVpclVFQXU2bUlOeGREdFRUZXVlZXBVY244RF9zdVVYMWE4Zi14alNzN05XTUVCVWhHdXBQSTNYMlFaeEd1Zi0yOGVYeHktRzRldjFiQjdRTHFrNTR6QVVJdHhqaXVzN0hTZUtHN0tBTHhN?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "INDA",
-    "direction": "down",
-    "t0": 1797729672,
-    "reason": "חשש מקומי מהשפעת התפרצות המחלה על הכלכלה והפעילות בהודו",
-    "reason_i18n": {
-     "he": "חשש מקומי מהשפעת התפרצות המחלה על הכלכלה והפעילות בהודו",
-     "en": "Local concerns over the impact of the disease outbreak on economic activity in India",
-     "ar": "مخاوف محلية بشأن تأثير تفشي المرض على النشاط الاقتصادي في الهند",
-     "ru": "Местные опасения по поводу влияния вспышки болезни на экономику Индии"
-    },
-    "name_i18n": {
-     "he": "קרן סל למניות הודו",
-     "en": "India Market ETF",
-     "ar": "صندوق الأسهم الهندية",
-     "ru": "ETF индийского рынка акций"
-    },
-    "price_at_alert": 52.92,
-    "entry_price": 52.48,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 52.28,
-    "exit_date": "2026-12-22",
-    "change_pct": -0.38,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": -0.02,
-    "edge_pct": 0.02,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "MRNA",
-    "direction": "up",
-    "t0": 1797729672,
-    "reason": "עלייה ברגישות המשקיעים למחלות ונגיפים מתפרצים",
-    "reason_i18n": {
-     "he": "עלייה ברגישות המשקיעים למחלות ונגיפים מתפרצים",
-     "en": "Increased investor sensitivity to emerging viral outbreaks",
-     "ar": "زيادة حساسية المستثمرين لتفشي الفيروسات الناشئة",
-     "ru": "Повышенная чувствительность инвесторов к новым вирусным вспышкам"
-    },
-    "name_i18n": {
-     "he": "מודרנה - חברת ביוטכנולוגיה וחיסונים",
-     "en": "Moderna - a biotechnology and vaccine company",
-     "ar": "موديرنا - شركة التقنيات الحيوية واللقاحات",
-     "ru": "Moderna - биотехнологическая компания"
-    },
-    "price_at_alert": 240.76,
-    "entry_price": 243.5,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 249.31,
-    "exit_date": "2026-12-22",
-    "change_pct": 2.39,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": 2.75,
-    "edge_pct": 2.75,
-    "hit": true,
-    "hit_raw": true
-   }
-  ],
-  "id": "84998bdf18d9",
-  "evaluated": true
- },
- {
-  "ts": 1797729672,
-  "time": "2026-12-20T01:21Z",
-  "title": "פלטפורמת תביעות האבטלה בקונטיקט מושקת מחדש לאחר מתקפת סייבר",
-  "summary": "מחלקת העבודה של קונטיקט משיקה מחדש את פלטפורמת התביעות המקוונת ReEmployCT לאחר שנפגעה במתקפת סייבר.",
-  "kid": "מתקפת סייבר השביתה מערכת ממשלתית במדינת קונטיקט, וכעת היא חוזרת לפעול. זה מזכיר כמה חשוב להגן על מחשבים.",
-  "i18n": {
-   "title": {
-    "he": "פלטפורמת תביעות האבטלה בקונטיקט מושקת מחדש לאחר מתקפת סייבר",
-    "en": "Connecticut ReemployCT Platform Relaunches After Cyberattack",
-    "ar": "إعادة إطلاق منصة مطالبات البطالة في كونيتيكت بعد هجوم سيبراني",
-    "ru": "Платформа заявок на пособие по безработице в Коннектикуте возобновляет работу после кибератаки"
-   },
-   "summary": {
-    "he": "מחלקת העבודה של קונטיקט משיקה מחדש את פלטפורמת התביעות המקוונת ReEmployCT לאחר שנפגעה במתקפת סייבר.",
-    "en": "The Connecticut Department of Labor is relaunching its online claims platform ReEmployCT following a cyberattack.",
-    "ar": "تعيد وزارة العمل في كونيتيكت إطلاق منصة المطالبات عبر الإنترنت ReEmployCT في أعقاب هجوم سيبراني.",
-    "ru": "Департамент труда Коннектикута перезапускает онлайн-платформу после кибератаки."
-   },
-   "kid": {
-    "he": "מתקפת סייבר השביתה מערכת ממשלתית במדינת קונטיקט, וכעת היא חוזרת לפעול. זה מזכיר כמה חשוב להגן על מחשבים.",
-    "en": "A cyberattack shut down a government system in Connecticut, and it is now coming back online. This highlights the importance of computer security.",
-    "ar": "أدى هجوم سيبراني إلى تعطيل نظام حكومي في كونيتيكت، وهو يعود للعمل الآن. يسلط هذا الضوء على أهمية الأمن السيبراني.",
-    "ru": "Кибератака вывела из строя госсистему в Коннектикуте, сейчас она возобновляет работу. Это подчеркивает важность кибербезопасности."
-   }
-  },
-  "category": "cyber",
-  "severity": 2,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZm1lb1FnU0JrbTJYZUxkTFRtUFRKdjIzOWZRQ2FnaEVncHdORmpnbS00RExCbElrc1F6WDlEUFNidGFUajJfd2xGQ3lvRjJMVlVKSUpSUloxRllyOHBPeS0tTlVZaWp6UWFGRDlwUjkwOXBWMzY0V2FXcTFldFdvcFJjOVEwby1jOWJ1dHhhOHV3NWRJcURBY1UyQ19QT3B2SGJLRGc2THpJN2lnV2dxMHM2SG51bDVZY0hZdHBzcmFuWVJUV1dYckllWGdORFphdHZsMk1NQ0RBSnZ3N19zdlZRLVFxbGZ4UWFVS1U1ZXJ3Zw?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "CRWD",
-    "direction": "up",
-    "t0": 1797729672,
-    "reason": "דרישה גוברת لפתרונות אבטחת סייבר בעקבות פריצות למערכות ממשלתיות",
-    "reason_i18n": {
-     "he": "דרישה גוברת لפתרונות אבטחת סייבר בעקבות פריצות למערכות ממשלתיות",
-     "en": "Growing demand for cybersecurity solutions following government system breaches",
-     "ar": "تزايد الطلب على حلول الأمن السيبراني عقب اختراق الأنظمة الحكومية",
-     "ru": "Растущий спрос на кибербезопасность после взлома правительственных систем"
-    },
-    "name_i18n": {
-     "he": "קראודסטרייק - חברת אבטחת סייבר",
-     "en": "CrowdStrike - a cybersecurity firm",
-     "ar": "كراودسترايك - شركة للأمن السيبراني",
-     "ru": "CrowdStrike - компания по кибербезопасности"
-    },
-    "price_at_alert": 255.14,
-    "entry_price": 257.08,
-    "entry_time": "2026-12-21T14:30+00:00",
-    "exit_price": 253.45,
-    "exit_date": "2026-12-22",
-    "change_pct": -1.41,
-    "bench": "SPY",
-    "bench_change_pct": -0.36,
-    "excess_pct": -1.05,
-    "edge_pct": -1.05,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "7e93201069fd",
   "evaluated": true
  },
  {
@@ -8297,6 +7748,10 @@
    {
     "name": "Google News: commodities",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQUR2SnFTaFdtLTNDbzBmajRNYTFBeGRqN2NWdk9QaE1ROWJNbVVielZvS2V0WlJYdGhfaUFoRFlPS2dXNHpXZDlINHNmUnpKYzhsS3BFOTBUMkVLRGVNQnpIUkF1S2U3NGMtWFhxQ1JDZnFscWR3TVVBVDZBcnUyQ0M2bnlrcXhkWXFoM3ZWLU5ZZ0VaemRRSXJ4RHJTUQ?oc=5"
+   },
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVlRRZXZhdVhqdW9WNHJfRnA2REY1UWpMRG00UlhPY0VWSmZBYlRmR1NxRDdpUGk1akZkM3JDRzB4WGtPRmRhOEJGSXVWRHd0OU90QURWRHMyelhrUWNjMncyVzg0NUlsS1B4Sm5lUmphWnRNMzFFMk5qMGlua0hRRnktdktkVnhiRmkxVm5POWx0eVFjdFE?oc=5"
    }
   ],
   "impacts": [
@@ -8375,6 +7830,25 @@
      "ru": "Природный газ"
     },
     "price_at_alert": 10.13
+   },
+   {
+    "ticker": "ZIM",
+    "direction": "down",
+    "t0": 1798336673,
+    "reason": "סיכונים ביטחוניים גבוהים בנתיבי הים במזרח התיכון",
+    "reason_i18n": {
+     "he": "סיכונים ביטחוניים גבוהים בנתיבי הים במזרח התיכון",
+     "en": "High security risks in Middle Eastern maritime routes",
+     "ar": "مخاطر أمنية عالية في طرق الملاحة بالشرق الأوسط",
+     "ru": "Высокие риски безопасности на морских маршрутах Ближнего Востока"
+    },
+    "name_i18n": {
+     "he": "צים - חברת ספנות",
+     "en": "ZIM – ZIM Integrated Shipping Services",
+     "ar": "شركة زيم للشحن البحري",
+     "ru": "ZIM – судоходная компания"
+    },
+    "price_at_alert": 33.33
    }
   ],
   "id": "0ca36dba1f85",
@@ -8402,9 +7876,21 @@
      "ar": "تعرضت ناقلات نفط لأضرار بسبب ألغام في مضيق هرمز، مما دفع قطر للبحث عن إمدادات غاز بديلة من الولايات المتحدة بسبب تعطل الصادرات.",
      "ru": "Нефтяные танкеры были повреждены минами в Ормузском проливе, что вынудило Катар искать альтернативные поставки газа из США из-за сбоев в экспорте."
     }
+   },
+   {
+    "ts": 1798336673,
+    "time": "2026-12-27T01:57Z",
+    "severity": 6,
+    "summary": "איראן טוענת שמכליות נפט נוספות פגעו במוקשים במיצר הורמוז, בעוד תנועת הספנות באזור נותרת נמוכה בהרבה מהרגיל.",
+    "i18n": {
+     "he": "איראן טוענת שמכליות נפט נוספות פגעו במוקשים במיצר הורמוז, בעוד תנועת הספנות באזור נותרת נמוכה בהרבה מהרגיל.",
+     "en": "Iran claims additional tankers have struck mines in the Strait of Hormuz, with shipping traffic remaining far below normal levels.",
+     "ar": "تزعم إيران أن المزيد من ناقلات النفط اصطدمت بألغام في مضيق هرمز، بينما تبقى حركة الشحن أقل بكثير من المعتاد.",
+     "ru": "Иран утверждает, что новые танкеры подорвались на минах в Ормузском проливе, а судоходство остается намного ниже нормы."
+    }
    }
   ],
-  "last_update": 1798269008
+  "last_update": 1798336673
  },
  {
   "ts": 1798147736,
@@ -9141,18 +8627,6 @@
   "sources": [
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSjFWVUVaVWhyeXZIRFFZNHROWGVBMGxEcVU0azJabFZmVVFsaFZkZTM1LXREUW4zazBYbjhBTC1tbHVDWmtydkN2YThmRGhhbE9kSThhN2xUNGU3dUdwUlducVRyRU5PeC1IcjBTc3JCS1NFVDhDcEE1SFYxa2luNGIxTEM?oc=5"
-   },
-   {
-    "name": "BBC World",
-    "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQlh4U09FeVlvVlQ3NFh5dnJsQzRfbUh6ZFJueEZGWDJ5M1ZPMkw2Y3ZRd1JxUTlKbWhucmhCNWFTX0FTVGJkNlllOW5CVXcxNzNjLVhFN09CVGdLSDU1RWlhLTNkTWhtYUhKUUZVUHJ3UGdaZlNQUWh1S20xd1B2Z2JkYjdDcDA?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbjdSVnVJeUNqaGtWczMzZUhfR3pqQS14enRyZXM5RkNOamo3M3JndUZ6Q210Q1E0TU1rQmhmOWNKR1dhTHVkM1BTMU9Bd2JpaFZINHpkLTVGUmc2eF9ubjBIRldnXzNKRG5uSDJkNFZNN3owbTM1QWVVQW81VjBkTGYtamRPdklYdmJQczc1ak41T3BiR2o2UjJkR1BIUE9CUEVQTU11UnhCdFhEbmlMNURFLU5wLU4yTk1NYjlHYnNqOE9oLTg5Rg?oc=5"
    },
    {
@@ -9162,6 +8636,18 @@
    {
     "name": "Google News: geopolitics",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVzVGTkhYX0lPTjRpSW5ZWk9kYVM1MlhDZzg5ZXFuZHQ0cG9LZjU2SXhiWVQwSEEzNzV2R29IZW5xeFozQ1ZWSDUxOVlNSEFGUzl5bE40Ry05S08yWTMwakhNcXoxQjh6cHJ3R3lRWTVNb2RnVUhRcHZ1bFl2QWRuZUd5blB1ZWJQd0gzNXZRRnJWQU9DVGZ5RUJ0OUtRc2xsQWNlVk4waERId0ZKUXlHQWJ5VWlnekVGWU9HZnFKSF9STV84Z3kzTV9PZDZnNmdvTTVKYjYyX040UGo5ckN3?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY3pfQWJ3RTUtVnVaX0NrQ29TZDJVWTZnclVtZ3ZIb1MtYlVtS1d2NmtSNFZEZFNGTEc5V1ZTXzFTTGZvY2FnNU1MSDJBMzdQMUZDSFhvY3VCR25wRVNSUnFZLUZYVWNXUTZxSVNBYVhEMG1mN2RSY2NESlRiTm9vU0o4bmFEOXkwbVAtcVFVTkt2dw?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeE9BMEtCMy03eUVkR2ZVa09Lcm5UQV9rRTN5NmpTaXBGRjRUWEVXT1Z2XzhHaEJWRGZERXVWRUZMQXI3ZFJOa2ktRndrdGZEN2FSZnVYeVdZNHNUWXBBaDkwMjVKNW9Fc0xHbUFidXRhcDZoTERta1FCeHJSUmg2R2ppY0s3YUhRNWN4cmFsSFRDVnNsVlRLR05OUDI?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEo1U09vNGg2U1VjN3o0dUtpSjY3aUlKeG9qNk9FSHdfcUhRZXk3dk53QVJVWllPbmxkYk9HOU03WHdUaEtTZFRlZFJ0OGRyZjhPdWMtWmI5Mm5PNF9OWnFCTnk2M1g1Q0t5MjltRDROcHVLaDVTSUtwR3pLWDlOOWZtRDJOczEyN3owTGpWejc3ZlFOUHZ4d19pVG0tcGttc0VPWS1fYVJRRUhkQ2VfN2sya3pnUzBpX0Nz?oc=5"
    }
   ],
   "impacts": [
@@ -9260,9 +8746,21 @@
      "ar": "اعترضت فنلندا صاروخاً كروز روسياً اخترق مجالها الجوي لأول مرة، وأعلنت لاحقاً فتح تحقيق في انتهاك جديد محتمل.",
      "ru": "Финляндия впервые перехватила российскую крылатую ракету в своем воздушном пространстве и начала расследование нового подозрительного нарушения."
     }
+   },
+   {
+    "ts": 1798336673,
+    "time": "2026-12-27T01:57Z",
+    "severity": 7,
+    "summary": "מטוסי קרב פיניים מסוג F-18 יירטו טיל שייט רוסי מסוג Kh-101 לאחר שחדר למרחב האווירי של נאט\"ו בדרכו למחסן נשק.",
+    "i18n": {
+     "he": "מטוסי קרב פיניים מסוג F-18 יירטו טיל שייט רוסי מסוג Kh-101 לאחר שחדר למרחב האווירי של נאט\"ו בדרכו למחסן נשק.",
+     "en": "Finnish F-18 fighter jets intercepted a Russian Kh-101 cruise missile after it entered NATO airspace heading toward a weapons depot.",
+     "ar": "اعترضت مقاتلات فنلندية من طراز F-18 صاروخ كروز روسي بعد اختراقه المجال الجوي لحلف الناتو.",
+     "ru": "Финские истребители F-18 перехватили российскую крылатую ракету Х-101 после ее вторжения в воздушное пространство НАТО."
+    }
    }
   ],
-  "last_update": 1798294495
+  "last_update": 1798336673
  },
  {
   "ts": 1798213611,
@@ -9829,7 +9327,7 @@
    }
   },
   "category": "geopolitics",
-  "severity": 4,
+  "severity": 5,
   "confidence": "medium",
   "sources": [
    {
@@ -9839,6 +9337,14 @@
    {
     "name": "Google News: geopolitics",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSENzdWc0T2Q3WV9Zb19pcEdVX2tCd1c3d0VtMkZDMGNoMmlSRUlIMTA5ODVxSkFpem1oWkJwbVNlY18wSXRfTTJYbUg2ZFZlTFFtYzlUcW16LUN1VDBkWmtBd2RxcmE0eVVhOVI3bG5mVnVQSWtoX2NIN0NZVzYxdTRsQ25ka1VhOXZCVkRlVmNHOG50czZxWdIBngFBVV95cUxQcmVPaHQ0ejl6X21rYjNldjBYN2NrNS1FSE5hRzZXVXplVlUzODBlUHBVYngxTHFfRUJ2ZXh0YXNuNU1lSFFGMFcwaElxOEpiVWZmMUg2VmJWV3U0OG8wVm5KcVVhNncwTEh1VTUxaGtrRWVsU0RKdFR0OHRUcXA3YzVIRVZLemhnV2Jkbm05U0xVVzdheTBqam5mU3c1dw?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBVdmRnOUVBM3E4QjNYN2hVRVRmWHBzaXZfOXNGUWczcU1CQmNhRDQ2RlA0c29MWVN6VlZpQ0Ftb3NoZ0o0VDRWSg?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDc4QzhlVUpzNzFxaG5iODROcExLajNzQTJOdmFOQnEyeS1aQTNWRThycVJScUZMU1YtWll1cW9Bc0l0eDEzdEZFRGpZNWZELXR2RWdES2lLODVhWVdTUVhXSHc1OHRicXN2WG8ybmkyQ2ExR2RMQlVHVFd3UnFUWG1fWWdhcF9hQ2xEVEQyVVNRYzRCb1BpalV2M2ZoWk90NG9PblUyTdIBrAFBVV95cUxNa185Y3JvY2IzOTUwVFRXcmEzTUtHaWJtVnhaWFotaEwtRWxmSVRZZ292ZnJDazl6ejhieG1ra0d2RFJISVo2Z2tZWGZlOGxGUk9KQ0QteUo4Z0gzSnREbVZHNnpDSDNSQlpxMWNHMUdPbGtWbnJSVm55SlBwUTg2VzNCakYyMHFDblQ5ZUU1MF9PYmEwUVRrRnhaZ0IzT3EyeDRYb1B6RTNHNzc4?oc=5"
    }
   ],
   "impacts": [
@@ -9860,9 +9366,43 @@
      "ru": "ETF индекса S&P 500"
     },
     "price_at_alert": 740.23
+   },
+   {
+    "ticker": "EWW",
+    "direction": "down",
+    "t0": 1798336673,
+    "reason": "חשש מהתגברות חוסר היציבות הגיאופוליטית באמריקה הלטינית",
+    "reason_i18n": {
+     "he": "חשש מהתגברות חוסר היציבות הגיאופוליטית באמריקה הלטינית",
+     "en": "Fears of rising geopolitical instability in Latin America",
+     "ar": "مخاوف من تزايد عدم الاستقرار الجيوسياسي في أمريكا اللاتينية",
+     "ru": "Опасения роста геополитической нестабильности в Латинской Америке"
+    },
+    "name_i18n": {
+     "he": "אוו - קרן סל מקסיקו",
+     "en": "EWW – iShares MSCI Mexico ETF",
+     "ar": "صندوق المكسيك",
+     "ru": "EWW – ETF Мексики"
+    },
+    "price_at_alert": 71.22
    }
   ],
-  "id": "fc864aaef74d"
+  "id": "fc864aaef74d",
+  "updates": [
+   {
+    "ts": 1798336673,
+    "time": "2026-12-27T01:57Z",
+    "severity": 5,
+    "summary": "ארצות הברית שלחה ספינת מלחמה מול חופי קובה, ונשיא קובה נשבע שארצו לא תיכנע למצור האנרגיה שהטילה ארה\"ב.",
+    "i18n": {
+     "he": "ארצות הברית שלחה ספינת מלחמה מול חופי קובה, ונשיא קובה נשבע שארצו לא תיכנע למצור האנרגיה שהטילה ארה\"ב.",
+     "en": "The United States deployed a Navy warship off the coast of Cuba as the Cuban president vowed no surrender amid a US energy blockade.",
+     "ar": "نشرت الولايات المتحدة سفينة حربسة قبالة سواحل كوبا، بينما تعهد الرئيس الكوبوي بعدم الاستسلام لحصار الطاقة.",
+     "ru": "США направили военный корабль к берегам Кубы, в то время как президент Кубы пообещал не сдаваться на фоне энергетической блокады."
+    }
+   }
+  ],
+  "last_update": 1798336673
  },
  {
   "ts": 1798294495,
@@ -10062,27 +9602,27 @@
   "sources": [
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM092RVV2MF94bHYwUm91WHNQZEM1OWNhWmxhanRRSzZXb1VjeTNJY2ZuRHVzV25PaXFNbk9VUzBZaGJLck14TnpqdVJCOHV6V2VybXY3cmp3ZU04WkFKZTZhWGR0REhJSU4tLUx1UW8wRjE2TTVzRjQtSWtKbTR0aHJCWmdvcEhTc1FPQjRELUJzOU1i?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMHRYVEV2NEV3dW9xV1FWUFBubWxkZHZUV2gwOGZyR1dOMTl2V0phUjdSQWZMU3N6eGxxbWdJcTZDcVdwRHhzaC1rWXNPbjNmNVhyNjJqSURvSjd3c2taWUJNSm5zRXRFdjYtQkpLNHo0QnlKSkJyTHZfNXdxN2w4Z2hQZmlROVF2WWljNUJpN0hpNmQ2V2V1T2FQbnUwbWU3bWJXT3JwMHJ3ZDZtaFdJSWdTNm0?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTng0Q19WeTZOQkxFRWRSUkdONTZubUVIbDV6d2EtcHlmVEN3dVpTazV5M1VEazBHZHdtYWczd3l3NFlBRlh3eWJKaWNYWnM5SGNKUW01M1ZqNjBJSUZIeXR3d01aOW1CdkMycnJ1SnJXalhRX2RoTk9wa1RocmtURnB5ZkR0dFA4ajNrbjVRSERzQW5GWGNmeUdhblhpYzltT2tn0gGoAUFVX3lxTE1tblFkMEdlUzVjZE1qTl9rUnRpbVFWaGJVR3F4OE5xTnhsb0FDNHl3ektWU0lvVHRXcnhFWDVKcUpWRFh1dXd2ZThMZk1hdVJsWmZ4RFNmSVF5aEh3LWlWQlBpT2JJQlhtUFJGbmFHdzYwc3E3QkMzTEctUlpkcjJtS3JFcjRfeFVDQ3FRc3RiZTRFMDV6ajdnWjdrZldpZm84MnVubVRIaA?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQazNNa2JJY1NBWTZrUDJfQWZzcU9yMlBtLUlmbkYtMTNGS0VfSnV1OTlsM0lmdHcyR3lnREtQN2QtRTBsTUl2Uy1jdHdDNW91VV96ODRkWF9BU3kzemhZZHdtR2ZQTVdENUVldVdtY2RrblEyd1IzWWlrMUE4d2VRM0JTTEhjeUR1Z3FMOWxLQ0ZzZ0xDd2h6QWxpMmhmRzRLbGVMMWVtb0J0MjNXbVlxRDNtaVF3UnktTk5jcWRBOUxremx6cWpvcm44dUlRN21JcmY4cG5NTXN0Y0VFck03Sm15OHA3aFVVNWfSAe8BQVVfeXFMTkc5ZE9SNFozWUswUDJ2Ql8zZ09aUzBLYkJHd21vT2JMdVJGN3N4S1ZDcWpKYlUyYzlxMXR0R1FTdGVKeDJkTmp2RnVlZ0xuRzFJcGZJa0RDc2RPaFQwUTIxaW5BNmUyenQzQ2lRV2FJd1FENmJ3aGlGaEFzR3I1Ymh1aHNiTGdwQlpab1l4NTVGcl9Ec1hZREdzRzF1aEJYdkRyMWNhekk2ZG4wVUFSOVBCVDNBZngzRnVMQVl5aXpPSm52cGtlb3FvYjRlSE9qQm5SRlBVamo1YTFGZU1XUlM4Q1VTSlhtYTI4ZFE4X0U?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVldKaXhQV2Q2QjRxbFd1T3l5RU5wRlAtSTZJSFVrSmJKRzFXbEFrbzNZYVUzVnJCN1Nhb3luMktyRFROMWgtV1dyRDVIamFVTklqWFAtQlJFVHRRb0lZZmFpRktQU0RuSmNGRm52LTFMRjAzTDVBU2dsY1NCc0lnWEVYZTh3cHJZYURqRU8wOW1naXc1YUpiWE1YeDBPR2trNm9rb3lwcGlnR09SRWlGNUpVS3o?oc=5"
    },
    {
     "name": "Google News: geopolitics",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMHRGRlJmWm9GUm5xOVl0NmFCeTZKYmw5WW1GUG9oall0c0hqeW1wbG5UX1hYZndHMU5LVVdXTTkzU2pNazlmb21LQ1RjZTJnUUgyUjFUbElUR3VjRzJXODhKNWZHMy1hS1lBRmduNE8wOFgycENVQ3pJU25KbVdtVENQbUJ1Zw?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdHNmclZuYXRpSTBpampTY1VwaS1YT2VORWp0RGNHdnV6M0pWWGdmLXZhQUZITk5iRXlsbnBZbW15S1pQM01pdjI3TU56NXVuTEs4TTUtZWpucjltRTIxN3dBVFMwNkkxeTZDdkJLVmU3Z202RFJKdUxLN0lUbmFvZ3NvSno2T3ZLaHfSAZIBQVVfeXFMTlRqZ0V4cmItU0c3X2lBZDZBMUpOeVVBTVVHa0Q2WE5JeGNVbktqU0FlTS1LWlE4bXEyUkJLYmRhU3RkWnZzTjNwZm1PRDZGZk54U3JjRmRrX2llMFBOQU13ZFE2bmFQMU52T2JaQkdhZXFVeUpuY2NEY1RHaFJoYnNuYWlWbmhaeFlCQkJtTzlINmc?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IQXRxZFVseC1QZXBiTFRuUmp0ZXhaclEwdWx0S1NTYkpJcFlINVo4elpLYjNCWDVSNTZ5dWdOVFI2OFl4Vkk2YmZPbGgxeUZyWTBRWmNjZVE3U3NsMTI00gFcQVVfeXFMTW5ZQURnRUtLd2N0dExUVmNENWpvVVR0eEs2LVpqakZyckVwZjZNaXNhUTFFbFVTXzc0N2tmNEUtX25qSFN2dFdTWUpKQ1N3SDBCcDJnWUk3YVJoWFo?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOb2llb2hDSDgzaC1KUEE4OFlhRlV0cEd0UkZFam5RSXR6S04wMk1EOU50dUFKcENTWlpxTUc3eDc4VjdxbTRTQ05qMG5jb2Z0b2pFalp3QjVXYTN3LW9JTjgtN3dPSkVrcUZuUTVwRlA5aTh5RUZnWUduTGw4U3Fsc3hrbVBVVjgwN3d4VXpubnJtUWJwcU53S0dmRGpvYW1oRkNUZkN1X2M0c2Z1RGxiaVJpMkNFNWJGYVVHbnFraFlHVUVMdUtMRFIwa1dMa3pKd3pMbTNMWWg2OVBGZXpCb3N1M0wxenJCX3M1WnBIVE5UemtrdGV0Q1RDbmV6dEl4dldkOFJR?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZzBBa1ltaVRTdEJpemZsNlRIRkR1dG5sdjFMOV8zYW5QZlF3Mm11ZEh4TGRlLTBmb0FzU3dkNWVxaUlwb0JSZmRaYVhRSG9TajEtMHlFaHR4TjFnbXhzUVZYc1lobVdFYVRRT1dOV2RKUzJ4TmFUeURna3lhNWdSeThoeXZGVjVMTFZGUElOa1pCWVd4MTlNTzFhbzNEaUxWdXBv0gGoAUFVX3lxTE9Fc2hCalpCVXB0dkNKUXNvejFrd0Y3M0N0SWx5S2gxd1Jla0J6aDA3RzFBNlJzNGFjNTYtSWJKd01NOEJHSkx4VVpZVmV6UVozNXJYMG5PTUFaSzNCVHBQUWQxUkVGNkNZaUhvaDIzYll5M2dwbG1MMHBOc3JfajhQZVZNb1N2UmQ1eDIyZk02UmUzelNGY0YxbkFqS2FjbUtCSTJENWdmTw?oc=5"
    }
   ],
   "impacts": [
@@ -10176,9 +9716,21 @@
      "ar": "انتهى وقف إطلاق النار المؤقت بين روسيا وأوكرانيا، حيث شنت روسيا سلسلة من الضربات الصاروخية وبالمسيرات عبر أوكرانيا، بما في ذلك كييف، مما تسبب في وقوع إصابات وتعطيل إمدادات الكهرباء والمياه.",
      "ru": "Временное перемирие между Россией и Украиной закончилось, Россия начала серию массированных ракетных и беспилотных ударов по всей Украине, включая Киев, что привело к жертвам и перебоям в подаче электроэнергии и воды."
     }
+   },
+   {
+    "ts": 1798336673,
+    "time": "2026-12-27T01:57Z",
+    "severity": 6,
+    "summary": "הפסקת האש לחג המולד באוקראינה הסתיימה, ורוסיה פתחה במתקפות טילים נרחבות לעבר קייב ומקומות נוספים, שהביאו להרוגים ולפצועים.",
+    "i18n": {
+     "he": "הפסקת האש לחג המולד באוקראינה הסתיימה, ורוסיה פתחה במתקפות טילים נרחבות לעבר קייב ומקומות נוספים, שהביאו להרוגים ולפצועים.",
+     "en": "The Christmas ceasefire in Ukraine has expired, and Russia launched heavy missile strikes hitting Kyiv and other areas, resulting in casualties.",
+     "ar": "انتهى وقف إطلاق النار بمناسبة عيد الميلاد في أوكرانيا، وشنت روسيا ضربات صاروخية كثيفة استهدفت كييف ومناطق أخرى مما أدى إلى سقوط قتلى.",
+     "ru": "Рождественское перемирие в Украине истекло, и Россия нанесла массированные ракетные удары по Киеву и другим регионам, что привело к жертвам."
+    }
    }
   ],
-  "last_update": 1798324902
+  "last_update": 1798336673
  },
  {
   "ts": 1798311318,
@@ -10212,18 +9764,6 @@
   "sources": [
    {
     "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kWjhhVmFESkoxMWxaVjZFejViLXBIUnpCcWQ2bDluQmxJcU1pU2ZuM1VzbjBmcy0wdzFxalBRS1BSOGNEZWVRR19jMG9NQmdrUjdFbWVIYkxwV1FBVi1GRWFSckszMXBIT2VhYkJKenVDUWtGckcxZ3RYOEE?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLVQ4bEVnSE1ncmZ2OEJpdTFnLUpWTVNyRUxvUHZsWF9OMXhpTkphSnhPaF9fbkFVNHd3a2Z2VkRHV2UwMkVnU28wYXhpVnRJTENVeDlvX1VHZkYwQWhyNjJHZ09mSlg4amZ5bGM2all2Ny1DYVoxTlJKdTJ1amhNalJKYmJEMWo5eENwc1U5TWlZWmtjdlBKdlhNbS1IeFU?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT2RkNmt5ZHdYcWgxRGxtZXozQmtFMklNX0d4TmE3cWEtMzNMQ3RIXzlqemJIMnVpYUo4eW1rNnB4UFRTZzZrdFEtNUJHU3U0WVdZb0JZR3hwdERFTUtRYUw3SGpyVUZmZ3NTcXV3Z2lTLVFuUHJQaS1nR3ktMU5CaFBLSjFXT2xOYnNDS0tnbFpzVVlHb2lheWlibzY?oc=5"
-   },
-   {
-    "name": "Google News: geopolitics",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR252Ym1lc2tuZU5GNnk4RFBFd3c0YllBMkJTelRXRFY3U01wVFdMRnFuajFBV3h3eXV2ZldnSDRwMjE1NFZlTUZvLVVqLWh1WDBCR1d1cXozT2VpMHVQOGFYRjlpVWp1T2M1cHBVWWJRck5rdnR1LVgteklrVFpXcEE0OTE4VlFGQ19TOXFvVDBCZnNUZmVGUnJfS05ubDBFT1o2S2ZJcDhObGtneGRHMWxQdmtyZjdQdzRKeGRwbnoyQzVUUW82cmZnNA?oc=5"
    },
    {
@@ -10233,6 +9773,18 @@
    {
     "name": "Google News: geopolitics",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSTZ0a1FiUUNZUjhqeDFXdFQtR29VdE5NSVRhQ0pxd3p2eFFKanExTlQ2NXNTR1MtVnVScWRVcTdHVFRYUjNvOWpmNUFCYXpPZTEyaXgwZDlKRGlNVnQtN0tXZ3BYVVQ3cXNhYXZRMkJxS25yNWpYNDZlWmJjX1E4LWhlNGR2d2FzbF9DYTh5X3Brbm1FZzdaQng1RnRfd2MyVUN1Q0U5Ynpvb3htdm1sVmNxTllyMi16NUhfZw?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeXZlMzc5bjBSUk9IUmp4OVprRWdidy1OYmFiWlJxTkdGUXhma0FHdlZtZDNab3I0US1ldXk1LWZYaHlVR2xtd0FsbmQwTUxzamZRNHFUVjBGYUlGVkV2LUtQZGF2cFdmUVA5Q3N5NHZtZUpCU1VyYTIyVjV3M0tnUmJsVzVndTZVV04xMU1HQ0tZOThldjFGaA?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUEV4MlZSVmR4cmtCR0NId0FMclhtTXQyQVJ2Z29JUjFjNXB6U01CVDI2LW13THdLd0Nxc0pIaDNjaDdzV2xQcGRDMWYta0pCS3dodXZpbW1mOWdoR3g1bHpTQXhoVWVMUFZILVdKNW9ILTdOXzdiYTAzNVM0aDkyb0VHU0dBazdnQWfSAZIBQVVfeXFMTm5BbmloRkZCSnRoeHJ5ZW9fd0Zha0dESVE3QTFxeGRCbldzNm5UMnJsU1JLc2huU3hsRFE1eklqRXFlZFBlM3NiTUNuS2d1XzhadFZfQXdPU0g0QmFSZHFZWEtneXpGLWJ2X1IwaFl1bUo4ZkhjcW9ITmd4UDlGVFRrdXRiM1FUNEtkMHJIMzI1dmc?oc=5"
+   },
+   {
+    "name": "Google News: geopolitics",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPenRTZHhOT1ZvLVIxVTl3ZW9vWlozb2wxcE1vd3pwVnQ5NHhGZWQ0cE0wbm12Mm1vTHFwRTFCLXBGTG1HUWJWbDktdkxFRHluajlqWnJLbmlod3paUllCUmotQTV3WmJad2Zhd1RLSHJFYmlTemo3endEWi1RTjNoRVhHRDhQSEw3QUJBT0FkWnRvUk1RNVhScmhYUW9jQTDSAaQBQVVfeXFMTkhjSUw5Nk10ZXFaNDVVUmdPU0UtVzdFbWVtVFRhUWt4ZVgxd1B2cjZrUExseEFMNkdYbjNtRVJCVDM1SzZXcXo3ODFRX0t5MUdORUFmeGFRZk9qbDBzaEczbVVXZlJLejdFZ29yV2xrVjNRQU1PYWhqUWoweGVpeWZNN3BlTWE3M3JILUFQX3ZQZUlyVHFhUEdPOEJkaU5jNFp0UEs?oc=5"
    }
   ],
   "impacts": [
@@ -10273,6 +9825,44 @@
      "ru": "ExxonMobil — крупная энергетическая компания"
     },
     "price_at_alert": 160.16
+   },
+   {
+    "ticker": "XLE",
+    "direction": "up",
+    "t0": 1798336673,
+    "reason": "עליית המתיחות הגיאופוליטית במפרץ הפרסי",
+    "reason_i18n": {
+     "he": "עליית המתיחות הגיאופוליטית במפרץ הפרסי",
+     "en": "Rising geopolitical tensions in the Persian Gulf",
+     "ar": "تصاعد التوترات الجيوسياسية في الخليج العربي",
+     "ru": "Рост геополитической напряженности в Персидском заливе"
+    },
+    "name_i18n": {
+     "he": "אקס-אל-אי - קרן סקטור האנרגיה",
+     "en": "XLE – Energy Select Sector SPDR Fund",
+     "ar": "صندوق قطاع الطاقة",
+     "ru": "XLE – энергетический ETF"
+    },
+    "price_at_alert": 62.08
+   },
+   {
+    "ticker": "KSA",
+    "direction": "down",
+    "t0": 1798336673,
+    "reason": "השפעה שלילית של פגיעה בביטחון הפנים בסעודיה",
+    "reason_i18n": {
+     "he": "השפעה שלילית של פגיעה בביטחון הפנים בסעודיה",
+     "en": "Negative impact from security incidents within Saudi Arabia",
+     "ar": "تأثير سلبي للأحداث الأمنية داخل السعودية",
+     "ru": "Негативное влияние инцидентов безопасности внутри Саудовской Аравии"
+    },
+    "name_i18n": {
+     "he": "קסה - קרן סל סעודיה",
+     "en": "KSA – iShares MSCI Saudi Arabia ETF",
+     "ar": "صندوق الاستثمار في السعودية",
+     "ru": "KSA – ETF Саудовской Аравии"
+    },
+    "price_at_alert": 33.8
    }
   ],
   "id": "5c536f7c9b38",
@@ -10288,9 +9878,21 @@
      "ar": "قُتلت امرأتان وأصيب 24 آخرون بعد سقوط حطام صاروخ اعترضته القوات السعودية فوق الرياض، في هجوم نُسب للحوثيين.",
      "ru": "Две женщины погибли и 24 получили ранения в результате падения обломков перехваченной ракеты хуситов над Эр-Риядом, Саудовская Аравия."
     }
+   },
+   {
+    "ts": 1798336673,
+    "time": "2026-12-27T01:57Z",
+    "severity": 6,
+    "summary": "שרידי טיל ששגרו החות'ים פגעו בריאד בירת סעודיה, מה שהוביל למותן של שתיים ולפציעתם של אזרחים נוספים.",
+    "i18n": {
+     "he": "שרידי טיל ששגרו החות'ים פגעו בריאד בירת סעודיה, מה שהוביל למותן של שתיים ולפציעתם של אזרחים נוספים.",
+     "en": "Debris from a missile launched by Houthi forces struck Riyadh, Saudi Arabia, resulting in two deaths and several civilian injuries.",
+     "ar": "تسببت بقايا صاروخ أطلقه الحوثيون في وقوع إصابات ووفيات بالعاصمة السعودية الرياض.",
+     "ru": "Обломки ракеты, запущенной хуситами, упали в Эр-Рияде, столице Саудовской Аравии, что привело к гибели людей и ранениям."
+    }
    }
   ],
-  "last_update": 1798324902
+  "last_update": 1798336673
  },
  {
   "ts": 1798311318,
@@ -10454,12 +10056,20 @@
    }
   },
   "category": "cyber",
-  "severity": 3,
+  "severity": 4,
   "confidence": "medium",
   "sources": [
    {
     "name": "Google News: health & cyber",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVzlJbXc1REtKNFNCNXZXWXRFNGJwN3c1c1NwNXZub2dQRlNUT3NUMmJNVFpWdXhXdTI4a1JoSFF0Yllha1lEQXoxckswdmZkV2luYzhJOU5fWHBtczNPWVFiN1h5WU9Tc0M2aEY1RkxobDBzdEd4RkF0MFRtN2JCazRtZ3RZV2ZRUk40dVl5TlBxS3dUQXVuV29yOW41YXhzRjRLMUFuSlZSRmdNcVR5b2t4bFBlcnp5TWUtaE5DX3NPNmd1cWpQclZVcVhuYTZTRjNRem1n0gHqAUFVX3lxTE1XX25rdEh5QVdjSUJWalUzcTB1ZGlSQ3lpMGEtczh4MEx2Z0ZBQkVocFJkQW9jc29Oc2lHVDdQY084dWVxNHRtVVNaTlBtZWsxQ3ZTRnhEazVRWVNBSHYwTzI0cjFrVUFNRTFSRVRaeGpyaG9Cb2pFWGk5ZEFGQnRFYXlwczgzN2t6RXBXOUhsUUtIRnRSY3NzdkE4cWhZNFZlVExpNkVlSFg2ZkNucFlCX0o2Y0lfWkc1N0k2T2w3SVlUUTJVUC1wNWk0cHBQSTFldUttWVMzRWluVmE2UVFJS1FFakVQU2hlQQ?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeUxNQklFTWQyR3NhbE1vWXNqWDA2c3RTVjNmRFBhT0QzYzdOV3E4MUFWV1FBejNiWE1kQlloeEw4WWduMmNLakNtcjZaZlZrTXdCWkRYd3IxSzdtbWZHY3Z5UmlJTXBLYjBROW1CaW5ERjB4RVRfS216bEplbHpfT0lqVGlZbk1sUTZKOWJpUkRISnFrck9GQ2pFMl80Njc3WlRaWHR0OHNRYlUy?oc=5"
+   },
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeWQ5bGtPcjFIOE42TEI1cjZfOGZpT2t4OUVjTzlrRWY5YXJVSWtKZlViOXMzc0wtc1dTMTU2UnJVNW5pQTlyRXpVMmt6YlNIOVdtVFBWUkU0Q2NJZkpnY0FoZ1pvQUxoUDJGajlScDVrUFNhQjhBV2dnY04xbU9QNHZyTkFkX19rVVYzUmFReUJhakJYa0lKdUVhWEFsa3FhampnZ2xpYkl3TUJHaHc?oc=5"
    }
   ],
   "impacts": [
@@ -10483,7 +10093,22 @@
     "price_at_alert": 259.64
    }
   ],
-  "id": "4592b8ebec4e"
+  "id": "4592b8ebec4e",
+  "updates": [
+   {
+    "ts": 1798336673,
+    "time": "2026-12-27T01:57Z",
+    "severity": 4,
+    "summary": "חברת החשמל BESCOM בבנגלור הותקפה על ידי כופרת LockBit 3.0 ואתריה הושבתו, בעוד מתקפות סייבר מדווחות גם במערכות בריאות בארה\"ב.",
+    "i18n": {
+     "he": "חברת החשמל BESCOM בבנגלור הותקפה על ידי כופרת LockBit 3.0 ואתריה הושבתו, בעוד מתקפות סייבר מדווחות גם במערכות בריאות בארה\"ב.",
+     "en": "Bengaluru power utility BESCOM was hit by a LockBit 3.0 ransomware attack taking its website offline, amid ongoing cybersecurity containment in healthcare.",
+     "ar": "تعرضت شركة الكهرباء BESCOM في بنغالور لهجوم فدية من نوع LockBit 3.0 مما أدى لإيقاف موقعها الإلكتروني.",
+     "ru": "Энергетическая компания BESCOM в Бангалоре подверглась атаке вируса-вымогателя LockBit 3.0, ее сайт отключен."
+    }
+   }
+  ],
+  "last_update": 1798336673
  },
  {
   "ts": 1798311318,
@@ -10747,5 +10372,63 @@
    }
   ],
   "id": "9cb021be1209"
+ },
+ {
+  "ts": 1798336673,
+  "time": "2026-12-27T01:57Z",
+  "title": "בורסת הקריפטו קוינבייס דיווחה על פריצת סייבר וגניבת כספים תאגידיים",
+  "summary": "בורסת מטבעות הקריפטו קוינבייס הודיעה האקרים הצליחו לגנוב סכום קטן של כספים תאגידיים במסגרת מתקפת סייבר.",
+  "kid": "האקרים פרצו וגנבו קצת כסף מחברת קריפטו ידועה בשם קוינבייס. זה מזכיר לכולם שצריך להיזהר בבטיחות ברשת, ויכול להשפיע על מניות הקריפטו.",
+  "i18n": {
+   "title": {
+    "he": "בורסת הקריפטו קוינבייס דיווחה על פריצת סייבר וגניבת כספים תאגידיים",
+    "en": "Crypto Exchange Coinbase Reports Cyberattack and Theft of Corporate Funds",
+    "ar": "منصة العملات الرقمية كوينبيس تبلغ عن هجوم سيبراني وسرقات أموال",
+    "ru": "Криптобиржа Coinbase сообщила о кибератаке и краже корпоративных средств"
+   },
+   "summary": {
+    "he": "בורסת מטבעות הקריפטו קוינבייס הודיעה האקרים הצליחו לגנוב סכום קטן של כספים תאגידיים במסגרת מתקפת סייבר.",
+    "en": "Cryptocurrency exchange Coinbase reported that hackers stole a small amount of corporate cash in a cyberattack.",
+    "ar": "أعلنت منصة تداول العملات الرقمية كوينبيس أن قراصنة سرقوا مبلغاً صغيراً من الأموال خلال هجوم سيبراني.",
+    "ru": "Криптовалютная биржа Coinbase сообщила, что хакеры похитили небольшую сумму корпоративных средств в ходе атаки."
+   },
+   "kid": {
+    "he": "האקרים פרצו וגנבו קצת כסף מחברת קריפטו ידועה בשם קוינבייס. זה מזכיר לכולם שצריך להיזהר בבטיחות ברשת, ויכול להשפיע על מניות הקריפטו.",
+    "en": "Hackers stole some corporate money from the crypto exchange Coinbase. This highlights security challenges in the digital asset industry.",
+    "ar": "سرق قراصنة بعض الأموال من منصة العملات الرقمية كوينبيس. هذا يبرز تحديات الأمان في مجال الأصول الرقمية.",
+    "ru": "Хакеры похитили немного корпоративных средств с биржи Coinbase. Это подчеркивает проблемы безопасности в криптоиндустрии."
+   }
+  },
+  "category": "cyber",
+  "severity": 3,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQLUxxazlzbXdmZk5GS0VYa1VoYnhlQ0N2ZEItSkU5YVlTZU8wVzBkOVVaT3Q5eXN2R1NoU2w4YWpvVlZNdENNRkxWNWVDME5wQWFtdVFUT2pVWmZrRFh1NjV4aTJJcnIxdDdVX3BIajViMEIzNmZUcTRYVXRCZC1WNmhOM0ppUHdQZ0RnaGY0UndtU0lOUk9BekJ5WW5ZaU95NGZqbjZ3QVNmLXllZTh0bDVCMWpqb1ZEU1UxOURnYjBEd1BtTnUxTkozdFV2eHVwRzVrVjVJbWVqbGw3NzZVcjRoUjE5b2ltVkJvRjdoV2prNU91bzY5RXkwbmIzVWwz0gGGAkFVX3lxTE1iYzk4UHk1UjhFcExXaEZ4WUtmcTEtdmxMZVBXUEk3a1hUSHpxTms3c2wzQTJ3VlhrMTYxVExaZXR2UjBoR1Q2NURJMWstSmo4MFhUWmJnNFdrLTYxcDdMa29QbEIzenV5RGlmSkc3Ri0wR2NQVXpkejZOY213Qm9yb0F1aGFTY1JDd1RBVV90VG1GVW1KamdMblVDTG5kS0VReTFMTXBJVnd4Rl85dXRTVjhfTjRQeTlCNHV5cXBxZjgwU0tQZDZBSGk0R0ZZOEdxTTVHVXJMLXRlLXZ3WEUxcy1DWm4zSkVUeTU0QlVGSGg4OEVSUHllRnQ4RmNRZ05sMVgyTEE?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "IBIT",
+    "direction": "down",
+    "t0": 1798336673,
+    "reason": "חשש משבריריות אבטחת מידע בפלטפורמות מסחר בקריפטו",
+    "reason_i18n": {
+     "he": "חשש משבריריות אבטחת מידע בפלטפורמות מסחר בקריפטו",
+     "en": "Fears of cybersecurity vulnerabilities in crypto trading platforms",
+     "ar": "مخاوف من ثغرات أمنية في منصات تداول العملات الرقمية",
+     "ru": "Опасения уязвимостей безопасности на криптовалютных платформах"
+    },
+    "name_i18n": {
+     "he": "איי-בי-איי-טי - קרן סל ביטוי קריפטו",
+     "en": "IBIT – iShares Bitcoin Trust",
+     "ar": "صندوق البيتكوين",
+     "ru": "IBIT – биткоин-ETF"
+    },
+    "price_at_alert": 28.1
+   }
+  ],
+  "id": "29008c65ff91"
  }
 ]
