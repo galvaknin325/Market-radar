@@ -1097,180 +1097,6 @@
  {
   "ts": 1797960568,
   "time": "2026-12-22T17:29Z",
-  "title": "דירוג האשראי של אנבידיה הופחת על ידי S&P",
-  "summary": "סוכנות S&P הורידה את דירוג האשראי של אנבידיה בשל חששות מהפרות פוטנציאליות של בקרת ייצוא וליקויים בפיקוח הנהלתי.",
-  "kid": "חברת דירוג הורידה את הציון של אנבידיה בגלל חששות שהיא לא עמדה בכללים של הממשלה לגבי מכירת שבבים לחו\"ל. זה עלול להקשות על החברה לגייס כסף בעתיד.",
-  "i18n": {
-   "title": {
-    "he": "דירוג האשראי של אנבידיה הופחת על ידי S&P",
-    "en": "Nvidia credit rating cut by S&P",
-    "ar": "خفض التصنيف الائتماني لشركة إنفيديا من قبل S&P",
-    "ru": "S&P понизило кредитный рейтинг Nvidia"
-   },
-   "summary": {
-    "he": "סוכנות S&P הורידה את דירוג האשראי של אנבידיה בשל חששות מהפרות פוטנציאליות של בקרת ייצוא וליקויים בפיקוח הנהלתי.",
-    "en": "S&P downgraded Nvidia's credit rating due to concerns over potential export-control violations and executive oversight issues.",
-    "ar": "خفضت وكالة S&P التصنيف الائتماني لشركة إنفيديا بسبب مخاوف من انتهاكات محتملة لضوابط التصدير وعيوب في الرقابة الإدارية.",
-    "ru": "Агентство S&P понизило кредитный рейтинг Nvidia из-за опасений по поводу возможных нарушений экспортного контроля и недостатков в управленческом надзоре."
-   },
-   "kid": {
-    "he": "חברת דירוג הורידה את הציון של אנבידיה בגלל חששות שהיא לא עמדה בכללים של הממשלה לגבי מכירת שבבים לחו\"ל. זה עלול להקשות על החברה לגייס כסף בעתיד.",
-    "en": "A rating agency lowered Nvidia's score because they are worried the company didn't follow government rules about selling chips abroad. This might make it harder for the company to borrow money.",
-    "ar": "قامت وكالة تصنيف بخفض درجة إنفيديا بسبب مخاوف من أنها لم تلتزم بقواعد الحكومة بشأن بيع الرقائق للخارج. قد يجعل هذا من الصعب على الشركة اقتراض المال.",
-    "ru": "Рейтинговое агентство понизило оценку Nvidia из-за опасений, что компания не соблюдала государственные правила продажи чипов за рубеж. Это может затруднить компании получение кредитов."
-   }
-  },
-  "category": "macro",
-  "severity": 6,
-  "confidence": "high",
-  "sources": [
-   {
-    "name": "CNBC World",
-    "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "NVDA",
-    "direction": "down",
-    "t0": 1797960568,
-    "reason": "הורדת דירוג אשראי משפיעה ישירות על עלויות המימון וסנטימנט המשקיעים.",
-    "reason_i18n": {
-     "he": "הורדת דירוג אשראי משפיעה ישירות על עלויות המימון וסנטימנט המשקיעים.",
-     "en": "Credit rating downgrade directly impacts financing costs and investor sentiment.",
-     "ar": "خفض التصنيف الائتماني يؤثر مباشرة على تكاليف التمويل ومعنويات المستثمرين.",
-     "ru": "Понижение кредитного рейтинга напрямую влияет на стоимость финансирования и настроения инвесторов."
-    },
-    "name_i18n": {
-     "he": "אנבידיה",
-     "en": "Nvidia",
-     "ar": "إنفيديا",
-     "ru": "Nvidia"
-    },
-    "price_at_alert": 134.1239,
-    "entry_price": 134.12,
-    "entry_time": "2026-12-22T17:30+00:00",
-    "exit_price": 140.72,
-    "exit_date": "2026-12-23",
-    "change_pct": 4.92,
-    "bench": "SPY",
-    "bench_change_pct": 1.34,
-    "excess_pct": 3.58,
-    "edge_pct": -3.58,
-    "hit": false,
-    "hit_raw": false
-   }
-  ],
-  "id": "740f467f10be",
-  "evaluated": true
- },
- {
-  "ts": 1797960568,
-  "time": "2026-12-22T17:29Z",
-  "title": "מכלית נפט הותקפה במפרץ עומאן",
-  "summary": "מכלית נפט תחת דגל ליבריה נפגעה מקליע במפרץ עומאן; מדובר בסימן נוסף להסלמה באזור המפרץ הפרסי.",
-  "kid": "ספינת נפט גדולה נפגעה במפרץ עומאן. בגלל שזה אזור חשוב להובלת נפט, אירועים כאלה גורמים למחיר הנפט לעלות כי אנשים חוששים שיהיה קשה יותר להוביל אותו.",
-  "i18n": {
-   "title": {
-    "he": "מכלית נפט הותקפה במפרץ עומאן",
-    "en": "Oil tanker hit in Gulf of Oman",
-    "ar": "تعرض ناقلة نفط لهجوم في خليج عمان",
-    "ru": "Нефтяной танкер атакован в Оманском заливе"
-   },
-   "summary": {
-    "he": "מכלית נפט תחת דגל ליבריה נפגעה מקליע במפרץ עומאן; מדובר בסימן נוסף להסלמה באזור המפרץ הפרסי.",
-    "en": "A Liberia-flagged oil tanker was hit by a projectile in the Gulf of Oman, marking further escalation in the Persian Gulf region.",
-    "ar": "تعرضت ناقلة نفط ترفع علم ليبيريا لضربة بقذيفة في خليج عمان، مما يشير إلى تصعيد إضافي في منطقة الخليج العربي.",
-    "ru": "Нефтяной танкер под флагом Либерии был поражен снарядом в Оманском заливе, что свидетельствует о дальнейшей эскалации в Персидском заливе."
-   },
-   "kid": {
-    "he": "ספינת נפט גדולה נפגעה במפרץ עומאן. בגלל שזה אזור חשוב להובלת נפט, אירועים כאלה גורמים למחיר הנפט לעלות כי אנשים חוששים שיהיה קשה יותר להוביל אותו.",
-    "en": "A big oil ship was hit in the Gulf of Oman. Because this is a key area for moving oil, events like this make oil prices go up because people worry it will be harder to ship.",
-    "ar": "تعرضت سفينة نفط كبيرة لضربة في خليج عمان. لأن هذه منطقة مهمة لنقل النفط، فإن أحداثاً كهذه تجعل سعر النفط يرتفع لأن الناس يخشون أن يصبح نقله أصعب.",
-    "ru": "Большой нефтяной танкер был поврежден в Оманском заливе. Поскольку это важный район для перевозки нефти, такие события приводят к росту цен на нефть, так как люди опасаются проблем с поставками."
-   }
-  },
-  "category": "geopolitics",
-  "severity": 6,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNc3AyRkpvM1R0c2IyVXBGcjdZRU84UXJLaG5tR3F0djhITWYyWW96eG5SemxaTWQ4MHM3UFNqMEtRd3cxRzhaeEt1d1ZDUVlHeDdRdUNlOEUzLXlRSURRVTJvOUVTbzBUV2tUd0pnZTl4Zmh0Tkc2bjdZT1J2bWNRZm12aHpKTVBCb19haHdQZnRxODdickptWi1rVjRnVWdNZF9VVkJYRHBmMHVnVDlJZFVfUjJyVWNiNjdGRFBvY3hnSW1YbFRubDZCRkFhTTJKcTZNbUxDbHIwWDhlWTlpU1ljb0hPdWk1U1R3N3R6Y0Rra2xNZlRtOTZ3MEc?oc=5"
-   },
-   {
-    "name": "Google News: commodities",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOHR0WkRLZl9QMkw3LVgtaXdMdWhyMEt3blNVSS1GMjg0anp4bHlxWE56NzNlcjdveldyLVM0TWFMYXZacGNGMldldnZ2Q2Qzc0M3dEo2ZjNWSll2LVBia0dzZktockJSQXhkY0M2eGxMaVR4a3RVUkNIRjk2Z0wzTkk2TERkZHAtNkJMd1NHakhmNEZUbU5iOC1rYmRNQ3pjNmZkdUJOZi1JQ3M1Um90bFpmZw?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "USO",
-    "direction": "up",
-    "t0": 1797960568,
-    "reason": "עלייה בסיכון הגיאופוליטי במפרץ הפרסי מעלה את מחירי האנרגיה.",
-    "reason_i18n": {
-     "he": "עלייה בסיכון הגיאופוליטי במפרץ הפרסי מעלה את מחירי האנרגיה.",
-     "en": "Increased geopolitical risk in the Persian Gulf drives energy prices higher.",
-     "ar": "زيادة المخاطر الجيوسياسية في الخليج العربي تدفع أسعار الطاقة للارتفاع.",
-     "ru": "Рост геополитических рисков в Персидском заливе толкает цены на энергоносители вверх."
-    },
-    "name_i18n": {
-     "he": "קרן נפט גולמי",
-     "en": "Crude Oil ETF",
-     "ar": "صندوق النفط الخام",
-     "ru": "ETF на сырую нефть"
-    },
-    "price_at_alert": 142.32,
-    "entry_price": 142.32,
-    "entry_time": "2026-12-22T17:30+00:00",
-    "exit_price": 137.46,
-    "exit_date": "2026-12-23",
-    "change_pct": -3.41,
-    "bench": "SPY",
-    "bench_change_pct": 1.34,
-    "excess_pct": -4.76,
-    "edge_pct": -4.76,
-    "hit": false,
-    "hit_raw": false
-   },
-   {
-    "ticker": "XLE",
-    "direction": "up",
-    "t0": 1797960568,
-    "reason": "מניות חברות הנפט נהנות מעליית מחירי הסחורה.",
-    "reason_i18n": {
-     "he": "מניות חברות הנפט נהנות מעליית מחירי הסחורה.",
-     "en": "Oil company stocks benefit from rising commodity prices.",
-     "ar": "أسهم شركات النفط تستفيد من ارتفاع أسعار السلع.",
-     "ru": "Акции нефтяных компаний выигрывают от роста цен на сырье."
-    },
-    "name_i18n": {
-     "he": "סקטור האנרגיה",
-     "en": "Energy Sector ETF",
-     "ar": "قطاع الطاقة",
-     "ru": "Сектор энергетики"
-    },
-    "price_at_alert": 61.32,
-    "entry_price": 61.32,
-    "entry_time": "2026-12-22T17:30+00:00",
-    "exit_price": 61.53,
-    "exit_date": "2026-12-23",
-    "change_pct": 0.34,
-    "bench": "SPY",
-    "bench_change_pct": 1.34,
-    "excess_pct": -1.0,
-    "edge_pct": -1.0,
-    "hit": false,
-    "hit_raw": true
-   }
-  ],
-  "id": "5f78e89191fa",
-  "evaluated": true
- },
- {
-  "ts": 1797960568,
-  "time": "2026-12-22T17:29Z",
   "title": "אוקראינה ביצעה תקיפה ראשונה עם טיל בליסטי מתוצרת עצמית",
   "summary": "נשיא אוקראינה זלנסקי הודיע על הצלחה בשימוש בטיל בליסטי מתוצרת אוקראינה נגד מטרה רוסית.",
   "kid": "אוקראינה הצליחה להשתמש בטיל שהיא בנתה בעצמה כדי לפגוע במטרה. זה מראה שהם מפתחים יכולות צבאיות חדשות, מה שעלול להגביר את המתיחות במלחמה.",
@@ -1401,118 +1227,6 @@
    }
   ],
   "last_update": 1797994194,
-  "evaluated": true
- },
- {
-  "ts": 1797960568,
-  "time": "2026-12-22T17:29Z",
-  "title": "עלייה חדה במקרי חצבת בעולם",
-  "summary": "מקרי החצבת הגיעו לשיא של 35 שנה, וה-CDC מגבש אסטרטגיה חדשה להתמודדות עם התפרצויות.",
-  "kid": "יש הרבה יותר חולים בחצבת מאשר ב-35 השנים האחרונות. הממשלה מנסה למצוא דרכים לעצור את המחלה, מה שעלול להשפיע על חברות שמייצרות חיסונים.",
-  "i18n": {
-   "title": {
-    "he": "עלייה חדה במקרי חצבת בעולם",
-    "en": "Sharp rise in measles cases globally",
-    "ar": "ارتفاع حاد في حالات الحصبة عالمياً",
-    "ru": "Резкий рост случаев кори по всему миру"
-   },
-   "summary": {
-    "he": "מקרי החצבת הגיעו לשיא של 35 שנה, וה-CDC מגבש אסטרטגיה חדשה להתמודדות עם התפרצויות.",
-    "en": "Measles cases have reached a 35-year high, and the CDC is mapping out a new strategy to manage outbreaks.",
-    "ar": "وصلت حالات الحصبة إلى أعلى مستوى لها منذ 35 عاماً، وتقوم مراكز السيطرة على الأمراض (CDC) بوضع استراتيجية جديدة للتعامل مع التفشي.",
-    "ru": "Случаи заболевания корью достигли 35-летнего максимума, и CDC разрабатывает новую стратегию борьбы со вспышками."
-   },
-   "kid": {
-    "he": "יש הרבה יותר חולים בחצבת מאשר ב-35 השנים האחרונות. הממשלה מנסה למצוא דרכים לעצור את המחלה, מה שעלול להשפיע על חברות שמייצרות חיסונים.",
-    "en": "There are more measles patients than in the last 35 years. The government is trying to find ways to stop the disease, which might affect companies that make vaccines.",
-    "ar": "هناك مرضى حصبة أكثر مما كان عليه الحال في السنوات الـ 35 الماضية. تحاول الحكومة إيجاد طرق لوقف المرض، مما قد يؤثر على الشركات التي تصنع اللقاحات.",
-    "ru": "Больных корью стало больше, чем за последние 35 лет. Правительство пытается найти способы остановить болезнь, что может повлиять на компании, производящие вакцины."
-   }
-  },
-  "category": "health",
-  "severity": 4,
-  "confidence": "medium",
-  "sources": [
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORS10WWpVV3ZaTDF3ZnpEZHpsRUxJTl80ZjJ1d2gwbG1Pc0VaTzZYanU3NG9rbTBDczhPalRyYTZNb3lBTDM4ZkFZT05mMTJpdHZycmtPQnM5WG95WURDOVBrNTFQTXQ1UHZ2WThCNUFXMmM0NjdjYVA4U2RkcnRjM3hxc3haV1UxTFFQbGVaRlVWRW9nOEhIY1RJT2dzU2pyUVVhWFhhanUzbmhxeFJ0eGtaTEpjd1loeTk4bnF4VlZ3MTZEMlF6UTVxcm01Z29F?oc=5"
-   },
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX0NIYWg5NkdRSnZMZm1ZdFgyUEZITHVBVmg3VW16bjhCVGl2S2ZvbTU5alJZSU1ZRHZCRFJZbzZjNGNTVjJ4ZEpWU1hTclRoV2VTc2NGLWhkbnF0RW1vM2tVN3ppY3ZMWWkyNmVFTXRRcWtwaGk5cjd2RkQxSTgtbUFwSVNlNmkzWEVjT09YTzNnZHo2VGxpd2FyOE1ZTVY4UFVveGFqdw?oc=5"
-   },
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNME91SXp6WWNFZ1A3Z25nc2ZQNk5maG9NT2RsZWRsaTJvblllZHNheWl2RU5pZnlhTjdjRHNPcWxUNVhOaS1wWUFKMk56UERWOW5tR25BdGpyUnd6UVg5VjZhdkRRQjQ5Z2JTU3psNmczQnZIZFRZRzZHVFh3U1lEcHd3aWU3cnZVVDA5VWxEdGZJMnJjZ01ndzFHeGppc3VRekNkcVhsVmY?oc=5"
-   },
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeVZBTGoxZ1F0cVFmaHhGbUFLSnE1dHV2NC1oUTB6aE05ME45NVpWLXJfOTZnaEVaSWtBSVU0SlZmU1ZsX3g3a05JS1ROZ1ZacV9BMUFNN3JfTWkyNUVzMGZJTXYzck1JWlRKeEJfSmRrd1hlQ1RqY1JONmxYWmdJd3gwRlo5aVBTZDRNQVhmQUNTWlNMeTNhZ2ZnWVF0SnZTVnBRWnZKTHJmTlFreUt2S0NyTTlJMEk?oc=5"
-   }
-  ],
-  "impacts": [
-   {
-    "ticker": "MRNA",
-    "direction": "up",
-    "t0": 1797960568,
-    "reason": "פוטנציאל לביקוש מוגבר לחיסונים וטכנולוגיות mRNA.",
-    "reason_i18n": {
-     "he": "פוטנציאל לביקוש מוגבר לחיסונים וטכנולוגיות mRNA.",
-     "en": "Potential for increased demand for vaccines and mRNA technologies.",
-     "ar": "إمكانية زيادة الطلب على اللقاحات وتقنيات mRNA.",
-     "ru": "Потенциальный рост спроса на вакцины и технологии mRNA."
-    },
-    "name_i18n": {
-     "he": "מודרנה",
-     "en": "Moderna",
-     "ar": "موديرنا",
-     "ru": "Moderna"
-    },
-    "price_at_alert": 243.15,
-    "entry_price": 242.97,
-    "entry_time": "2026-12-22T17:30+00:00",
-    "exit_price": 252.1,
-    "exit_date": "2026-12-23",
-    "change_pct": 3.76,
-    "bench": "SPY",
-    "bench_change_pct": 1.34,
-    "excess_pct": 2.41,
-    "edge_pct": 2.41,
-    "hit": true,
-    "hit_raw": true
-   },
-   {
-    "ticker": "XLV",
-    "direction": "up",
-    "t0": 1797960568,
-    "reason": "התפרצויות מחלות מעלות את תשומת הלב וההשקעות בסקטור הבריאות.",
-    "reason_i18n": {
-     "he": "התפרצויות מחלות מעלות את תשומת הלב וההשקעות בסקטור הבריאות.",
-     "en": "Disease outbreaks increase focus and investment in the healthcare sector.",
-     "ar": "تفشي الأمراض يزيد التركيز والاستثمارات في قطاع الرعاية الصحية.",
-     "ru": "Вспышки заболеваний повышают внимание и инвестиции в сектор здравоохранения."
-    },
-    "name_i18n": {
-     "he": "סקטור הבריאות",
-     "en": "Healthcare Sector ETF",
-     "ar": "قطاع الرعاية الصحية",
-     "ru": "Сектор здравоохранения"
-    },
-    "price_at_alert": 178.58,
-    "entry_price": 178.59,
-    "entry_time": "2026-12-22T17:30+00:00",
-    "exit_price": 179.75,
-    "exit_date": "2026-12-23",
-    "change_pct": 0.65,
-    "bench": "SPY",
-    "bench_change_pct": 1.34,
-    "excess_pct": -0.69,
-    "edge_pct": -0.69,
-    "hit": false,
-    "hit_raw": true
-   }
-  ],
-  "id": "7bc9d6a32dad",
   "evaluated": true
  },
  {
@@ -3657,6 +3371,25 @@
      "ru": "Allstate Insurance"
     },
     "price_at_alert": 264.27
+   },
+   {
+    "ticker": "XLU",
+    "direction": "down",
+    "t0": 1798582061,
+    "reason": "עלויות הקשורות לתיקוני רשת החשמל ושיבושי שירות.",
+    "reason_i18n": {
+     "en": "Costs associated with power grid repairs and service disruptions.",
+     "he": "עלויות הקשורות לתיקוני רשת החשמל ושיבושי שירות.",
+     "ar": "التكاليف المرتبطة بإصلاحات شبكة الكهرباء وتعطل الخدمات.",
+     "ru": "Расходы, связанные с ремонтом электросетей и перебоями в обслуживании."
+    },
+    "name_i18n": {
+     "en": "Utilities Select Sector SPDR",
+     "he": "קרן סל מגזר השירותים הציבוריים",
+     "ar": "صندوق الاستثمار المتداول لقطاع المرافق",
+     "ru": "ETF сектора коммунальных услуг"
+    },
+    "price_at_alert": 43.59
    }
   ],
   "id": "5ceee4f8adc0",
@@ -3720,9 +3453,21 @@
      "ar": "تم إصدار تحذيرات من الفيضانات والعواصف الشديدة عبر أجزاء واسعة من الولايات المتحدة من فرجينيا إلى مين وكاليفورنيا.",
      "ru": "Предупреждения о наводнениях и штормах были объявлены на обширных территориях США от Вирджинии до штата Мэн и в Калифорнии, что потребовало экстренных мер."
     }
+   },
+   {
+    "ts": 1798582061,
+    "time": "2026-12-29T22:07Z",
+    "severity": 5,
+    "summary": "מזג אוויר קיצוני, כולל סופות ושיטפונות בצפון-מזרח ארה\"ב ובקליפורניה, לצד שריפות בהוואי, גורמים להפסקות חשמל ולשיבושים בתשתיות.",
+    "i18n": {
+     "en": "Severe weather, including nor'easters and flooding in the Northeast and California, alongside wildfires in Hawaii, are causing power outages and infrastructure disruption.",
+     "he": "מזג אוויר קיצוני, כולל סופות ושיטפונות בצפון-מזרח ארה\"ב ובקליפורניה, לצד שריפות בהוואי, גורמים להפסקות חשמל ולשיבושים בתשתיות.",
+     "ar": "تتسبب الأحوال الجوية القاسية، بما في ذلك العواصف والفيضانات في الشمال الشرقي وكاليفورنيا، إلى جانب حرائق الغابات في هاواي، في انقطاع التيار الكهربائي وتعطيل البنية التحتية.",
+     "ru": "Суровые погодные условия, включая штормы и наводнения на северо-востоке США и в Калифорнии, а также лесные пожары на Гавайях, приводят к отключениям электроэнергии и нарушению работы инфраструктуры."
+    }
    }
   ],
-  "last_update": 1798504726
+  "last_update": 1798582061
  },
  {
   "ts": 1798078959,
@@ -8615,6 +8360,25 @@
      "ru": "Delta Air Lines - авиакомпания"
     },
     "price_at_alert": 83.58
+   },
+   {
+    "ticker": "TRV",
+    "direction": "down",
+    "t0": 1798582061,
+    "reason": "חשיפה גבוהה יותר לסיכוני ביטוח באזור הקריביים.",
+    "reason_i18n": {
+     "en": "Higher insurance risk exposure in the Caribbean region.",
+     "he": "חשיפה גבוהה יותר לסיכוני ביטוח באזור הקריביים.",
+     "ar": "زيادة التعرض لمخاطر التأمين في منطقة البحر الكاريبي.",
+     "ru": "Повышенная подверженность страховым рискам в Карибском регионе."
+    },
+    "name_i18n": {
+     "en": "Travelers Insurance",
+     "he": "טרוולרס ביטוח",
+     "ar": "ترافيلرز للتأمين",
+     "ru": "Travelers Insurance"
+    },
+    "price_at_alert": 388.22
    }
   ],
   "id": "ed734fa3f5f5",
@@ -8630,9 +8394,21 @@
      "ar": "أكد الرئيس ترامب شن ضربات عسكرية أمريكية على كوبا مشيراً إلى تهديد مباشر للوطن من الطائرات بدون طيار والصواريخ تحت الماء. قطعت كوبا علاقاتها الدبلوماسية مع الولايات المتحدة وأدان الخطوة.",
      "ru": "Президент Трамп подтвердил удары США по Кубе из-за угрозы со стороны подводных беспилотников. Куба разорвала дипломатические отношения с США, осудив агрессию, что вызвало падение акций круизных компаний."
     }
+   },
+   {
+    "ts": 1798582061,
+    "time": "2026-12-29T22:07Z",
+    "severity": 7,
+    "summary": "תקיפות צבאיות אמריקאיות על מספנה בהוואנה הגבירו את המתיחות הגיאופוליטית ואת סיכוני הביטוח באזור. אנליסטים מזהירים מפני השפעות אפשריות על הסחר הקריבי וחברות כרייה קנדיות בעלות חשיפה לקובה.",
+    "i18n": {
+     "en": "US military strikes on a shipyard in Havana have heightened regional geopolitical tensions and insurance risks. Analysts warn of potential impacts on Caribbean trade and Canadian mining firms with Cuban exposure.",
+     "he": "תקיפות צבאיות אמריקאיות על מספנה בהוואנה הגבירו את המתיחות הגיאופוליטית ואת סיכוני הביטוח באזור. אנליסטים מזהירים מפני השפעות אפשריות על הסחר הקריבי וחברות כרייה קנדיות בעלות חשיפה לקובה.",
+     "ar": "أدت الضربات العسكرية الأمريكية على حوض بناء سفن في هافانا إلى تصاعد التوترات الجيوسياسية الإقليمية ومخاطر التأمين. يحذر المحللون من تأثيرات محتملة على التجارة في منطقة البحر الكاريبي وشركات التعدين الكندية التي لها استثمارات في كوبا.",
+     "ru": "Военные удары США по верфи в Гаване усилили региональную геополитическую напряженность и риски страхования. Аналитики предупреждают о возможных последствиях для торговли в Карибском бассейне и канадских горнодобывающих компаний, работающих на Кубе."
+    }
    }
   ],
-  "last_update": 1798504726
+  "last_update": 1798582061
  },
  {
   "ts": 1798474489,
@@ -8881,7 +8657,7 @@
    }
   },
   "category": "geopolitics",
-  "severity": 4,
+  "severity": 6,
   "confidence": "high",
   "sources": [
    {
@@ -8947,9 +8723,43 @@
      "ru": "ETF европейских акций"
     },
     "price_at_alert": 85.22
+   },
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1798582061,
+    "reason": "עלייה בהוצאות הביטחון האירופיות בעקבות אירועי ביטחון גבוליים.",
+    "reason_i18n": {
+     "en": "Increased European defense spending following border security incidents.",
+     "he": "עלייה בהוצאות הביטחון האירופיות בעקבות אירועי ביטחון גבוליים.",
+     "ar": "زيادة الإنفاق الدفاعي الأوروبي في أعقاب حوادث أمن الحدود.",
+     "ru": "Увеличение расходов на оборону в Европе после инцидентов с безопасностью границ."
+    },
+    "name_i18n": {
+     "en": "Aerospace & Defense ETF",
+     "he": "קרן סל תעופה וביטחון",
+     "ar": "صندوق الاستثمار المتداول للطيران والدفاع",
+     "ru": "ETF аэрокосмической и оборонной промышленности"
+    },
+    "price_at_alert": 75.04
    }
   ],
-  "id": "8f63e9f483d7"
+  "id": "8f63e9f483d7",
+  "updates": [
+   {
+    "ts": 1798582061,
+    "time": "2026-12-29T22:07Z",
+    "severity": 6,
+    "summary": "רוסיה התנצלה על טיל 'תועה' שחדר למרחב האווירי של פינלנד, בעוד פינלנד הגיבה בהזמנת מערכות מכ\"ם לגילוי רחפנים בשווי 80 מיליון אירו.",
+    "i18n": {
+     "en": "Russia has apologized for a 'stray' missile that entered Finnish airspace, while Finland has responded by ordering €80 million in new drone-detection radar systems.",
+     "he": "רוסיה התנצלה על טיל 'תועה' שחדר למרחב האווירי של פינלנד, בעוד פינלנד הגיבה בהזמנת מערכות מכ\"ם לגילוי רחפנים בשווי 80 מיליון אירו.",
+     "ar": "اعتذرت روسيا عن صاروخ 'طائش' دخل المجال الجوي الفنلندي، بينما ردت فنلندا بطلب أنظمة رادار جديدة للكشف عن الطائرات بدون طيار بقيمة 80 مليون يورو.",
+     "ru": "Россия принесла извинения за «заблудившуюся» ракету, нарушившую воздушное пространство Финляндии, в ответ на что Финляндия заказала новые радары для обнаружения дронов на сумму 80 миллионов евро."
+    }
+   }
+  ],
+  "last_update": 1798582061
  },
  {
   "ts": 1798530195,
@@ -9356,13 +9166,9 @@
    }
   },
   "category": "cyber",
-  "severity": 5,
+  "severity": 6,
   "confidence": "high",
   "sources": [
-   {
-    "name": "Google News: health & cyber",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY29nYmc3WWFuVFNGOVlSNUNVM3pSTlVBQkJxWm9WMWIzaV9HMzI2Y0NiblIzR3dabUNUa1ZiNjJObFlmcEdNV0U5N29oc2dsdkpveTU4WmRaLVIwOGp3OUpnLTdGaFd5end5NWxZR2lfR1E1NGlROEV0cjFleTJnNUF2N054Vm96TDA5UVRUejBxenFlM0J5dXJxaUF4ZXVDLWV2d3BQSjNKLWUyNXhQWWg0SDI4ckthYTNnVDhnTEdaUlBRR1VIUEJrWlN2Z3Fh0gHTAUFVX3lxTFAxeDEyd3ZKSVpVSnA1dTg5ZmUwUzBSWENrSGxrZ1AwY25udG9HaWlOajE1Y2RjRTQ1OXZnaTl5eUJnREhVZ194MjAxRGM2dUV0OVNUMDdOZXk4UnVabXNCVTlWLTFRbG5wdG9pQjZ0UURNakhEZVBkN1MwUzF0QTc5YWdLaUdwXzZPOWhKanJSbWE0Q3dXRXQzZ1JCcjJVYzFZblliVGZMbVdCcWEtTlBkTmxtbVVSWVdKUjZLUG9hWEdmaV9NUFhPM294bllBcVNkajg?oc=5"
-   },
    {
     "name": "Google News: health & cyber",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMHpPaEwyUUgzckhrT3c1OWthVFpqenlGallXQWtuT3Y0NVdGaFNyTm55Vm8xY0VsVTRCcEhXV0tzWnN2T1JaeW1yQ0hYN21EeGN5RDRxMnBNeGgxTGtCNXJaNlNDSXJURENPSkNxMEdfMHQxUERNRWxGM0pVT1FuTHY5MDU0ZFdDWVhaTlVzemRUd0laQmJ4VmNjUWVydmJQNFMxaTc3cnJQSk9tVThmMG84RnpxZ9IBuwFBVV95cUxNbVNBWnJNYWI4LTRSWXJDdGlualM0Z1ZOcHJBTWdWaFpoR0dVcFd2RVpSNXdrVzZaYWhobk05U0pmUi0yMi1TcTBzR0RsVlAyLUhnMnFra2Q4VzNKMXdqQmRSV2Y0N2U0emEzd2hGem9SbXBuSUZkNXVoS2RsV0NpYWdFQUVlZTM0TkV6ZnBjaWhMQzFjSmlXc3hwZF9tS3Y5WVJSMnVQNDNNbnItbGFzQ194VEhEbFdhbWVN?oc=5"
@@ -9428,7 +9234,22 @@
     "price_at_alert": 166.98
    }
   ],
-  "id": "135ca8775f32"
+  "id": "135ca8775f32",
+  "updates": [
+   {
+    "ts": 1798582061,
+    "time": "2026-12-29T22:07Z",
+    "severity": 6,
+    "summary": "גוגל אישרה מתקפת סייבר שהובילה לגניבת קוד של מודל הבינה המלאכותית Gemini, מה שתרם ללחץ כלפי מטה על מניית אלפבית.",
+    "i18n": {
+     "en": "Google has confirmed a cyberattack resulting in the theft of Gemini AI model code, contributing to recent downward pressure on Alphabet stock.",
+     "he": "גוגל אישרה מתקפת סייבר שהובילה לגניבת קוד של מודל הבינה המלאכותית Gemini, מה שתרם ללחץ כלפי מטה על מניית אלפבית.",
+     "ar": "أكدت جوجل وقوع هجوم سيبراني أدى إلى سرقة كود نموذج الذكاء الاصطناعي Gemini، مما ساهم في الضغط النزولي الأخير على سهم ألفابت.",
+     "ru": "Google подтвердила кибератаку, в результате которой был украден код модели ИИ Gemini, что способствовало недавнему снижению акций Alphabet."
+    }
+   }
+  ],
+  "last_update": 1798582061
  },
  {
   "ts": 1798559950,
@@ -9664,5 +9485,111 @@
    }
   ],
   "id": "c04cee822fee"
+ },
+ {
+  "ts": 1798582061,
+  "time": "2026-12-29T22:07Z",
+  "title": "שימועי הקונגרס בנושא רגולציית בינה מלאכותית",
+  "summary": "מחוקקים אמריקאים מגבירים את הלחץ על מובילי תעשיית הבינה המלאכותית, כולל מאסק ואלטמן, בדרישה לרגולציה מחמירה יותר, תוך התמודדות עם מספר גדל של תביעות משפטיות.",
+  "kid": "הממשלה בוחנת יצירת חוקים חדשים לחברות בינה מלאכותית. זה עלול להקשות על החברות הללו לצמוח, מה שעשוי לשנות את מחירי המניות שלהן.",
+  "i18n": {
+   "title": {
+    "en": "US Congress AI Regulation Hearings",
+    "he": "שימועי הקונגרס בנושא רגולציית בינה מלאכותית",
+    "ar": "جلسات استماع الكونجرس الأمريكي بشأن تنظيم الذكاء الاصطناعي",
+    "ru": "Слушания в Конгрессе США по регулированию ИИ"
+   },
+   "summary": {
+    "en": "US lawmakers are increasing pressure on AI industry leaders, including Musk and Altman, as they push for stricter regulation and face a growing number of lawsuits.",
+    "he": "מחוקקים אמריקאים מגבירים את הלחץ על מובילי תעשיית הבינה המלאכותית, כולל מאסק ואלטמן, בדרישה לרגולציה מחמירה יותר, תוך התמודדות עם מספר גדל של תביעות משפטיות.",
+    "ar": "يزيد المشرعون الأمريكيون الضغط على قادة صناعة الذكاء الاصطناعي، بما في ذلك ماسك وألتمان، حيث يضغطون من أجل تنظيم أكثر صرامة ويواجهون عدداً متزايداً من الدعاوى القضائية.",
+    "ru": "Американские законодатели усиливают давление на лидеров индустрии ИИ, включая Маска и Альтмана, настаивая на более строгом регулировании и сталкиваясь с растущим числом судебных исков."
+   },
+   "kid": {
+    "en": "The government is looking at making new rules for AI companies. This could make it harder for these companies to grow, which might change their stock prices.",
+    "he": "הממשלה בוחנת יצירת חוקים חדשים לחברות בינה מלאכותית. זה עלול להקשות על החברות הללו לצמוח, מה שעשוי לשנות את מחירי המניות שלהן.",
+    "ar": "تدرس الحكومة وضع قواعد جديدة لشركات الذكاء الاصطناعي. قد يجعل هذا من الصعب على هذه الشركات النمو، مما قد يغير أسعار أسهمها.",
+    "ru": "Правительство рассматривает возможность введения новых правил для компаний, занимающихся ИИ. Это может затруднить рост этих компаний, что может изменить цены их акций."
+   }
+  },
+  "category": "policy",
+  "severity": 5,
+  "confidence": "medium",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "NVDA",
+    "direction": "down",
+    "t0": 1798582061,
+    "reason": "אי-ודאות רגולטורית ומגבלות פוטנציאליות על פיתוח בינה מלאכותית.",
+    "reason_i18n": {
+     "en": "Regulatory uncertainty and potential limitations on AI development.",
+     "he": "אי-ודאות רגולטורית ומגבלות פוטנציאליות על פיתוח בינה מלאכותית.",
+     "ar": "عدم اليقين التنظيمي والقيود المحتملة على تطوير الذكاء الاصطناعي.",
+     "ru": "Регуляторная неопределенность и потенциальные ограничения на развитие ИИ."
+    },
+    "name_i18n": {
+     "en": "Nvidia",
+     "he": "אנבידיה",
+     "ar": "إنفيديا",
+     "ru": "Nvidia"
+    },
+    "price_at_alert": 140.11
+   }
+  ],
+  "id": "a8023fd7955e"
+ },
+ {
+  "ts": 1798582061,
+  "time": "2026-12-29T22:07Z",
+  "title": "השקת שירות התשלומים הבינלאומיים FedNow",
+  "summary": "שירות FedNow של הפדרל ריזרב צפוי להשיק יכולות תשלום בינלאומיות עבור בנקים אמריקאים ב-4 בינואר, מה שעשוי לייעל עסקאות פיננסיות בינלאומיות.",
+  "kid": "ממשלת ארה\"ב מקלה על בנקים לשלוח כסף למדינות אחרות במהירות. זה טוב לבנקים ולחברות שסוחרות ברחבי העולם.",
+  "i18n": {
+   "title": {
+    "en": "FedNow Cross-Border Payments Launch",
+    "he": "השקת שירות התשלומים הבינלאומיים FedNow",
+    "ar": "إطلاق خدمة المدفوعات عبر الحدود FedNow",
+    "ru": "Запуск трансграничных платежей FedNow"
+   },
+   "summary": {
+    "en": "The Federal Reserve's FedNow service is set to launch cross-border payment capabilities for US banks on January 4, potentially streamlining international financial transactions.",
+    "he": "שירות FedNow של הפדרל ריזרב צפוי להשיק יכולות תשלום בינלאומיות עבור בנקים אמריקאים ב-4 בינואר, מה שעשוי לייעל עסקאות פיננסיות בינלאומיות.",
+    "ar": "من المقرر أن تطلق خدمة FedNow التابعة للاحتياطي الفيدرالي قدرات الدفع عبر الحدود للبنوك الأمريكية في 4 يناير، مما قد يؤدي إلى تبسيط المعاملات المالية الدولية.",
+    "ru": "Сервис FedNow Федеральной резервной системы должен запустить возможности трансграничных платежей для банков США 4 января, что может упростить международные финансовые операции."
+   },
+   "kid": {
+    "en": "The US government is making it easier for banks to send money to other countries quickly. This is good for banks and companies that trade globally.",
+    "he": "ממשלת ארה\"ב מקלה על בנקים לשלוח כסף למדינות אחרות במהירות. זה טוב לבנקים ולחברות שסוחרות ברחבי העולם.",
+    "ar": "تسهل الحكومة الأمريكية على البنوك إرسال الأموال إلى بلدان أخرى بسرعة. هذا جيد للبنوك والشركات التي تتداول عالمياً.",
+    "ru": "Правительство США упрощает банкам задачу быстрой отправки денег в другие страны. Это хорошо для банков и компаний, торгующих по всему миру."
+   }
+  },
+  "category": "macro",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [],
+  "impacts": [
+   {
+    "ticker": "XLF",
+    "direction": "up",
+    "t0": 1798582061,
+    "reason": "יעילות מוגברת והכנסות פוטנציאליות מעמלות משירותי תשלום בינלאומיים.",
+    "reason_i18n": {
+     "en": "Increased efficiency and potential fee revenue from cross-border payment services.",
+     "he": "יעילות מוגברת והכנסות פוטנציאליות מעמלות משירותי תשלום בינלאומיים.",
+     "ar": "زيادة الكفاءة والإيرادات المحتملة من رسوم خدمات الدفع عبر الحدود.",
+     "ru": "Повышение эффективности и потенциальный доход от комиссий за услуги трансграничных платежей."
+    },
+    "name_i18n": {
+     "en": "Financial Select Sector SPDR",
+     "he": "קרן סל מגזר פיננסי",
+     "ar": "صندوق الاستثمار المتداول للقطاع المالي",
+     "ru": "ETF финансового сектора"
+    },
+    "price_at_alert": 55.97
+   }
+  ],
+  "id": "1c59ed3ea76d"
  }
 ]
