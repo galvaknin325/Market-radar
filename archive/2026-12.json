@@ -36659,5 +36659,383 @@
    }
   ],
   "id": "8f63e9f483d7"
+ },
+ {
+  "ts": 1798530195,
+  "time": "2026-12-29T07:43Z",
+  "title": "מתקפת כטב\"מ על ספינה סמוך לאיחוד האמירויות",
+  "summary": "מלח ים הודי נהרג ונוספים נפגעו לאחר שספינה בבעלות זרה נפגעה מפגיעת כטב\"מ מול חופי איחוד האמירויות.",
+  "kid": "כטב\"מ פגע בספינה ליד איחוד האמירויות והרג מלח. אירוע כזה משפיע על מחירי הנפט והספנות כי הוא מקשה על מעבר ספינות באזור.",
+  "i18n": {
+   "title": {
+    "he": "מתקפת כטב\"מ על ספינה סמוך לאיחוד האמירויות",
+    "en": "Drone attack on ship off UAE",
+    "ar": "הצגת טائرة מסרת على سفينة قرب الإمارات",
+    "ru": "Атака беспилотника на судно у ОАЭ"
+   },
+   "summary": {
+    "he": "מלח ים הודי נהרג ונוספים נפגעו לאחר שספינה בבעלות זרה נפגעה מפגיעת כטב\"מ מול חופי איחוד האמירויות.",
+    "en": "An Indian sailor was killed and others onboard after a drone strike hit a ship off the coast of the UAE.",
+    "ar": "قُتل بحار هندي وأصيب آخرون بعد أن ضربت طائرة مسيرة سفينة قبالة سواحل الإمارات.",
+    "ru": "Индийский моряк погиб в результате удара беспилотника по суדну у берегов ОАЭ."
+   },
+   "kid": {
+    "he": "כטב\"מ פגע בספינה ליד איחוד האמירויות והרג מלח. אירוע כזה משפיע על מחירי הנפט והספנות כי הוא מקשה על מעבר ספינות באזור.",
+    "en": "A drone hit a ship near the UAE, killing a sailor. This can make oil and shipping costs go up because it is dangerous for ships.",
+    "ar": "ضربت طائرة مسيرة سفينة قرب الإمارات وقتلت بحاراً. هذا قد يرفع أسعار النفط والشحن لأنه يجعل المنطقة خطرة.",
+    "ru": "Беспилотник ударил по судну у ОАЭ, погиб моряк. Это может поднять цены на нефть и судоходство из-за опасности в регионе."
+   }
+  },
+  "category": "commodities",
+  "severity": 6,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNnNCSzlLYUxnakktMUU5Und6VmljRk81R0w4TTNWQV9xNDhLNDZWMEs5SUNocDZFUm9wUC1BcmFvbEVuenJBWjdwVGZDWC1qOWtWVnNha0tvSzJ2R3VxdjJBZFJBS3JWYlpLaVlLRDZicHpscC02MnZTNGVzSTdyR3prSjJkaTJLVGNLbFdZZ2psT0JLYWpWTEZ2YV8zMzdxcFNQUmR1N2t6TUpzaG55bQ?oc=5"
+   },
+   {
+    "name": "Google News: commodities",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4NGM5b0ROVlczT1BWOTJJTWZoTnZaQjhlS1BpYjYxakhTbmRiTWVqcXhLOEdYWElTTGZpbE5fdWkwNTdaMzBqZ1B0UFRlTlh3S1VGNWNJSmx3VDNCMHhJZ0E5VmFmeUwtS0twVlNiQkJsSXlsU05nOVc3OA?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "USO",
+    "direction": "up",
+    "t0": 1798530195,
+    "reason": "סיכוני ספנות במפרץ מעלים את חששות שוק האנרגיה.",
+    "reason_i18n": {
+     "he": "סיכוני ספנות במפרץ מעלים את חששות שוק האנרגיה.",
+     "en": "Shipping risks in the Gulf raise energy market concerns.",
+     "ar": "مخاطر الشحن في الخليج ترفع مخاوف سوق الطاقة.",
+     "ru": "Риски судоходства в Персидском заливе усиливают опасения на рынке энергии."
+    },
+    "name_i18n": {
+     "he": "USO – קרן סל על נפט גולמי",
+     "en": "USO – Crude oil ETF",
+     "ar": "USO - صندوق النفط",
+     "ru": "USO – ETF на сырую нефть"
+    },
+    "price_at_alert": 135.5
+   },
+   {
+    "ticker": "BDRY",
+    "direction": "up",
+    "t0": 1798530195,
+    "reason": "איומי ביטחון בנתיבי הים פוגעים בתנועת הספינות.",
+    "reason_i18n": {
+     "he": "איומי ביטחון בנתיבי הים פוגעים בתנועת הספינות.",
+     "en": "Maritime security threats disrupt shipping traffic.",
+     "ar": "تهديدات الأمن البحري تعطل حركة الشحن.",
+     "ru": "Угрозы морской безопасности нарушают судоходство."
+    },
+    "name_i18n": {
+     "he": "BDRY – קרן סל על ספנות יבשה",
+     "en": "BDRY – Dry bulk shipping ETF",
+     "ar": "BDRY - صندوق الشحن",
+     "ru": "BDRY – ETF сухих грузов"
+    },
+    "price_at_alert": 14.41
+   }
+  ],
+  "id": "4bd7b3bb970a"
+ },
+ {
+  "ts": 1798530195,
+  "time": "2026-12-29T07:43Z",
+  "title": "סינגפור מאשימה חברה בהעברות בלתי חוקיות של שרתי אנבידיה",
+  "summary": "רשויות סינגפור הגישו כתב אישום נגד חברת 'מגאספיד' בגין העברה בלתי חוקית של שרתי בינה מלאכותית מתוצרת אנבידיה תוך הפרת בקרות ייצוא.",
+  "kid": "חברה בסינגפור הואשמה בהעברת מחשבי ענק של אנבידיה למקום אסור. זה מזכיר שהממשלות מקפידות מאד על חוקי הסחר בשבבים.",
+  "i18n": {
+   "title": {
+    "he": "סינגפור מאשימה חברה בהעברות בלתי חוקיות של שרתי אנבידיה",
+    "en": "Singapore charges firm over illegal Nvidia server transfers",
+    "ar": "سينغافورة تتهم شركة بتحويل خوادم إنفيديا بشكل غير قانوني",
+    "ru": "Сингапур обвинил компанию в незаконной передаче серверов Nvidia"
+   },
+   "summary": {
+    "he": "רשויות סינגפור הגישו כתב אישום נגד חברת 'מגאספיד' בגין העברה בלתי חוקית של שרתי בינה מלאכותית מתוצרת אנבידיה תוך הפרת בקרות ייצוא.",
+    "en": "Singapore authorities have charged Megaspeed with the illegal transfer of Nvidia AI servers in violation of export controls.",
+    "ar": "وجهت السلطات في سينغافورة تهمة لشركات بشأن نقل خوادم إنفيديا للذكاء الاصطناعي بشكل مخالف لضوابط التصدير.",
+    "ru": "Власти Сингапура предъявили обвинения компании Megaspeed в незаконной передаче серверов ИИ от Nvidia в нарушение экспортного контроля."
+   },
+   "kid": {
+    "he": "חברה בסינגפור הואשמה בהעברת מחשבי ענק של אנבידיה למקום אסור. זה מזכיר שהממשלות מקפידות מאד על חוקי הסחר בשבבים.",
+    "en": "A company in Singapore was charged with illegally moving Nvidia AI computers. This reminds investors that governments strictly watch chip rules.",
+    "ar": "اتهمت شركة في سينغافورة بنقل أجهزة إنفيديا بشكل غير قانوني. هذا يظهر رقابة صارمة على قوانين الرقائق.",
+    "ru": "Компания в Сингапуре обвинена в незаконном перемещении серверов Nvidia. Это напоминает о жестком контроле за экспортом чипов."
+   }
+  },
+  "category": "trade",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMUFYZ2JaTC1ROE1RYV9JeDctUlBDNkNuYTR3enk0RkloM3dWY1NhVGl4ZlVGNm5sSHc0U3NEVUJtLTRaOERzbE1CMG0tOFlfUDhsV3pDZ2ZHMXlPX0dfTjR0WnZkMmJRbEluNk9Qc3VJTzhEdlRjbVJLbHZVVkpmN2I5anlPdzZfR050bnZpTHBJaUJLeERIcElBblBqdw?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "NVDA",
+    "direction": "down",
+    "t0": 1798530195,
+    "reason": "אכיפת חוקי ייצוא מחמירה את הבדיקות על ערוצי ההפצה של החברה.",
+    "reason_i18n": {
+     "he": "אכיפת חוקי ייצוא מחמירה את הבדיקות על ערוצי ההפצה של החברה.",
+     "en": "Stricter export enforcement tightens scrutiny on distribution channels.",
+     "ar": "تشديد تطبيق قوانين التصدير يزيد الرقابة على قنوات التوزيع.",
+     "ru": "Ужесточение экспортного контроля усиливает проверки каналов сбыта."
+    },
+    "name_i18n": {
+     "he": "NVDA – יצרנית שבבי בינה מלאכותית",
+     "en": "NVDA – AI chipmaker",
+     "ar": "NVDA - صانعة رقائق الذكاء الاصطناعي",
+     "ru": "NVDA – Производитель чипов ИИ"
+    },
+    "price_at_alert": 141.85
+   },
+   {
+    "ticker": "SMH",
+    "direction": "down",
+    "t0": 1798530195,
+    "reason": "חשש מהגבלות סחר נוספות על רכיבים טכנולוגיים רגישים.",
+    "reason_i18n": {
+     "he": "חשש מהגבלות סחר נוספות על רכיבים טכנולוגיים רגישים.",
+     "en": "Concerns over further trade restrictions on sensitive tech components.",
+     "ar": "مخاوف من قيود تجارية جديدة على المكونات التقنية.",
+     "ru": "Опасения новых торговых ограничений на чувствительные компоненты."
+    },
+    "name_i18n": {
+     "he": "SMH – קרן סל על מגזר המוליכים למחצה",
+     "en": "SMH – Semiconductor ETF",
+     "ar": "SMH - صندوق قطاع أشباه الموصلات",
+     "ru": "SMH – ETF полупроводников"
+    },
+    "price_at_alert": 451.88
+   }
+  ],
+  "id": "6e6deff92cd4"
+ },
+ {
+  "ts": 1798530195,
+  "time": "2026-12-29T07:43Z",
+  "title": "קוריאה הדרומית: קוריאה הצפונית גנבה סכום שיא של 6.9 מיליארד דולר בקריפטו",
+  "summary": "רשויות סיאול טוענות כי קוריאה הצפונית גנבה סכום שיא של 6.9 מיליארד דולר בנכסים ובמטבעות קריפטוגרפיים במהלך שנת 2026.",
+  "kid": "קוריאה הדרומית אומרת ששכניהם מהצפון גנבו המון כסף דיגיטלי השנה. זה עלול לעורר חששות אבטחה בבורסות קריפטו ובארנקים דיגיטליים.",
+  "i18n": {
+   "title": {
+    "he": "קוריאה הדרומית: קוריאה הצפונית גנבה סכום שיא של 6.9 מיליארד דולר בקריפטו",
+    "en": "South Korea: North Korea stole record $6.9 billion in crypto",
+    "ar": "كوريا الجنوبية: كوريا الشمالية سرقت رقماً قياسياً قدره 6.9 مليار دولار من العملات المشفرة",
+    "ru": "Южная Корея: КНДР похитила рекордные $6,9 млрд в криптовалюте"
+   },
+   "summary": {
+    "he": "רשויות סיאול טוענות כי קוריאה הצפונית גנבה סכום שיא של 6.9 מיליארד דולר בנכסים ובמטבעות קריפטוגרפיים במהלך שנת 2026.",
+    "en": "Seoul claims that North Korea stole a record $6.9 billion in virtual assets and cryptocurrencies throughout 2026.",
+    "ar": "تزعم سيول أن كوريا الشمالية سرقت رقماً قياسياً قدره 6.9 مليار دولار من الأصول الرقمية في 2026.",
+    "ru": "Сеул утверждает, что Северная Корея похитила рекордные $6,9 млрд в виртуальных активах в 2026 году."
+   },
+   "kid": {
+    "he": "קוריאה הדרומית אומרת ששכניהם מהצפון גנבו המון כסף דיגיטלי השנה. זה עלול לעורר חששות אבטחה בבורסות קריפטו ובארנקים דיגיטליים.",
+    "en": "South Korea says North Korea stole a record amount of digital money. This can raise security worries for crypto platforms.",
+    "ar": "كوريا الجنوبية تقول إن الشمال سرق أموالاً رقمية ضخمة. هذا يثير مخاوف أمنية لمنصات العملات المشفرة.",
+    "ru": "Южная Корея заявляет о рекордных кражах криптовалюты КНДР. Это может усилить опасения по поводу безопасности криптобирж."
+   }
+  },
+  "category": "cyber",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: health & cyber",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN3FCNml0UWhJaGZpWmFEQk9BMkk0N21vZF8yVEFTN1JjdGh4d1RSWmFnbVJ6NTlEWHEtcGhpa2JkTDZXUDhnSjdRLWZkSEtjencyTTNfc0dNb3oySFFpS2Q0V1UtZnhYX0dUWWx0R1dBRWtiSF9fWDBvQXY1dDhDcVdIbS0xNnpleXBaal9QMlRPTE41a20ybzdhMA?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "IBIT",
+    "direction": "down",
+    "t0": 1798530195,
+    "reason": "פריצות ענק וגניבות קריפטו מצד גורמים עוינים פוגעות באמון המשקיעים בנכסים דיגיטליים.",
+    "reason_i18n": {
+     "he": "פריצות ענק וגניבות קריפטו מצד גורמים עוינים פוגעות באמון המשקיעים בנכסים דיגיטליים.",
+     "en": "Massive crypto thefts by hostile actors weigh on investor confidence in digital assets.",
+     "ar": "سرقات العملات المشفرة الكبيرة تضغط على ثقة المستثمرين.",
+     "ru": "Масштабные кражи криптовалюты подрывают доверие инвесторов к цифровым активам."
+    },
+    "name_i18n": {
+     "he": "IBIT – קרן סל על ביטאין",
+     "en": "IBIT – Bitcoin ETF",
+     "ar": "IBIT - صندوق البيتكوين",
+     "ru": "IBIT – ETF биткоина"
+    },
+    "price_at_alert": 27.52
+   }
+  ],
+  "id": "74b15eb140c4"
+ },
+ {
+  "ts": 1798530195,
+  "time": "2026-12-29T07:43Z",
+  "title": "מדינת טמיל נאדו בהודו מכריזה על כל 38 המחוזות כאזורי בצורת",
+  "summary": "ממשלת טמיל נאדו הכריזה על כל 38 מחוזות המדינה כאזורי בצורת והקצתה חבילת סיוע בסך 6 מיליארד רופי להתמודדות עם מצב חירום חקלאי.",
+  "kid": "מחוז גדול בהודו הכריז על בצורת קשה והבטיח הרבה כסף לעזרה לחקלאים. זה עשוי להשפיע על מחירי מזון ויבולים באזור.",
+  "i18n": {
+   "title": {
+    "he": "מדינת טמיל נאדו בהודו מכריזה על כל 38 המחוזות כאזורי בצורת",
+    "en": "Tamil Nadu in India declares all 38 districts drought-affected",
+    "ar": "تاميل نادو في الهند تعلن جميع مقاطعاتها الـ38 متضررة من الجفاف",
+    "ru": "Тамилнад в Индии объявил все 38 округов пострадавшими от засухи"
+   },
+   "summary": {
+    "he": "ממשלת טמיל נאדו הכריזה על כל 38 מחוזות המדינה כאזורי בצורת והקצתה חבילת סיוע בסך 6 מיליארד רופי להתמודדות עם מצב חירום חקלאי.",
+    "en": "The government of Tamil Nadu declared all 38 districts drought-hit and allocated a Rs 6,000 crore relief package for agricultural support.",
+    "ar": "أعلنت حكومة تاميل نادو جميع مقاطعاتها الـ38 متضررة من الجفاف وخصصت حزمة مساعدات لدعم الزراعة.",
+    "ru": "Правительство Тамилнада объявило все 38 округов пострадавшими от засухи и выделило пакет помощи для сельского хозяйства."
+   },
+   "kid": {
+    "he": "מחוז גדול בהודו הכריז על בצורת קשה והבטיח הרבה כסף לעזרה לחקלאים. זה עשוי להשפיע על מחירי מזון ויבולים באזור.",
+    "en": "A major Indian state declared a severe drought and pledged massive financial relief for farmers. This can impact local crop output and food prices.",
+    "ar": "ولاية هندية كبرى أعلنت جفافاً قاسياً ووعدت بمساعدات مالية ضخمة للمزارعين. هذا قد يؤثر على المحاصيل المحلية.",
+    "ru": "Индийский штат объявил сильную засуху и пообещал финансовую помощь фермерам. Это может повлиять на местный урожай и цены на еду."
+   }
+  },
+  "category": "climate",
+  "severity": 4,
+  "confidence": "high",
+  "sources": [
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMHZRUi1jalQ3UEpONlBDZXZYVkRORDlCZ2NiWlp3cG95aDFmdW9GMFl0dGR4LWdiVVBXWWdWNlAwZWtLT3JOVWhKeUF2WnNDVUo3SWg1Skk0RnRCM2NkbFdIMTczekJvVEJFallyeFM2bkE3eWZrRS1Vb3ZaRWZxd0UweGpJLVR0dFcyVjVmRXI3TXlIZjlHWUt4UdIBoAFBVV95cUxQSnRRT25DanBmcW5jLTZ0YmJDbG83QkhoNUpOSjB4bkstNDZFaWwzUWs3LWg5TVlFdVdVVnIyUDgwMFdUeGg0LVdoNWM2SGNPZTRLOGV6Um1NZ0Z5WUEwRjZ0RG5wTWVJNEhBS0Z2M0VhajBMck82UXRQM2FpcUk4YnZtbHVrQmM1Ml9KTENMUTVnRThSbTlzMzA2bnhJaU9w?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbTRiR01JYkdfWDJFNmJjSVNWcVpiVUpGOUM3ZHRYSk1wd0Y0YmVIcEV6WFNralJ4V0ExeFF4OGJWZlB4VVlSbThfbXRZajg5OG45LXJlZE8zenh2N3ZZMkx6QnpRMGk3cWlLNFZvX2VRX2R4aUw4RWlTd2poRG9kblJVOE5xeml3UzNnYmU3Vkp3UEVHUDBuNDYzVkxtTFh2VXRNVnQ5Q0IybUJOdW1BZGtHdjBZUndTZmdvN0FxOTZqQzRka0otVkNfSHZwMUY3?oc=5"
+   },
+   {
+    "name": "Google News: climate & disasters",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbXJYSHVzbUxCdmFrdjZDaC1sSXZROTVSR2lPams3VkZrTVlQQWUzd1R3RldGLVpQWUludkt2X3pwOWg5UTlRVmhSbjNHaXNyVzlaSmJtTERJVFI0Zl9scDNYSWpwNkhLdDQyc2lxTHZKY2tCbzBybnJMdE80UlphZW1MTTBzOTE3cVdJTmZJLWVESWZ0dzhmdjNGQ194RWRaYldMNVl3Ynd6NkxUczVueFhtZ3EyU1pmdEhPX0FVMzdkeEItTUxuetIBzgFBVV95cUxQcnNFLVBZVmJKUFc5ZXFiMHNQaXZiRTgyNHRJNlRLZ0RGeU9mVWFFNlV2XzlZdTZfd1BkcEFNV2oxUzFsNzNZbnBmTFk3S1hfN2l2enJiSUdWVWFDRnFkeUJIYWNFZWVUbWRpcmloMmt2Mks4UHZOalNtbHZoRmd2WjVxZGZ1NkRLdEJCNm9FMnhkYTZSZmpSZ2kzV0dYcC00X0NVV0s0dWtkMU9FLWotZmo2WkthRElNR01mTWdzeGY4R0ZQQ083M1pqeFM5QQ?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "INDA",
+    "direction": "down",
+    "t0": 1798530195,
+    "reason": "פגעי מזג אוויר ובצורת פוגעים בסคטור החקלאי ועשויים להגביר אינפלציית מזון מקומית.",
+    "reason_i18n": {
+     "he": "פגעי מזג אוויר ובצורת פוגעים בסคטור החקלאי ועשויים להגביר אינפלציית מזון מקומית.",
+     "en": "Weather shocks and drought hurt the agricultural sector and risk fueling local food inflation.",
+     "ar": "صدمات الطقس والجفاف تضر بالقطاع الزراعي وقد تغذي تضخم الغذاء المحلي.",
+     "ru": "Погодные шоки и засуха наносят ущерб сельскому хозяйству и могут усилить продовольственную инфляцию."
+    },
+    "name_i18n": {
+     "he": "INDA – קרן סל על מניות הודו",
+     "en": "INDA – India large-cap ETF",
+     "ar": "INDA - صندوق الأسهم الهندية",
+     "ru": "INDA – ETF акций Индии"
+    },
+    "price_at_alert": 51.74
+   },
+   {
+    "ticker": "DBA",
+    "direction": "up",
+    "t0": 1798530195,
+    "reason": "חשש מפגיעה ביבולים חקלאיים בהודו תומך בעליית מחירי סחורות.",
+    "reason_i18n": {
+     "he": "חשש מפגיעה ביבולים חקלאיים בהודו תומך בעליית מחירי סחורות.",
+     "en": "Concerns over crop damage in India support rising agricultural commodity prices.",
+     "ar": "المخاوف بشأن تلف المحاصيل في الهند تدعم أسعار السلع الزراعية.",
+     "ru": "Опасения по поводу повреждения урожая в Индии поддерживают рост цен на сельхозпродукцию."
+    },
+    "name_i18n": {
+     "he": "DBA – קרן סל על מוצרי חקלאות",
+     "en": "DBA – Agriculture fund",
+     "ar": "DBA - صندوق السلع الزراعية",
+     "ru": "DBA – ETF сельскохозяйственных товаров"
+    },
+    "price_at_alert": 25.5
+   }
+  ],
+  "id": "809e0fc20faa"
+ },
+ {
+  "ts": 1798530195,
+  "time": "2026-12-29T07:43Z",
+  "title": "בנגלדש תרכוש מסוקי תקיפה לראשונה בהיסטוריה",
+  "summary": "דוח חדש מציין כי בנגלדש נערכת לרכוש מסוקי תקיפה צבאיים לראשונה מאז קבלת עצמאותה, במסגרת חיזוק יכולות ההגנה שלה.",
+  "kid": "בנגלדש קונה מסוקי קרב חדשים לצבא. זה עשוי לעזור לחברות נשק גדולות שמספקות ציוד צבאי באסיה.",
+  "i18n": {
+   "title": {
+    "he": "בנגלדש תרכוש מסוקי תקיפה לראשונה בהיסטוריה",
+    "en": "Bangladesh to acquire attack helicopters for the first time",
+    "ar": "بنغلاديش تحصل على مروحيات هجومية لأول مرة",
+    "ru": "Бангладеш впервые приобретает ударные вертолеты"
+   },
+   "summary": {
+    "he": "דוח חדש מציין כי בנגלדש נערכת לרכוש מסוקי תקיפה צבאיים לראשונה מאז קבלת עצמאותה, במסגרת חיזוק יכולות ההגנה שלה.",
+    "en": "Reports indicate Bangladesh is set to acquire military attack helicopters for the first time since independence to bolster defense capabilities.",
+    "ar": "تقارير تشير إلى أن بنغلاديش تستعد للحصول على مروحيات هجومية عسكرية لأول مرة لتعزيز قدراتها الدفاعية.",
+    "ru": "Сообщается, что Бангладеш впервые готовится приобрести военные ударные вертолеты для укрепления обороноспособности."
+   },
+   "kid": {
+    "he": "בנגלדש קונה מסוקי קרב חדשים לצבא. זה עשוי לעזור לחברות נשק גדולות שמספקות ציוד צבאי באסיה.",
+    "en": "Bangladesh is buying military attack helicopters for its army. This can benefit major defense suppliers.",
+    "ar": "بنغلاديش تشتري مروحيات قتالية لجيشها. هذا يمكن أن يفيد كبرى شركات الدفاع.",
+    "ru": "Бангладеш покупает боевые вертолеты для армии. Это может принести пользу крупным оборонным подрядчикам."
+   }
+  },
+  "category": "contracts",
+  "severity": 4,
+  "confidence": "medium",
+  "sources": [
+   {
+    "name": "Google News: big deals",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5EZlVmRXRnQTB1ZURuOFZaZ29BX3E1RDdhZVRXdzdsX0d1LUZPMk10V3liN0F5dFBqeGYtSHFqYWZ0V2RKYUlKSDlR?oc=5"
+   }
+  ],
+  "impacts": [
+   {
+    "ticker": "ITA",
+    "direction": "up",
+    "t0": 1798530195,
+    "reason": "גידול בהזמנות ביטחוניות במדינות מתפתחות תומך בסקטור הביטחוני.",
+    "reason_i18n": {
+     "he": "גידול בהזמנות ביטחוניות במדינות מתפתחות תומך בסקטור הביטחוני.",
+     "en": "Growth in defense orders across developing nations supports the aerospace sector.",
+     "ar": "نمو الطلبات الدفاعية في الدول النامية يدعم قطاع الطيران.",
+     "ru": "Рост оборонных заказов в развивающихся странах поддерживает сектор."
+    },
+    "name_i18n": {
+     "he": "ITA – קרן סל תעופה וביטחון בארה\"ב",
+     "en": "ITA – US Aerospace & Defense ETF",
+     "ar": "ITA - صندوق الطيران والدفاع الأمريكي",
+     "ru": "ITA – ETF аэрокосмической и оборонной промышленности США"
+    },
+    "price_at_alert": 75.52
+   },
+   {
+    "ticker": "LMT",
+    "direction": "up",
+    "t0": 1798530195,
+    "reason": "ביקושים בינלאומיים חדשים לציוד צבאי מתקדם מיטיבים עם יצרניות הביטחון.",
+    "reason_i18n": {
+     "he": "ביקושים בינלאומיים חדשים לציוד צבאי מתקדם מיטיבים עם יצרניות הביטחון.",
+     "en": "New international demand for advanced military hardware benefits major defense contractors.",
+     "ar": "الطلب الدولي الجديد على المعدات العسكرية يفيد مقاولي الدفاع.",
+     "ru": "Новый международный спрос на военную технику идет на пользу подрядчикам."
+    },
+    "name_i18n": {
+     "he": "LMT – לוקהיד מרטין (ענקית ביטחונית)",
+     "en": "LMT – Lockheed Martin",
+     "ar": "LMT - لوكهيد مارتن",
+     "ru": "LMT – Lockheed Martin"
+    },
+    "price_at_alert": 623.61
+   }
+  ],
+  "id": "3d4ef80642d6"
  }
 ]
