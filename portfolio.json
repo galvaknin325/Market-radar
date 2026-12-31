@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-30T22:56Z",
+ "generated": "2026-12-31T03:35Z",
  "trade_size": 1000,
  "important": {
-  "trades": 702,
-  "wins": 363,
-  "hits": 357,
-  "pnl": 2434.0,
-  "bench_pnl": -1979.8,
+  "trades": 713,
+  "wins": 372,
+  "hits": 361,
+  "pnl": 2538.0,
+  "bench_pnl": -2099.3,
   "invested_per_trade": 1000,
   "best": {
    "date": "2026-11-05",
@@ -236,9 +236,223 @@
     "date": "2026-12-29",
     "equity": 2434.0,
     "bench": -1979.8
+   },
+   {
+    "date": "2026-12-30",
+    "equity": 2538.0,
+    "bench": -2099.3
    }
   ],
   "recent": [
+   {
+    "date": "2026-12-30",
+    "ticker": "ZIM",
+    "dir": "down",
+    "severity": 8,
+    "cat": "geopolitics",
+    "id": "ed734fa3f5f5",
+    "title": "ארה\"ב תקפה מטרות צבאיות בקובה",
+    "title_i18n": {
+     "en": "US Military Strikes Targets in Cuba",
+     "he": "ארה\"ב תקפה מטרות צבאיות בקובה",
+     "ar": "الولايات المتحدة تشن ضربات عسكرية في كوبا",
+     "ru": "США нанесли военные удары по Кубе"
+    },
+    "change_pct": -0.03,
+    "hit": false,
+    "pnl": 0.3,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "XLK",
+    "dir": "down",
+    "severity": 6,
+    "cat": "trade",
+    "id": "9f315052e285",
+    "title": "סין מטילה בקרות ייצוא על רובוטים; טראמפ מאפשר את חוק בקרת היצוא",
+    "title_i18n": {
+     "he": "סין מטילה בקרות ייצוא על רובוטים; טראמפ מאפשר את חוק בקרת היצוא",
+     "en": "China Implements Robot Export Controls as US Export Act Takes Effect",
+     "ar": "الصين تفرض ضوابط على تصدير الروبوتات وقانون الصادرات الأمريكي يدخل حيز التنفيذ",
+     "ru": "Китай вводит экспортный контроль на роботов, в США вступает в силу закон об экспортном контроле"
+    },
+    "change_pct": -1.02,
+    "hit": false,
+    "pnl": 10.2,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "VGK",
+    "dir": "down",
+    "severity": 6,
+    "cat": "geopolitics",
+    "id": "8f63e9f483d7",
+    "title": "פוטין הודה שטיל רוסי חדר לשטח פינלנד עקב תקלה",
+    "title_i18n": {
+     "he": "פוטין הודה שטיל רוסי חדר לשטח פינלנד עקב תקלה",
+     "en": "Putin Admits Russian Missile Crossed Into Finland Due to Technical Fault",
+     "ar": "بوتين يعترف بأن صاروخاً روسياً عبر إلى فنلندا بسبب عطل فني",
+     "ru": "Путин признал, что российский ракета залетела в Финляндию из-за технической неисправности"
+    },
+    "change_pct": -0.86,
+    "hit": false,
+    "pnl": 8.6,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "UUP",
+    "dir": "up",
+    "severity": 6,
+    "cat": "macro",
+    "id": "b4ff24e004f8",
+    "title": "טראמפ תוקף בחריפות את הפדרל רב",
+    "title_i18n": {
+     "he": "טראמפ תוקף בחריפות את הפדרל רב",
+     "en": "Trump Attacks the Federal Reserve",
+     "ar": "ترامب يهاجم الاحتياطي الفيدرالي بشدة",
+     "ru": "Трамп резко критикует Федеральную резервную систему"
+    },
+    "change_pct": 0.64,
+    "hit": true,
+    "pnl": 6.4,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "USO",
+    "dir": "up",
+    "severity": 6,
+    "cat": "commodities",
+    "id": "4bd7b3bb970a",
+    "title": "מתקפת כטב\"מ על ספינה סמוך לאיחוד האמירויות",
+    "title_i18n": {
+     "he": "מתקפת כטב\"מ על ספינה סמוך לאיחוד האמירויות",
+     "en": "Drone attack on ship off UAE",
+     "ar": "הצגת טائرة מסרת على سفينة قرب الإمارات",
+     "ru": "Атака беспилотника на судно у ОАЭ"
+    },
+    "change_pct": -3.6,
+    "hit": false,
+    "pnl": -36.0,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "GOOGL",
+    "dir": "down",
+    "severity": 6,
+    "cat": "cyber",
+    "id": "135ca8775f32",
+    "title": "גוגל מאשרת מתקפת סייבר וגניבת קוד של מודלי Gemini",
+    "title_i18n": {
+     "he": "גוגל מאשרת מתקפת סייבר וגניבת קוד של מודלי Gemini",
+     "en": "Google confirms cyberattack and theft of Gemini AI models code",
+     "ar": "جוגل تؤكد تعرضها لهجوم سيبراني وسرقات أكواد نماذج Gemini للذكاء الاصطناعي",
+     "ru": "Google подтверждает кибератаку и кражу кода моделей Gemini ИИ"
+    },
+    "change_pct": -1.51,
+    "hit": true,
+    "pnl": 15.1,
+    "bench_pnl": -9.5
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "GLD",
+    "dir": "down",
+    "severity": 6,
+    "cat": "macro",
+    "id": "b4ff24e004f8",
+    "title": "טראמפ תוקף בחריפות את הפדרל רב",
+    "title_i18n": {
+     "he": "טראמפ תוקף בחריפות את הפדרל רב",
+     "en": "Trump Attacks the Federal Reserve",
+     "ar": "ترامب يهاجم الاحتياطي الفيدرالي بشدة",
+     "ru": "Трамп резко критикует Федеральную резервную систему"
+    },
+    "change_pct": -2.0,
+    "hit": true,
+    "pnl": 20.0,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "FXI",
+    "dir": "down",
+    "severity": 6,
+    "cat": "trade",
+    "id": "9f315052e285",
+    "title": "סין מטילה בקרות ייצוא על רובוטים; טראמפ מאפשר את חוק בקרת היצוא",
+    "title_i18n": {
+     "he": "סין מטילה בקרות ייצוא על רובוטים; טראמפ מאפשר את חוק בקרת היצוא",
+     "en": "China Implements Robot Export Controls as US Export Act Takes Effect",
+     "ar": "الصين تفرض ضوابط على تصدير الروبوتات وقانون الصادرات الأمريكي يدخل حيز التنفيذ",
+     "ru": "Китай вводит экспортный контроль на роботов, в США вступает в силу закон об экспортном контроле"
+    },
+    "change_pct": -0.08,
+    "hit": false,
+    "pnl": 0.8,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "EWG",
+    "dir": "down",
+    "severity": 6,
+    "cat": "geopolitics",
+    "id": "8f63e9f483d7",
+    "title": "פוטין הודה שטיל רוסי חדר לשטח פינלנד עקב תקלה",
+    "title_i18n": {
+     "he": "פוטין הודה שטיל רוסי חדר לשטח פינלנד עקב תקלה",
+     "en": "Putin Admits Russian Missile Crossed Into Finland Due to Technical Fault",
+     "ar": "بوتين يعترف بأن صاروخاً روسياً عبر إلى فنلندا بسبب عطل فني",
+     "ru": "Путин признал, что российский ракета залетела в Финляндию из-за технической неисправности"
+    },
+    "change_pct": -0.49,
+    "hit": false,
+    "pnl": 4.9,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "DAL",
+    "dir": "down",
+    "severity": 8,
+    "cat": "geopolitics",
+    "id": "ed734fa3f5f5",
+    "title": "ארה\"ב תקפה מטרות צבאיות בקובה",
+    "title_i18n": {
+     "en": "US Military Strikes Targets in Cuba",
+     "he": "ארה\"ב תקפה מטרות צבאיות בקובה",
+     "ar": "الولايات المتحدة تشن ضربات عسكرية في كوبا",
+     "ru": "США нанесли военные удары по Кубе"
+    },
+    "change_pct": 1.67,
+    "hit": false,
+    "pnl": -16.7,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "BDRY",
+    "dir": "up",
+    "severity": 6,
+    "cat": "commodities",
+    "id": "4bd7b3bb970a",
+    "title": "מתקפת כטב\"מ על ספינה סמוך לאיחוד האמירויות",
+    "title_i18n": {
+     "he": "מתקפת כטב\"מ על ספינה סמוך לאיחוד האמירויות",
+     "en": "Drone attack on ship off UAE",
+     "ar": "הצגת טائرة מסרת على سفينة قرب الإمارات",
+     "ru": "Атака беспилотника на судно у ОАЭ"
+    },
+    "change_pct": 9.04,
+    "hit": true,
+    "pnl": 90.4,
+    "bench_pnl": -11.0
+   },
    {
     "date": "2026-12-29",
     "ticker": "ZIM",
@@ -599,224 +813,15 @@
     "hit": true,
     "pnl": 21.6,
     "bench_pnl": 2.8
-   },
-   {
-    "date": "2026-12-28",
-    "ticker": "UUP",
-    "dir": "up",
-    "severity": 7,
-    "cat": "macro",
-    "id": "aa12aeaf6646",
-    "title": "תשואות אג\"ח ארה\"ב עולות לקראת נתוני אינפלציה",
-    "title_i18n": {
-     "he": "תשואות אג\"ח ארה\"ב עולות לקראת נתוני אינפלציה",
-     "en": "US Treasury yields rise ahead of inflation data",
-     "ar": "ارتفاع عوائد سندات الخزانة الأمريكية قبل بيانات التضخم",
-     "ru": "Доходность казначейских облигаций США растет перед данными по инфляции"
-    },
-    "change_pct": 0.39,
-    "hit": true,
-    "pnl": 3.9,
-    "bench_pnl": 2.8
-   },
-   {
-    "date": "2026-12-28",
-    "ticker": "USO",
-    "dir": "down",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "7735eb124441",
-    "title": "תחילת הפסקת אש זמנית בין רוסיה לאוקראינה",
-    "title_i18n": {
-     "he": "תחילת הפסקת אש זמנית בין רוסיה לאוקראינה",
-     "en": "Russia-Ukraine temporary Christmas ceasefire begins",
-     "ar": "بدء وقف إطلاق نار مؤقت لعيد الميلاد بين روسيا وأوكرانيا",
-     "ru": "Начало временного рождественского перемирия между Россией и Украиной"
-    },
-    "change_pct": -0.2,
-    "hit": true,
-    "pnl": 2.0,
-    "bench_pnl": 2.8
-   },
-   {
-    "date": "2026-12-28",
-    "ticker": "TSM",
-    "dir": "up",
-    "severity": 6,
-    "cat": "trade",
-    "id": "1e3b4a2725a3",
-    "title": "ארה\"ב וסין האריכו את הפפסת סחר בששה חודשים",
-    "title_i18n": {
-     "he": "ארה\"ב וסין האריכו את הפפסת סחר בששה חודשים",
-     "en": "US and China extend trade truce by six months",
-     "ar": "أمريكا والصين تمددان هدنة التجارة لمدة ستة أشهر",
-     "ru": "США и Китай продлили торговое перемирие на шесть месяцев"
-    },
-    "change_pct": -0.52,
-    "hit": false,
-    "pnl": -5.2,
-    "bench_pnl": 2.8
-   },
-   {
-    "date": "2026-12-28",
-    "ticker": "NVDA",
-    "dir": "up",
-    "severity": 6,
-    "cat": "trade",
-    "id": "1e3b4a2725a3",
-    "title": "ארה\"ב וסין האריכו את הפפסת סחר בששה חודשים",
-    "title_i18n": {
-     "he": "ארה\"ב וסין האריכו את הפפסת סחר בששה חודשים",
-     "en": "US and China extend trade truce by six months",
-     "ar": "أمريكا والصين تمددان هدنة التجارة لمدة ستة أشهر",
-     "ru": "США и Китай продлили торговое перемирие на шесть месяцев"
-    },
-    "change_pct": 1.31,
-    "hit": true,
-    "pnl": 13.1,
-    "bench_pnl": 2.8
-   },
-   {
-    "date": "2026-12-28",
-    "ticker": "FXI",
-    "dir": "up",
-    "severity": 6,
-    "cat": "trade",
-    "id": "1e3b4a2725a3",
-    "title": "ארה\"ב וסין האריכו את הפפסת סחר בששה חודשים",
-    "title_i18n": {
-     "he": "ארה\"ב וסין האריכו את הפפסת סחר בששה חודשים",
-     "en": "US and China extend trade truce by six months",
-     "ar": "أمريكا والصين تمددان هدنة التجارة لمدة ستة أشهر",
-     "ru": "США и Китай продлили торговое перемирие на шесть месяцев"
-    },
-    "change_pct": -0.95,
-    "hit": false,
-    "pnl": -9.5,
-    "bench_pnl": 2.8
-   },
-   {
-    "date": "2026-12-24",
-    "ticker": "XLE",
-    "dir": "up",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "5dfcfff7a82f",
-    "title": "איראן מאיימת לשבור את המצור הימי האמריקאי",
-    "title_i18n": {
-     "he": "איראן מאיימת לשבור את המצור הימי האמריקאי",
-     "en": "Iran threatens to break US naval blockade",
-     "ar": "إيران تهدد بكسر الحصار البحري الأمريكي",
-     "ru": "Иран угрожает прорвать морскую блокаду США"
-    },
-    "change_pct": 1.83,
-    "hit": true,
-    "pnl": 18.3,
-    "bench_pnl": 14.8
-   },
-   {
-    "date": "2026-12-24",
-    "ticker": "USO",
-    "dir": "up",
-    "severity": 6,
-    "cat": "geopolitics",
-    "id": "b31c27718394",
-    "title": "אוקראינה ביצעה תקיפה ראשונה עם טיל בליסטי מתוצרת עצמית",
-    "title_i18n": {
-     "he": "אוקראינה ביצעה תקיפה ראשונה עם טיל בליסטי מתוצרת עצמית",
-     "en": "Ukraine conducts first strike with domestic ballistic missile",
-     "ar": "أوكرانيا تنفذ أول ضربة بصاروخ باليستي محلي الصنع",
-     "ru": "Украина нанесла первый удар баллистической ракетой собственного производства"
-    },
-    "change_pct": -0.66,
-    "hit": false,
-    "pnl": -6.6,
-    "bench_pnl": 14.8
-   },
-   {
-    "date": "2026-12-24",
-    "ticker": "UNG",
-    "dir": "up",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "2f582fed8e58",
-    "title": "תקיפות נרחבות של רוסיה באוקראינה לקראת הפסקת האש",
-    "title_i18n": {
-     "he": "תקיפות נרחבות של רוסיה באוקראינה לקראת הפסקת האש",
-     "en": "Massive Russian Strikes on Ukraine Ahead of Ceasefire",
-     "ar": "ضربات روسية واسعة النطاق على أوكرانيا عشية وقف إطلاق النار",
-     "ru": "Массированные удары России по Украине накануне прекращения огня"
-    },
-    "change_pct": -1.56,
-    "hit": false,
-    "pnl": -15.6,
-    "bench_pnl": 11.8
-   },
-   {
-    "date": "2026-12-24",
-    "ticker": "TLT",
-    "dir": "down",
-    "severity": 7,
-    "cat": "macro",
-    "id": "fe61a6b7d364",
-    "title": "השווקים ממתינים לנתוני האינפלציה (PCE) בארה\"ב",
-    "title_i18n": {
-     "he": "השווקים ממתינים לנתוני האינפלציה (PCE) בארה\"ב",
-     "en": "Markets Await US PCE Inflation Data",
-     "ar": "الأسواق ترقب بيانات التضخم الأمريكية",
-     "ru": "Рынки ждут данные по инфляции в США"
-    },
-    "change_pct": -0.36,
-    "hit": true,
-    "pnl": 3.6,
-    "bench_pnl": 14.8
-   },
-   {
-    "date": "2026-12-24",
-    "ticker": "SPY",
-    "dir": "up",
-    "severity": 7,
-    "cat": "macro",
-    "id": "fe61a6b7d364",
-    "title": "השווקים ממתינים לנתוני האינפלציה (PCE) בארה\"ב",
-    "title_i18n": {
-     "he": "השווקים ממתינים לנתוני האינפלציה (PCE) בארה\"ב",
-     "en": "Markets Await US PCE Inflation Data",
-     "ar": "الأسواق ترقب بيانات التضخم الأمريكية",
-     "ru": "Рынки ждут данные по инфляции в США"
-    },
-    "change_pct": 1.48,
-    "hit": true,
-    "pnl": 14.8,
-    "bench_pnl": 14.8
-   },
-   {
-    "date": "2026-12-24",
-    "ticker": "RTX",
-    "dir": "up",
-    "severity": 6,
-    "cat": "contracts",
-    "id": "00f60bad20fc",
-    "title": "ארה\"ב אישרה מכירת מערכת התרעה לערב הסעודית",
-    "title_i18n": {
-     "he": "ארה\"ב אישרה מכירת מערכת התרעה לערב הסעודית",
-     "en": "US clears $12B Saudi missile warning system sale",
-     "ar": "الولايات المتحدة توافق على بيع نظام إنذار صاروخي للسعودية بقيمة 12 مليار دولار",
-     "ru": "США одобрили продажу Саудовской Аравии системы предупреждения о ракетном нападении за 12 млрд долларов"
-    },
-    "change_pct": 1.41,
-    "hit": true,
-    "pnl": 14.1,
-    "bench_pnl": 11.8
    }
   ]
  },
  "all": {
-  "trades": 1814,
-  "wins": 918,
-  "hits": 906,
-  "pnl": 2130.7,
-  "bench_pnl": -5575.1,
+  "trades": 1840,
+  "wins": 938,
+  "hits": 920,
+  "pnl": 2346.0,
+  "bench_pnl": -5852.1,
   "invested_per_trade": 1000,
   "best": {
    "date": "2026-11-05",
@@ -1051,9 +1056,508 @@
     "date": "2026-12-29",
     "equity": 2130.7,
     "bench": -5575.1
+   },
+   {
+    "date": "2026-12-30",
+    "equity": 2346.0,
+    "bench": -5852.1
    }
   ],
   "recent": [
+   {
+    "date": "2026-12-30",
+    "ticker": "ZIM",
+    "dir": "down",
+    "severity": 8,
+    "cat": "geopolitics",
+    "id": "ed734fa3f5f5",
+    "title": "ארה\"ב תקפה מטרות צבאיות בקובה",
+    "title_i18n": {
+     "en": "US Military Strikes Targets in Cuba",
+     "he": "ארה\"ב תקפה מטרות צבאיות בקובה",
+     "ar": "الولايات المتحدة تشن ضربات عسكرية في كوبا",
+     "ru": "США нанесли военные удары по Кубе"
+    },
+    "change_pct": -0.03,
+    "hit": false,
+    "pnl": 0.3,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "XLK",
+    "dir": "down",
+    "severity": 6,
+    "cat": "trade",
+    "id": "9f315052e285",
+    "title": "סין מטילה בקרות ייצוא על רובוטים; טראמפ מאפשר את חוק בקרת היצוא",
+    "title_i18n": {
+     "he": "סין מטילה בקרות ייצוא על רובוטים; טראמפ מאפשר את חוק בקרת היצוא",
+     "en": "China Implements Robot Export Controls as US Export Act Takes Effect",
+     "ar": "الصين تفرض ضوابط على تصدير الروبوتات وقانون الصادرات الأمريكي يدخل حيز التنفيذ",
+     "ru": "Китай вводит экспортный контроль на роботов, в США вступает в силу закон об экспортном контроле"
+    },
+    "change_pct": -1.02,
+    "hit": false,
+    "pnl": 10.2,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "XLB",
+    "dir": "down",
+    "severity": 5,
+    "cat": "commodities",
+    "id": "f841a0a938fe",
+    "title": "ירידות שערים חדות במתכות בבורסות סין והעולם",
+    "title_i18n": {
+     "he": "ירידות שערים חדות במתכות בבורסות סין והעולם",
+     "en": "Sharp Declines Across Domestic and International Metals Markets",
+     "ar": "انخفاض حاد في أسواق المعادن المحلية والعالمية",
+     "ru": "Резкое падение цен на металлы на внутренних и мировых рынках"
+    },
+    "change_pct": -1.56,
+    "hit": true,
+    "pnl": 15.6,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "XAR",
+    "dir": "down",
+    "severity": 3,
+    "cat": "contracts",
+    "id": "0be24497e26f",
+    "title": "בנגלדש רוכשת מטוסי קרב מסוג J-10 מסין",
+    "title_i18n": {
+     "he": "בנגלדש רוכשת מטוסי קרב מסוג J-10 מסין",
+     "en": "Bangladesh acquires J-10 fighter jets from China",
+     "ar": "بغلادش تشتري مقاتلات J-10 من الصين",
+     "ru": "Бангладеш приобретает истребители J-10 у Китая"
+    },
+    "change_pct": -0.6,
+    "hit": false,
+    "pnl": 6.0,
+    "bench_pnl": -9.5
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "VGK",
+    "dir": "down",
+    "severity": 6,
+    "cat": "geopolitics",
+    "id": "8f63e9f483d7",
+    "title": "פוטין הודה שטיל רוסי חדר לשטח פינלנד עקב תקלה",
+    "title_i18n": {
+     "he": "פוטין הודה שטיל רוסי חדר לשטח פינלנד עקב תקלה",
+     "en": "Putin Admits Russian Missile Crossed Into Finland Due to Technical Fault",
+     "ar": "بوتين يعترف بأن صاروخاً روسياً عبر إلى فنلندا بسبب عطل فني",
+     "ru": "Путин признал, что российский ракета залетела в Финляндию из-за технической неисправности"
+    },
+    "change_pct": -0.86,
+    "hit": false,
+    "pnl": 8.6,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "UUP",
+    "dir": "up",
+    "severity": 6,
+    "cat": "macro",
+    "id": "b4ff24e004f8",
+    "title": "טראמפ תוקף בחריפות את הפדרל רב",
+    "title_i18n": {
+     "he": "טראמפ תוקף בחריפות את הפדרל רב",
+     "en": "Trump Attacks the Federal Reserve",
+     "ar": "ترامب يهاجم الاحتياطي الفيدرالي بشدة",
+     "ru": "Трамп резко критикует Федеральную резервную систему"
+    },
+    "change_pct": 0.64,
+    "hit": true,
+    "pnl": 6.4,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "USO",
+    "dir": "up",
+    "severity": 6,
+    "cat": "commodities",
+    "id": "4bd7b3bb970a",
+    "title": "מתקפת כטב\"מ על ספינה סמוך לאיחוד האמירויות",
+    "title_i18n": {
+     "he": "מתקפת כטב\"מ על ספינה סמוך לאיחוד האמירויות",
+     "en": "Drone attack on ship off UAE",
+     "ar": "הצגת טائرة מסרת على سفينة قرب الإمارات",
+     "ru": "Атака беспилотника на судно у ОАЭ"
+    },
+    "change_pct": -3.6,
+    "hit": false,
+    "pnl": -36.0,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "SMH",
+    "dir": "down",
+    "severity": 4,
+    "cat": "trade",
+    "id": "6e6deff92cd4",
+    "title": "סינגפור מאשימה חברה בהעברות בלתי חוקיות של שרתי אנבידיה",
+    "title_i18n": {
+     "he": "סינגפור מאשימה חברה בהעברות בלתי חוקיות של שרתי אנבידיה",
+     "en": "Singapore charges firm over illegal Nvidia server transfers",
+     "ar": "سينغافورة تتهم شركة بتحويل خوادم إنفيديا بشكل غير قانوني",
+     "ru": "Сингапур обвинил компанию в незаконной передаче серверов Nvidia"
+    },
+    "change_pct": -2.27,
+    "hit": true,
+    "pnl": 22.7,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "RTX",
+    "dir": "up",
+    "severity": 4,
+    "cat": "contracts",
+    "id": "2b442e073a62",
+    "title": "Anduril שוקלת לרכוש את יצרנית כיפת ברזל רפאל עבור רחפנים",
+    "title_i18n": {
+     "he": "Anduril שוקלת לרכוש את יצרנית כיפת ברזל רפאל עבור רחפנים",
+     "en": "Anduril eyes Iron Dome maker Rafael for US Air Force drones",
+     "ar": "أندوريل تتطلع إلى شركة رافائيل المصنعة للقبة الحديدية لطائرات سلاح الجو الأمريكي بدون طيار",
+     "ru": "Anduril присматривается к производителю Железного купола Rafael для беспилотников ВВС США"
+    },
+    "change_pct": 0.04,
+    "hit": true,
+    "pnl": 0.4,
+    "bench_pnl": -9.5
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "NVDA",
+    "dir": "down",
+    "severity": 4,
+    "cat": "trade",
+    "id": "6e6deff92cd4",
+    "title": "סינגפור מאשימה חברה בהעברות בלתי חוקיות של שרתי אנבידיה",
+    "title_i18n": {
+     "he": "סינגפור מאשימה חברה בהעברות בלתי חוקיות של שרתי אנבידיה",
+     "en": "Singapore charges firm over illegal Nvidia server transfers",
+     "ar": "سينغافورة تتهم شركة بتحويل خوادم إنفيديا بشكل غير قانوني",
+     "ru": "Сингапур обвинил компанию в незаконной передаче серверов Nvidia"
+    },
+    "change_pct": -3.64,
+    "hit": true,
+    "pnl": 36.4,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "LMT",
+    "dir": "up",
+    "severity": 4,
+    "cat": "contracts",
+    "id": "3d4ef80642d6",
+    "title": "בנגלדש תרכוש מסוקי תקיפה לראשונה בהיסטוריה",
+    "title_i18n": {
+     "he": "בנגלדש תרכוש מסוקי תקיפה לראשונה בהיסטוריה",
+     "en": "Bangladesh to acquire attack helicopters for the first time",
+     "ar": "بنغلاديش تحصل على مروحيات هجومية لأول مرة",
+     "ru": "Бангладеш впервые приобретает ударные вертолеты"
+    },
+    "change_pct": 1.89,
+    "hit": true,
+    "pnl": 18.9,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "ITA",
+    "dir": "up",
+    "severity": 4,
+    "cat": "contracts",
+    "id": "3d4ef80642d6",
+    "title": "בנגלדש תרכוש מסוקי תקיפה לראשונה בהיסטוריה",
+    "title_i18n": {
+     "he": "בנגלדש תרכוש מסוקי תקיפה לראשונה בהיסטוריה",
+     "en": "Bangladesh to acquire attack helicopters for the first time",
+     "ar": "بنغلاديش تحصل على مروحيات هجومية لأول مرة",
+     "ru": "Бангладеш впервые приобретает ударные вертолеты"
+    },
+    "change_pct": -0.65,
+    "hit": true,
+    "pnl": -6.5,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "INDA",
+    "dir": "up",
+    "severity": 3,
+    "cat": "policy",
+    "id": "c04cee822fee",
+    "title": "הודו מאשרת מימון של כ-1.177 מיליארד רופי למטעני רכב חשמלי",
+    "title_i18n": {
+     "he": "הודו מאשרת מימון של כ-1.177 מיליארד רופי למטעני רכב חשמלי",
+     "en": "India sanctions ₹1,177 crore for EV chargers installation",
+     "ar": "الهند تعتمد 1.177 روبية لتثبيت شواحن السيارات الكهربائية",
+     "ru": "Индия выделяет 1,177 рупий на установку зарядных устройств для электромобилей"
+    },
+    "change_pct": -0.91,
+    "hit": true,
+    "pnl": -9.1,
+    "bench_pnl": -9.5
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "INDA",
+    "dir": "down",
+    "severity": 4,
+    "cat": "climate",
+    "id": "809e0fc20faa",
+    "title": "מדינת טמיל נאדו בהודו מכריזה על כל 38 המחוזות כאזורי בצורת",
+    "title_i18n": {
+     "he": "מדינת טמיל נאדו בהודו מכריזה על כל 38 המחוזות כאזורי בצורת",
+     "en": "Tamil Nadu in India declares all 38 districts drought-affected",
+     "ar": "تاميل نادو في الهند تعلن جميع مقاطعاتها الـ38 متضررة من الجفاف",
+     "ru": "Тамилнад в Индии объявил все 38 округов пострадавшими от засухи"
+    },
+    "change_pct": -0.68,
+    "hit": false,
+    "pnl": 6.8,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "ICLN",
+    "dir": "up",
+    "severity": 3,
+    "cat": "policy",
+    "id": "c04cee822fee",
+    "title": "הודו מאשרת מימון של כ-1.177 מיליארד רופי למטעני רכב חשמלי",
+    "title_i18n": {
+     "he": "הודו מאשרת מימון של כ-1.177 מיליארד רופי למטעני רכב חשמלי",
+     "en": "India sanctions ₹1,177 crore for EV chargers installation",
+     "ar": "الهند تعتمد 1.177 روبية لتثبيت شواحن السيارات الكهربائية",
+     "ru": "Индия выделяет 1,177 рупий на установку зарядных устройств для электромобилей"
+    },
+    "change_pct": -0.71,
+    "hit": true,
+    "pnl": -7.1,
+    "bench_pnl": -9.5
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "IBIT",
+    "dir": "down",
+    "severity": 4,
+    "cat": "cyber",
+    "id": "74b15eb140c4",
+    "title": "קוריאה הדרומית: קוריאה הצפונית גנבה סכום שיא של 6.9 מיליארד דולר בקריפטו",
+    "title_i18n": {
+     "he": "קוריאה הדרומית: קוריאה הצפונית גנבה סכום שיא של 6.9 מיליארד דולר בקריפטו",
+     "en": "South Korea: North Korea stole record $6.9 billion in crypto",
+     "ar": "كوريا الجنوبية: كوريا الشمالية سرقت رقماً قياسياً قدره 6.9 مليار دولار من العملات المشفرة",
+     "ru": "Южная Корея: КНДР похитила рекордные $6,9 млрд в криптовалюте"
+    },
+    "change_pct": -0.15,
+    "hit": false,
+    "pnl": 1.5,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "GOOGL",
+    "dir": "down",
+    "severity": 6,
+    "cat": "cyber",
+    "id": "135ca8775f32",
+    "title": "גוגל מאשרת מתקפת סייבר וגניבת קוד של מודלי Gemini",
+    "title_i18n": {
+     "he": "גוגל מאשרת מתקפת סייבר וגניבת קוד של מודלי Gemini",
+     "en": "Google confirms cyberattack and theft of Gemini AI models code",
+     "ar": "جוגل تؤكد تعرضها لهجوم سيبراني وسرقات أكواد نماذج Gemini للذكاء الاصطناعي",
+     "ru": "Google подтверждает кибератаку и кражу кода моделей Gemini ИИ"
+    },
+    "change_pct": -1.51,
+    "hit": true,
+    "pnl": 15.1,
+    "bench_pnl": -9.5
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "GLD",
+    "dir": "down",
+    "severity": 6,
+    "cat": "macro",
+    "id": "b4ff24e004f8",
+    "title": "טראמפ תוקף בחריפות את הפדרל רב",
+    "title_i18n": {
+     "he": "טראמפ תוקף בחריפות את הפדרל רב",
+     "en": "Trump Attacks the Federal Reserve",
+     "ar": "ترامب يهاجم الاحتياطي الفيدرالي بشدة",
+     "ru": "Трамп резко критикует Федеральную резервную систему"
+    },
+    "change_pct": -2.0,
+    "hit": true,
+    "pnl": 20.0,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "FXI",
+    "dir": "down",
+    "severity": 6,
+    "cat": "trade",
+    "id": "9f315052e285",
+    "title": "סין מטילה בקרות ייצוא על רובוטים; טראמפ מאפשר את חוק בקרת היצוא",
+    "title_i18n": {
+     "he": "סין מטילה בקרות ייצוא על רובוטים; טראמפ מאפשר את חוק בקרת היצוא",
+     "en": "China Implements Robot Export Controls as US Export Act Takes Effect",
+     "ar": "الصين تفرض ضوابط على تصدير الروبوتات وقانون الصادرات الأمريكي يدخل حيز التنفيذ",
+     "ru": "Китай вводит экспортный контроль на роботов, в США вступает в силу закон об экспортном контроле"
+    },
+    "change_pct": -0.08,
+    "hit": false,
+    "pnl": 0.8,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "FCX",
+    "dir": "down",
+    "severity": 5,
+    "cat": "commodities",
+    "id": "f841a0a938fe",
+    "title": "ירידות שערים חדות במתכות בבורסות סין והעולם",
+    "title_i18n": {
+     "he": "ירידות שערים חדות במתכות בבורסות סין והעולם",
+     "en": "Sharp Declines Across Domestic and International Metals Markets",
+     "ar": "انخفاض حاد في أسواق المعادن المحلية والعالمية",
+     "ru": "Резкое падение цен на металлы на внутренних и мировых рынках"
+    },
+    "change_pct": -2.62,
+    "hit": true,
+    "pnl": 26.2,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "EWJ",
+    "dir": "down",
+    "severity": 5,
+    "cat": "cyber",
+    "id": "a35973ec60cb",
+    "title": "גל מתקפות סייבר על בנקים וחברות תקשורת",
+    "title_i18n": {
+     "he": "גל מתקפות סייבר על בנקים וחברות תקשורת",
+     "en": "Wave of Cyberattacks on Banks and Telecom Companies",
+     "ar": "موجة من الهجمات السيبرانية على البنوك وشركات الاتصالات",
+     "ru": "Волна кибератак на банки и телекоммуникационные компании"
+    },
+    "change_pct": -0.09,
+    "hit": false,
+    "pnl": 0.9,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "EWG",
+    "dir": "down",
+    "severity": 6,
+    "cat": "geopolitics",
+    "id": "8f63e9f483d7",
+    "title": "פוטין הודה שטיל רוסי חדר לשטח פינלנד עקב תקלה",
+    "title_i18n": {
+     "he": "פוטין הודה שטיל רוסי חדר לשטח פינלנד עקב תקלה",
+     "en": "Putin Admits Russian Missile Crossed Into Finland Due to Technical Fault",
+     "ar": "بوتين يعترف بأن صاروخاً روسياً عبر إلى فنلندا بسبب عطل فني",
+     "ru": "Путин признал, что российский ракета залетела в Финляндию из-за технической неисправности"
+    },
+    "change_pct": -0.49,
+    "hit": false,
+    "pnl": 4.9,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "DBA",
+    "dir": "up",
+    "severity": 4,
+    "cat": "climate",
+    "id": "809e0fc20faa",
+    "title": "מדינת טמיל נאדו בהודו מכריזה על כל 38 המחוזות כאזורי בצורת",
+    "title_i18n": {
+     "he": "מדינת טמיל נאדו בהודו מכריזה על כל 38 המחוזות כאזורי בצורת",
+     "en": "Tamil Nadu in India declares all 38 districts drought-affected",
+     "ar": "تاميل نادو في الهند تعلن جميع مقاطعاتها الـ38 متضررة من الجفاف",
+     "ru": "Тамилнад в Индии объявил все 38 округов пострадавшими от засухи"
+    },
+    "change_pct": -0.35,
+    "hit": true,
+    "pnl": -3.5,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "DAL",
+    "dir": "down",
+    "severity": 8,
+    "cat": "geopolitics",
+    "id": "ed734fa3f5f5",
+    "title": "ארה\"ב תקפה מטרות צבאיות בקובה",
+    "title_i18n": {
+     "en": "US Military Strikes Targets in Cuba",
+     "he": "ארה\"ב תקפה מטרות צבאיות בקובה",
+     "ar": "الولايات المتحدة تشن ضربات عسكرية في كوبا",
+     "ru": "США нанесли военные удары по Кубе"
+    },
+    "change_pct": 1.67,
+    "hit": false,
+    "pnl": -16.7,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "BDRY",
+    "dir": "up",
+    "severity": 6,
+    "cat": "commodities",
+    "id": "4bd7b3bb970a",
+    "title": "מתקפת כטב\"מ על ספינה סמוך לאיחוד האמירויות",
+    "title_i18n": {
+     "he": "מתקפת כטב\"מ על ספינה סמוך לאיחוד האמירויות",
+     "en": "Drone attack on ship off UAE",
+     "ar": "הצגת טائرة מסרת على سفينة قرب الإمارات",
+     "ru": "Атака беспилотника на судно у ОАЭ"
+    },
+    "change_pct": 9.04,
+    "hit": true,
+    "pnl": 90.4,
+    "bench_pnl": -11.0
+   },
+   {
+    "date": "2026-12-30",
+    "ticker": "BA",
+    "dir": "down",
+    "severity": 3,
+    "cat": "contracts",
+    "id": "0be24497e26f",
+    "title": "בנגלדש רוכשת מטוסי קרב מסוג J-10 מסין",
+    "title_i18n": {
+     "he": "בנגלדש רוכשת מטוסי קרב מסוג J-10 מסין",
+     "en": "Bangladesh acquires J-10 fighter jets from China",
+     "ar": "بغلادش تشتري مقاتلات J-10 من الصين",
+     "ru": "Бангладеш приобретает истребители J-10 у Китая"
+    },
+    "change_pct": -0.21,
+    "hit": false,
+    "pnl": 2.1,
+    "bench_pnl": -9.5
+   },
    {
     "date": "2026-12-29",
     "ticker": "ZIM",
@@ -1128,500 +1632,6 @@
     "change_pct": -0.45,
     "hit": false,
     "pnl": -4.5,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "XLF",
-    "dir": "down",
-    "severity": 4,
-    "cat": "cyber",
-    "id": "582448f96adb",
-    "title": "אירופה שוקלת הגבלות מזומן ושוויץ ממליצה להחזיק כزומן בעקבות איומי סייבר בבנקים",
-    "title_i18n": {
-     "he": "אירופה שוקלת הגבלות מזומן ושוויץ ממליצה להחזיק כزומן בעקבות איומי סייבר בבנקים",
-     "en": "Switzerland Advises Cash Reserves and EU Pushes Cash Protections Amid Bank Hack Risks",
-     "ar": "سويسرا تنصح بتخزين الكاش والاتحاد الأوروبي يعزز حماية العملات النقدية وسط تهديدات السيبر",
-     "ru": "Швейцария советует хранить наличные, а ЕС защищает банкноты из-за киберугроз"
-    },
-    "change_pct": 0.04,
-    "hit": false,
-    "pnl": -0.4,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "XLE",
-    "dir": "down",
-    "severity": 4,
-    "cat": "commodities",
-    "id": "6b85ea1c231e",
-    "title": "מכליות גז טבעי רוסיות ממהרות לאירופה טרם כניסת הסנקציות",
-    "title_i18n": {
-     "he": "מכליות גז טבעי רוסיות ממהרות לאירופה טרם כניסת הסנקציות",
-     "en": "Russian LNG Tankers Rush to Europe Before Sanctions Take Effect",
-     "ar": "ناقلات الغاز الطبيعي المسال الروسية تسرع نحو أوروبا قبل دخول العقوبات حيز التنفيذ",
-     "ru": "Российские танкеры с СПГ спешат в Европу до вступления в силу санкций"
-    },
-    "change_pct": 1.33,
-    "hit": false,
-    "pnl": -13.3,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "XLE",
-    "dir": "up",
-    "severity": 8,
-    "cat": "commodities",
-    "id": "0ca36dba1f85",
-    "title": "תקיפת מכליות במיצר הורמוז ומפרץ עומאן",
-    "title_i18n": {
-     "he": "תקיפת מכליות במיצר הורמוז ומפרץ עומאן",
-     "en": "Tankers Struck in Strait of Hormuz and Gulf of Oman",
-     "ar": "ضرب ناقلات في مضيق هرمز وخليج عمان",
-     "ru": "Удары по танкерам в Ормузском проливе и Оманском заливе"
-    },
-    "change_pct": 1.33,
-    "hit": true,
-    "pnl": 13.3,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "XAR",
-    "dir": "up",
-    "severity": 4,
-    "cat": "contracts",
-    "id": "2dd73075c746",
-    "title": "דרום קוריאה מרחיבה ערבויות ומאיצה תמיכה במספנות ובפעילות MRO של צי ארה\"ב",
-    "title_i18n": {
-     "he": "דרום קוריאה מרחיבה ערבויות ומאיצה תמיכה במספנות ובפעילות MRO של צי ארה\"ב",
-     "en": "South Korea Expands Guarantees for Shipbuilders & U.S. Navy MRO Support",
-     "ar": "كوريا الجنوبية توسع ضمانات بناء السفن وتدعم صيانة سفن البحرية الأمريكية",
-     "ru": "Южная Корея расширяет гарантии для судостроителей и поддержку MRO ВМС США"
-    },
-    "change_pct": -1.48,
-    "hit": false,
-    "pnl": -14.8,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "WEAT",
-    "dir": "up",
-    "severity": 8,
-    "cat": "geopolitics",
-    "id": "6376e4daede9",
-    "title": "הפסקת האש באוקראינה הסתיימה במתקפות טילים נרחבות",
-    "title_i18n": {
-     "he": "הפסקת האש באוקראינה הסתיימה במתקפות טילים נרחבות",
-     "en": "Ukraine Ceasefire Ends with Major Missile Strikes",
-     "ar": "انتهاء وقف اطلاق النار في أוקرائنا بضربات صاروخية واسعة",
-     "ru": "Перемирие в Украине закончилось масштабными ракетными ударами"
-    },
-    "change_pct": 0.72,
-    "hit": true,
-    "pnl": 7.2,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "VGK",
-    "dir": "down",
-    "severity": 8,
-    "cat": "geopolitics",
-    "id": "3dcd204fe52a",
-    "title": "פינלנד יירטה טיל שייט רוסי שחדר למרחב האווירי שלה",
-    "title_i18n": {
-     "he": "פינלנד יירטה טיל שייט רוסי שחדר למרחב האווירי שלה",
-     "en": "Finland intercepts and shoots down a Russian cruise missile in its airspace",
-     "ar": "فنلندا تعترض وتسقط صاروخ كروز روسياً في مجالها الجوي",
-     "ru": "Финляндия перехватывает и сбивает российскую крылатую ракету в своем воздушном пространстве"
-    },
-    "change_pct": -0.15,
-    "hit": true,
-    "pnl": 1.5,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "USO",
-    "dir": "up",
-    "severity": 8,
-    "cat": "commodities",
-    "id": "0ca36dba1f85",
-    "title": "תקיפת מכליות במיצר הורמוז ומפרץ עומאן",
-    "title_i18n": {
-     "he": "תקיפת מכליות במיצר הורמוז ומפרץ עומאן",
-     "en": "Tankers Struck in Strait of Hormuz and Gulf of Oman",
-     "ar": "ضرب ناقلات في مضيق هرمز وخليج عمان",
-     "ru": "Удары по танкерам в Ормузском проливе и Оманском заливе"
-    },
-    "change_pct": -2.5,
-    "hit": false,
-    "pnl": -25.0,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "UNG",
-    "dir": "down",
-    "severity": 4,
-    "cat": "commodities",
-    "id": "6b85ea1c231e",
-    "title": "מכליות גז טבעי רוסיות ממהרות לאירופה טרם כניסת הסנקציות",
-    "title_i18n": {
-     "he": "מכליות גז טבעי רוסיות ממהרות לאירופה טרם כניסת הסנקציות",
-     "en": "Russian LNG Tankers Rush to Europe Before Sanctions Take Effect",
-     "ar": "ناقلات الغاز الطبيعي المسال الروسية تسرع نحو أوروبا قبل دخول العقوبات حيز التنفيذ",
-     "ru": "Российские танкеры с СПГ спешат в Европу до вступления в силу санкций"
-    },
-    "change_pct": -0.6,
-    "hit": true,
-    "pnl": 6.0,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "UNG",
-    "dir": "up",
-    "severity": 8,
-    "cat": "commodities",
-    "id": "0ca36dba1f85",
-    "title": "תקיפת מכליות במיצר הורמוז ומפרץ עומאן",
-    "title_i18n": {
-     "he": "תקיפת מכליות במיצר הורמוז ומפרץ עומאן",
-     "en": "Tankers Struck in Strait of Hormuz and Gulf of Oman",
-     "ar": "ضرب ناقلات في مضيق هرمز وخليج عمان",
-     "ru": "Удары по танкерам в Ормузском проливе и Оманском заливе"
-    },
-    "change_pct": -0.6,
-    "hit": false,
-    "pnl": -6.0,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "TRV",
-    "dir": "down",
-    "severity": 5,
-    "cat": "climate",
-    "id": "5ceee4f8adc0",
-    "title": "סערות קשות ושיטפונות פוקדים אזורים נרחבים בארה\"ב ובעולם",
-    "title_i18n": {
-     "he": "סערות קשות ושיטפונות פוקדים אזורים נרחבים בארה\"ב ובעולם",
-     "en": "Severe storms and floods strike US and international regions",
-     "ar": "عواصف شديدة وفيضانات تضرب مناطق واسعة في أمريكا والعالم",
-     "ru": "Мощные штормы и наводнения обрушились на регионы США и мира"
-    },
-    "change_pct": 0.24,
-    "hit": false,
-    "pnl": -2.4,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "TLT",
-    "dir": "down",
-    "severity": 5,
-    "cat": "macro",
-    "id": "5b0d9a2c2366",
-    "title": "אינפלציית הליבה בטוקיו מגיעה לשיא של שנה וחצי ומחזקת ציפיות להעלאות ריבית",
-    "title_i18n": {
-     "he": "אינפלציית הליבה בטוקיו מגיעה לשיא של שנה וחצי ומחזקת ציפיות להעלאות ריבית",
-     "en": "Tokyo Core Inflation Hits 18-Month High, Boosting Rate Hike Bets",
-     "ar": "التضخم الأساسي في طوكيو يصل إلى أعلى مستوى في 18 شهراً، مما يعزز رهانات رفع أسعار الفائدة",
-     "ru": "Базовая инфляция в Токио достигла 18-месячного максимума, усиливая ожидания повышения ставок"
-    },
-    "change_pct": -0.38,
-    "hit": true,
-    "pnl": 3.8,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "SPY",
-    "dir": "up",
-    "severity": 3,
-    "cat": "cyber",
-    "id": "47dd6ed1f358",
-    "title": "זינוק בהזמנות ציוד הישרדות ומכירות נשק בארה\"ב עקב חששות מסייבר",
-    "title_i18n": {
-     "he": "זינוק בהזמנות ציוד הישרדות ומכירות נשק בארה\"ב עקב חששות מסייבר",
-     "en": "US Survival Gear Orders and Gun Sales Spike Amid Cyberattack Fears",
-     "ar": "قفزة في طلبات معدات البقاء ومبيعات الأسلحة في أمريكا وسط مخاوف الهجمات السيبرانية",
-     "ru": "Всплеск заказов на снаряжение для выживания и продаж оружия в США на фоне киберстрахов"
-    },
-    "change_pct": -0.04,
-    "hit": false,
-    "pnl": -0.4,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "SPY",
-    "dir": "down",
-    "severity": 6,
-    "cat": "macro",
-    "id": "13da5ae8542b",
-    "title": "ציפיות גבוהות להעלאת ריבית בינואר לקראת פרסום פרוטוקול הפד",
-    "title_i18n": {
-     "he": "ציפיות גבוהות להעלאת ריבית בינואר לקראת פרסום פרוטוקול הפד",
-     "en": "High Expectations for January Rate Hike Ahead of FOMC Minutes",
-     "ar": "توقعات مرتفعة لرفع أسعار الفائدة في يناير قبيل نشر محضر الفيدرالي",
-     "ru": "Высокие ожидания повышения ставки в январе перед публикацией протоколов ФРС"
-    },
-    "change_pct": -0.04,
-    "hit": true,
-    "pnl": 0.4,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "SMH",
-    "dir": "down",
-    "severity": 4,
-    "cat": "trade",
-    "id": "d8c9d74cb0ee",
-    "title": "הכנסות ענק של אנבידיה ברבעון נתקלות בבדיקת מגבלות ייצוא",
-    "title_i18n": {
-     "he": "הכנסות ענק של אנבידיה ברבעון נתקלות בבדיקת מגבלות ייצוא",
-     "en": "Nvidia’s Massive Quarter Meets Export-Control Scrutiny",
-     "ar": "فصل ضخم لشركة نيفيديا يواجه التدقيق في ضوابط التصدير",
-     "ru": "Крупный квартал Nvidia сталкивается с проверкой экспортного контроля"
-    },
-    "change_pct": 0.49,
-    "hit": false,
-    "pnl": -4.9,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "SMH",
-    "dir": "up",
-    "severity": 6,
-    "cat": "policy",
-    "id": "c4f171561cf8",
-    "title": "יפן מאשרת תוכנית השקעות ענק בטכנולוגיה",
-    "title_i18n": {
-     "he": "יפן מאשרת תוכנית השקעות ענק בטכנולוגיה",
-     "en": "Japan approves massive tech investment plan",
-     "ar": "اليابان تقر خطة استثمار ضخمة في التكنولوجيا",
-     "ru": "Япония утвердила масштабный план инвестиций в технологии"
-    },
-    "change_pct": 0.49,
-    "hit": true,
-    "pnl": 4.9,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "RTX",
-    "dir": "up",
-    "severity": 6,
-    "cat": "contracts",
-    "id": "f9756d4a9fd3",
-    "title": "יפן מעלה באופן משמעותי את תקציב הביטחון והתשלומים לכוחות אמריקאיים",
-    "title_i18n": {
-     "he": "יפן מעלה באופן משמעותי את תקציב הביטחון והתשלומים לכוחות אמריקאיים",
-     "en": "Japan Significantly Boosts Defense Spending and U.S. Troop Support",
-     "ar": "اليابان ترفع الإنفاق الدفاعي ودعم القوات الأمريكية بشكل ملحوظ",
-     "ru": "Япония значительно увеличивает расходы на оборону и поддержку войск США"
-    },
-    "change_pct": -1.69,
-    "hit": false,
-    "pnl": -16.9,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "REMX",
-    "dir": "up",
-    "severity": 4,
-    "cat": "commodities",
-    "id": "312074ab6d15",
-    "title": "יפן מתכננת השקעה של 2.3 מיליארד דולר במחייה מתכות נדירות",
-    "title_i18n": {
-     "he": "יפן מתכננת השקעה של 2.3 מיליארד דולר במחייה מתכות נדירות",
-     "en": "Japan Plans $2.3 Billion Investment in Rare Earths",
-     "ar": "اليابان تخطط لاستثمار 2.3 مليار دولار في المعادن النادرة",
-     "ru": "Япония планирует инвестиции в редкие земли на сумму 2,3 млрд долларов"
-    },
-    "change_pct": -0.68,
-    "hit": false,
-    "pnl": -6.8,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "QQQ",
-    "dir": "down",
-    "severity": 3,
-    "cat": "policy",
-    "id": "92eba5982537",
-    "title": "הודו ומדינות נוספות מקדמות רגולציה על בינה מלאכותית להבטחת בטיחות",
-    "title_i18n": {
-     "he": "הודו ומדינות נוספות מקדמות רגולציה על בינה מלאכותית להבטחת בטיחות",
-     "en": "India and Other Nations Advance AI Regulations to Ensure Safety",
-     "ar": "الهند ودول أخرى تقدم لوائح تنظيمية للذكاء الاصطناعي لضمان السلامة",
-     "ru": "Индия и другие страны продвигают регулирование ИИ для обеспечения безопасности"
-    },
-    "change_pct": -0.2,
-    "hit": true,
-    "pnl": 2.0,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "NVDA",
-    "dir": "down",
-    "severity": 4,
-    "cat": "trade",
-    "id": "d8c9d74cb0ee",
-    "title": "הכנסות ענק של אנבידיה ברבעון נתקלות בבדיקת מגבלות ייצוא",
-    "title_i18n": {
-     "he": "הכנסות ענק של אנבידיה ברבעון נתקלות בבדיקת מגבלות ייצוא",
-     "en": "Nvidia’s Massive Quarter Meets Export-Control Scrutiny",
-     "ar": "فصل ضخم لشركة نيفيديا يواجه التدقيق في ضوابط التصدير",
-     "ru": "Крупный квартал Nvidia сталкивается с проверкой экспортного контроля"
-    },
-    "change_pct": 1.04,
-    "hit": false,
-    "pnl": -10.4,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "NVDA",
-    "dir": "up",
-    "severity": 6,
-    "cat": "policy",
-    "id": "c4f171561cf8",
-    "title": "יפן מאשרת תוכנית השקעות ענק בטכנולוגיה",
-    "title_i18n": {
-     "he": "יפן מאשרת תוכנית השקעות ענק בטכנולוגיה",
-     "en": "Japan approves massive tech investment plan",
-     "ar": "اليابان تقر خطة استثمار ضخمة في التكنولوجيا",
-     "ru": "Япония утвердила масштабный план инвестиций в технологии"
-    },
-    "change_pct": 1.04,
-    "hit": true,
-    "pnl": 10.4,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "MU",
-    "dir": "up",
-    "severity": 4,
-    "cat": "contracts",
-    "id": "c14b65b540aa",
-    "title": "אפל ומיקרון משתפות פעולה לייצור מקומי של זיכרון LPDDR5X",
-    "title_i18n": {
-     "he": "אפל ומיקרון משתפות פעולה לייצור מקומי של זיכרון LPDDR5X",
-     "en": "Apple and Micron Partner for Domestic LPDDR5X Memory Production",
-     "ar": "أبل وميكرون تتشاركان لإنتاج ذاكرة LPDDR5X محلياً",
-     "ru": "Apple и Micron объединяются для внутреннего производства памяти LPDDR5X"
-    },
-    "change_pct": -1.85,
-    "hit": false,
-    "pnl": -18.5,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "LMT",
-    "dir": "up",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "7735eb124441",
-    "title": "תחילת הפסקת אש זמנית בין רוסיה לאוקראינה",
-    "title_i18n": {
-     "he": "תחילת הפסקת אש זמנית בין רוסיה לאוקראינה",
-     "en": "Russia-Ukraine temporary Christmas ceasefire begins",
-     "ar": "بدء وقف إطلاق نار مؤقت لعيد الميلاد بين روسيا وأوكرانيا",
-     "ru": "Начало временного рождественского перемирия между Россией и Украиной"
-    },
-    "change_pct": -0.53,
-    "hit": false,
-    "pnl": -5.3,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "KSA",
-    "dir": "down",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "5c536f7c9b38",
-    "title": "מתקפת טילים של החות'ים על ריאד גורמת לנפגעים",
-    "title_i18n": {
-     "he": "מתקפת טילים של החות'ים על ריאד גורמת לנפגעים",
-     "en": "Houthi Missile Attack on Riyadh Causes Casualties",
-     "ar": "هجوم صاروخي للحوثيين على الرياض يسقط ضحايا",
-     "ru": "Ракетная атака хуситов на Эр-Рияд привела к жертвам"
-    },
-    "change_pct": 0.0,
-    "hit": false,
-    "pnl": -0.0,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "KRE",
-    "dir": "down",
-    "severity": 7,
-    "cat": "macro",
-    "id": "aa12aeaf6646",
-    "title": "תשואות אג\"ח ארה\"ב עולות לקראת נתוני אינפלציה",
-    "title_i18n": {
-     "he": "תשואות אג\"ח ארה\"ב עולות לקראת נתוני אינפלציה",
-     "en": "US Treasury yields rise ahead of inflation data",
-     "ar": "ارتفاع عوائد سندات الخزانة الأمريكية قبل بيانات التضخم",
-     "ru": "Доходность казначейских облигаций США растет перед данными по инфляции"
-    },
-    "change_pct": -0.48,
-    "hit": true,
-    "pnl": 4.8,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "ITA",
-    "dir": "down",
-    "severity": 4,
-    "cat": "contracts",
-    "id": "c7afc0e01f95",
-    "title": "בנגלדש חותמת על ענק ענק לרכישת מטוסי קרב סיניים",
-    "title_i18n": {
-     "he": "בנגלדש חותמת על ענק ענק לרכישת מטוסי קרב סיניים",
-     "en": "Bangladesh Signs $2.3 Billion Deal for Chinese Fighter Jets",
-     "ar": "بنغلاديش توقع صفقة بقيمة 2.3 مليار دولار لشراء مقاتلات صينية",
-     "ru": "Бангладеш подписывает сделку на 2,3 млрд долларов на покупку китайских истребителей"
-    },
-    "change_pct": -1.21,
-    "hit": true,
-    "pnl": 12.1,
-    "bench_pnl": -0.4
-   },
-   {
-    "date": "2026-12-29",
-    "ticker": "ITA",
-    "dir": "up",
-    "severity": 7,
-    "cat": "geopolitics",
-    "id": "7735eb124441",
-    "title": "תחילת הפסקת אש זמנית בין רוסיה לאוקראינה",
-    "title_i18n": {
-     "he": "תחילת הפסקת אש זמנית בין רוסיה לאוקראינה",
-     "en": "Russia-Ukraine temporary Christmas ceasefire begins",
-     "ar": "بدء وقف إطلاق نار مؤقت لعيد الميلاد بين روسيا وأوكرانيا",
-     "ru": "Начало временного рождественского перемирия между Россией и Украиной"
-    },
-    "change_pct": -1.21,
-    "hit": false,
-    "pnl": -12.1,
     "bench_pnl": -0.4
    }
   ]

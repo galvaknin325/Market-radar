@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-30T22:56Z",
+ "generated": "2026-12-31T03:35Z",
  "first_alert": "2026-11-02T13:37Z",
- "total_alerts": 2106,
+ "total_alerts": 2112,
  "overall": {
-  "n": 1814,
-  "hits": 906,
+  "n": 1840,
+  "hits": 920,
   "avg_edge": 0.08
  },
  "by_category": {
@@ -14,29 +14,29 @@
    "avg_edge": -1.45
   },
   "climate": {
-   "n": 69,
-   "hits": 37,
-   "avg_edge": -0.04
+   "n": 71,
+   "hits": 38,
+   "avg_edge": -0.03
   },
   "commodities": {
-   "n": 285,
-   "hits": 144,
-   "avg_edge": 0.08
+   "n": 289,
+   "hits": 147,
+   "avg_edge": 0.11
   },
   "contracts": {
-   "n": 356,
-   "hits": 186,
-   "avg_edge": 0.14
+   "n": 361,
+   "hits": 189,
+   "avg_edge": 0.15
   },
   "cyber": {
-   "n": 125,
-   "hits": 54,
-   "avg_edge": 0.14
+   "n": 128,
+   "hits": 55,
+   "avg_edge": 0.12
   },
   "geopolitics": {
-   "n": 300,
+   "n": 304,
    "hits": 152,
-   "avg_edge": 0.25
+   "avg_edge": 0.23
   },
   "health": {
    "n": 64,
@@ -44,55 +44,55 @@
    "avg_edge": 0.22
   },
   "macro": {
-   "n": 267,
-   "hits": 127,
-   "avg_edge": -0.15
+   "n": 269,
+   "hits": 129,
+   "avg_edge": -0.13
   },
   "policy": {
-   "n": 109,
-   "hits": 53,
-   "avg_edge": -0.32
+   "n": 111,
+   "hits": 55,
+   "avg_edge": -0.31
   },
   "trade": {
-   "n": 231,
-   "hits": 121,
-   "avg_edge": 0.18
+   "n": 235,
+   "hits": 123,
+   "avg_edge": 0.19
   }
  },
  "by_severity": {
   "1-3": {
-   "n": 244,
-   "hits": 119,
+   "n": 248,
+   "hits": 121,
    "avg_edge": -0.21
   },
   "4-5": {
-   "n": 868,
-   "hits": 430,
-   "avg_edge": 0.04
+   "n": 879,
+   "hits": 438,
+   "avg_edge": 0.05
   },
   "6-7": {
-   "n": 551,
-   "hits": 278,
-   "avg_edge": 0.28
+   "n": 560,
+   "hits": 282,
+   "avg_edge": 0.29
   },
   "8-10": {
-   "n": 151,
+   "n": 153,
    "hits": 79,
-   "avg_edge": 0.02
+   "avg_edge": -0.01
   }
  },
  "by_ticker": {
   "USO": {
-   "mentions": 231,
-   "n": 230,
+   "mentions": 232,
+   "n": 231,
    "hits": 111,
    "name": {
-    "he": "USO – קרן סל על נפט גולמי",
-    "en": "USO – Crude oil ETF",
-    "ar": "USO - صندوق النفط",
-    "ru": "USO – ETF на сырую нефть"
+    "he": "קרן סל נפט גולמי",
+    "en": "Crude Oil ETF",
+    "ar": "صندوق النفط الخام",
+    "ru": "ETF на сырую нефть"
    },
-   "avg_edge": -0.19
+   "avg_edge": -0.2
   },
   "XLE": {
    "mentions": 193,
@@ -108,7 +108,7 @@
   },
   "IBIT": {
    "mentions": 55,
-   "n": 54,
+   "n": 55,
    "hits": 36,
    "name": {
     "he": "IBIT – קרן סל על ביטאין",
@@ -116,23 +116,23 @@
     "ar": "IBIT - صندوق البيتكوين",
     "ru": "IBIT – ETF биткоина"
    },
-   "avg_edge": 0.85
+   "avg_edge": 0.81
   },
   "XOM": {
-   "mentions": 98,
+   "mentions": 99,
    "n": 98,
    "hits": 44,
    "name": {
-    "he": "אקסון מוביל - חברת אנרגיה ענקית",
-    "en": "ExxonMobil - Major energy company",
-    "ar": "إكسون موبيل - شركة طاقة كبرى",
-    "ru": "ExxonMobil — крупная энергетическая компания"
+    "he": "אקסון מוביל - חברת אנרגיה",
+    "en": "ExxonMobil - energy company",
+    "ar": "إكسون موبيل - شركة طاقة",
+    "ru": "ExxonMobil — энергетическая компания"
    },
    "avg_edge": -0.15
   },
   "ZIM": {
    "mentions": 87,
-   "n": 86,
+   "n": 87,
    "hits": 57,
    "name": {
     "he": "צים - חברת ספנות",
@@ -140,7 +140,7 @@
     "ar": "ZIM - شركة شحن",
     "ru": "ZIM - судоходная компания"
    },
-   "avg_edge": 1.16
+   "avg_edge": 1.13
   },
   "XLP": {
    "mentions": 22,
@@ -156,8 +156,8 @@
   },
   "ITA": {
    "mentions": 373,
-   "n": 367,
-   "hits": 254,
+   "n": 369,
+   "hits": 256,
    "name": {
     "he": "תעודת סל של תעשיות ביטחוניות",
     "en": "Aerospace & Defense ETF",
@@ -168,15 +168,15 @@
   },
   "RTX": {
    "mentions": 110,
-   "n": 109,
-   "hits": 59,
+   "n": 110,
+   "hits": 60,
    "name": {
     "he": "RTX – ענקית תעופה וביטחון",
     "en": "RTX – aerospace & defense giant",
     "ar": "RTX - عملاق الطيران والدفاع",
     "ru": "RTX – гигант аэрокосмической и оборонной промышленности"
    },
-   "avg_edge": 0.44
+   "avg_edge": 0.45
   },
   "ESLT.TA": {
    "mentions": 23,
@@ -204,30 +204,30 @@
   },
   "XLK": {
    "mentions": 44,
-   "n": 41,
-   "hits": 15,
+   "n": 43,
+   "hits": 16,
    "name": {
     "he": "קרן סל טכנולוגיה",
     "en": "Technology sector ETF",
     "ar": "صندوق قطاع التكنولوجيا",
     "ru": "ETF технологического сектора"
    },
-   "avg_edge": -0.29
+   "avg_edge": -0.28
   },
   "NVDA": {
    "mentions": 127,
-   "n": 124,
-   "hits": 56,
+   "n": 125,
+   "hits": 57,
    "name": {
     "he": "אנבידיה",
     "en": "Nvidia",
     "ar": "إنفيديا",
     "ru": "Nvidia"
    },
-   "avg_edge": -0.73
+   "avg_edge": -0.7
   },
   "SPY": {
-   "mentions": 209,
+   "mentions": 210,
    "n": 208,
    "hits": 94,
    "name": {
@@ -251,26 +251,26 @@
    "avg_edge": 0.48
   },
   "CPER": {
-   "mentions": 70,
+   "mentions": 71,
    "n": 70,
    "hits": 22,
    "name": {
-    "he": "CPER - קרן סל נחושת",
-    "en": "CPER – Copper ETF",
-    "ar": "CPER - صندوق استثمار النحاس",
-    "ru": "CPER – ETF на медь"
+    "he": "קרן סל נחושת",
+    "en": "Copper ETF",
+    "ar": "صندوق استثمار النحاس",
+    "ru": "ETF на медь"
    },
    "avg_edge": -0.49
   },
   "CRWD": {
-   "mentions": 151,
+   "mentions": 152,
    "n": 149,
    "hits": 72,
    "name": {
-    "he": "CRWD - קראודסטרייק",
-    "en": "CRWD - CrowdStrike",
-    "ar": "CRWD - كراودسترايك",
-    "ru": "CRWD - CrowdStrike"
+    "he": "קראודסטרייק - אבטחת מידע",
+    "en": "CrowdStrike - cybersecurity firm",
+    "ar": "كراودسترايك - شركة أمن سيبراني",
+    "ru": "CrowdStrike — компания кибербезопасности"
    },
    "avg_edge": 0.07
   },
@@ -312,15 +312,15 @@
   },
   "LMT": {
    "mentions": 156,
-   "n": 154,
-   "hits": 83,
+   "n": 155,
+   "hits": 84,
    "name": {
     "he": "לוקהיד מרטין - יצרנית נשק גדולה",
     "en": "Lockheed Martin - major defense contractor",
     "ar": "لوكهيد مارتن - مقاول دفاعي كبير",
     "ru": "Lockheed Martin - крупный оборонный подрядчик"
    },
-   "avg_edge": 0.2
+   "avg_edge": 0.21
   },
   "FXE": {
    "mentions": 36,
@@ -348,7 +348,7 @@
   },
   "DAL": {
    "mentions": 24,
-   "n": 23,
+   "n": 24,
    "hits": 8,
    "name": {
     "he": "דלתא איירליינס - חברת תעופה",
@@ -356,7 +356,7 @@
     "ar": "Delta - شركة طيران",
     "ru": "Delta Air Lines - авиакомпания"
    },
-   "avg_edge": -0.51
+   "avg_edge": -0.6
   },
   "QQQ": {
    "mentions": 115,
@@ -384,15 +384,15 @@
   },
   "DBA": {
    "mentions": 30,
-   "n": 29,
-   "hits": 10,
+   "n": 30,
+   "hits": 11,
    "name": {
     "he": "DBA – קרן סל על מוצרי חקלאות",
     "en": "DBA – Agriculture fund",
     "ar": "DBA - صندوق السلع الزراعية",
     "ru": "DBA – ETF сельскохозяйственных товаров"
    },
-   "avg_edge": 0.06
+   "avg_edge": 0.08
   },
   "MRNA": {
    "mentions": 34,
@@ -408,15 +408,15 @@
   },
   "GLD": {
    "mentions": 64,
-   "n": 62,
-   "hits": 29,
+   "n": 63,
+   "hits": 30,
    "name": {
     "he": "GLD - קרן סל זהב",
     "en": "GLD - SPDR Gold Shares",
     "ar": "GLD - صندوق المؤشرات المتداولة للذهب",
     "ru": "GLD - ETF золота"
    },
-   "avg_edge": -0.3
+   "avg_edge": -0.28
   },
   "EWC": {
    "mentions": 46,
@@ -431,16 +431,16 @@
    "avg_edge": 0.39
   },
   "FCX": {
-   "mentions": 94,
-   "n": 93,
-   "hits": 43,
+   "mentions": 95,
+   "n": 94,
+   "hits": 44,
    "name": {
-    "he": "פריפורט מקמوران - חברת כריית נחושת",
-    "en": "Freeport-McMoRan - Copper miner",
-    "ar": "Freeport-McMoRan - شركة تعدين النحاس",
-    "ru": "Freeport-McMoRan - добытчик меди"
+    "he": "פריפורט מקמوران - חברת כרייה גדולה",
+    "en": "Freeport-McMoRan - a major mining company",
+    "ar": "فريبورت مكموران - شركة تعدين كبرى",
+    "ru": "Freeport-McMoRan — крупная горнодобывающая компания"
    },
-   "avg_edge": -0.27
+   "avg_edge": -0.25
   },
   "FDX": {
    "mentions": 53,
@@ -515,20 +515,20 @@
    "avg_edge": -0.21
   },
   "INDA": {
-   "mentions": 65,
-   "n": 63,
-   "hits": 36,
+   "mentions": 66,
+   "n": 65,
+   "hits": 37,
    "name": {
     "he": "קרן סל מניות הודו",
-    "en": "India equity ETF",
-    "ar": "صندوق أسهم الهند",
-    "ru": "ETF акций Индии"
+    "en": "India ETF",
+    "ar": "صندوق استثمار الأسهم الهندية",
+    "ru": "ETF на индийский рынок"
    },
-   "avg_edge": 0.36
+   "avg_edge": 0.34
   },
   "EWG": {
    "mentions": 26,
-   "n": 25,
+   "n": 26,
    "hits": 11,
    "name": {
     "he": "אינדקס מניות גרמניה",
@@ -536,11 +536,11 @@
     "ar": "صندوق مؤشر ألمانيا",
     "ru": "ETF акций Германии"
    },
-   "avg_edge": -0.46
+   "avg_edge": -0.47
   },
   "VGK": {
    "mentions": 78,
-   "n": 77,
+   "n": 78,
    "hits": 38,
    "name": {
     "he": "קרן סל מניות אירופה",
@@ -660,15 +660,15 @@
   },
   "UUP": {
    "mentions": 44,
-   "n": 43,
-   "hits": 24,
+   "n": 44,
+   "hits": 25,
    "name": {
     "he": "קרן סל דולר אמריקאי",
     "en": "Invesco DB US Dollar Index Bullish Fund",
     "ar": "صندوق مؤشر الدولار الأمريكي",
     "ru": "ETF доллара США"
    },
-   "avg_edge": 0.54
+   "avg_edge": 0.57
   },
   "TRV": {
    "mentions": 36,
@@ -684,15 +684,15 @@
   },
   "XLB": {
    "mentions": 13,
-   "n": 12,
-   "hits": 4,
+   "n": 13,
+   "hits": 5,
    "name": {
     "he": "סקטור החומרים הבסיסיים",
     "en": "Materials Select Sector SPDR Fund",
     "ar": "صندوق قطاع المواد الأساسية",
     "ru": "ETF сектора материалов"
    },
-   "avg_edge": -0.85
+   "avg_edge": -0.75
   },
   "AAPL": {
    "mentions": 8,
@@ -707,16 +707,16 @@
    "avg_edge": 1.41
   },
   "BDRY": {
-   "mentions": 18,
-   "n": 17,
-   "hits": 14,
+   "mentions": 19,
+   "n": 18,
+   "hits": 15,
    "name": {
-    "he": "BDRY – קרן סל על ספנות יבשה",
-    "en": "BDRY – Dry bulk shipping ETF",
-    "ar": "BDRY - صندوق الشحن",
-    "ru": "BDRY – ETF сухих грузов"
+    "he": "קרן סל הובלה ימית",
+    "en": "Dry Bulk Shipping ETF",
+    "ar": "صندوق الشحن البحري",
+    "ru": "ETF на морские перевозки"
    },
-   "avg_edge": 2.58
+   "avg_edge": 3.0
   },
   "XLU": {
    "mentions": 10,
@@ -756,7 +756,7 @@
   },
   "EWJ": {
    "mentions": 46,
-   "n": 44,
+   "n": 45,
    "hits": 15,
    "name": {
     "he": "EWJ - קרן סל יפן",
@@ -764,7 +764,7 @@
     "ar": "EWJ - صندوق الاستثمار المتداول لليابان",
     "ru": "EWJ - ETF акций Японии"
    },
-   "avg_edge": -0.13
+   "avg_edge": -0.15
   },
   "SHEL": {
    "mentions": 1,
@@ -803,20 +803,20 @@
    "avg_edge": -1.3
   },
   "SMH": {
-   "mentions": 89,
-   "n": 88,
-   "hits": 31,
+   "mentions": 90,
+   "n": 89,
+   "hits": 32,
    "name": {
-    "he": "SMH – קרן סל על מגזר המוליכים למחצה",
-    "en": "SMH – Semiconductor ETF",
-    "ar": "SMH - صندوق قطاع أشباه الموصلات",
-    "ru": "SMH – ETF полупроводников"
+    "he": "קרן סל סמיקונדקטורס",
+    "en": "Semiconductors ETF",
+    "ar": "صندوق مؤشر أشباه الموصلات",
+    "ru": "ETF на полупроводники"
    },
-   "avg_edge": -0.46
+   "avg_edge": -0.44
   },
   "BA": {
    "mentions": 28,
-   "n": 27,
+   "n": 28,
    "hits": 13,
    "name": {
     "he": "בואינג – יצרנית מטוסים",
@@ -824,11 +824,11 @@
     "ar": "بوينغ - صانعة الطائرات",
     "ru": "Boeing – производитель самолетов"
    },
-   "avg_edge": 0.3
+   "avg_edge": 0.26
   },
   "XAR": {
    "mentions": 30,
-   "n": 29,
+   "n": 30,
    "hits": 17,
    "name": {
     "he": "קרן סל תעופה וביטחון",
@@ -836,7 +836,7 @@
     "ar": "صندوق قطاع الطيران والدفاع",
     "ru": "ETF аэрокосмической и оборонной промышленности"
    },
-   "avg_edge": 0.97
+   "avg_edge": 0.93
   },
   "TSN": {
    "mentions": 2,
@@ -984,7 +984,7 @@
   },
   "FXI": {
    "mentions": 58,
-   "n": 56,
+   "n": 57,
    "hits": 35,
    "name": {
     "he": "קרן סל מניות סין הגדולות",
@@ -992,7 +992,7 @@
     "ar": "صندوق الأسهم الصينية الكبرى",
     "ru": "ETF крупных китайских акций"
    },
-   "avg_edge": 0.15
+   "avg_edge": 0.13
   },
   "EWS": {
    "mentions": 3,
@@ -1008,15 +1008,15 @@
   },
   "ICLN": {
    "mentions": 17,
-   "n": 16,
-   "hits": 5,
+   "n": 17,
+   "hits": 6,
    "name": {
     "he": "קרן סל אנרגיה נקייה",
     "en": "Clean Energy ETF",
     "ar": "صندوق الطاقة النظيفة",
     "ru": "ETF чистой энергетики"
    },
-   "avg_edge": -0.94
+   "avg_edge": -0.87
   },
   "LVS": {
    "mentions": 1,
@@ -1559,14 +1559,14 @@
    "avg_edge": -0.24
   },
   "ASML": {
-   "mentions": 8,
+   "mentions": 9,
    "n": 7,
    "hits": 4,
    "name": {
-    "he": "ASML",
-    "en": "ASML",
-    "ar": "ASML",
-    "ru": "ASML"
+    "he": "אסמל - יצרנית ציוד לשבבים",
+    "en": "ASML - semiconductor equipment maker",
+    "ar": "أسمل - مصنع معدات أشباه الموصلات",
+    "ru": "ASML — производитель оборудования для полупроводников"
    },
    "avg_edge": 0.21
   },
@@ -1848,15 +1848,15 @@
   },
   "GOOGL": {
    "mentions": 2,
-   "n": 1,
-   "hits": 0,
+   "n": 2,
+   "hits": 1,
    "name": {
     "he": "גוגל – ענקית טכנולוגיה",
     "en": "Google – tech giant",
     "ar": "جוגل - عملاق التكنولوجيا",
     "ru": "Google – технологический гигант"
    },
-   "avg_edge": -1.08
+   "avg_edge": -0.26
   },
   "BHP": {
    "mentions": 1,
